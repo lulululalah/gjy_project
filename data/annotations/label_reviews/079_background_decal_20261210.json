@@ -1,0 +1,122 @@
+{
+  "status": "PASS",
+  "dataset_id": "079",
+  "previous_revision": "canopy_background_20261210",
+  "revision": "079_background_decal_review_20261210",
+  "removed_to_background": [
+    121,
+    135,
+    146,
+    158,
+    173,
+    188,
+    200,
+    4737,
+    5497,
+    9075,
+    9087,
+    9102,
+    9117,
+    9129,
+    9140,
+    9154
+  ],
+  "background_to_decal": [
+    5087,
+    5088,
+    5089,
+    5143,
+    5144,
+    5145
+  ],
+  "changed_faces": 22,
+  "training_label_for_decal": 2,
+  "user_scope": "All 16 missed faces are background; all six false-positive star-and-bars graphic faces are decals.",
+  "checkpoint_sha256": "c03c373666ad2114ba744129ca57b2b26e1a45c9233474bdd2e04e4f69fe99e6",
+  "prediction_source_sha256": "62dd7f4d53d7acd98ca21f2c5264a90054fcc19e5a119c88c33218403a174bb3",
+  "rescored_prediction_sha256": "6688588270c0ec4a522e8aa4c0cd00acf9f7d9cd314ffc2c090b8c22a6439c5b",
+  "before_labels_sha256": "e865131a509ab4408b16aec657e5a220a0f0c87fde777b5c09f2d2f50baaa658",
+  "after_labels_sha256": "5a6ca8ff665529f20efe389c1756d0191b23b960c83d77700a6cef9b3367031b",
+  "geometry_modified": false,
+  "train_and_validation_unchanged": true,
+  "training_rerun": false,
+  "new_inference_performed": false,
+  "predicted_classes_and_probabilities_unchanged": true,
+  "model_metrics_before": {
+    "faces": 9220,
+    "confusion": [
+      [
+        9170,
+        0,
+        6
+      ],
+      [
+        0,
+        26,
+        0
+      ],
+      [
+        16,
+        0,
+        2
+      ]
+    ],
+    "accuracy": 0.9976138828633405,
+    "rivet_f1": 1.0,
+    "surface_feature_f1": 0.15384615384615385,
+    "foreground_macro_f1": 0.5769230769230769,
+    "background_fp": 6
+  },
+  "model_metrics_after": {
+    "faces": 9220,
+    "confusion": [
+      [
+        9186,
+        0,
+        0
+      ],
+      [
+        0,
+        26,
+        0
+      ],
+      [
+        0,
+        0,
+        8
+      ]
+    ],
+    "accuracy": 1.0,
+    "rivet_f1": 1.0,
+    "surface_feature_f1": 1.0,
+    "foreground_macro_f1": 1.0,
+    "background_fp": 0
+  },
+  "test_summary": {
+    "faces": 29749,
+    "confusion": [
+      [
+        26239,
+        2,
+        133
+      ],
+      [
+        3,
+        1210,
+        0
+      ],
+      [
+        611,
+        0,
+        1551
+      ]
+    ],
+    "accuracy": 0.9748226831153989,
+    "rivet_f1": 0.9979381443298969,
+    "surface_feature_f1": 0.8065522620904836,
+    "foreground_macro_f1": 0.9022452032101902,
+    "background_fp": 135
+  },
+  "retraining_required": false,
+  "review_evidence": "../work/aircraft100_no_canopy_train200_20261210/visualizations/079/probes.json"
+}

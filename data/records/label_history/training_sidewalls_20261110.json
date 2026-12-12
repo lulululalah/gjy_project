@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-10",
+  "corrected_training_faces": 532,
+  "training_aircraft_changed": 3,
+  "corrections_by_aircraft": {
+    "221-cessna-model-grand-caravan STP_cessn CARAVAN v13_wing_rivets_decals.step": 8,
+    "91- 737-800 stp 3dm_737_wing_rivets.step": 172,
+    "CRJ-900_wing_rivets.step": 352
+  },
+  "unchanged_backing_faces": 131,
+  "geometry_faces_verified": 794,
+  "old_train_sha256": "0fb2a339c5a363388c0ec3141bc6f5327ca840304b64aa84283f0503f4c9fd5c",
+  "source_json_sha256": {
+    "data\\plane_model\\label\\221-cessna-model-grand-caravan STP_cessn CARAVAN v13_wing_rivets_decals.labels.json": "18460f17e0a8209607a234165e7521cb7d920ebf0ed2c0d2adf81fcd105f9f05",
+    "data\\plane_model\\label\\91- 737-800 stp 3dm_737_wing_rivets.labels.json": "92f50d885042b160b406171e358cced80f1fcd196dc356d8447c2b05da2ba430",
+    "data\\plane_model\\label\\CRJ-900_wing_rivets.labels.json": "d41cbb7b89b7e6ab02f578c8b5f36d9716154fb1f835c2d77b3e4b01e57325da"
+  },
+  "protected_checkpoint_and_test_sha256": {
+    "model.pth": "67222613f2d342f25e61ace7429c0f608e77aca81149b71cf00984e3c81f8df1",
+    "stats.npz": "aef147577a9d2d131038ca9ac4dc35ac1991c846d390494476bf3ee7a9596b51",
+    "test_8_models.csv": "fca32c23c9092cf3b23798c5253b01f47516d081cb65a716643bcf9637e5c5e0"
+  },
+  "test_labels_changed": false,
+  "predictions_changed": false,
+  "baseline_metrics": {
+    "accuracy": 0.9467333725721012,
+    "rivet_f1": 0.9719101123595506,
+    "surface_feature_f1": 0.8735207100591716,
+    "foreground_macro_f1": 0.9227154112093612,
+    "background_fp": 100,
+    "confusion": [
+      [
+        4907,
+        20,
+        80
+      ],
+      [
+        0,
+        346,
+        0
+      ],
+      [
+        262,
+        0,
+        1181
+      ]
+    ]
+  },
+  "scope": "Only reviewed sidewalls. All broad paired backing faces and all other candidate groups remain unchanged.",
+  "new_train_sha256": "32012a00122249a78d0ff031b29d85e924938e8872f876b8188ddd417220f230"
+}

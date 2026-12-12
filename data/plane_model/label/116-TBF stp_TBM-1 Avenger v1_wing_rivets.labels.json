@@ -4277,9 +4277,9 @@
     },
     {
       "face_id": 713,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 714,
@@ -4295,62 +4295,62 @@
     },
     {
       "face_id": 716,
-      "semantic": "background",
-      "instance_id": -1,
+      "semantic": "decal",
+      "instance_id": 19,
       "operation": "keep"
     },
     {
       "face_id": 717,
-      "semantic": "background",
-      "instance_id": -1,
+      "semantic": "decal",
+      "instance_id": 19,
       "operation": "keep"
     },
     {
       "face_id": 718,
-      "semantic": "background",
-      "instance_id": -1,
+      "semantic": "decal",
+      "instance_id": 19,
       "operation": "keep"
     },
     {
       "face_id": 719,
-      "semantic": "background",
-      "instance_id": -1,
+      "semantic": "decal",
+      "instance_id": 19,
       "operation": "keep"
     },
     {
       "face_id": 720,
-      "semantic": "background",
-      "instance_id": -1,
+      "semantic": "decal",
+      "instance_id": 19,
       "operation": "keep"
     },
     {
       "face_id": 721,
-      "semantic": "background",
-      "instance_id": -1,
+      "semantic": "decal",
+      "instance_id": 19,
       "operation": "keep"
     },
     {
       "face_id": 722,
-      "semantic": "background",
-      "instance_id": -1,
+      "semantic": "decal",
+      "instance_id": 19,
       "operation": "keep"
     },
     {
       "face_id": 723,
-      "semantic": "background",
-      "instance_id": -1,
+      "semantic": "decal",
+      "instance_id": 19,
       "operation": "keep"
     },
     {
       "face_id": 724,
-      "semantic": "background",
-      "instance_id": -1,
+      "semantic": "decal",
+      "instance_id": 19,
       "operation": "keep"
     },
     {
       "face_id": 725,
-      "semantic": "background",
-      "instance_id": -1,
+      "semantic": "decal",
+      "instance_id": 19,
       "operation": "keep"
     },
     {
@@ -4367,9 +4367,9 @@
     },
     {
       "face_id": 728,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 729,
@@ -4385,63 +4385,63 @@
     },
     {
       "face_id": 731,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 732,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 733,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 734,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 735,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 736,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 737,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 738,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 739,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 740,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 741,
@@ -4457,87 +4457,87 @@
     },
     {
       "face_id": 743,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 744,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 745,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 746,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 747,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 748,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 749,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 750,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 751,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 752,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 753,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 754,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 755,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 756,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 757,
@@ -4553,147 +4553,147 @@
     },
     {
       "face_id": 759,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 760,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 761,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 762,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 763,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 764,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 765,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 766,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 767,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 768,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 769,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 770,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 771,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 772,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 773,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 774,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 775,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 776,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 777,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 778,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 779,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 780,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 781,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 782,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 17,
+      "operation": "merge_decal"
     },
     {
       "face_id": 783,
@@ -4709,147 +4709,147 @@
     },
     {
       "face_id": 785,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 786,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 787,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 788,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 789,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 790,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 791,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 792,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 793,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 794,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 795,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 796,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 797,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 798,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 799,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 800,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 801,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 802,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 803,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 804,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 805,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 806,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 807,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 808,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 809,
@@ -4859,93 +4859,93 @@
     },
     {
       "face_id": 810,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 811,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 812,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 813,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 814,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 815,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 816,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 817,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 818,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 819,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 820,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 821,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 822,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 823,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 824,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 18,
+      "operation": "merge_decal"
     },
     {
       "face_id": 825,

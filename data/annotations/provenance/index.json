@@ -1,0 +1,723 @@
+{
+  "status": "PASS",
+  "purpose": "Source and label provenance; old training outputs are retired.",
+  "records": [
+    {
+      "original": "work/aircraft_source_screening/whole_aircraft_library/criteria.json",
+      "retained": "annotations/provenance/catalog/criteria.json",
+      "sha256": "ebe798aad035d6e05893d4585111cf649afbff9479ed35cb773523b94e17dcb4"
+    },
+    {
+      "original": "work/aircraft_source_screening/whole_aircraft_library/manifest.json",
+      "retained": "annotations/provenance/catalog/manifest.json",
+      "sha256": "095bad91e7a73fbc66818c615291c5ea34eb5feb91f1fe0c99ede45854919c9f"
+    },
+    {
+      "original": "work/aircraft_source_screening/whole_aircraft_library/not_admitted.json",
+      "retained": "annotations/provenance/catalog/not_admitted.json",
+      "sha256": "5273c6edaddc4a1fc9cb094cca69817ac3edc98738028db6c5400d6a93f89fa7"
+    },
+    {
+      "original": "work/aircraft_source_screening/whole_aircraft_library/summary.json",
+      "retained": "annotations/provenance/catalog/summary.json",
+      "sha256": "8d7f4c4e132f9ede034b28c570fa75a6cd9181c06bcf6b386b30f6006a017f84"
+    },
+    {
+      "original": "work/aircraft_source_screening/whole_aircraft_library/verification.json",
+      "retained": "annotations/provenance/catalog/verification.json",
+      "sha256": "f5026485d4129e6c759fec7d488774e29c979a4093036b6589d505305025ce86"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/001_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/001.json",
+      "sha256": "9b942257582d0018cc012ca37b0286a987d41f6e2a53f67f32e1e452b502728e"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/002_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/002.json",
+      "sha256": "0ed33fc061233b43e06102b3e4c903a268b7d25e124370b4c1f4e64889e84f1a"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/003_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/003.json",
+      "sha256": "6f3fdf39f061a23d30249b2de0583ea1b85764217c6f5b268b81bb9eaa456aaf"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/004_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/004.json",
+      "sha256": "25d40c6cafa3fd01fb6af476abdcd127b75a1c663f8197e87c5c7e1060d8a853"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/005_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/005.json",
+      "sha256": "4a03127457166abbd4013fe38b5c29ef0a93b05ae38455bc61c8ff1063295e5e"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/006_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/006.json",
+      "sha256": "c723e3a8c611419692589b00ba2f7ff4ccf9abe83ea5d7f1f8e53027a3141e95"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/007_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/007.json",
+      "sha256": "12662196bc09a306370b472fd942e8b40413c746e0ad76873dd7bee3394cf231"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/008_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/008.json",
+      "sha256": "454b545c1ef6f92845c0a0fa9a9ba654144dc29cc76d1559153a95defa4f4a0f"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/009_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/009.json",
+      "sha256": "f3e9a9d125a54e588f2e7cf40a33a357c64e6332d2cd532f75ff4131c1f59870"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/010_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/010.json",
+      "sha256": "1b756ef5235dc91b29f2a93ee29682e04df0c7d25f55552e714f87edde6aae39"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/011_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/011.json",
+      "sha256": "13a94abc9de42948f7d788826c7a7a8db6dcf2d399bc931d27046794fa7a9a90"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/012_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/012.json",
+      "sha256": "c2a9b1f66ec0da71979ddcae1a5f36dac1e76560df97754744e6274094de390f"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/013_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/013.json",
+      "sha256": "7ae9b069fbc4eadf5fa2855268638b00c2391479e95dbba08dab6bea1f0bb7a2"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/014_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/014.json",
+      "sha256": "708582de4bcf1afb9c82b62038533f0c7fa9d60115d8fb8b9576a78f265cc4c4"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/015_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/015.json",
+      "sha256": "c26dba71ccf2c3f7a151287faab6beae5d6b3eb9e91c287b863541d89f4dc043"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/016_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/016.json",
+      "sha256": "b8ea3ae123c91c767f69c7f38582057f1dfb4847d797dbe7f96c2f843e5431bc"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/017_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/017.json",
+      "sha256": "4381908e4ff0d58fb0833ce529406b0b491e2c140fef5367a7f8528d34d0b4b7"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/018_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/018.json",
+      "sha256": "b7ef3238f3ff51f63c8c07883b396684db08ce1534cc53b9e3914af0f73ad48f"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/019_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/019.json",
+      "sha256": "eb80c8aea9e98865b8d83c4b014cc47ab7ab8d7d28c0dd49899f1e749940e4a9"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/020_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/020.json",
+      "sha256": "1b63b01a830bdd7904019eed71690eec285d0f0bed421b16541e4e2566f47c7e"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/021_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/021.json",
+      "sha256": "11c7e86fac0accacaf71b9d8f4077f450f90a3ca13fcda37981340f94e510e28"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/022_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/022.json",
+      "sha256": "e4c06ca977546bc08d4a1991c90281f6313f8bf180e8fff16691f2e13293e78e"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/023_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/023.json",
+      "sha256": "859ad4ef48adb7c68accc02f6ea2deb46b2a77bd1e75869c6f002a2a9dcf7876"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/024_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/024.json",
+      "sha256": "bce5b0e19e6787f6c5227497cb65f4b74fe4644e1bde3267a080f93c08221917"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/025_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/025.json",
+      "sha256": "04b0ff1930157819b88ac16d17e9c17839d77e7bd8404f23f18a87e33ea3e424"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/026_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/026.json",
+      "sha256": "4037408ebdb9f20569c64d285732b5166e4ce8e3360ec5d5d9e44ee6f4765e9b"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/027_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/027.json",
+      "sha256": "7134c0275fd9054ee39c7d8b79711764982cfee8960f7fc5b2415a5e4c383137"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/028_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/028.json",
+      "sha256": "d7d59fa589a7ae2f6805b56039204a0d9ba8067767e16a90c7bb5f6d096d807a"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/029_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/029.json",
+      "sha256": "91f595be1a2ffed7a68e8554c2e91624b9b30c2cc282d41f2a3370c0782ef0ab"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/030_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/030.json",
+      "sha256": "4553b6e5f99aba5e6af4fd26f7dbf92f91916e13c9e90cc749d412d2d5e78ed1"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/031_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/031.json",
+      "sha256": "d503adc1468ca6352c5800b58d792a3dc981a13df7ad6bf3be57a9e7288143bf"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/032_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/032.json",
+      "sha256": "76d0c68be7cea4a4024bc2e197a92c105899e3488b81668e38ad64a25663e4c7"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/033_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/033.json",
+      "sha256": "b480f3d1feada45df71b221e6609658e8733f8ab1ebe4e0d24e3f2c8eea13c36"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/034_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/034.json",
+      "sha256": "c3e724cf3fd244ed1303b5aad7dd25a2103311ad5d7bfa4bef4ca67ae38f5364"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/035_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/035.json",
+      "sha256": "1bafc32c1f09c50a6532af6fc329eefa888bc50c5997274697615c428f35989f"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/036_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/036.json",
+      "sha256": "1d2ea9584aed4f8f2788b5dddd9ef3ba0a227499ff6aff795635460083cb7972"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/037_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/037.json",
+      "sha256": "718a101aaeaab7abbe7edbd5371d53a8c28c545f4eb088a26c92ca798317d6f5"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/038_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/038.json",
+      "sha256": "be6471abdebbada07a17ba22ea112006d34e32c02f3bd090746ee3faca4c9748"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/039_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/039.json",
+      "sha256": "655f6addbc9d383d4f660014d1d0fff21ecbb6b85a3945fd005f91d55d71c80c"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/040_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/040.json",
+      "sha256": "8a334117f0bf14d49d872fd6c355de7f7e05a67862db0290f3fa11e4eab3f4d6"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/041_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/041.json",
+      "sha256": "432662a088c9e885e15997ad1fb228b28d0629c8ada0c1a322e37ae60332af39"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/042_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/042.json",
+      "sha256": "1801c39109ad6072991465ade53bdbafd67b7dbaf10f23938437a81d87f6aa54"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/043_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/043.json",
+      "sha256": "a5becc2967470f169293cb7a5322501a75c644e7d9c1761b9190422774ee8a1f"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/044_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/044.json",
+      "sha256": "25b89ea815c08d8dedc299fa2cd09e0da752ad162ed08c587e59984ca206e217"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/045_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/045.json",
+      "sha256": "34559ba62ccb88495a7bcda763687eddf395528a4e85f40a1cd9ce62ce6aa163"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/046_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/046.json",
+      "sha256": "3e9f5f3e405b77d39d9fe3f0fb7c45702ad7e7e98673cc652a7fb011234daf97"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/047_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/047.json",
+      "sha256": "bf22dd371452a3bdf877ff7e8ef81cb55bed7a9c07f0a3d972783fb79f5f80a8"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/048_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/048.json",
+      "sha256": "6140e2390c2e465056222acdc3d326fb30a76204586650091d2ec4ef66a8705c"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/049_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/049.json",
+      "sha256": "d551c5849e8a3363a9c7ecd25686057556fb3707a2f2f68925fe6d08f69815cc"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/050_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/050.json",
+      "sha256": "44983eccde0679fe06fcf3d0b4fad5c8d22781ce40a8185be85e230408e27ede"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/051_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/051.json",
+      "sha256": "885f347d31d65c185b6cdd669d6784e8720b86999764189ee9d7e4b7d6a99031"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/052_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/052.json",
+      "sha256": "c08262e6cc4e4897e1290bf7b07f26f195ff17ad529b9650dab1d806404ceecc"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/053_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/053.json",
+      "sha256": "4b8581032df4e640114cf28ec1cc3174bc8db935ae37f07fe2cd1f0f2c09ccb0"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/054_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/054.json",
+      "sha256": "847a0042a4b8490b3f1e31f8f3b500d247fa1c4a20b7312391656c92583b0cf7"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/055_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/055.json",
+      "sha256": "a2c32bd1b1795d9e740be12533a8b3930a8d0d87dd1dfbf1d4035ec5920bb9f7"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/056_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/056.json",
+      "sha256": "a8e989f94461ac49da3b83d693fa41fc7b9467d7762598fe50666ae2f5feb2ed"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/057_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/057.json",
+      "sha256": "fe6540905ef6ea73ebaeeb4e6d3696b8b7e4a196e2c64f2ed9c7d6e18615d2ef"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/058_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/058.json",
+      "sha256": "3c6051de2c330d67a670f8d3f5043fd31c9f527e4862d6eb7ed1e12e1c1491da"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/059_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/059.json",
+      "sha256": "b3d2408bf5ddb183bf3b4ece677e20c2e22ac7da2bd2f4c0b8ad3cc79c82996c"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/060_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/060.json",
+      "sha256": "5d436e14a338f5909a80796d9c2d153c85e46b8f253276457c736ca50be91e25"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/061_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/061.json",
+      "sha256": "577a55423c13a8da4788d18d2d1113f9a70ad53028e7df86ae20e7707c2a7792"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/062_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/062.json",
+      "sha256": "f2c9307235dc3c823c3e0343f87b4a55701f4dfc820f991aa97c17bbdafeaa99"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/063_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/063.json",
+      "sha256": "df647dedd4e9238e46dd152bbd519ee61a21eac4ecf43286afd077523cfc0bdc"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/064_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/064.json",
+      "sha256": "dc00f3c9d8f9058311d484e6952f43975205db0bb6bb03e1b40a76ee1469b13e"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/065_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/065.json",
+      "sha256": "f25f1e12541af72e4710dc97dfdcb7618c3f044648e25755b2813abe357c69a7"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/066_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/066.json",
+      "sha256": "ab489d90973bf31819943895a54c103d243f30fb818445579acec3773841d4c3"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/067_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/067.json",
+      "sha256": "096c2a0d3a20725caebb13a802ede809ef1142c1fe6fa61d2e4c19fd5303c1f5"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/068_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/068.json",
+      "sha256": "4e6bddc94d245ae358097b420c71d697d76d633514441539f2db8362aed42d9f"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/069_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/069.json",
+      "sha256": "2cce687873a062ffad0d9c80fe39f5f8a8c9fa7e3071d7005097f77430f24e4f"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/070_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/070.json",
+      "sha256": "7c2cf7e5b34a963be24aaff1f757ffd3c058eb499f26ba8b9e3723239bc1fbef"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/071_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/071.json",
+      "sha256": "8381fbf868538b569044e396bb6e19d8bdb48a0ac249a7d52f9104447a72df5d"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/072_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/072.json",
+      "sha256": "22e51d4df49987391721316c21fafb0db5cf051309dff1c4c27af3f24244d89c"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/073_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/073.json",
+      "sha256": "a41a5c23a1a62aa1dca9609c48e7d664698230365ded8942a4aeab0b8ba7251e"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/074_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/074.json",
+      "sha256": "5bbcac435c409e7020bf1e00397b97a458158acdc6883c121f154f20ba44a30c"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/075_design.json",
+      "retained": "annotations/provenance/model_reviews/designs/075.json",
+      "sha256": "8fd4850e23665455be495105765abcabaee15d756f83c62cfdac2c46d112f1bf"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/manifest.json",
+      "retained": "annotations/provenance/model_reviews/manifest.json",
+      "sha256": "7de84515cd86f6cc087eccbf591b38936387893ac0dfe04ee9a82a402be6ddac"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/morphology_plans.json",
+      "retained": "annotations/provenance/model_reviews/morphology_plans.json",
+      "sha256": "6a47452046dff226b9ca283736bb2257f8d0a9f0247d42e2cc848241f18dc130"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/019_tail_design.json",
+      "retained": "annotations/provenance/model_reviews/tail_markings/019.json",
+      "sha256": "3e57abe78130394735fbba5062ad5f1a9e942a949b38dcbc78ac7c736bf15c5b"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/033_tail_design.json",
+      "retained": "annotations/provenance/model_reviews/tail_markings/033.json",
+      "sha256": "8428db00feaebcb33ff15e5763ecf856f2b5d758f63f1d3b14aa79a5e9fb3579"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/034_tail_design.json",
+      "retained": "annotations/provenance/model_reviews/tail_markings/034.json",
+      "sha256": "cbc864fd09ed899fdf4c67b86555e0a24117c8c16566001d48127abd6b6f4a95"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/035_tail_design.json",
+      "retained": "annotations/provenance/model_reviews/tail_markings/035.json",
+      "sha256": "f58e5668cb907a46244eb6ee1f7bbcbb43e40241546639be83d9b9a19b18f054"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/036_tail_design.json",
+      "retained": "annotations/provenance/model_reviews/tail_markings/036.json",
+      "sha256": "c826e0cbd80d007d9c471c37e39928cd42f001baad0eb389b3d6c01f283389d4"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/037_tail_design.json",
+      "retained": "annotations/provenance/model_reviews/tail_markings/037.json",
+      "sha256": "cc2245860f46e750f896e53ec0a8b89349046ad7ab69b12318251ae01d2972a9"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/044_tail_design.json",
+      "retained": "annotations/provenance/model_reviews/tail_markings/044.json",
+      "sha256": "0b4fd77181141a58b23ff9c47e012da826a15952a80f593d33814a4f3f203526"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/047_tail_design.json",
+      "retained": "annotations/provenance/model_reviews/tail_markings/047.json",
+      "sha256": "0673b4a5e495f7bca908df253818fd796e3632b878295a79d87afde045c20c75"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/049_tail_design.json",
+      "retained": "annotations/provenance/model_reviews/tail_markings/049.json",
+      "sha256": "ec5052bd86220b5f663591cfddf2533fe57af073ea87e125fded055eb02a1c9c"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/051_tail_design.json",
+      "retained": "annotations/provenance/model_reviews/tail_markings/051.json",
+      "sha256": "9a8f9b6ad3630826441176a5a4478af553441e92d9b56697ca4fbfbb91e6a43e"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/060_tail_design.json",
+      "retained": "annotations/provenance/model_reviews/tail_markings/060.json",
+      "sha256": "4c8d19dae0ba94362215a55bfd1666e4967f114e4b01787bfc37ed048c14edb1"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/063_tail_design.json",
+      "retained": "annotations/provenance/model_reviews/tail_markings/063.json",
+      "sha256": "639f0c96d66cf67a05fd6d05f319c5a0d29e41855fa410c9aa86aa98db6e4216"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/064_tail_design.json",
+      "retained": "annotations/provenance/model_reviews/tail_markings/064.json",
+      "sha256": "fdc30ddde97322f9d8651da0942a2e48009eec1e87be1cd1e44e462f7a4ea5d4"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/records/065_tail_design.json",
+      "retained": "annotations/provenance/model_reviews/tail_markings/065.json",
+      "sha256": "fab2a7ec6d1d51a838a3851aa9abdb5b6f4c6c3b7d1de20e019ecd2f1539511f"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/tail_numbering_plan.json",
+      "retained": "annotations/provenance/model_reviews/tail_numbering_plan.json",
+      "sha256": "35f5860a5d62a432295e48ad3dcc6c37293682ee29f1a97e46dd11630b5f9182"
+    },
+    {
+      "original": "work/aircraft_source_screening/window_injection_all_20261209/编号对照表.json",
+      "retained": "annotations/provenance/model_reviews/编号对照表.json",
+      "sha256": "606decd76335e5de19785789c6bbabd458ca9cb120f41b5f4330f73f6c02d831"
+    },
+    {
+      "original": "work/replacement_078_20261209/source_duplicate_check.json",
+      "retained": "annotations/replacements/sources/078/source_duplicate_check.json",
+      "sha256": "418aa3c3336a61e5d57f9ceb0cc7f68f24779ffda605096bb2ec04822ffcad91"
+    },
+    {
+      "original": "replacement095/source.json",
+      "retained": "annotations/replacements/sources/095/source.json",
+      "sha256": "69d3d32817abae669bb3698a380b5891b0cdf6b03645d69651940bfaadf13c4b"
+    },
+    {
+      "original": "replacement095/source_README.md",
+      "retained": "annotations/replacements/sources/095/source_README.md",
+      "sha256": "8db98d10353de8221ef68fcecf840383122d2af914ad6241ad2d1b75bf7aee96"
+    },
+    {
+      "original": "model/final_detection_model/label_review/aulira_completion.json",
+      "retained": "records/label_history/aulira_completion.json",
+      "sha256": "282f8cc7375b53ee4cb7d19ac62eeee718b7110031b553976e26bb040c872385"
+    },
+    {
+      "original": "model/final_detection_model/label_review/aulira_completion_verification.json",
+      "retained": "records/label_history/aulira_completion_verification.json",
+      "sha256": "8a5f9477a5d0d91640fac9c8d7c84e005db192e558e4b6dd01a5ad088cc1e534"
+    },
+    {
+      "original": "model/final_detection_model/label_review/changes.csv",
+      "retained": "records/label_history/changes.csv",
+      "sha256": "9b427f0994125a1ce2b2c5231e396cf91865fbb46bcd4ff127e9b5ca17b74c93"
+    },
+    {
+      "original": "model/final_detection_model/label_review/current_scope.json",
+      "retained": "records/label_history/current_scope.json",
+      "sha256": "8239b3f64bb79c2d3e60d47c5c87a2ed72ab5f2ba6ca3a4299f45793bfde02e2"
+    },
+    {
+      "original": "model/final_detection_model/label_review/full_small_feature_review_20261206/aircraft_summary.csv",
+      "retained": "records/label_history/full_small_feature_review_20261206/aircraft_summary.csv",
+      "sha256": "b4435577c06580ba1e7151018e9a9db4f613e74ba78ac73157942032a7de0ea3"
+    },
+    {
+      "original": "model/final_detection_model/label_review/full_small_feature_review_20261206/changes.csv",
+      "retained": "records/label_history/full_small_feature_review_20261206/changes.csv",
+      "sha256": "253ef5a5f9b55ef3fc415e9d064525132ce108c1795160ddbae83e05436c5194"
+    },
+    {
+      "original": "model/final_detection_model/label_review/full_small_feature_review_20261206/context_records.json",
+      "retained": "records/label_history/full_small_feature_review_20261206/context_records.json",
+      "sha256": "11d0306c6d1f0a4c127116aab5761d1e17de24e203d16a344604ecd9669680d7"
+    },
+    {
+      "original": "model/final_detection_model/label_review/full_small_feature_review_20261206/dataset_consistency_after.csv",
+      "retained": "records/label_history/full_small_feature_review_20261206/dataset_consistency_after.csv",
+      "sha256": "6362814d56d82e9d64946edd32745874dc3d273d9e58c6e79fc76a6a06e186ff"
+    },
+    {
+      "original": "model/final_detection_model/label_review/full_small_feature_review_20261206/decisions.json",
+      "retained": "records/label_history/full_small_feature_review_20261206/decisions.json",
+      "sha256": "cda0e57f07c9c255a8ec8d23a1a2a8d44f45c19bb253a6f35f49cdecd3aa6b7c"
+    },
+    {
+      "original": "model/final_detection_model/label_review/full_small_feature_review_20261206/entirely_background_twins.json",
+      "retained": "records/label_history/full_small_feature_review_20261206/entirely_background_twins.json",
+      "sha256": "135366a38489616e0cb19eb714e949d104ccce8f1412401fd54becbd609ef3cc"
+    },
+    {
+      "original": "model/final_detection_model/label_review/full_small_feature_review_20261206/geometry_identity.csv",
+      "retained": "records/label_history/full_small_feature_review_20261206/geometry_identity.csv",
+      "sha256": "0c01d11035797df6439cf3b677441e8d45fe316fdb41b4ebd5a72d5a50f00cbb"
+    },
+    {
+      "original": "model/final_detection_model/label_review/full_small_feature_review_20261206/groups.json",
+      "retained": "records/label_history/full_small_feature_review_20261206/groups.json",
+      "sha256": "a2c60d3741c0181d62702c9198b563fec8053f941e9869b90129dfe00619b6ff"
+    },
+    {
+      "original": "model/final_detection_model/label_review/full_small_feature_review_20261206/mixed_components.csv",
+      "retained": "records/label_history/full_small_feature_review_20261206/mixed_components.csv",
+      "sha256": "f51910787df4c879260e835bd9461cd487b41bd76b1077795d05a72b55b86d7a"
+    },
+    {
+      "original": "model/final_detection_model/label_review/full_small_feature_review_20261206/protected_before.json",
+      "retained": "records/label_history/full_small_feature_review_20261206/protected_before.json",
+      "sha256": "d3f9c108722780b6f9fe34403eb755ee4ed738d73d375f806be764da8f3d155d"
+    },
+    {
+      "original": "model/final_detection_model/label_review/full_small_feature_review_20261206/remaining_review.json",
+      "retained": "records/label_history/full_small_feature_review_20261206/remaining_review.json",
+      "sha256": "453bbf1140505f4094d5ef6b765b88c63b7a2e1deda2f7a2882b9af149e33c0c"
+    },
+    {
+      "original": "model/final_detection_model/label_review/full_small_feature_review_20261206/revision.json",
+      "retained": "records/label_history/full_small_feature_review_20261206/revision.json",
+      "sha256": "eb71a3eec8d2c03c2dd15a634067817adc93232641ea783fc5559f34c6f8e5d2"
+    },
+    {
+      "original": "model/final_detection_model/label_review/full_small_feature_review_20261206/test_changes.csv",
+      "retained": "records/label_history/full_small_feature_review_20261206/test_changes.csv",
+      "sha256": "ae1f475ba8708684c4fe6cd52395b166e711d19979dd4c66104e35ae3a84cef1"
+    },
+    {
+      "original": "model/final_detection_model/label_review/full_small_feature_review_20261206/train_changes.csv",
+      "retained": "records/label_history/full_small_feature_review_20261206/train_changes.csv",
+      "sha256": "b96cfbcdc6a779914760001233ac921ec42c8bb463adeba5f8eb8fee91964d4c"
+    },
+    {
+      "original": "model/final_detection_model/label_review/full_small_feature_review_20261206/twins_evidence.json",
+      "retained": "records/label_history/full_small_feature_review_20261206/twins_evidence.json",
+      "sha256": "450d2805bbd8e33fe51240290460b5bf7e28d9fdfd64d18c5483c57a87f97921"
+    },
+    {
+      "original": "model/final_detection_model/label_review/full_small_feature_review_20261206/validation_checks.json",
+      "retained": "records/label_history/full_small_feature_review_20261206/validation_checks.json",
+      "sha256": "efcbcc1ee334be60d3e7e20516eef1f864f8cc8412707020e9d3d86cc8e96c2f"
+    },
+    {
+      "original": "model/final_detection_model/label_review/full_small_feature_review_20261206/verification.json",
+      "retained": "records/label_history/full_small_feature_review_20261206/verification.json",
+      "sha256": "9596787d2e7651d012e0ac66f134f6a949d90ed30ac79c58ffd9054e4f121f33"
+    },
+    {
+      "original": "model/final_detection_model/label_review/geometry_identity_review.csv",
+      "retained": "records/label_history/geometry_identity_review.csv",
+      "sha256": "1b538c5123234af2592d7793e8964660a4b34a329622f137d9c5066ca5b2de29"
+    },
+    {
+      "original": "model/final_detection_model/label_review/geometry_summary.csv",
+      "retained": "records/label_history/geometry_summary.csv",
+      "sha256": "c97b7e24a34d05dc22b01fcaf465e3910a8cd985594b98d59ec7840c83c6a3ab"
+    },
+    {
+      "original": "work/low_score_model_review_20261210/pending_label_scope_faces.csv",
+      "retained": "records/label_history/pending_scope_faces.csv",
+      "sha256": "6ee53e8153758c876ebbe5f5ec56a44839d6e4a2341b44dd5632e8a1e2f143a2"
+    },
+    {
+      "original": "model/final_detection_model/label_review/revision_record.json",
+      "retained": "records/label_history/revision_record.json",
+      "sha256": "2e7bf6a6b5b7d44c99703324da4b968bfa2dce363abde37d9bad300a87fd9b0c"
+    },
+    {
+      "original": "model/final_detection_model/label_review/small_feature_completion_20261206.json",
+      "retained": "records/label_history/small_feature_completion_20261206.json",
+      "sha256": "27fffe6bb3eac0a71af69d4dde4c89b2b34a782408a44316ea8f32d535bab80a"
+    },
+    {
+      "original": "model/final_detection_model/label_review/small_feature_review_20261206/cad_identity.csv",
+      "retained": "records/label_history/small_feature_review_20261206/cad_identity.csv",
+      "sha256": "7e8d4a6456e5e3c84b996ea713f437a534f026f339b11c344dcb19da39478d31"
+    },
+    {
+      "original": "model/final_detection_model/label_review/small_feature_review_20261206/changes.csv",
+      "retained": "records/label_history/small_feature_review_20261206/changes.csv",
+      "sha256": "7a08523ef69a8a8f3fabadd7b42bbdbea467286a49f2e6dd6ef703515d10807a"
+    },
+    {
+      "original": "model/final_detection_model/label_review/small_feature_review_20261206/dataset_consistency.csv",
+      "retained": "records/label_history/small_feature_review_20261206/dataset_consistency.csv",
+      "sha256": "d02d522e2039010153f8507a22caa06a9640dd3ca1bfc1d96c08498def12fa2b"
+    },
+    {
+      "original": "model/final_detection_model/label_review/small_feature_review_20261206/dataset_consistency_after.csv",
+      "retained": "records/label_history/small_feature_review_20261206/dataset_consistency_after.csv",
+      "sha256": "90a1e6fb015a490d34ca89bb5ff8dbfd8f544a0cb5766742896cbb1034367546"
+    },
+    {
+      "original": "model/final_detection_model/label_review/small_feature_review_20261206/geometry_summary.json",
+      "retained": "records/label_history/small_feature_review_20261206/geometry_summary.json",
+      "sha256": "9209ab06ca20c50a3bee79ee557c8d54633c3e8feaebc59dd924852ee7e6fcf0"
+    },
+    {
+      "original": "model/final_detection_model/label_review/small_feature_review_20261206/groups.json",
+      "retained": "records/label_history/small_feature_review_20261206/groups.json",
+      "sha256": "2cd773e89437911b21557573d9cac0102f63f3000bf8516d1549af9adb382d7b"
+    },
+    {
+      "original": "model/final_detection_model/label_review/small_feature_review_20261206/pending_geometry_evidence.csv",
+      "retained": "records/label_history/small_feature_review_20261206/pending_geometry_evidence.csv",
+      "sha256": "16777e9a1473944b115076e8a0ca5600292d5fabc86d5fe9e785221046dfba62"
+    },
+    {
+      "original": "model/final_detection_model/label_review/small_feature_review_20261206/protected_before.json",
+      "retained": "records/label_history/small_feature_review_20261206/protected_before.json",
+      "sha256": "e7491f7f0cef0ee114da004732723e372800ee1dbfc7beee7076f896b045e812"
+    },
+    {
+      "original": "model/final_detection_model/label_review/small_feature_review_20261206/render_records.json",
+      "retained": "records/label_history/small_feature_review_20261206/render_records.json",
+      "sha256": "09aa8e63cea37fccca81aa2e632887b87a4ef4fdbcba69e91d89c560f56a6ab3"
+    },
+    {
+      "original": "model/final_detection_model/label_review/small_feature_review_20261206/validation_checks.json",
+      "retained": "records/label_history/small_feature_review_20261206/validation_checks.json",
+      "sha256": "6afdd708f10969381b90609f46251cf00634c940519db953737e22d86d0ddec0"
+    },
+    {
+      "original": "model/final_detection_model/label_review/small_feature_review_20261206/verification.json",
+      "retained": "records/label_history/small_feature_review_20261206/verification.json",
+      "sha256": "e6b31fb08083e642d6bdf1ac7e2925946bff6922ddfab229660067957fd93cb5"
+    },
+    {
+      "original": "model/final_detection_model/label_review/training_backing_faces_pending.csv",
+      "retained": "records/label_history/training_backing_faces_pending.csv",
+      "sha256": "c322d37cc19d7c602c58a0c59022af02a29415e170198a239a533f1d2e92dd59"
+    },
+    {
+      "original": "model/final_detection_model/label_review/training_sidewalls_20261110.csv",
+      "retained": "records/label_history/training_sidewalls_20261110.csv",
+      "sha256": "85340c48c8f9d146b0d7b7dfefafb309b53eaeb3c9841db65b0cc249c3f52a39"
+    },
+    {
+      "original": "model/final_detection_model/label_review/training_sidewalls_20261110.json",
+      "retained": "records/label_history/training_sidewalls_20261110.json",
+      "sha256": "b460baf6512c09d527523370b91b68f94014c76fd42a2751f13d949cacdf1db0"
+    },
+    {
+      "original": "model/final_detection_model/label_review/training_sidewalls_verification.json",
+      "retained": "records/label_history/training_sidewalls_verification.json",
+      "sha256": "628b28824c7ff221fd2b76c7d995e217188ae10cba5674fbfe40a13545db7e19"
+    },
+    {
+      "original": "work/aircraft_source_screening/fighter_marking_research_20261209/research.json",
+      "retained": "records/research/aircraft_markings.json",
+      "sha256": "f18f141fdf6cbbd5062c198cf7ce044661f08405600d547afdcda061d826ffaa"
+    }
+  ],
+  "path_base": "data/",
+  "numbering_note": "Historical model_index/original_index values are provenance identifiers; current dataset IDs are in data/manifest.json and data/index.csv."
+}

@@ -60,11 +60,9 @@ def export_inference_csv(step_path, detector_path, csv_path):
         shutil.copy2(output_csv, csv_path)
 
 def run_inference(step_path, csv_path, model_path, stats_path):
-    import json
     import torch
     from recognition.graph import load_cad_data
-    from recognition.predict import LABEL_NAMES, create_bundle_model, bundle_decision, screen_predictions, sha256
-    from recognition.recovery import DC10WindowRecovery
+    from recognition.predict import LABEL_NAMES, create_bundle_model, bundle_decision
 
     device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
     with np.load(stats_path, allow_pickle=True) as stats:
@@ -80,21 +78,8 @@ def run_inference(step_path, csv_path, model_path, stats_path):
     features = pd.read_csv(csv_path)
     if features.id.astype(int).tolist() != face_ids:
         raise ValueError('Feature and prediction face identifiers do not match')
-    raw = pd.DataFrame(dict(face_id=face_ids, pred_label=labels,
-        pred_name=[LABEL_NAMES[int(k)] for k in labels],
-        pred_confidence=probabilities[np.arange(len(labels)), labels],
-        prob_background=probabilities[:, 0], prob_rivet=probabilities[:, 1], prob_surface_feature=probabilities[:, 2]))
-    profile = Path(stats_path).parent/'recognition.recovery.json'
-    recovery = None
-    if profile.is_file():
-        configuration = json.loads(profile.read_text(encoding='utf-8'))
-        if configuration.get('checkpoint_sha256') != sha256(Path(model_path)):
-            raise ValueError('Geometry recovery configuration and checkpoint differ')
-        if 'model_name' not in features:
-            features['model_name'] = Path(step_path).name
-        recovery = DC10WindowRecovery(profile, {str(name): Path(step_path) for name in features.model_name.unique()})
-    final = screen_predictions(raw, features, Path(step_path), PROJECT_ROOT/'work/recognition_geometry_cache', recovery=recovery)
-    return final.pred_label.tolist(), list(LABEL_NAMES), face_ids, probabilities
+    return labels.tolist(), list(LABEL_NAMES), face_ids, probabilities
+
 
 def write_predictions_csv(prediction_path, face_ids, pred_labels, probabilities=None, label_names=None):
     prediction_path = Path(prediction_path)
@@ -406,9 +391,9 @@ def parse_args():
 def main():
     args = parse_args()
     stats = np.load(args.stats, allow_pickle=True)
-    if "label_names" not in stats.files:
-        raise ValueError("Stats file is missing the required three-class label_names metadata.")
-    label_names = [str(value) for value in stats["label_names"].tolist()]
+    from recognition.predict import LABEL_NAMES
+    label_names = ([str(value) for value in stats['label_names'].tolist()]
+                   if 'label_names' in stats.files else list(LABEL_NAMES))
 
     if args.pred_in:
         prediction_face_ids, predicted_labels = read_predictions_csv(args.pred_in)

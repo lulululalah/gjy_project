@@ -1,0 +1,2229 @@
+[
+  {
+    "model_name": "221-cessna-model-grand-caravan STP_cessn CARAVAN v13_wing_rivets_decals.step",
+    "seed_face": 3649,
+    "backing_face": 3650,
+    "component_bbox_spans": [
+      1.647115521515211,
+      9.699899509861424,
+      16.954663048175803
+    ],
+    "model_bbox_spans": [
+      353.6250111334001,
+      91.72079667886501,
+      248.203410687279
+    ],
+    "maximum_span_to_model_longest_span": 0.04794531640687568,
+    "image_pair": "images\\001_F3650_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 176,
+    "backing_face": 178,
+    "component_bbox_spans": [
+      0.22421320660642508,
+      0.6076971344400022,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\002_F178_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 180,
+    "backing_face": 182,
+    "component_bbox_spans": [
+      0.20672290033368235,
+      0.6076971344440025,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\003_F182_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 184,
+    "backing_face": 186,
+    "component_bbox_spans": [
+      0.21453324720664746,
+      0.6076971344399986,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\004_F186_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 188,
+    "backing_face": 190,
+    "component_bbox_spans": [
+      0.20945237997343824,
+      0.6076971344430002,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\005_F190_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 192,
+    "backing_face": 194,
+    "component_bbox_spans": [
+      0.20992996193241886,
+      0.6076971344440025,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\006_F194_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 196,
+    "backing_face": 198,
+    "component_bbox_spans": [
+      0.21600503546017968,
+      0.6076971344400022,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\007_F198_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 200,
+    "backing_face": 202,
+    "component_bbox_spans": [
+      0.2148822701262958,
+      0.6076971344430078,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\008_F202_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 204,
+    "backing_face": 206,
+    "component_bbox_spans": [
+      0.20722299931797483,
+      0.6076971344430001,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\009_F206_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 208,
+    "backing_face": 210,
+    "component_bbox_spans": [
+      0.22421320660642508,
+      0.6076971344400022,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\010_F210_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 212,
+    "backing_face": 214,
+    "component_bbox_spans": [
+      0.2167048460200638,
+      0.6076971344500031,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\011_F214_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 216,
+    "backing_face": 218,
+    "component_bbox_spans": [
+      0.21453324720664746,
+      0.6076971344399986,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\012_F218_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 220,
+    "backing_face": 222,
+    "component_bbox_spans": [
+      0.26762693597566223,
+      0.6076971344430149,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\013_F222_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 224,
+    "backing_face": 226,
+    "component_bbox_spans": [
+      0.2148822701262958,
+      0.6076971344430078,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\014_F226_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 228,
+    "backing_face": 230,
+    "component_bbox_spans": [
+      0.20992996193241886,
+      0.6076971344440025,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\015_F230_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 232,
+    "backing_face": 234,
+    "component_bbox_spans": [
+      0.21600503546017968,
+      0.6076971344400022,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\016_F234_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 236,
+    "backing_face": 238,
+    "component_bbox_spans": [
+      0.20865574272748244,
+      0.6076971344430113,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\017_F238_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 240,
+    "backing_face": 242,
+    "component_bbox_spans": [
+      0.20672290033368235,
+      0.6076971344440025,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\018_F242_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 244,
+    "backing_face": 246,
+    "component_bbox_spans": [
+      0.20671838116300734,
+      0.6076971344440001,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\019_F246_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 248,
+    "backing_face": 250,
+    "component_bbox_spans": [
+      0.20672360169257598,
+      0.6076971344440005,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\020_F250_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 252,
+    "backing_face": 254,
+    "component_bbox_spans": [
+      0.21941426932969765,
+      0.6076971344400022,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\021_F254_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 256,
+    "backing_face": 258,
+    "component_bbox_spans": [
+      0.3052301068622736,
+      0.6076971344430149,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\022_F258_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 260,
+    "backing_face": 262,
+    "component_bbox_spans": [
+      0.21803134314349482,
+      0.6076971344400022,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\023_F262_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 264,
+    "backing_face": 266,
+    "component_bbox_spans": [
+      0.2067642139874568,
+      0.6076971344430024,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\024_F266_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 268,
+    "backing_face": 270,
+    "component_bbox_spans": [
+      0.20671964175300506,
+      0.6076971344430024,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\025_F270_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 272,
+    "backing_face": 274,
+    "component_bbox_spans": [
+      0.20672385834763585,
+      0.6076971344440025,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\026_F274_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 276,
+    "backing_face": 278,
+    "component_bbox_spans": [
+      0.22338520553497387,
+      0.6076971344400022,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\027_F278_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 280,
+    "backing_face": 282,
+    "component_bbox_spans": [
+      0.20671490378731505,
+      0.6076971344440034,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\028_F282_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 284,
+    "backing_face": 286,
+    "component_bbox_spans": [
+      0.20535217623010205,
+      0.6076971344440043,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\029_F286_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 288,
+    "backing_face": 290,
+    "component_bbox_spans": [
+      0.20672628557959527,
+      0.6076971344430007,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\030_F290_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 292,
+    "backing_face": 294,
+    "component_bbox_spans": [
+      0.21737984867913873,
+      0.6076971344400022,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\031_F294_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 296,
+    "backing_face": 298,
+    "component_bbox_spans": [
+      0.2372570354241592,
+      0.6076971344430149,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\032_F298_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 300,
+    "backing_face": 302,
+    "component_bbox_spans": [
+      0.22503634909422043,
+      0.6076971344430113,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\033_F302_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 304,
+    "backing_face": 306,
+    "component_bbox_spans": [
+      0.217770409627843,
+      0.6076971344400022,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\034_F306_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 308,
+    "backing_face": 310,
+    "component_bbox_spans": [
+      0.20848175167131178,
+      0.6076971344400022,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\035_F310_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 312,
+    "backing_face": 314,
+    "component_bbox_spans": [
+      0.20945237997343824,
+      0.6076971344430002,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\036_F314_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 316,
+    "backing_face": 318,
+    "component_bbox_spans": [
+      0.2079882147275267,
+      0.6076971344430113,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\037_F318_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 320,
+    "backing_face": 322,
+    "component_bbox_spans": [
+      0.2167048460200638,
+      0.6076971344500031,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\038_F322_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 324,
+    "backing_face": 326,
+    "component_bbox_spans": [
+      0.2101221549322423,
+      0.6076971344440096,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\039_F326_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 328,
+    "backing_face": 330,
+    "component_bbox_spans": [
+      0.25147989712820795,
+      0.6076971344440096,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\040_F330_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 332,
+    "backing_face": 334,
+    "component_bbox_spans": [
+      0.28559493348654863,
+      0.6076971344430113,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\041_F334_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 336,
+    "backing_face": 338,
+    "component_bbox_spans": [
+      0.2109648306905818,
+      0.6076971344430024,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\042_F338_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 340,
+    "backing_face": 342,
+    "component_bbox_spans": [
+      0.21528081297510937,
+      0.6076971344499977,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\043_F342_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 344,
+    "backing_face": 346,
+    "component_bbox_spans": [
+      0.21043401500590164,
+      0.6076971344440016,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\044_F346_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 348,
+    "backing_face": 350,
+    "component_bbox_spans": [
+      0.20843331123421827,
+      0.6076971344430007,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\045_F350_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 352,
+    "backing_face": 354,
+    "component_bbox_spans": [
+      0.21376363060897496,
+      0.6076971344499995,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\046_F354_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 356,
+    "backing_face": 358,
+    "component_bbox_spans": [
+      0.2121634302984452,
+      0.6076992865316093,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\047_F358_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 360,
+    "backing_face": 362,
+    "component_bbox_spans": [
+      0.20722299931797483,
+      0.6076971344430001,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\048_F362_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 364,
+    "backing_face": 366,
+    "component_bbox_spans": [
+      0.20583570911455062,
+      0.6076971344440061,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\049_F366_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 368,
+    "backing_face": 370,
+    "component_bbox_spans": [
+      0.2115636802654679,
+      0.6076971344440096,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\050_F370_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 372,
+    "backing_face": 374,
+    "component_bbox_spans": [
+      0.20666179162284148,
+      0.6076971344430113,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\051_F374_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 376,
+    "backing_face": 378,
+    "component_bbox_spans": [
+      0.21297327643637587,
+      0.6076971752383944,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\052_F378_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 380,
+    "backing_face": 382,
+    "component_bbox_spans": [
+      0.21152276290876149,
+      0.6076971344430007,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\053_F382_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 384,
+    "backing_face": 386,
+    "component_bbox_spans": [
+      0.26762693597566223,
+      0.6076971344430149,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\054_F386_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 388,
+    "backing_face": 390,
+    "component_bbox_spans": [
+      0.20865574272748244,
+      0.6076971344430113,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\055_F390_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 392,
+    "backing_face": 394,
+    "component_bbox_spans": [
+      0.20671838116300734,
+      0.6076971344440001,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\056_F394_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 396,
+    "backing_face": 398,
+    "component_bbox_spans": [
+      0.20672360169257598,
+      0.6076971344440005,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\057_F398_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 400,
+    "backing_face": 402,
+    "component_bbox_spans": [
+      0.21941426932969765,
+      0.6076971344400022,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\058_F402_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 404,
+    "backing_face": 406,
+    "component_bbox_spans": [
+      0.3052301068622736,
+      0.6076971344430149,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\059_F406_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 408,
+    "backing_face": 410,
+    "component_bbox_spans": [
+      0.21803134314349482,
+      0.6076971344400022,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\060_F410_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 412,
+    "backing_face": 414,
+    "component_bbox_spans": [
+      0.2067642139874568,
+      0.6076971344430024,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\061_F414_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 416,
+    "backing_face": 418,
+    "component_bbox_spans": [
+      0.20671964175300506,
+      0.6076971344430024,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\062_F418_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 420,
+    "backing_face": 422,
+    "component_bbox_spans": [
+      0.20672385834763585,
+      0.6076971344440025,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\063_F422_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 424,
+    "backing_face": 426,
+    "component_bbox_spans": [
+      0.22338520553497387,
+      0.6076971344400022,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\064_F426_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 428,
+    "backing_face": 430,
+    "component_bbox_spans": [
+      0.20671490378731505,
+      0.6076971344440034,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\065_F430_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 432,
+    "backing_face": 434,
+    "component_bbox_spans": [
+      0.20535217623010205,
+      0.6076971344440043,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\066_F434_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 436,
+    "backing_face": 438,
+    "component_bbox_spans": [
+      0.20672628557959527,
+      0.6076971344430007,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\067_F438_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 440,
+    "backing_face": 442,
+    "component_bbox_spans": [
+      0.21737984867913873,
+      0.6076971344400022,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\068_F442_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 444,
+    "backing_face": 446,
+    "component_bbox_spans": [
+      0.2372570354241592,
+      0.6076971344430149,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\069_F446_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 448,
+    "backing_face": 450,
+    "component_bbox_spans": [
+      0.22503634909422043,
+      0.6076971344430113,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\070_F450_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 452,
+    "backing_face": 454,
+    "component_bbox_spans": [
+      0.217770409627843,
+      0.6076971344400022,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\071_F454_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 456,
+    "backing_face": 458,
+    "component_bbox_spans": [
+      0.20848175167131178,
+      0.6076971344400022,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\072_F458_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 460,
+    "backing_face": 462,
+    "component_bbox_spans": [
+      0.2079882147275267,
+      0.6076971344430113,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\073_F462_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 464,
+    "backing_face": 466,
+    "component_bbox_spans": [
+      0.2101221549322423,
+      0.6076971344440096,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\074_F466_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 468,
+    "backing_face": 470,
+    "component_bbox_spans": [
+      0.25147989712820795,
+      0.6076971344440096,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\075_F470_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 472,
+    "backing_face": 474,
+    "component_bbox_spans": [
+      0.28559493348654863,
+      0.6076971344430113,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\076_F474_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 476,
+    "backing_face": 478,
+    "component_bbox_spans": [
+      0.2109648306905818,
+      0.6076971344430024,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\077_F478_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 480,
+    "backing_face": 482,
+    "component_bbox_spans": [
+      0.21528081297510937,
+      0.6076971344499977,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\078_F482_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 484,
+    "backing_face": 486,
+    "component_bbox_spans": [
+      0.21043401500590164,
+      0.6076971344440016,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\079_F486_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 488,
+    "backing_face": 490,
+    "component_bbox_spans": [
+      0.20843331123421827,
+      0.6076971344430007,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\080_F490_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 492,
+    "backing_face": 494,
+    "component_bbox_spans": [
+      0.21376363060897496,
+      0.6076971344499995,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\081_F494_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 496,
+    "backing_face": 498,
+    "component_bbox_spans": [
+      0.2121634302984452,
+      0.6076992865316093,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\082_F498_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 500,
+    "backing_face": 502,
+    "component_bbox_spans": [
+      0.20583570911455062,
+      0.6076971344440061,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\083_F502_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 504,
+    "backing_face": 506,
+    "component_bbox_spans": [
+      0.2115636802654679,
+      0.6076971344440096,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\084_F506_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 508,
+    "backing_face": 510,
+    "component_bbox_spans": [
+      0.20666179162284148,
+      0.6076971344430113,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\085_F510_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 512,
+    "backing_face": 514,
+    "component_bbox_spans": [
+      0.21297327643637587,
+      0.6076971752383944,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\086_F514_pair.png"
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 516,
+    "backing_face": 518,
+    "component_bbox_spans": [
+      0.21152276290876149,
+      0.6076971344430007,
+      0.9829909633150001
+    ],
+    "model_bbox_spans": [
+      81.92737359252726,
+      92.46281071071914,
+      27.77437097483001
+    ],
+    "maximum_span_to_model_longest_span": 0.010631203569945584,
+    "image_pair": "images\\087_F518_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 158,
+    "backing_face": 159,
+    "component_bbox_spans": [
+      0.08539008140199988,
+      0.13196638034899966,
+      0.04982187692339202
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.011138290508655257,
+    "image_pair": "images\\088_F159_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 168,
+    "backing_face": 169,
+    "component_bbox_spans": [
+      0.0853900814020001,
+      0.1319663803649478,
+      0.05396832810277641
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.01113829051000132,
+    "image_pair": "images\\089_F169_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 178,
+    "backing_face": 179,
+    "component_bbox_spans": [
+      0.08539008140199988,
+      0.13196638034899966,
+      0.03971712898278057
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.011138290508655257,
+    "image_pair": "images\\090_F179_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 188,
+    "backing_face": 189,
+    "component_bbox_spans": [
+      0.08539008140175,
+      0.13196638034899966,
+      0.04303195961623807
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.011138290508655257,
+    "image_pair": "images\\091_F189_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 208,
+    "backing_face": 209,
+    "component_bbox_spans": [
+      0.0853900814020001,
+      0.13196638034899966,
+      0.05219936966061789
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.011138290508655257,
+    "image_pair": "images\\092_F209_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 218,
+    "backing_face": 219,
+    "component_bbox_spans": [
+      0.08539008140199988,
+      0.13196638034899966,
+      0.047424117344577854
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.011138290508655257,
+    "image_pair": "images\\093_F219_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 238,
+    "backing_face": 239,
+    "component_bbox_spans": [
+      0.0853900814020001,
+      0.13196638034899966,
+      0.03970079921236813
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.011138290508655257,
+    "image_pair": "images\\094_F239_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 248,
+    "backing_face": 249,
+    "component_bbox_spans": [
+      0.085390081402,
+      0.13196638034899966,
+      0.0415381552739994
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.011138290508655257,
+    "image_pair": "images\\095_F249_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 258,
+    "backing_face": 259,
+    "component_bbox_spans": [
+      0.08539008140199988,
+      0.13196638034899966,
+      0.040404627949096716
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.011138290508655257,
+    "image_pair": "images\\096_F259_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 268,
+    "backing_face": 269,
+    "component_bbox_spans": [
+      0.0853900814020001,
+      0.13196638034899966,
+      0.054913668379225955
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.011138290508655257,
+    "image_pair": "images\\097_F269_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 278,
+    "backing_face": 279,
+    "component_bbox_spans": [
+      0.085390081402,
+      0.13196638034899966,
+      0.045062423782639915
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.011138290508655257,
+    "image_pair": "images\\098_F279_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 288,
+    "backing_face": 289,
+    "component_bbox_spans": [
+      0.08539008140199966,
+      0.13196638034899966,
+      0.05714548678330489
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.011138290508655257,
+    "image_pair": "images\\099_F289_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 298,
+    "backing_face": 299,
+    "component_bbox_spans": [
+      0.08539008140199966,
+      0.13196638034899966,
+      0.05601078897096856
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.011138290508655257,
+    "image_pair": "images\\100_F299_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 368,
+    "backing_face": 369,
+    "component_bbox_spans": [
+      0.06082731724199952,
+      0.1050652206899998,
+      0.041868478858853364
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.008867765769632746,
+    "image_pair": "images\\101_F369_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 378,
+    "backing_face": 379,
+    "component_bbox_spans": [
+      0.06082731724199997,
+      0.1050652206899998,
+      0.04113514669053109
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.008867765769632746,
+    "image_pair": "images\\102_F379_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 388,
+    "backing_face": 389,
+    "component_bbox_spans": [
+      0.08512689991399958,
+      0.1260212757029997,
+      0.06311896591734767
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.010636508899760765,
+    "image_pair": "images\\103_F389_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 398,
+    "backing_face": 399,
+    "component_bbox_spans": [
+      0.08512689991400002,
+      0.1260212757029997,
+      0.0658381879715153
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.010636508899760765,
+    "image_pair": "images\\104_F399_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 408,
+    "backing_face": 409,
+    "component_bbox_spans": [
+      0.08512689991400002,
+      0.1260212757029997,
+      0.06442965946558643
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.010636508899760765,
+    "image_pair": "images\\105_F409_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 418,
+    "backing_face": 419,
+    "component_bbox_spans": [
+      0.08512689991399958,
+      0.1260212757029997,
+      0.06188784176478157
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.010636508899760765,
+    "image_pair": "images\\106_F419_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 428,
+    "backing_face": 429,
+    "component_bbox_spans": [
+      0.08512689991400002,
+      0.1260212757029997,
+      0.06737007293133235
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.010636508899760765,
+    "image_pair": "images\\107_F429_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 438,
+    "backing_face": 439,
+    "component_bbox_spans": [
+      0.08512689991400091,
+      0.1260212757029997,
+      0.0690617743805777
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.010636508899760765,
+    "image_pair": "images\\108_F439_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 448,
+    "backing_face": 449,
+    "component_bbox_spans": [
+      0.08512689991399958,
+      0.1260212757029997,
+      0.06072331444968615
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.010636508899760765,
+    "image_pair": "images\\109_F449_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 458,
+    "backing_face": 459,
+    "component_bbox_spans": [
+      0.0853900814009999,
+      0.13196638034899966,
+      0.049821876923694025
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.011138290508655257,
+    "image_pair": "images\\110_F459_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 468,
+    "backing_face": 469,
+    "component_bbox_spans": [
+      0.08539008140100002,
+      0.1319663803649478,
+      0.05396832810177657
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.01113829051000132,
+    "image_pair": "images\\111_F469_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 478,
+    "backing_face": 479,
+    "component_bbox_spans": [
+      0.08539008140100002,
+      0.13196638034899966,
+      0.03971712898300328
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.011138290508655257,
+    "image_pair": "images\\112_F479_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 488,
+    "backing_face": 489,
+    "component_bbox_spans": [
+      0.08539008140175,
+      0.13196638034899966,
+      0.04303195961652989
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.011138290508655257,
+    "image_pair": "images\\113_F489_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 498,
+    "backing_face": 499,
+    "component_bbox_spans": [
+      0.08539008140100002,
+      0.13196638034899966,
+      0.052199369660118206
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.011138290508655257,
+    "image_pair": "images\\114_F499_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 508,
+    "backing_face": 509,
+    "component_bbox_spans": [
+      0.0853900814009999,
+      0.13196638034899966,
+      0.04742411734388577
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.011138290508655257,
+    "image_pair": "images\\115_F509_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 518,
+    "backing_face": 519,
+    "component_bbox_spans": [
+      0.08539008140099957,
+      0.13196638034899966,
+      0.056010788970885544
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.011138290508655257,
+    "image_pair": "images\\116_F519_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 528,
+    "backing_face": 529,
+    "component_bbox_spans": [
+      0.08539008140100002,
+      0.13196638034899966,
+      0.03970079921245431
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.011138290508655257,
+    "image_pair": "images\\117_F529_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 538,
+    "backing_face": 539,
+    "component_bbox_spans": [
+      0.08539008140100002,
+      0.13196638034899966,
+      0.041538155273884575
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.011138290508655257,
+    "image_pair": "images\\118_F539_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 548,
+    "backing_face": 549,
+    "component_bbox_spans": [
+      0.0853900814009999,
+      0.13196638034899966,
+      0.04040462794932312
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.011138290508655257,
+    "image_pair": "images\\119_F549_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 558,
+    "backing_face": 559,
+    "component_bbox_spans": [
+      0.08539008140100002,
+      0.13196638034899966,
+      0.04506242378272676
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.011138290508655257,
+    "image_pair": "images\\120_F559_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 568,
+    "backing_face": 569,
+    "component_bbox_spans": [
+      0.08539008140099957,
+      0.13196638034899966,
+      0.05714548678300421
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.011138290508655257,
+    "image_pair": "images\\121_F569_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 578,
+    "backing_face": 579,
+    "component_bbox_spans": [
+      0.08539008140100002,
+      0.13196638034899966,
+      0.0549136683791846
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.011138290508655257,
+    "image_pair": "images\\122_F579_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 608,
+    "backing_face": 609,
+    "component_bbox_spans": [
+      0.060827317240999434,
+      0.1050652206899998,
+      0.04186847885888831
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.008867765769632746,
+    "image_pair": "images\\123_F609_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 618,
+    "backing_face": 619,
+    "component_bbox_spans": [
+      0.06082731724099988,
+      0.1050652206899998,
+      0.0411351466904481
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.008867765769632746,
+    "image_pair": "images\\124_F619_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 628,
+    "backing_face": 629,
+    "component_bbox_spans": [
+      0.08512689991400002,
+      0.1260212757029997,
+      0.06311896591774138
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.010636508899760765,
+    "image_pair": "images\\125_F629_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 638,
+    "backing_face": 639,
+    "component_bbox_spans": [
+      0.08512689991400002,
+      0.1260212757029997,
+      0.06583818797136903
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.010636508899760765,
+    "image_pair": "images\\126_F639_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 648,
+    "backing_face": 649,
+    "component_bbox_spans": [
+      0.08512689991400002,
+      0.1260212757029997,
+      0.06442965946460161
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.010636508899760765,
+    "image_pair": "images\\127_F649_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 658,
+    "backing_face": 659,
+    "component_bbox_spans": [
+      0.08512689991399958,
+      0.1260212757029997,
+      0.06188784176481357
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.010636508899760765,
+    "image_pair": "images\\128_F659_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 668,
+    "backing_face": 669,
+    "component_bbox_spans": [
+      0.08512689991400091,
+      0.1260212757029997,
+      0.06737007293116981
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.010636508899760765,
+    "image_pair": "images\\129_F669_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 678,
+    "backing_face": 679,
+    "component_bbox_spans": [
+      0.08512689991400091,
+      0.1260212757029997,
+      0.06906177438054528
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.010636508899760765,
+    "image_pair": "images\\130_F679_pair.png"
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 688,
+    "backing_face": 689,
+    "component_bbox_spans": [
+      0.08512689991400002,
+      0.1260212757029997,
+      0.060723314449766974
+    ],
+    "model_bbox_spans": [
+      11.847992315019278,
+      1.8239358933611558,
+      7.295111344961009
+    ],
+    "maximum_span_to_model_longest_span": 0.010636508899760765,
+    "image_pair": "images\\131_F689_pair.png"
+  }
+]

@@ -1,0 +1,1094 @@
+{
+  "dataset_id": "048",
+  "model_id": "aircraft_048_windows",
+  "base_model": "aircraft_048_source.step",
+  "output_step": "data\\plane_model\\after_two\\aircraft_048_windows.step",
+  "step_sha256": "0d00a26ce17834aa0d66098eca6ce5fac4fc6c69de1548090d59a1725191f25f",
+  "face_order": "OCCT unique FACE map, one-based; verified against current C++ export",
+  "class_map": {
+    "background": 0,
+    "rivet": 1,
+    "surface_feature": 2
+  },
+  "annotation_origin": "User-approved admission of reviewed window/type-text face partitions",
+  "synthetic_enhancement": true,
+  "faces": [
+    {
+      "face_id": 1,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 2,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 3,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 4,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 5,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 6,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 7,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 8,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 9,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 10,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 11,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 12,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 13,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 14,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 15,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 16,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 17,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 18,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 19,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 20,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 21,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 22,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 23,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 24,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 25,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 26,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 27,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 28,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 29,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 30,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 31,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 32,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 33,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 34,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 35,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 36,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 37,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 38,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 39,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 40,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 41,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 42,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 43,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 44,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 45,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 46,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 47,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 48,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 49,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 50,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 51,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 52,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 53,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 54,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 55,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 56,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 57,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 58,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 59,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 60,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 61,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 62,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 63,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 64,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 65,
+      "semantic": "rivet",
+      "instance_id": 11,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 66,
+      "semantic": "rivet",
+      "instance_id": 12,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 67,
+      "semantic": "rivet",
+      "instance_id": 13,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 68,
+      "semantic": "rivet",
+      "instance_id": 14,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 69,
+      "semantic": "rivet",
+      "instance_id": 14,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 70,
+      "semantic": "rivet",
+      "instance_id": 14,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 71,
+      "semantic": "rivet",
+      "instance_id": 14,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 72,
+      "semantic": "rivet",
+      "instance_id": 14,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 73,
+      "semantic": "rivet",
+      "instance_id": 14,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 74,
+      "semantic": "rivet",
+      "instance_id": 15,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 75,
+      "semantic": "rivet",
+      "instance_id": 16,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 76,
+      "semantic": "rivet",
+      "instance_id": 17,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 77,
+      "semantic": "rivet",
+      "instance_id": 18,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 78,
+      "semantic": "rivet",
+      "instance_id": 18,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 79,
+      "semantic": "rivet",
+      "instance_id": 18,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 80,
+      "semantic": "rivet",
+      "instance_id": 18,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 81,
+      "semantic": "rivet",
+      "instance_id": 18,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 82,
+      "semantic": "rivet",
+      "instance_id": 18,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 83,
+      "semantic": "rivet",
+      "instance_id": 11,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 84,
+      "semantic": "rivet",
+      "instance_id": 12,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 85,
+      "semantic": "rivet",
+      "instance_id": 13,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 86,
+      "semantic": "rivet",
+      "instance_id": 14,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 87,
+      "semantic": "rivet",
+      "instance_id": 15,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 88,
+      "semantic": "rivet",
+      "instance_id": 16,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 89,
+      "semantic": "rivet",
+      "instance_id": 17,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 90,
+      "semantic": "rivet",
+      "instance_id": 18,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 91,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 92,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 93,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 94,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 95,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 96,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 97,
+      "semantic": "rivet",
+      "instance_id": 3,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 98,
+      "semantic": "rivet",
+      "instance_id": 4,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 99,
+      "semantic": "rivet",
+      "instance_id": 5,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 100,
+      "semantic": "rivet",
+      "instance_id": 6,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 101,
+      "semantic": "rivet",
+      "instance_id": 6,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 102,
+      "semantic": "rivet",
+      "instance_id": 6,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 103,
+      "semantic": "rivet",
+      "instance_id": 6,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 104,
+      "semantic": "rivet",
+      "instance_id": 6,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 105,
+      "semantic": "rivet",
+      "instance_id": 6,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 106,
+      "semantic": "rivet",
+      "instance_id": 7,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 107,
+      "semantic": "rivet",
+      "instance_id": 8,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 108,
+      "semantic": "rivet",
+      "instance_id": 9,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 109,
+      "semantic": "rivet",
+      "instance_id": 10,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 110,
+      "semantic": "rivet",
+      "instance_id": 10,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 111,
+      "semantic": "rivet",
+      "instance_id": 10,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 112,
+      "semantic": "rivet",
+      "instance_id": 10,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 113,
+      "semantic": "rivet",
+      "instance_id": 10,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 114,
+      "semantic": "rivet",
+      "instance_id": 10,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 115,
+      "semantic": "rivet",
+      "instance_id": 3,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 116,
+      "semantic": "rivet",
+      "instance_id": 4,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 117,
+      "semantic": "rivet",
+      "instance_id": 5,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 118,
+      "semantic": "rivet",
+      "instance_id": 6,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 119,
+      "semantic": "rivet",
+      "instance_id": 7,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 120,
+      "semantic": "rivet",
+      "instance_id": 8,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 121,
+      "semantic": "rivet",
+      "instance_id": 9,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 122,
+      "semantic": "rivet",
+      "instance_id": 10,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 123,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 124,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 125,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 126,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 127,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 128,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 129,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 130,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 131,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 132,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 133,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 134,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 135,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 136,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 137,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 138,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 139,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 140,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 141,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 142,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 143,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 144,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 145,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 146,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 147,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 148,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    }
+  ],
+  "instances": [
+    {
+      "instance_id": 3,
+      "type": "rivet",
+      "host_face_before_injection": 68,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 2.989841148759721,
+        "height": 1.943396746693819
+      },
+      "footprint": "round"
+    },
+    {
+      "instance_id": 4,
+      "type": "rivet",
+      "host_face_before_injection": 68,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 2.989841148759721,
+        "height": 1.943396746693819
+      },
+      "footprint": "round"
+    },
+    {
+      "instance_id": 5,
+      "type": "rivet",
+      "host_face_before_injection": 68,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 2.989841148759721,
+        "height": 1.943396746693819
+      },
+      "footprint": "round"
+    },
+    {
+      "instance_id": 6,
+      "type": "rivet",
+      "host_face_before_injection": 68,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 2.989841148759721,
+        "height": 1.943396746693819
+      },
+      "footprint": "hexagon"
+    },
+    {
+      "instance_id": 7,
+      "type": "rivet",
+      "host_face_before_injection": 68,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 2.989841148759721,
+        "height": 1.943396746693819
+      },
+      "footprint": "round"
+    },
+    {
+      "instance_id": 8,
+      "type": "rivet",
+      "host_face_before_injection": 68,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 2.989841148759721,
+        "height": 1.943396746693819
+      },
+      "footprint": "round"
+    },
+    {
+      "instance_id": 9,
+      "type": "rivet",
+      "host_face_before_injection": 68,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 2.989841148759721,
+        "height": 1.943396746693819
+      },
+      "footprint": "round"
+    },
+    {
+      "instance_id": 10,
+      "type": "rivet",
+      "host_face_before_injection": 68,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 2.989841148759721,
+        "height": 1.943396746693819
+      },
+      "footprint": "hexagon"
+    },
+    {
+      "instance_id": 11,
+      "type": "rivet",
+      "host_face_before_injection": 62,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 2.989841148759721,
+        "height": 1.943396746693819
+      },
+      "footprint": "round"
+    },
+    {
+      "instance_id": 12,
+      "type": "rivet",
+      "host_face_before_injection": 62,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 2.989841148759721,
+        "height": 1.943396746693819
+      },
+      "footprint": "round"
+    },
+    {
+      "instance_id": 13,
+      "type": "rivet",
+      "host_face_before_injection": 62,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 2.989841148759721,
+        "height": 1.943396746693819
+      },
+      "footprint": "round"
+    },
+    {
+      "instance_id": 14,
+      "type": "rivet",
+      "host_face_before_injection": 62,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 2.989841148759721,
+        "height": 1.943396746693819
+      },
+      "footprint": "hexagon"
+    },
+    {
+      "instance_id": 15,
+      "type": "rivet",
+      "host_face_before_injection": 62,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 2.989841148759721,
+        "height": 1.943396746693819
+      },
+      "footprint": "round"
+    },
+    {
+      "instance_id": 16,
+      "type": "rivet",
+      "host_face_before_injection": 62,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 2.989841148759721,
+        "height": 1.943396746693819
+      },
+      "footprint": "round"
+    },
+    {
+      "instance_id": 17,
+      "type": "rivet",
+      "host_face_before_injection": 62,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 2.989841148759721,
+        "height": 1.943396746693819
+      },
+      "footprint": "round"
+    },
+    {
+      "instance_id": 18,
+      "type": "rivet",
+      "host_face_before_injection": 62,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 2.989841148759721,
+        "height": 1.943396746693819
+      },
+      "footprint": "hexagon"
+    }
+  ],
+  "rivet_injection_record": "annotations/rivets/048.json",
+  "excluded_feature_instances": [
+    {
+      "instance_id": 1,
+      "name": "source_canopy",
+      "semantic": "surface_feature",
+      "reason": "User excludes whole canopy from small features",
+      "training_label": 0
+    }
+  ],
+  "label_scope_record": "annotations/label_reviews/canopy_background_20261210.json"
+}

@@ -1,0 +1,740 @@
+{
+  "protocol_id": "gmsh-surface-paired-medium-v1-20261212",
+  "status": "COMPLETED",
+  "primary_purpose": "Generate paired surface triangulations once under identical controls; do not modify manuscript.",
+  "gmsh_version": "4.15.2",
+  "cases": [
+    {
+      "id": "014",
+      "name": "C-300  Avion de Transporte",
+      "model_name": "aircraft_014_windows.step",
+      "original": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_014_windows.step",
+      "simplified": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_014_windows\\final.step",
+      "original_sha256": "13da6b7d82b480062f67f5d88e3353e0c0ea2bfba63871390093b49bfb427b22",
+      "simplified_sha256": "bec52f84ae3055a7d9e14719d55f6e1a9e2ff36e3154ce09134d8d68c1804d63",
+      "original_faces": 124,
+      "simplified_faces": 118,
+      "cad_unchanged": false,
+      "inspection_status": "INSPECTED",
+      "pair_status": "PROBED"
+    },
+    {
+      "id": "019",
+      "name": "Convair F-102A",
+      "model_name": "aircraft_019_windows.step",
+      "original": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_019_windows.step",
+      "simplified": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_019_windows\\final.step",
+      "original_sha256": "a69b9a5d31136f745e357bf5e077ba976cf5483ac7a042f946ac540f8fddbac4",
+      "simplified_sha256": "b9038efc9d88c40e2925156a0d4616ef07d0c21a174b2829d2660d50f68472a6",
+      "original_faces": 326,
+      "simplified_faces": 310,
+      "cad_unchanged": false,
+      "inspection_status": "INSPECTED",
+      "pair_status": "PROBED"
+    },
+    {
+      "id": "027",
+      "name": "Dornier 228",
+      "model_name": "aircraft_027_windows.step",
+      "original": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_027_windows.step",
+      "simplified": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_027_windows\\final.step",
+      "original_sha256": "07383b1e503ccfce3c2a7ae210115cf7bebb7a0c480f29629fe3057663d1254e",
+      "simplified_sha256": "06a08db0945a94b65d5d52061a9a55018b498dce5f37de2c068c7dd5fc7bf892",
+      "original_faces": 752,
+      "simplified_faces": 732,
+      "cad_unchanged": false,
+      "inspection_status": "INSPECTED",
+      "pair_status": "PROBED"
+    },
+    {
+      "id": "028",
+      "name": "Dornier Do 228",
+      "model_name": "aircraft_028_windows.step",
+      "original": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_028_windows.step",
+      "simplified": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_028_windows\\final.step",
+      "original_sha256": "1cd26ee5de1f61015510273b34075d6af072d00ceeaf8119640b1e8e9e77aedc",
+      "simplified_sha256": "9f0714f93ed5d14d9e6a80067b6aa4a5abf9ef53478501cd672da87c13b4b5b2",
+      "original_faces": 192,
+      "simplified_faces": 172,
+      "cad_unchanged": false,
+      "inspection_status": "INSPECTED",
+      "pair_status": "PROBED"
+    },
+    {
+      "id": "029",
+      "name": "E195-E2",
+      "model_name": "aircraft_029_windows.step",
+      "original": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_029_windows.step",
+      "simplified": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_029_windows\\final.step",
+      "original_sha256": "1faf538da86b5102b20b6af2d8469d157e68c3ccdbb49bfbf74d5621e78b1344",
+      "simplified_sha256": "e5485f9694012878006d07717e41941e936c4e573a2126bd07a976b190e607a2",
+      "original_faces": 510,
+      "simplified_faces": 432,
+      "cad_unchanged": false,
+      "inspection_status": "INSPECTED",
+      "pair_status": "PROBED"
+    },
+    {
+      "id": "030",
+      "name": "Embraer E175",
+      "model_name": "aircraft_030_windows.step",
+      "original": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_030_windows.step",
+      "simplified": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_030_windows\\final.step",
+      "original_sha256": "3f09b276166477a4aec160362651c0ba4950289030e3cd92b1ca252732cd5a33",
+      "simplified_sha256": "4ee5df7f8d2ca3ffaaae292e2ad153f337091fe23bd2ec97308e5b4fe3093100",
+      "original_faces": 436,
+      "simplified_faces": 372,
+      "cad_unchanged": false,
+      "inspection_status": "INSPECTED",
+      "pair_status": "PROBED"
+    },
+    {
+      "id": "031",
+      "name": "Embraer EMB-710C Carioca",
+      "model_name": "aircraft_031_windows.step",
+      "original": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_031_windows.step",
+      "simplified": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_031_windows\\final.step",
+      "original_sha256": "b8db39a9003fea30db989cd26e32b7ff1e58702be8b672a8f9daf8911e080cf1",
+      "simplified_sha256": "7b654baa51b3189536fb9cedad3267d0fb7275ee3f8b0698ea4fadce076d7029",
+      "original_faces": 218,
+      "simplified_faces": 210,
+      "cad_unchanged": false,
+      "inspection_status": "INSPECTED",
+      "pair_status": "PROBED"
+    },
+    {
+      "id": "036",
+      "name": "F/A-18 Hornet",
+      "model_name": "aircraft_036_windows.step",
+      "original": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_036_windows.step",
+      "simplified": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_036_windows\\final.step",
+      "original_sha256": "ca42137d9cca28132048c0da401ac131486564096ea3c3ecd67bc876243516b7",
+      "simplified_sha256": "708d5a480ae9000bbec3df8e34bb20acebce60e08cc8fab0d5e35a76c1f6426b",
+      "original_faces": 1044,
+      "simplified_faces": 1028,
+      "cad_unchanged": false,
+      "inspection_status": "INSPECTED",
+      "pair_status": "PROBED"
+    },
+    {
+      "id": "039",
+      "name": "Fokker 50",
+      "model_name": "aircraft_039_windows.step",
+      "original": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_039_windows.step",
+      "simplified": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_039_windows\\final.step",
+      "original_sha256": "94c411942dfe8b6f33c90167e32334f76464eda7b556c2c5947b3bc72cef61d3",
+      "simplified_sha256": "fa058eb9a6cb6d9f8342eb52118613efb20139c78c26fbd80d1052630e21d519",
+      "original_faces": 366,
+      "simplified_faces": 330,
+      "cad_unchanged": false,
+      "inspection_status": "INSPECTED",
+      "pair_status": "PROBED"
+    },
+    {
+      "id": "042",
+      "name": "Honda HA-420 Hondajet",
+      "model_name": "aircraft_042_windows.step",
+      "original": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_042_windows.step",
+      "simplified": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_042_windows\\final.step",
+      "original_sha256": "f10f3e702509c019ad3a7300717abd106f18d05d88ee5685b490e7a862367fbc",
+      "simplified_sha256": "f10f3e702509c019ad3a7300717abd106f18d05d88ee5685b490e7a862367fbc",
+      "original_faces": 182,
+      "simplified_faces": 182,
+      "cad_unchanged": true,
+      "inspection_status": "INSPECTED",
+      "pair_status": "PROBED"
+    },
+    {
+      "id": "044",
+      "name": "J20",
+      "model_name": "aircraft_044_windows.step",
+      "original": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_044_windows.step",
+      "simplified": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_044_windows\\final.step",
+      "original_sha256": "4305004906e68f264a9df69e1e41a9e71e9979daf40c0cc65c38eedc1b002490",
+      "simplified_sha256": "2d58a14f1dfaead675d8bd3dd7abd83fbe66fa5be4212ec96e8d60817516477a",
+      "original_faces": 126,
+      "simplified_faces": 116,
+      "cad_unchanged": false,
+      "inspection_status": "INSPECTED",
+      "pair_status": "PROBED"
+    },
+    {
+      "id": "046",
+      "name": "Lockheed L-1011 baseline for 30mm edf",
+      "model_name": "aircraft_046_windows.step",
+      "original": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_046_windows.step",
+      "simplified": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_046_windows\\final.step",
+      "original_sha256": "60cae5323fa686a8f1e0371c4bc94a0fe86bdd9f84b7f56afed4b01674563fa8",
+      "simplified_sha256": "807c2e35b30c4398efedcfdce79577b687d9e64ea2b4114808760d265e49dfa3",
+      "original_faces": 294,
+      "simplified_faces": 214,
+      "cad_unchanged": false,
+      "inspection_status": "INSPECTED",
+      "pair_status": "PROBED"
+    },
+    {
+      "id": "048",
+      "name": "Mitsubishi_Zero",
+      "model_name": "aircraft_048_windows.step",
+      "original": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_048_windows.step",
+      "simplified": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_048_windows\\final.step",
+      "original_sha256": "0d00a26ce17834aa0d66098eca6ce5fac4fc6c69de1548090d59a1725191f25f",
+      "simplified_sha256": "0d00a26ce17834aa0d66098eca6ce5fac4fc6c69de1548090d59a1725191f25f",
+      "original_faces": 148,
+      "simplified_faces": 148,
+      "cad_unchanged": true,
+      "inspection_status": "INSPECTED",
+      "pair_status": "PROBED"
+    },
+    {
+      "id": "052",
+      "name": "PW-5 Smyk",
+      "model_name": "aircraft_052_windows.step",
+      "original": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_052_windows.step",
+      "simplified": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_052_windows\\final.step",
+      "original_sha256": "f3b9966d99c2fbed50628648d2ba2bc0c8ddb8542743c1576e51e4e7630fc0c8",
+      "simplified_sha256": "f3b9966d99c2fbed50628648d2ba2bc0c8ddb8542743c1576e51e4e7630fc0c8",
+      "original_faces": 244,
+      "simplified_faces": 244,
+      "cad_unchanged": true,
+      "inspection_status": "INSPECTED",
+      "pair_status": "PROBED"
+    },
+    {
+      "id": "057",
+      "name": "RV-12",
+      "model_name": "aircraft_057_windows.step",
+      "original": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_057_windows.step",
+      "simplified": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_057_windows\\final.step",
+      "original_sha256": "76833189239b001cc50ec11d4a1706e363e6814fb4e4fd87e1fa81d4bfd3de9b",
+      "simplified_sha256": "76833189239b001cc50ec11d4a1706e363e6814fb4e4fd87e1fa81d4bfd3de9b",
+      "original_faces": 194,
+      "simplified_faces": 194,
+      "cad_unchanged": true,
+      "inspection_status": "INSPECTED",
+      "pair_status": "PROBED"
+    },
+    {
+      "id": "059",
+      "name": "S-3A Viking",
+      "model_name": "aircraft_059_windows.step",
+      "original": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_059_windows.step",
+      "simplified": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_059_windows\\final.step",
+      "original_sha256": "66bc9a199db542d4f2eb446ad7d861f8121d7600dac84cd1544d26ecc3bf26cd",
+      "simplified_sha256": "f456473af65c312743f70fb0631193b5157c4ae65915ef0e99588586d322da30",
+      "original_faces": 176,
+      "simplified_faces": 170,
+      "cad_unchanged": false,
+      "inspection_status": "INSPECTED",
+      "pair_status": "PROBED"
+    },
+    {
+      "id": "064",
+      "name": "Su-27 Flanker",
+      "model_name": "aircraft_064_windows.step",
+      "original": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_064_windows.step",
+      "simplified": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_064_windows\\final.step",
+      "original_sha256": "b633929f16ab85e2f9d10945352bf0cd3df5228c63180fecb039e0fc336de0bf",
+      "simplified_sha256": "5234192c7aa6d401f625403cb53c7f75a12e9e245410820716cded88ae46604b",
+      "original_faces": 186,
+      "simplified_faces": 176,
+      "cad_unchanged": false,
+      "inspection_status": "INSPECTED",
+      "pair_status": "PROBED"
+    },
+    {
+      "id": "069",
+      "name": "Tu-22M3",
+      "model_name": "aircraft_069_windows.step",
+      "original": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_069_windows.step",
+      "simplified": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_069_windows\\final.step",
+      "original_sha256": "c24b9b09d1150f121568fb81198d426273971fca46062f9d8c4a400539460c96",
+      "simplified_sha256": "5a7e886f51d8956a7590b68412a2ddf1e056115c75c150298df1d22b51ff93c9",
+      "original_faces": 508,
+      "simplified_faces": 502,
+      "cad_unchanged": false,
+      "inspection_status": "INSPECTED",
+      "pair_status": "PROBED"
+    },
+    {
+      "id": "075",
+      "name": "Avion leger.step",
+      "model_name": "aircraft_075_windows.step",
+      "original": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_075_windows.step",
+      "simplified": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_075_windows\\final.step",
+      "original_sha256": "d0706055d6d4ba07f1712a28a3c0ec8cbbf4be557ad9d0de78c763f5fbab2aef",
+      "simplified_sha256": "721048ad214ca3148b96b5e67b45fa22e3300990b3a06efdbe5fd8863fd5a6b7",
+      "original_faces": 430,
+      "simplified_faces": 376,
+      "cad_unchanged": false,
+      "inspection_status": "INSPECTED",
+      "pair_status": "PROBED"
+    },
+    {
+      "id": "076",
+      "name": "109-ww1-standart-e-1-aircraft CATIA STP_standart-e1",
+      "model_name": "109-ww1-standart-e-1-aircraft CATIA STP_standart-e1_wing_rivets_decals.step",
+      "original": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\109-ww1-standart-e-1-aircraft CATIA STP_standart-e1_wing_rivets_decals.step",
+      "simplified": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\109-ww1-standart-e-1-aircraft_CATIA_STP_standart-e1\\final.step",
+      "original_sha256": "5c6dcc1665e3a676091897cebab18b50a238d4f1365c6ebca49563fe549dd970",
+      "simplified_sha256": "0c5bddcbfec0167a58a4c144088ac966952a4a4c5eae601be27ee00cdb2e46fc",
+      "original_faces": 1244,
+      "simplified_faces": 992,
+      "cad_unchanged": false,
+      "inspection_status": "INSPECTED",
+      "pair_status": "PROBED"
+    },
+    {
+      "id": "079",
+      "name": "1",
+      "model_name": "1_wing_rivets_decals.step",
+      "original": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\1_wing_rivets_decals.step",
+      "simplified": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\1\\final.step",
+      "original_sha256": "825bf8e6ed5bb82a3de5c71265ea7cf78df151e0dbffee663fc067909b196fba",
+      "simplified_sha256": "9facb19fac365d85387a14fd0ddb4e2a32cc15e90306815500e2e0348b292823",
+      "original_faces": 9220,
+      "simplified_faces": 9212,
+      "cad_unchanged": false,
+      "inspection_status": "INSPECTED",
+      "pair_status": "PROBED"
+    },
+    {
+      "id": "082",
+      "name": "245-A-10 fairchild republic stp igs_A-10",
+      "model_name": "245-A-10 fairchild republic stp igs_A-10_wing_rivets_decals.step",
+      "original": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\245-A-10 fairchild republic stp igs_A-10_wing_rivets_decals.step",
+      "simplified": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\final.step",
+      "original_sha256": "e67510b78931600d53b1fa23c777449d7ed6a364311b177be3eb2deb61d4611d",
+      "simplified_sha256": "e67510b78931600d53b1fa23c777449d7ed6a364311b177be3eb2deb61d4611d",
+      "original_faces": 8502,
+      "simplified_faces": 8502,
+      "cad_unchanged": true,
+      "inspection_status": "INSPECTED",
+      "pair_status": "PROBED"
+    },
+    {
+      "id": "083",
+      "name": "27- DC-10 SolidWorks stp igs_DC 10",
+      "model_name": "27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.step",
+      "original": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.step",
+      "simplified": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\27-_DC-10_SolidWorks_stp_igs_DC_10\\final.step",
+      "original_sha256": "074d09a8d2ead427d0051020baf12a3150ab7db740cd618be4809b589ae11b23",
+      "simplified_sha256": "8a6ca631348db3bf66477694c2ac66dc8e99fa1a196be23fcfe8e9b65d3f9e40",
+      "original_faces": 287,
+      "simplified_faces": 260,
+      "cad_unchanged": false,
+      "inspection_status": "INSPECTED",
+      "pair_status": "PROBED"
+    },
+    {
+      "id": "094",
+      "name": "AULIRA 2",
+      "model_name": "AULIRA 2_wing_rivets.step",
+      "original": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\AULIRA 2_wing_rivets.step",
+      "simplified": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\AULIRA_2\\final.step",
+      "original_sha256": "14553b9c5def46798d3238a1826bb84fdc468ef4b399393add9ffe87364b1541",
+      "simplified_sha256": "05a78429e6ca0093248a6504b44d3a9a9c1fd248e8faab786d59cf9adb31016e",
+      "original_faces": 370,
+      "simplified_faces": 136,
+      "cad_unchanged": false,
+      "inspection_status": "INSPECTED",
+      "pair_status": "PROBED"
+    },
+    {
+      "id": "095",
+      "name": "Boeing 787 Dreamliner - M. Mushaf Khan",
+      "model_name": "aircraft_095_b787.step",
+      "original": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_095_b787.step",
+      "simplified": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_095_b787\\final.step",
+      "original_sha256": "55d0af29fc00fabc748e386829d8f823633ac712a91061ca41ce53f840b8681b",
+      "simplified_sha256": "b19b96678bb91c29520084ab29368210efc2451dace89a81e22cb8aaabf23b2f",
+      "original_faces": 341,
+      "simplified_faces": 247,
+      "cad_unchanged": false,
+      "inspection_status": "INSPECTED",
+      "pair_status": "PROBED"
+    }
+  ],
+  "level": "medium",
+  "repeats": 1,
+  "worker_timeout_seconds": 180,
+  "timeout_scope": "one fresh worker: import, one mesh generation, measurement, optional export",
+  "worker_source_sha256": "282fe795dba2da8581cf0ab1bc71d5ed3e38cd0b86311cbf8c5be29bd54f75b0",
+  "input_summary_sha256": "b7eb98a2f74a3f9fe5b93b335c94502857169540518f9fa41ac27d788323cffa",
+  "input_manifest_sha256": "f09f5be9f59e2aa77d1bfd456efd9de00d862b1922dc780a0acc5225439c9803",
+  "checkpoint_sha256": "a7f9cff8067646fc8ec603061b1af923fa6c2cee178c3ae374104957d3cabd08",
+  "main_tex_before_sha256": "eb1602798edcf9e5381633ddc233dbec941138ec112db78f6527a8632043f065",
+  "execution_policy": "One serial fresh worker per original/simplified model; no repeated timing. Preserve completed meshes and all failures.",
+  "comparison_policy": "Each pair reuses controls computed once from original Gmsh-imported bounding box. D/45 maximum size, 0.4 of maximum in two fixed 15% end bands, transition 0.08D, curvature 16, Delaunay 5, first order. No explicit CAD healing/compound merging.",
+  "timing_scope": "mesh.generate(2) only; import, quality extraction and export excluded.",
+  "failure_policy": "Retain all 25. Incomplete/failed/time-limited pairs do not enter paired quantitative means; report completion denominator and individual failures. Unchanged CAD is retained.",
+  "gallery_priority": [
+    "076",
+    "036",
+    "029",
+    "083",
+    "046",
+    "039",
+    "095",
+    "027",
+    "030",
+    "094",
+    "014"
+  ],
+  "gallery_selection": "First seven completed pairs in this fixed complexity/configuration list, never ranked by reduction.",
+  "results": [
+    {
+      "id": "014",
+      "repeat": 1,
+      "variant": "original",
+      "status": "SUCCESS",
+      "record": "meshes\\014\\r1_original.json"
+    },
+    {
+      "id": "014",
+      "repeat": 1,
+      "variant": "simplified",
+      "status": "SUCCESS",
+      "record": "meshes\\014\\r1_simplified.json"
+    },
+    {
+      "id": "019",
+      "repeat": 1,
+      "variant": "simplified",
+      "status": "TIMEOUT",
+      "record": "meshes\\019\\r1_simplified.json"
+    },
+    {
+      "id": "019",
+      "repeat": 1,
+      "variant": "original",
+      "status": "TIMEOUT",
+      "record": "meshes\\019\\r1_original.json"
+    },
+    {
+      "id": "027",
+      "repeat": 1,
+      "variant": "original",
+      "status": "SUCCESS",
+      "record": "meshes\\027\\r1_original.json"
+    },
+    {
+      "id": "027",
+      "repeat": 1,
+      "variant": "simplified",
+      "status": "SUCCESS",
+      "record": "meshes\\027\\r1_simplified.json"
+    },
+    {
+      "id": "028",
+      "repeat": 1,
+      "variant": "simplified",
+      "status": "SUCCESS",
+      "record": "meshes\\028\\r1_simplified.json"
+    },
+    {
+      "id": "028",
+      "repeat": 1,
+      "variant": "original",
+      "status": "SUCCESS",
+      "record": "meshes\\028\\r1_original.json"
+    },
+    {
+      "id": "029",
+      "repeat": 1,
+      "variant": "original",
+      "status": "SUCCESS",
+      "record": "meshes\\029\\r1_original.json"
+    },
+    {
+      "id": "029",
+      "repeat": 1,
+      "variant": "simplified",
+      "status": "SUCCESS",
+      "record": "meshes\\029\\r1_simplified.json"
+    },
+    {
+      "id": "030",
+      "repeat": 1,
+      "variant": "simplified",
+      "status": "SUCCESS",
+      "record": "meshes\\030\\r1_simplified.json"
+    },
+    {
+      "id": "030",
+      "repeat": 1,
+      "variant": "original",
+      "status": "SUCCESS",
+      "record": "meshes\\030\\r1_original.json"
+    },
+    {
+      "id": "031",
+      "repeat": 1,
+      "variant": "original",
+      "status": "SUCCESS",
+      "record": "meshes\\031\\r1_original.json"
+    },
+    {
+      "id": "031",
+      "repeat": 1,
+      "variant": "simplified",
+      "status": "SUCCESS",
+      "record": "meshes\\031\\r1_simplified.json"
+    },
+    {
+      "id": "036",
+      "repeat": 1,
+      "variant": "simplified",
+      "status": "SUCCESS",
+      "record": "meshes\\036\\r1_simplified.json"
+    },
+    {
+      "id": "036",
+      "repeat": 1,
+      "variant": "original",
+      "status": "SUCCESS",
+      "record": "meshes\\036\\r1_original.json"
+    },
+    {
+      "id": "039",
+      "repeat": 1,
+      "variant": "original",
+      "status": "SUCCESS",
+      "record": "meshes\\039\\r1_original.json"
+    },
+    {
+      "id": "039",
+      "repeat": 1,
+      "variant": "simplified",
+      "status": "SUCCESS",
+      "record": "meshes\\039\\r1_simplified.json"
+    },
+    {
+      "id": "042",
+      "repeat": 1,
+      "variant": "simplified",
+      "status": "SUCCESS",
+      "record": "meshes\\042\\r1_simplified.json"
+    },
+    {
+      "id": "042",
+      "repeat": 1,
+      "variant": "original",
+      "status": "SUCCESS",
+      "record": "meshes\\042\\r1_original.json"
+    },
+    {
+      "id": "044",
+      "repeat": 1,
+      "variant": "original",
+      "status": "SUCCESS",
+      "record": "meshes\\044\\r1_original.json"
+    },
+    {
+      "id": "044",
+      "repeat": 1,
+      "variant": "simplified",
+      "status": "SUCCESS",
+      "record": "meshes\\044\\r1_simplified.json"
+    },
+    {
+      "id": "046",
+      "repeat": 1,
+      "variant": "simplified",
+      "status": "SUCCESS",
+      "record": "meshes\\046\\r1_simplified.json"
+    },
+    {
+      "id": "046",
+      "repeat": 1,
+      "variant": "original",
+      "status": "SUCCESS",
+      "record": "meshes\\046\\r1_original.json"
+    },
+    {
+      "id": "048",
+      "repeat": 1,
+      "variant": "original",
+      "status": "SUCCESS",
+      "record": "meshes\\048\\r1_original.json"
+    },
+    {
+      "id": "048",
+      "repeat": 1,
+      "variant": "simplified",
+      "status": "SUCCESS",
+      "record": "meshes\\048\\r1_simplified.json"
+    },
+    {
+      "id": "052",
+      "repeat": 1,
+      "variant": "simplified",
+      "status": "SUCCESS",
+      "record": "meshes\\052\\r1_simplified.json"
+    },
+    {
+      "id": "052",
+      "repeat": 1,
+      "variant": "original",
+      "status": "SUCCESS",
+      "record": "meshes\\052\\r1_original.json"
+    },
+    {
+      "id": "057",
+      "repeat": 1,
+      "variant": "original",
+      "status": "SUCCESS",
+      "record": "meshes\\057\\r1_original.json"
+    },
+    {
+      "id": "057",
+      "repeat": 1,
+      "variant": "simplified",
+      "status": "SUCCESS",
+      "record": "meshes\\057\\r1_simplified.json"
+    },
+    {
+      "id": "059",
+      "repeat": 1,
+      "variant": "simplified",
+      "status": "SUCCESS",
+      "record": "meshes\\059\\r1_simplified.json"
+    },
+    {
+      "id": "059",
+      "repeat": 1,
+      "variant": "original",
+      "status": "SUCCESS",
+      "record": "meshes\\059\\r1_original.json"
+    },
+    {
+      "id": "064",
+      "repeat": 1,
+      "variant": "original",
+      "status": "SUCCESS",
+      "record": "meshes\\064\\r1_original.json"
+    },
+    {
+      "id": "064",
+      "repeat": 1,
+      "variant": "simplified",
+      "status": "SUCCESS",
+      "record": "meshes\\064\\r1_simplified.json"
+    },
+    {
+      "id": "069",
+      "repeat": 1,
+      "variant": "simplified",
+      "status": "SUCCESS",
+      "record": "meshes\\069\\r1_simplified.json"
+    },
+    {
+      "id": "069",
+      "repeat": 1,
+      "variant": "original",
+      "status": "SUCCESS",
+      "record": "meshes\\069\\r1_original.json"
+    },
+    {
+      "id": "075",
+      "repeat": 1,
+      "variant": "original",
+      "status": "SUCCESS",
+      "record": "meshes\\075\\r1_original.json"
+    },
+    {
+      "id": "075",
+      "repeat": 1,
+      "variant": "simplified",
+      "status": "SUCCESS",
+      "record": "meshes\\075\\r1_simplified.json"
+    },
+    {
+      "id": "076",
+      "repeat": 1,
+      "variant": "simplified",
+      "status": "SUCCESS",
+      "record": "meshes\\076\\r1_simplified.json"
+    },
+    {
+      "id": "076",
+      "repeat": 1,
+      "variant": "original",
+      "status": "SUCCESS",
+      "record": "meshes\\076\\r1_original.json"
+    },
+    {
+      "id": "079",
+      "repeat": 1,
+      "variant": "original",
+      "status": "TIMEOUT",
+      "record": "meshes\\079\\r1_original.json"
+    },
+    {
+      "id": "079",
+      "repeat": 1,
+      "variant": "simplified",
+      "status": "TIMEOUT",
+      "record": "meshes\\079\\r1_simplified.json"
+    },
+    {
+      "id": "082",
+      "repeat": 1,
+      "variant": "simplified",
+      "status": "FAILED",
+      "record": "meshes\\082\\r1_simplified.json"
+    },
+    {
+      "id": "082",
+      "repeat": 1,
+      "variant": "original",
+      "status": "FAILED",
+      "record": "meshes\\082\\r1_original.json"
+    },
+    {
+      "id": "083",
+      "repeat": 1,
+      "variant": "original",
+      "status": "SUCCESS",
+      "record": "meshes\\083\\r1_original.json"
+    },
+    {
+      "id": "083",
+      "repeat": 1,
+      "variant": "simplified",
+      "status": "SUCCESS",
+      "record": "meshes\\083\\r1_simplified.json"
+    },
+    {
+      "id": "094",
+      "repeat": 1,
+      "variant": "simplified",
+      "status": "SUCCESS",
+      "record": "meshes\\094\\r1_simplified.json"
+    },
+    {
+      "id": "094",
+      "repeat": 1,
+      "variant": "original",
+      "status": "SUCCESS",
+      "record": "meshes\\094\\r1_original.json"
+    },
+    {
+      "id": "095",
+      "repeat": 1,
+      "variant": "original",
+      "status": "SUCCESS",
+      "record": "meshes\\095\\r1_original.json"
+    },
+    {
+      "id": "095",
+      "repeat": 1,
+      "variant": "simplified",
+      "status": "SUCCESS",
+      "record": "meshes\\095\\r1_simplified.json"
+    }
+  ],
+  "previous_repeats_plan": 3,
+  "author_scope_update": "Single before/after triangulation per model requested; manuscript editing deferred.",
+  "source_step_hashes_unchanged": true
+}

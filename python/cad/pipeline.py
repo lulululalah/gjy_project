@@ -14,19 +14,18 @@ import numpy as np
 import pandas as pd
 import torch
 
-from recognition.predict import LABEL_NAMES, create_bundle_model, bundle_decision, screen_predictions, sha256
+from recognition.predict import LABEL_NAMES, create_bundle_model, bundle_decision, sha256, validate_predictions
 from cad.candidates import stage_stem, verified_route, reconstruction_profile, intermediate_step_name
-from cad.candidates import transfer_surface_candidates, complete_geometric_candidates
 
 ROOT = Path(__file__).resolve().parents[2]
 
 BUNDLE = ROOT / 'model/final_detection_model'
 
-EVIDENCE = ROOT / 'results/current_three_class_complete_20261020'
+EVIDENCE = ROOT / 'results/current_model'
 
 DETECTOR = ROOT / 'build/Release/Detector.exe'
 
-PROTOCOL_ID = 'complete-three-class-cad-v3'
+PROTOCOL_ID = 'raw-three-class-cad-v5'
 
 def save(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -68,24 +67,13 @@ def verify_completed_record(record, checkpoint_sha256):
         if sha256(folder/name) != record[key]:
             raise ValueError('Completed CAD evidence was modified: '+name)
 
-def cad_recovery(step):
-    """Use the recovery configuration paired with the selected model bundle."""
-    from recognition.recovery import DC10WindowRecovery
-    manifest = json.loads((BUNDLE/'manifest.json').read_text(encoding='utf-8'))
-    entry = manifest.get('surface_recovery', {})
-    if not entry.get('enabled', False):
-        return None
-    if entry.get('method') != 'dc10-window-topology':
-        raise ValueError('Unsupported CAD-stage recovery method')
-    return DC10WindowRecovery(BUNDLE/entry['configuration'], {step.name: step})
-
-
 def infer(step, csv_path, out, model, stats, device):
-    from recognition.graph import build_graph
+    from recognition.graph import build_graph, edge_direction_from_stats
     features = pd.read_csv(csv_path)
     features['model_name'] = step.name
     graph = build_graph(features, stats['mean'], stats['std'], stats['edge_mean'],
-                        stats['edge_std'], stats['feature_cols'].tolist()).to(device)
+                        stats['edge_std'], stats['feature_cols'].tolist(),
+                        edge_direction=edge_direction_from_stats(stats)).to(device)
     with torch.no_grad():
         labels, scores = bundle_decision(model(graph), stats)
     labels, scores = labels.cpu().numpy(), scores.cpu().numpy()
@@ -93,29 +81,28 @@ def infer(step, csv_path, out, model, stats, device):
         pred_name=[LABEL_NAMES[x] for x in labels],
         pred_confidence=scores[np.arange(len(labels)), labels],
         prob_background=scores[:, 0], prob_rivet=scores[:, 1], prob_surface_feature=scores[:, 2]))
-    recovery = cad_recovery(step)
-    result = screen_predictions(raw, features, step, EVIDENCE/'visibility_cache', recovery)
+    result = raw.copy()
     result['raw_label'] = raw.pred_label
     raw.to_csv(out.with_suffix('.raw.csv'), index=False)
     result.to_csv(out, index=False)
     return result
 
+def load_formal_predictions(manifest):
+    test = pd.read_csv(BUNDLE/manifest['test_csv'])
+    predictions = pd.read_csv(BUNDLE/'evaluation/predictions.csv')
+    validate_predictions(test, predictions)
+    return predictions
+
+
 def run_cad(only=None, cad_subdir='cad', force=False):
     manifest = json.loads((BUNDLE/'manifest.json').read_text(encoding='utf-8'))
-    predictions = pd.read_csv(EVIDENCE/'recognition/predictions.csv')
-    official = pd.read_csv(BUNDLE/'evaluation/predictions.csv')
-    keys = ['model_name', 'face_id']
-    a = predictions.set_index(keys).sort_index()
-    b = official.set_index(keys).sort_index()
-    if not a.index.equals(b.index) or not np.array_equal(a.pred_label, b.pred_label):
-        raise ValueError('Fresh predictions differ from the selected formal bundle')
+    predictions = load_formal_predictions(manifest)
     device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
     stats = np.load(BUNDLE/manifest['stats'], allow_pickle=True)
     model = create_bundle_model(stats, manifest).to(device)
     model.load_state_dict(torch.load(BUNDLE/manifest['checkpoint'], map_location=device, weights_only=True))
     model.eval()
     summaries = []
-    original_features = pd.read_csv(BUNDLE/manifest['test_csv']).drop(columns=['label'], errors='ignore')
     selected = [name for name in sorted(predictions.model_name.unique()) if only is None or stage_stem(name)==only]
     if not selected:
         raise ValueError('No matching aircraft stem')
@@ -138,10 +125,6 @@ def run_cad(only=None, cad_subdir='cad', force=False):
         initial = predictions[predictions.model_name == name].copy()
         pred = folder/'original.pred.csv'
         initial.to_csv(pred, index=False)
-        source_features=original_features[original_features.model_name==name].reset_index(drop=True)
-        initial=initial.reset_index(drop=True)
-        original_cad, original_completion=complete_geometric_candidates(source_features,initial)
-        original_cad.to_csv(folder/'original.cad_candidates.csv',index=False)
         record = dict(model_name=name, model_id=manifest['model_id'],
             protocol_id=PROTOCOL_ID,
             checkpoint_sha256=sha256(BUNDLE/manifest['checkpoint']), original=geometry(source),
@@ -149,7 +132,7 @@ def run_cad(only=None, cad_subdir='cad', force=False):
             rivet_candidates=int((initial.pred_label == 1).sum()),
             original_surface_candidates=int((initial.pred_label == 2).sum()),
             route=verified_route(stage_stem(name)), reconstruction_profile=reconstruction_profile(stage_stem(name)),
-            original_geometric_completion=original_completion, detector_sha256=sha256(DETECTOR), operations=[])
+            prediction_policy='softmax argmax only', detector_sha256=sha256(DETECTOR), operations=[])
         save(record_path, record)
         removed = folder/intermediate_step_name(stage_stem(name))
         if record['rivet_candidates']:
@@ -173,15 +156,8 @@ def run_cad(only=None, cad_subdir='cad', force=False):
         record['intermediate_features_sha256'] = sha256(features)
         record['surface_candidates'] = int((surface.pred_label == 2).sum())
         operator_pred = folder/'surface_candidates.csv'
-        geometry_features = pd.read_csv(features).drop(columns=['label'], errors='ignore')
-        geometric_candidates, completion=complete_geometric_candidates(geometry_features,surface)
-        record['intermediate_geometric_completion']=completion
-        candidates, correspondence = transfer_surface_candidates(
-            source_features, original_cad, geometry_features, geometric_candidates)
-        candidates.to_csv(operator_pred,index=False)
-        save(folder/'candidate_correspondence.json',correspondence)
-        record['candidate_correspondence'] = correspondence
-        record['operator_candidates'] = int((candidates.pred_label == 2).sum())
+        surface.to_csv(operator_pred,index=False)
+        record['operator_candidates'] = int((surface.pred_label == 2).sum())
         record['operator_predictions_sha256'] = sha256(operator_pred)
         candidate, final = folder/'surface_candidate.step', folder/'final.step'
         if record['operator_candidates']:
@@ -192,9 +168,17 @@ def run_cad(only=None, cad_subdir='cad', force=False):
             args = [DETECTOR, flag, removed, operator_pred, candidate]
             if record['route'] == 'embedded':
                 args.append(record['reconstruction_profile'])
-            op = command(args, folder/'surface.log')
-            record['operations'].append(op)
-            succeeded = op['returncode'] == 0 and candidate.exists()
+            succeeded = False
+            if record['route'] == 'generic':
+                op = command([sys.executable, ROOT/'python/main.py', 'remove-surface-partitions',
+                    removed, operator_pred, candidate, '--record', folder/'partition_removal.json'],
+                    folder/'surface_partition.log')
+                record['operations'].append(op)
+                succeeded = op['returncode'] == 0 and candidate.exists()
+            if not succeeded:
+                op = command(args, folder/'surface.log')
+                record['operations'].append(op)
+                succeeded = op['returncode'] == 0 and candidate.exists()
             if succeeded and record['route'] == 'split':
                 bridged = folder/'bridged.step'
                 op = command([sys.executable, ROOT/'python/main.py', 'complete-windows',

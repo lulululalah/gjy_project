@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-06",
+  "python": "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+  "checks": [
+    {
+      "command": "python -B work/small_feature_review_full/verify_review.py",
+      "status": "PASS",
+      "changed_faces": 2106,
+      "training_changes": 1970,
+      "test_changes": 136,
+      "dataset_aircraft": 25,
+      "dataset_faces": 54891,
+      "csv_json_mismatches": 0,
+      "prediction_classes_and_probabilities_unchanged": true
+    },
+    {
+      "command": "python -B python/main.py predict --verify-only",
+      "status": "PASS",
+      "test_faces": 6796,
+      "small_feature_f1": 0.8316901408450704,
+      "small_feature_false_negatives": 398
+    },
+    {
+      "command": "python -B -m unittest discover -s python/tests -p test_replay_data.py",
+      "status": "PASS",
+      "tests": 7
+    },
+    {
+      "command": "python -B -m unittest discover -s python/tests -p test_reproduce_runner.py",
+      "status": "PASS",
+      "tests": 5
+    },
+    {
+      "command": "git diff --check -- README.md model/final_detection_model/README.md model/final_detection_model/manifest.json model/final_detection_model/selection.json model/final_detection_model/evaluation/summary.json",
+      "status": "PASS"
+    }
+  ],
+  "training_executed": false,
+  "remaining_semantic_review_groups": 31,
+  "full_dataset_semantic_completeness_certified": false
+}

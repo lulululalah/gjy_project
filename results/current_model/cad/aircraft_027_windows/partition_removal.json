@@ -1,0 +1,156 @@
+{
+  "method": "same-support skin partition reconstruction",
+  "selected_face_ids": [
+    39,
+    41,
+    42,
+    44,
+    48,
+    50,
+    53,
+    54,
+    55,
+    56,
+    58,
+    59,
+    60,
+    61,
+    62,
+    64,
+    67,
+    69,
+    70,
+    72
+  ],
+  "removed_face_ids": [
+    39,
+    41,
+    42,
+    44,
+    48,
+    50,
+    53,
+    54,
+    55,
+    56,
+    58,
+    59,
+    60,
+    61,
+    62,
+    64,
+    67,
+    69,
+    70,
+    72
+  ],
+  "additional_coincident_partitions": [],
+  "hosts": [
+    {
+      "host_face_id": 40,
+      "merged_patch_ids": [
+        39,
+        41
+      ],
+      "maximum_support_distance": 4.1383853567811425e-12,
+      "area_before": 621716.462623386,
+      "area_after": 621716.4550731466
+    },
+    {
+      "host_face_id": 43,
+      "merged_patch_ids": [
+        42,
+        44
+      ],
+      "maximum_support_distance": 4.06907172973132e-12,
+      "area_before": 621716.4625479681,
+      "area_after": 621716.4550731978
+    },
+    {
+      "host_face_id": 47,
+      "merged_patch_ids": [
+        48
+      ],
+      "maximum_support_distance": 7.937140839055919e-12,
+      "area_before": 725579.5601854495,
+      "area_after": 725579.5638361902
+    },
+    {
+      "host_face_id": 49,
+      "merged_patch_ids": [
+        50
+      ],
+      "maximum_support_distance": 2.1154612643304512e-12,
+      "area_before": 725579.5593717273,
+      "area_after": 725579.5633527001
+    },
+    {
+      "host_face_id": 57,
+      "merged_patch_ids": [
+        53,
+        54,
+        55,
+        56,
+        58
+      ],
+      "maximum_support_distance": 8.965020389266986e-11,
+      "area_before": 2297916.46182985,
+      "area_after": 2297916.419421148
+    },
+    {
+      "host_face_id": 63,
+      "merged_patch_ids": [
+        59,
+        60,
+        61,
+        62,
+        64
+      ],
+      "maximum_support_distance": 9.010462331915543e-11,
+      "area_before": 2297916.2381634093,
+      "area_after": 2297916.177908951
+    },
+    {
+      "host_face_id": 68,
+      "merged_patch_ids": [
+        67,
+        69
+      ],
+      "maximum_support_distance": 1.8550473296364454e-12,
+      "area_before": 1912714.387880707,
+      "area_after": 1912747.6090775644
+    },
+    {
+      "host_face_id": 71,
+      "merged_patch_ids": [
+        70,
+        72
+      ],
+      "maximum_support_distance": 3.587896080275527e-12,
+      "area_before": 1912715.8547844158,
+      "area_after": 1912748.3493122759
+    }
+  ],
+  "support_tolerance": 0.00012059755085500969,
+  "faces_before": 752,
+  "faces_after": 732,
+  "relative_integral_tolerance": 2e-05,
+  "ordinary_brep_valid": true,
+  "untouched_native_faces_preserved": 724,
+  "solid_count_preserved": 59,
+  "closed_solid_volumes": [
+    {
+      "solid_id": 1,
+      "before": 4483795031.317009,
+      "after": 4483802948.978743
+    }
+  ],
+  "bounding_box_preserved": true,
+  "recognition_labels_modified": false,
+  "input_step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_027_windows\\aircraft_027_windows_rivet_removed.step",
+  "output_step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_027_windows\\surface_candidate.step",
+  "input_sha256": "07383b1e503ccfce3c2a7ae210115cf7bebb7a0c480f29629fe3057663d1254e",
+  "predictions_sha256": "7c6cd81247b312b6eb20e6fbf4710a07642b604b8c86fd3d07646e5ae5e330d0",
+  "output_sha256": "06a08db0945a94b65d5d52061a9a55018b498dce5f37de2c068c7dd5fc7bf892",
+  "exported_step_readback_valid": true
+}

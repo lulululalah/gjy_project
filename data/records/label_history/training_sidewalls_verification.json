@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "corrected_faces": 532,
+  "verified_cad_faces": 794,
+  "unchanged_backing_faces": 131,
+  "only_label_column_changed": true,
+  "training_csv_json_match": true,
+  "model_stats_and_test_unchanged": true
+}

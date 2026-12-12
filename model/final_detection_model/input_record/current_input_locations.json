@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "path_base": "project root",
+  "mappings": {
+    "data/manifest.json": {
+      "current_path": "data/manifest.json",
+      "sha256": "f09f5be9f59e2aa77d1bfd456efd9de00d862b1922dc780a0acc5225439c9803"
+    },
+    "data/splits/train.csv": {
+      "current_path": "data/splits/train.csv",
+      "sha256": "6c8b6e5b4bc6315e70d26eac17d9ab44ae3f28c427fb450033e4fedb6f080945"
+    },
+    "data/splits/test.csv": {
+      "current_path": "data/splits/test.csv",
+      "sha256": "35830dff9d55be4d649c45efe10af69f1d5a78d2c9d4d7b7bba1a020a3cd72bf"
+    },
+    "data/splits/assignment.json": {
+      "current_path": "data/splits/assignment.json",
+      "sha256": "4737a21986b32fcd99e28a9a9caa70072e1259e88793b78124214f8f17edbb92"
+    }
+  }
+}

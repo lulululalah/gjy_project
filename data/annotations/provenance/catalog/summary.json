@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-08",
+  "screened_candidates": 127,
+  "confirmed_whole_aircraft": 75,
+  "excluded_incomplete_or_scope": 37,
+  "unconfirmed_not_counted": 7,
+  "source_batches": {
+    "new_openvsp": 73,
+    "new_direct_step": 2
+  },
+  "all_127_four_view_artifacts_verified": true,
+  "original_render_workers_nonzero_exit": 19,
+  "render_exit_note": "Some original isolated viewers exited nonzero after all image/record outputs were written; every output image was verified and matched to its source fingerprint before review.",
+  "accepted_file_sha256_all_match": true,
+  "formal_assets_unchanged": 55,
+  "exact_required": false,
+  "dataset_admitted": false,
+  "original_candidate_files_deleted": true,
+  "current_retained_cad_files": 75,
+  "noncanonical_cad_and_archive_files_deleted": 391,
+  "deleted_bytes": 7707838922,
+  "cleanup_record": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\cleanup_records\\20261209_remove003_renumber.json",
+  "historical_screening_confirmed_whole_aircraft": 83,
+  "user_removed_after_screening": 8,
+  "user_removed_original_indices": [
+    3,
+    6,
+    51,
+    55,
+    61,
+    62,
+    79,
+    81
+  ],
+  "original_numbering_preserved": false,
+  "current_numbering": "001-075"
+}

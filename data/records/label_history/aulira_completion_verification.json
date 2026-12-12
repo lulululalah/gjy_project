@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "cad_faces_verified": 100,
+  "corrected_labels": 80,
+  "all_window_faces": 100,
+  "predictions_unchanged": true,
+  "model_stats_and_training_data_unchanged": true,
+  "protected_sha256": {
+    "model.pth": "67222613f2d342f25e61ace7429c0f608e77aca81149b71cf00984e3c81f8df1",
+    "stats.npz": "aef147577a9d2d131038ca9ac4dc35ac1991c846d390494476bf3ee7a9596b51",
+    "train_17_models.csv": "0fb2a339c5a363388c0ec3141bc6f5327ca840304b64aa84283f0503f4c9fd5c"
+  }
+}

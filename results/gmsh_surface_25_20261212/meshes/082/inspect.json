@@ -1,0 +1,37 @@
+{
+  "step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\245-A-10 fairchild republic stp igs_A-10_wing_rivets_decals.step",
+  "step_sha256": "e67510b78931600d53b1fa23c777449d7ed6a364311b177be3eb2deb61d4611d",
+  "gmsh_version": "4.15.2",
+  "status": "INSPECTED",
+  "runs": [],
+  "phase": "FINISHED",
+  "import_seconds": 30.282346500011045,
+  "imported_bounds": [
+    -245.92564402099998,
+    -267.2359849953073,
+    -69.91096193393092,
+    247.20325751770466,
+    267.2359849953073,
+    70.12167111199255
+  ],
+  "cad_surface_count": 8502,
+  "cad_volume_count": 248,
+  "gmsh_messages": [],
+  "worker_finished": true,
+  "worker_returncode": 0,
+  "worker_wall_seconds": 30.83026639999298,
+  "worker_source_sha256": "282fe795dba2da8581cf0ab1bc71d5ed3e38cd0b86311cbf8c5be29bd54f75b0",
+  "command": [
+    "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+    "-B",
+    "D:\\projects\\gjy_byproject\\results\\gmsh_surface_25_20261212\\source\\gmsh_surface.py",
+    "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\245-A-10 fairchild republic stp igs_A-10_wing_rivets_decals.step",
+    "--gmsh-module-dir",
+    "D:\\projects\\gjy_byproject\\work\\gmsh_surface_pilot_20261212\\runtime",
+    "--repeats",
+    "1",
+    "--output",
+    "D:\\projects\\gjy_byproject\\results\\gmsh_surface_25_20261212\\meshes\\082\\inspect.json",
+    "--inspect"
+  ]
+}

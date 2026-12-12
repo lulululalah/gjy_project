@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "epochs": 200,
+  "optimizer_updates": 10800,
+  "train_models": 75,
+  "test_models": 25,
+  "validation_models": 0,
+  "previous_model_or_stats_loaded": false,
+  "training_only_normalization_verified": true,
+  "all_gradients_finite": true,
+  "raw_argmax_metrics_verified": true,
+  "old_training_results_removed": true,
+  "sole_default_model": "model/final_detection_model",
+  "all_100_cad_labels_features_unchanged": true,
+  "test_used_for_checkpoint_selection": false,
+  "report_generated": false,
+  "final_dataset_binding_verification": "PASS",
+  "default_prediction_artifact_verification": "PASS",
+  "unit_tests": {
+    "total": 167,
+    "passed": 165,
+    "skipped": 2
+  },
+  "latest_evaluation_record": "annotations/label_reviews/c295_exterior_scope_20261210.json",
+  "training_acceptance_scope": "Original fresh-training completion; later C295 test-label review does not change training inputs or weights."
+}

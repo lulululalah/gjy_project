@@ -1,0 +1,132 @@
+﻿model_name,face_id,old_label,new_label,seed_face,instance_id,reason
+221-cessna-model-grand-caravan STP_cessn CARAVAN v13_wing_rivets_decals.step,3650,0,2,3649,4649,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,178,0,2,176,35,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,182,0,2,180,98,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,186,0,2,184,87,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,190,0,2,188,99,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,194,0,2,192,104,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,198,0,2,196,47,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,202,0,2,200,55,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,206,0,2,204,118,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,210,0,2,208,105,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,214,0,2,212,46,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,218,0,2,216,108,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,222,0,2,220,42,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,226,0,2,224,93,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,230,0,2,228,85,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,234,0,2,232,40,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,238,0,2,236,58,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,242,0,2,240,72,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,246,0,2,244,119,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,250,0,2,248,100,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,254,0,2,252,43,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,258,0,2,256,76,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,262,0,2,260,45,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,266,0,2,264,64,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,270,0,2,268,67,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,274,0,2,272,44,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,278,0,2,276,49,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,282,0,2,280,63,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,286,0,2,284,66,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,290,0,2,288,107,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,294,0,2,292,110,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,298,0,2,296,61,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,302,0,2,300,62,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,306,0,2,304,52,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,310,0,2,308,91,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,314,0,2,312,86,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,318,0,2,316,59,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,322,0,2,320,39,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,326,0,2,324,60,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,330,0,2,328,89,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,334,0,2,332,41,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,338,0,2,336,102,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,342,0,2,340,48,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,346,0,2,344,113,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,350,0,2,348,109,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,354,0,2,352,96,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,358,0,2,356,97,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,362,0,2,360,115,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,366,0,2,364,65,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,370,0,2,368,111,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,374,0,2,372,57,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,378,0,2,376,95,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,382,0,2,380,101,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,386,0,2,384,92,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,390,0,2,388,78,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,394,0,2,392,51,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,398,0,2,396,103,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,402,0,2,400,36,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,406,0,2,404,114,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,410,0,2,408,37,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,414,0,2,412,71,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,418,0,2,416,73,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,422,0,2,420,79,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,426,0,2,424,50,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,430,0,2,428,70,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,434,0,2,432,69,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,438,0,2,436,80,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,442,0,2,440,38,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,446,0,2,444,117,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,450,0,2,448,94,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,454,0,2,452,116,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,458,0,2,456,54,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,462,0,2,460,75,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,466,0,2,464,74,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,470,0,2,468,53,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,474,0,2,472,77,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,478,0,2,476,83,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,482,0,2,480,90,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,486,0,2,484,84,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,490,0,2,488,56,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,494,0,2,492,112,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,498,0,2,496,81,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,502,0,2,500,68,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,506,0,2,504,120,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,510,0,2,508,106,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,514,0,2,512,88,complete_reviewed_small_feature_solid
+91- 737-800 stp 3dm_737_wing_rivets.step,518,0,2,516,82,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,159,0,2,158,24,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,169,0,2,168,26,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,179,0,2,178,18,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,189,0,2,188,21,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,209,0,2,208,25,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,219,0,2,218,23,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,239,0,2,238,17,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,249,0,2,248,20,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,259,0,2,258,19,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,269,0,2,268,27,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,279,0,2,278,22,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,289,0,2,288,29,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,299,0,2,298,28,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,369,0,2,368,-1,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,379,0,2,378,-1,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,389,0,2,388,32,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,399,0,2,398,34,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,409,0,2,408,33,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,419,0,2,418,31,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,429,0,2,428,35,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,439,0,2,438,36,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,449,0,2,448,30,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,459,0,2,458,38,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,469,0,2,468,39,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,479,0,2,478,40,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,489,0,2,488,60,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,499,0,2,498,51,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,509,0,2,508,59,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,519,0,2,518,41,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,529,0,2,528,61,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,539,0,2,538,55,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,549,0,2,548,56,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,559,0,2,558,53,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,569,0,2,568,42,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,579,0,2,578,50,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,609,0,2,608,-1,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,619,0,2,618,-1,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,629,0,2,628,47,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,639,0,2,638,45,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,649,0,2,648,46,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,659,0,2,658,48,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,669,0,2,668,44,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,679,0,2,678,43,complete_reviewed_small_feature_solid
+CRJ-900_wing_rivets.step,689,0,2,688,49,complete_reviewed_small_feature_solid

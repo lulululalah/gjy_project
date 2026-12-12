@@ -1,0 +1,602 @@
+[
+  {
+    "model_index": 1,
+    "original_index": 1,
+    "id": "e87cfifMvnEJvRf4DrHU",
+    "name": "110 Passenger Jet Transport",
+    "source_url": "https://airshow.openvsp.org/vsp/e87cfifMvnEJvRf4DrHU",
+    "step_sha256": "9a85c2bd748f0e8c160c5515894acac21ea28eda5f779e90de017f30c603191d"
+  },
+  {
+    "model_index": 2,
+    "original_index": 2,
+    "id": "wYsYsMvf22Hs2ubqhYLR",
+    "name": "16-Passenger Business Jet Concept",
+    "source_url": "https://airshow.openvsp.org/vsp/wYsYsMvf22Hs2ubqhYLR",
+    "step_sha256": "ee275005fcea8a6051df293f90a06b7df6617f0e98e4ff35eb70bc7d7cc05ce5"
+  },
+  {
+    "model_index": 3,
+    "original_index": 4,
+    "id": "vmOBkPCyZwYOMpYMRo6r",
+    "name": "A380 800",
+    "source_url": "https://airshow.openvsp.org/vsp/vmOBkPCyZwYOMpYMRo6r",
+    "step_sha256": "3ee5aa809fc20497d2e572a40d143c5f86977c1ea216b196a0ea954eed1576e8"
+  },
+  {
+    "model_index": 4,
+    "original_index": 5,
+    "id": "0HjVhRfkUwJap2Y91ZUs",
+    "name": "Airbus Beluga XL",
+    "source_url": "https://airshow.openvsp.org/vsp/0HjVhRfkUwJap2Y91ZUs",
+    "step_sha256": "53b377f88d3a3fb9273c6d797c9ee401b209197ad8f01b9bf848dd3dcf566645"
+  },
+  {
+    "model_index": 5,
+    "original_index": 7,
+    "id": "KZh3i9uYIWufDGb4RS9A",
+    "name": "Aquila A210/ Aquila AT01",
+    "source_url": "https://airshow.openvsp.org/vsp/KZh3i9uYIWufDGb4RS9A",
+    "step_sha256": "ebc3d5f08cb1fe1ff7dc4db6877c59184a7b8c0536799a3d5d5f4dfe27895405"
+  },
+  {
+    "model_index": 6,
+    "original_index": 8,
+    "id": "jgYq68bj0ebMn211cHDi",
+    "name": "BAe Hawk",
+    "source_url": "https://airshow.openvsp.org/vsp/jgYq68bj0ebMn211cHDi",
+    "step_sha256": "cb280e0621788e57921fb344774ccf7fc2d5f6cc57a7badd9f3690983b1a6d73"
+  },
+  {
+    "model_index": 7,
+    "original_index": 9,
+    "id": "zerYBfsnuqXeGbuCxuZq",
+    "name": "BD-6",
+    "source_url": "https://airshow.openvsp.org/vsp/zerYBfsnuqXeGbuCxuZq",
+    "step_sha256": "991278caae6b84edd31c51cb66da0cf1d86861d0799a362bf12b5fd698d05cb8"
+  },
+  {
+    "model_index": 8,
+    "original_index": 10,
+    "id": "VQh5cX2XzQ2JdfcadYAY",
+    "name": "Boeing 737-800",
+    "source_url": "https://airshow.openvsp.org/vsp/VQh5cX2XzQ2JdfcadYAY",
+    "step_sha256": "ee79139efaf998e1be43241eae36ee3b71c91df5aa05bf0716b12b93ac61d3bd"
+  },
+  {
+    "model_index": 9,
+    "original_index": 11,
+    "id": "zzR73qM0RETYXK8KshQ1",
+    "name": "Boeing 737-800 with winglets",
+    "source_url": "https://airshow.openvsp.org/vsp/zzR73qM0RETYXK8KshQ1",
+    "step_sha256": "fbe4db24ad41d733cb8bd24ee4c8467a148eed501660666fa301d2e54559fad8"
+  },
+  {
+    "model_index": 10,
+    "original_index": 12,
+    "id": "lyxUwuNuTENzDOhV0zal",
+    "name": "Boeing 777-200",
+    "source_url": "https://airshow.openvsp.org/vsp/lyxUwuNuTENzDOhV0zal",
+    "step_sha256": "d25dd48fe51b9b94a277d980a1b7b11eb775269567888d7479e4ad3c114c091f"
+  },
+  {
+    "model_index": 11,
+    "original_index": 13,
+    "id": "AVcBIGvTSkWi8b3KI5X4",
+    "name": "Boeing 777-200ER",
+    "source_url": "https://airshow.openvsp.org/vsp/AVcBIGvTSkWi8b3KI5X4",
+    "step_sha256": "ab1c874b10ed5721e9cb1e5e544352ad82d763d78dcd06127b4dd79830845dee"
+  },
+  {
+    "model_index": 12,
+    "original_index": 14,
+    "id": "d4xBUFyJU2MpoBH46i1x",
+    "name": "Boeing B 737-400",
+    "source_url": "https://airshow.openvsp.org/vsp/d4xBUFyJU2MpoBH46i1x",
+    "step_sha256": "f9256c46a16277420ecad1f7ec7f4cdf28f84278685b34e1325522a70ca51f26"
+  },
+  {
+    "model_index": 13,
+    "original_index": 15,
+    "id": "5sPRq6gZ8RrdBYNQZGhB",
+    "name": "C-2 Greyhound",
+    "source_url": "https://airshow.openvsp.org/vsp/5sPRq6gZ8RrdBYNQZGhB",
+    "step_sha256": "99aafe46253f684372d1eefc5e77529c8b698d63faeb0421f80c80ae5e738c67"
+  },
+  {
+    "model_index": 14,
+    "original_index": 16,
+    "id": "L3JtgO7fiEVYVPBCh8H2",
+    "name": "C-300  Avion de Transporte",
+    "source_url": "https://airshow.openvsp.org/vsp/L3JtgO7fiEVYVPBCh8H2",
+    "step_sha256": "20dcbf6df1ffb649c6c9aaac61dc557e1320aac6f6efb0c213eca265590b0c68"
+  },
+  {
+    "model_index": 15,
+    "original_index": 17,
+    "id": "n2dQNOoINODW3cGq5glC",
+    "name": "Cessna 172",
+    "source_url": "https://airshow.openvsp.org/vsp/n2dQNOoINODW3cGq5glC",
+    "step_sha256": "71a24d301bd37be81b3d694cc1157d7a9b2d8388d19c042eaa17e398117b29b5"
+  },
+  {
+    "model_index": 16,
+    "original_index": 18,
+    "id": "UiXZxjV9zX1rB7iMbhnv",
+    "name": "Cessna 210 Centurion",
+    "source_url": "https://airshow.openvsp.org/vsp/UiXZxjV9zX1rB7iMbhnv",
+    "step_sha256": "84571151b56b8a8a8309015f30c3dd9a7457890969c2ae0eaec145992f01c739"
+  },
+  {
+    "model_index": 17,
+    "original_index": 19,
+    "id": "VPAfHTkVroZTd3V8tkcK",
+    "name": "Citation Latitude",
+    "source_url": "https://airshow.openvsp.org/vsp/VPAfHTkVroZTd3V8tkcK",
+    "step_sha256": "736977de369fafa83bf3fbfe895431215f80135c41282e8094ca69203bf46df4"
+  },
+  {
+    "model_index": 18,
+    "original_index": 20,
+    "id": "4nGCt3670aWhQNUs0nVM",
+    "name": "CL415 firefighter",
+    "source_url": "https://airshow.openvsp.org/vsp/4nGCt3670aWhQNUs0nVM",
+    "step_sha256": "98a48920b6b07d7ba7b50406b0c30891a3a9647e7af5ac40f2e59fb6f2f1f600"
+  },
+  {
+    "model_index": 19,
+    "original_index": 21,
+    "id": "2MGn09NTUOmjyM1ScJFK",
+    "name": "Convair F-102A",
+    "source_url": "https://airshow.openvsp.org/vsp/2MGn09NTUOmjyM1ScJFK",
+    "step_sha256": "2486571acebb3c1d9375d47c16fe430094241c7d688f698a739ce8aeae06b7b7"
+  },
+  {
+    "model_index": 20,
+    "original_index": 22,
+    "id": "1JkANY6chm9VVFMYUfPS",
+    "name": "Corsair",
+    "source_url": "https://airshow.openvsp.org/vsp/1JkANY6chm9VVFMYUfPS",
+    "step_sha256": "b5c7da58ca264ecb11acb863d3182df867a8fb9e7d9af10eff3cdb5ab8bc4148"
+  },
+  {
+    "model_index": 21,
+    "original_index": 23,
+    "id": "A6xaVOpJqlVKO7vE3TnT",
+    "name": "Cuban 800",
+    "source_url": "https://airshow.openvsp.org/vsp/A6xaVOpJqlVKO7vE3TnT",
+    "step_sha256": "1be9f005ef8c064fc95036f1ad540bec6c6f1996606aba25457d2fb9dbdf335e"
+  },
+  {
+    "model_index": 22,
+    "original_index": 24,
+    "id": "Z8FtK09ujcZ8KPW9UlCP",
+    "name": "D328 eco",
+    "source_url": "https://airshow.openvsp.org/vsp/Z8FtK09ujcZ8KPW9UlCP",
+    "step_sha256": "ae496719c5778dc51b40d4cdfac24c16f6ff0f29a3811f50f4a1bcbd9b43a95c"
+  },
+  {
+    "model_index": 23,
+    "original_index": 25,
+    "id": "j3Clm5gVBFtzyY1fQg0V",
+    "name": "Delanne Style Light Transport Airplane",
+    "source_url": "https://airshow.openvsp.org/vsp/j3Clm5gVBFtzyY1fQg0V",
+    "step_sha256": "a12ce055f107379fe3d6712548e894ea0ea2025680fa4b31fbbc15b93adc8ea6"
+  },
+  {
+    "model_index": 24,
+    "original_index": 26,
+    "id": "fbJcFrHdj98qEhjjA0bd",
+    "name": "DG-101G",
+    "source_url": "https://airshow.openvsp.org/vsp/fbJcFrHdj98qEhjjA0bd",
+    "step_sha256": "02d05e764f2385e1ce808cbe74ca27492c231d9bb3435ea6e0cd984bef185e80"
+  },
+  {
+    "model_index": 25,
+    "original_index": 27,
+    "id": "yE1Y37CFtzweY9c1lJ39",
+    "name": "DHC-6 Twin Otter",
+    "source_url": "https://airshow.openvsp.org/vsp/yE1Y37CFtzweY9c1lJ39",
+    "step_sha256": "84cd54150a8f8c2e277b617eca81e6c6c6ecc65dc75629d2ae3ec3b34b797399"
+  },
+  {
+    "model_index": 26,
+    "original_index": 28,
+    "id": "968rLDnpu2B6Fb79weIm",
+    "name": "Diamond DA-42",
+    "source_url": "https://airshow.openvsp.org/vsp/968rLDnpu2B6Fb79weIm",
+    "step_sha256": "c376db74c9c31b55d6a6b88c6a421027a4a57a91f7bb09fff24b83f8103d24c7"
+  },
+  {
+    "model_index": 27,
+    "original_index": 29,
+    "id": "NemCdyxnFEigChc6xOuI",
+    "name": "Dornier 228",
+    "source_url": "https://airshow.openvsp.org/vsp/NemCdyxnFEigChc6xOuI",
+    "step_sha256": "3e80a87d75a328049148af32c2fa81c836be540b3fe1a8824c294313a985e66a"
+  },
+  {
+    "model_index": 28,
+    "original_index": 30,
+    "id": "13ZfhR8UgXiUWuBco06A",
+    "name": "Dornier Do 228",
+    "source_url": "https://airshow.openvsp.org/vsp/13ZfhR8UgXiUWuBco06A",
+    "step_sha256": "f5f7925096fac00f03f1a4e9ceedfefc136649f7b2af9f483fb860d439662a66"
+  },
+  {
+    "model_index": 29,
+    "original_index": 31,
+    "id": "2lz57nqYnhnslnm5wC3Y",
+    "name": "E195-E2",
+    "source_url": "https://airshow.openvsp.org/vsp/2lz57nqYnhnslnm5wC3Y",
+    "step_sha256": "305fc7673f70bc3c4c1bf9616a5fceb5479abf67124b1db2c1a9bfc3b8c05874"
+  },
+  {
+    "model_index": 30,
+    "original_index": 32,
+    "id": "A45NbHrPeHqdh8x0qMzj",
+    "name": "Embraer E175",
+    "source_url": "https://airshow.openvsp.org/vsp/A45NbHrPeHqdh8x0qMzj",
+    "step_sha256": "c34b562903e557cd51f45142abe59477098184da313c9121f26e93800ba2bf03"
+  },
+  {
+    "model_index": 31,
+    "original_index": 33,
+    "id": "nJlZj10EiJDDv9zfWlG1",
+    "name": "Embraer EMB-710C Carioca",
+    "source_url": "https://airshow.openvsp.org/vsp/nJlZj10EiJDDv9zfWlG1",
+    "step_sha256": "5893ac0b23facac3b4fecc034260aa83c43d2dd729de4c876c09886e7f84e6bf"
+  },
+  {
+    "model_index": 32,
+    "original_index": 34,
+    "id": "tqW5ROviFLMmktybW8Gp",
+    "name": "EXTRA EA-500",
+    "source_url": "https://airshow.openvsp.org/vsp/tqW5ROviFLMmktybW8Gp",
+    "step_sha256": "7157280be47302698bac076ead5794624985af1c151b2c683383be4d89a488f1"
+  },
+  {
+    "model_index": 33,
+    "original_index": 35,
+    "id": "akKHHh2so4A6WCQd2TO0",
+    "name": "F-16",
+    "source_url": "https://airshow.openvsp.org/vsp/akKHHh2so4A6WCQd2TO0",
+    "step_sha256": "f75c9455471e57aa05468c20210dc3cb039a57a9689c40582f2f668fe7180a46"
+  },
+  {
+    "model_index": 34,
+    "original_index": 36,
+    "id": "3wDTJNh0D00fl54yqT9F",
+    "name": "F-16 \"Fighting Falcon\"",
+    "source_url": "https://airshow.openvsp.org/vsp/3wDTJNh0D00fl54yqT9F",
+    "step_sha256": "8c2670ad9861c987b7f8be21f9eda9ccbfce3fb057cf4055d39e611074e15db2"
+  },
+  {
+    "model_index": 35,
+    "original_index": 37,
+    "id": "q73DU2g4YF1mtwe6yDmR",
+    "name": "F-16C Viper Block 50",
+    "source_url": "https://airshow.openvsp.org/vsp/q73DU2g4YF1mtwe6yDmR",
+    "step_sha256": "07b260b7f81bc5e36fd717175b89b18828f4e09031dbb2e08ebf5463f77fabcc"
+  },
+  {
+    "model_index": 36,
+    "original_index": 38,
+    "id": "mSiNo29GYzpEZ6fyBUOb",
+    "name": "F/A-18 Hornet",
+    "source_url": "https://airshow.openvsp.org/vsp/mSiNo29GYzpEZ6fyBUOb",
+    "step_sha256": "c774e707d8f727cb295e16fd9a7d86d9cd09e00a3563488b6e2cee24e5d9bd82"
+  },
+  {
+    "model_index": 37,
+    "original_index": 39,
+    "id": "y0swYol3SHZlzdFtc8td",
+    "name": "F35",
+    "source_url": "https://airshow.openvsp.org/vsp/y0swYol3SHZlzdFtc8td",
+    "step_sha256": "4a9f91427aa5eba56fc10a694b9cc0a7af98b86e01e35e9adfdb05ebe27a4e5f"
+  },
+  {
+    "model_index": 38,
+    "original_index": 40,
+    "id": "qdSXLoufnZVzF966CpYm",
+    "name": "Falco F.8L",
+    "source_url": "https://airshow.openvsp.org/vsp/qdSXLoufnZVzF966CpYm",
+    "step_sha256": "9a194a4319bd8a4612c116311acf8542bc91df2abb43443f8690247aae046494"
+  },
+  {
+    "model_index": 39,
+    "original_index": 41,
+    "id": "adZxaeKpZkixF9WWuh2l",
+    "name": "Fokker 50",
+    "source_url": "https://airshow.openvsp.org/vsp/adZxaeKpZkixF9WWuh2l",
+    "step_sha256": "0fedeeebf20b58291eeff32142eb0a31ef41570fac6508eec7edf1d2641ff3b8"
+  },
+  {
+    "model_index": 40,
+    "original_index": 42,
+    "id": "mMIywZbCBTeZoMqq6zvq",
+    "name": "Generic Transport",
+    "source_url": "https://airshow.openvsp.org/vsp/mMIywZbCBTeZoMqq6zvq",
+    "step_sha256": "2e033d55c45eab675d36a45179641c4d27c97833e35c1edb1f0cc63010b10dbd"
+  },
+  {
+    "model_index": 41,
+    "original_index": 43,
+    "id": "WE011JZjKr8jsi1xAQSl",
+    "name": "Gulfstream G650",
+    "source_url": "https://airshow.openvsp.org/vsp/WE011JZjKr8jsi1xAQSl",
+    "step_sha256": "130810bf93de24b743be9485f4757f4363cbd6a43a5ad21fe2b81fcd9c4b8ae2"
+  },
+  {
+    "model_index": 42,
+    "original_index": 44,
+    "id": "PGqnbcvx1TUYPgRZukIu",
+    "name": "Honda HA-420 Hondajet",
+    "source_url": "https://airshow.openvsp.org/vsp/PGqnbcvx1TUYPgRZukIu",
+    "step_sha256": "8f5f7858093757ae33d93f6159c8c3900598ee2be0d73f1b54c527518df8202c"
+  },
+  {
+    "model_index": 43,
+    "original_index": 45,
+    "id": "cHBY2DBfO4SWxEkAjrxu",
+    "name": "IAR-93B",
+    "source_url": "https://airshow.openvsp.org/vsp/cHBY2DBfO4SWxEkAjrxu",
+    "step_sha256": "a790fea832be65b5ea346442048fc9a37308087737ec22d9bc510b58a0268ca3"
+  },
+  {
+    "model_index": 44,
+    "original_index": 46,
+    "id": "uyytK5daP1mUfK36eU4w",
+    "name": "J20",
+    "source_url": "https://airshow.openvsp.org/vsp/uyytK5daP1mUfK36eU4w",
+    "step_sha256": "eb6352bf97d1a45bffe42ee87f23bde0af1ba6a9f4c15b3d65ceea767fdf680b"
+  },
+  {
+    "model_index": 45,
+    "original_index": 47,
+    "id": "DzqKuzPVJeKgmPX53nZ3",
+    "name": "Light Sport Aircraft",
+    "source_url": "https://airshow.openvsp.org/vsp/DzqKuzPVJeKgmPX53nZ3",
+    "step_sha256": "a347e715b8ac779ad2f6049e7948086c40d962b6d235b9d338c8b89b9ff887f5"
+  },
+  {
+    "model_index": 46,
+    "original_index": 48,
+    "id": "yWI8dcv6xHkfFZBvqm7L",
+    "name": "Lockheed L-1011 baseline for 30mm edf",
+    "source_url": "https://airshow.openvsp.org/vsp/yWI8dcv6xHkfFZBvqm7L",
+    "step_sha256": "9834f9efc13b2821fbbde6f3ccfa2775af57f6e01d0658702ea532a69d097486"
+  },
+  {
+    "model_index": 47,
+    "original_index": 49,
+    "id": "2Kva4CFu2YXpSR5Uu43J",
+    "name": "Lockheed Martin F-16 Fighting Falcon",
+    "source_url": "https://airshow.openvsp.org/vsp/2Kva4CFu2YXpSR5Uu43J",
+    "step_sha256": "270dde376c89537f9443ec15cadca546ff73f2d579900ed15ffa4cac48d0592f"
+  },
+  {
+    "model_index": 48,
+    "original_index": 50,
+    "id": "nGa2scYgXt92NZsodNIq",
+    "name": "Mitsubishi_Zero",
+    "source_url": "https://airshow.openvsp.org/vsp/nGa2scYgXt92NZsodNIq",
+    "step_sha256": "945ddb63b598c19a30e02161a08112f028c67b983f71af68d5717c9b219127d2"
+  },
+  {
+    "model_index": 49,
+    "original_index": 52,
+    "id": "phKMVCcArz8RXsTv5JF0",
+    "name": "Northrop FAB F-5EM Tiger II",
+    "source_url": "https://airshow.openvsp.org/vsp/phKMVCcArz8RXsTv5JF0",
+    "step_sha256": "bf004b4eabedfa9e5e865f533b219ccc709255eee938602be8fa5efb4a938166"
+  },
+  {
+    "model_index": 50,
+    "original_index": 53,
+    "id": "0Pwj5FcuOFFypmMc6d2f",
+    "name": "Piaggio Avanti P180",
+    "source_url": "https://airshow.openvsp.org/vsp/0Pwj5FcuOFFypmMc6d2f",
+    "step_sha256": "009d0e8128493391dc62082a540f2f237e3b6ff94cde203d53dd01a32711042f"
+  },
+  {
+    "model_index": 51,
+    "original_index": 54,
+    "id": "MIIXlrCcccuLI3SN3xV6",
+    "name": "PLAAF Chengdu J-7G 'Fishbed' / MiG-21 Derivative",
+    "source_url": "https://airshow.openvsp.org/vsp/MIIXlrCcccuLI3SN3xV6",
+    "step_sha256": "ac1b8f8c81a41822aa0823e3388e6ff34ef5317febef459193c773e6d7d09341"
+  },
+  {
+    "model_index": 52,
+    "original_index": 56,
+    "id": "C1S5HvELccHjhxiiV8Ra",
+    "name": "PW-5 Smyk",
+    "source_url": "https://airshow.openvsp.org/vsp/C1S5HvELccHjhxiiV8Ra",
+    "step_sha256": "ae0aedc1e31cb72654b600e9901e339318147f2111c8546d6d82d404d2d0928b"
+  },
+  {
+    "model_index": 53,
+    "original_index": 57,
+    "id": "HwaAd4Z7Udhxjg7ct3vl",
+    "name": "QueSST",
+    "source_url": "https://airshow.openvsp.org/vsp/HwaAd4Z7Udhxjg7ct3vl",
+    "step_sha256": "734440bddaf5d6cda8f6f921d5efc561a95229fe4e63442423773621547b751d"
+  },
+  {
+    "model_index": 54,
+    "original_index": 58,
+    "id": "MF3LYK6uewre88GZ6AtM",
+    "name": "RAM1: Small Transport Jet",
+    "source_url": "https://airshow.openvsp.org/vsp/MF3LYK6uewre88GZ6AtM",
+    "step_sha256": "c6c45d3a7736c83f0aa97c144f576b78787e7aa072be1d2e74e0407def80323e"
+  },
+  {
+    "model_index": 55,
+    "original_index": 59,
+    "id": "AIM94tGYzgoGaU61inPi",
+    "name": "RAM2: Large Transport Jet",
+    "source_url": "https://airshow.openvsp.org/vsp/AIM94tGYzgoGaU61inPi",
+    "step_sha256": "b4530287e28aae20fd48ce51746fd6aabde09124d77d969ff82e00ba97e966ac"
+  },
+  {
+    "model_index": 56,
+    "original_index": 60,
+    "id": "F22NcQbEY0dhW1Mo32EM",
+    "name": "RAM3: Transport Prop",
+    "source_url": "https://airshow.openvsp.org/vsp/F22NcQbEY0dhW1Mo32EM",
+    "step_sha256": "40db90b4ea5e0e40544b3105e244d0196b918851825ebb66ecc369b5690a9d4d"
+  },
+  {
+    "model_index": 57,
+    "original_index": 63,
+    "id": "oUTSNDkQpFpYjKGPAh78",
+    "name": "RV-12",
+    "source_url": "https://airshow.openvsp.org/vsp/oUTSNDkQpFpYjKGPAh78",
+    "step_sha256": "be20899658dc52574c59d25e439c49ea623d60130e452ca6535b84a6aad0b42f"
+  },
+  {
+    "model_index": 58,
+    "original_index": 64,
+    "id": "dbxKYgAPuxarK7e5WxyR",
+    "name": "RV-7",
+    "source_url": "https://airshow.openvsp.org/vsp/dbxKYgAPuxarK7e5WxyR",
+    "step_sha256": "91a0c7bf6b328448094bcad84ae9be45455ed53d4fe93cc7beb2cd6401e54fdc"
+  },
+  {
+    "model_index": 59,
+    "original_index": 65,
+    "id": "KsauMsWTjhBp2LhkCP7R",
+    "name": "S-3A Viking",
+    "source_url": "https://airshow.openvsp.org/vsp/KsauMsWTjhBp2LhkCP7R",
+    "step_sha256": "124f07180e1e41550fc87a3766bf6b2c2959d9105c8e1e6b3e44df8baa10d52a"
+  },
+  {
+    "model_index": 60,
+    "original_index": 66,
+    "id": "KCofPK4kNU7Y3Vs1wS50",
+    "name": "SAAB J35D 'Draken'",
+    "source_url": "https://airshow.openvsp.org/vsp/KCofPK4kNU7Y3Vs1wS50",
+    "step_sha256": "2fde2719f8d113fce89e8d558564d9ab4aab9418c316b44f803bc38727b18207"
+  },
+  {
+    "model_index": 61,
+    "original_index": 67,
+    "id": "Wwbj7wOF5GRTaeSNgKZN",
+    "name": "Spitfire",
+    "source_url": "https://airshow.openvsp.org/vsp/Wwbj7wOF5GRTaeSNgKZN",
+    "step_sha256": "adce9e7aba9ff96c5622bcfa696c77c8ad9960c02cf376cedbb42e31de8d4a9a"
+  },
+  {
+    "model_index": 62,
+    "original_index": 68,
+    "id": "esH2bk6jymKU2EX3JOQN",
+    "name": "SSBJ-Capstone",
+    "source_url": "https://airshow.openvsp.org/vsp/esH2bk6jymKU2EX3JOQN",
+    "step_sha256": "264fd30a74f0662c089d2017e70cbbc36de351a2ae30e5fc34df105f2f923700"
+  },
+  {
+    "model_index": 63,
+    "original_index": 69,
+    "id": "pynx4Sblkducnn1y4dg6",
+    "name": "SU 57",
+    "source_url": "https://airshow.openvsp.org/vsp/pynx4Sblkducnn1y4dg6",
+    "step_sha256": "4a5d3acb513f0e4afec08f85fb3d8db93e4eb41b520a5a2f6662b0b7d76ceeb9"
+  },
+  {
+    "model_index": 64,
+    "original_index": 70,
+    "id": "dyZsIJJru5W3OtyEV6eJ",
+    "name": "Su-27 Flanker",
+    "source_url": "https://airshow.openvsp.org/vsp/dyZsIJJru5W3OtyEV6eJ",
+    "step_sha256": "b07f5154aca8f725b32d6816d5a46e378753cfa7068770041975b6dbe71eede4"
+  },
+  {
+    "model_index": 65,
+    "original_index": 71,
+    "id": "4KLFnSeR9pexE9obzA0Q",
+    "name": "Sukboi Suk 31 SFB",
+    "source_url": "https://airshow.openvsp.org/vsp/4KLFnSeR9pexE9obzA0Q",
+    "step_sha256": "5a5a8db474e4afd84175acce045945e6e74db76ffd4b368f90dbe6b81ab4874f"
+  },
+  {
+    "model_index": 66,
+    "original_index": 72,
+    "id": "dFh0HmFFzmmVCNxAOQik",
+    "name": "T-38_PMP",
+    "source_url": "https://airshow.openvsp.org/vsp/dFh0HmFFzmmVCNxAOQik",
+    "step_sha256": "fdaac515865e985e5773b7a05269ee27152d8d122ef031ce023ae6ed55b5d362"
+  },
+  {
+    "model_index": 67,
+    "original_index": 73,
+    "id": "n3t7i2FErlJkyB7y7V2W",
+    "name": "T-7A (low fidelity)",
+    "source_url": "https://airshow.openvsp.org/vsp/n3t7i2FErlJkyB7y7V2W",
+    "step_sha256": "1d74959dd85daebcde44486960568d04dd293d79160d37a701364b08a555bd44"
+  },
+  {
+    "model_index": 68,
+    "original_index": 74,
+    "id": "Y41EdI8rExZgj5mRK8nl",
+    "name": "Truss-Braced Wing Airliner",
+    "source_url": "https://airshow.openvsp.org/vsp/Y41EdI8rExZgj5mRK8nl",
+    "step_sha256": "21104290e0451581584711f217e28e6e2a648f99940b31466090e88b8c1562bc"
+  },
+  {
+    "model_index": 69,
+    "original_index": 75,
+    "id": "3JTsbsBFjAtwsTbzatEi",
+    "name": "Tu-22M3",
+    "source_url": "https://airshow.openvsp.org/vsp/3JTsbsBFjAtwsTbzatEi",
+    "step_sha256": "cc997c61711f2d58e0373f140d4709286b75346a3c5f3464e2207453cf9760f2"
+  },
+  {
+    "model_index": 70,
+    "original_index": 76,
+    "id": "acYg6meDujmNDbIJ2Gd8",
+    "name": "Vans RV-7",
+    "source_url": "https://airshow.openvsp.org/vsp/acYg6meDujmNDbIJ2Gd8",
+    "step_sha256": "758c36445e75ce3035e4beaf5781bb859dce9c9ff292d14ee78acd4188877766"
+  },
+  {
+    "model_index": 71,
+    "original_index": 77,
+    "id": "5JH8C1wXhbBclxJGcw1U",
+    "name": "Vision Jet",
+    "source_url": "https://airshow.openvsp.org/vsp/5JH8C1wXhbBclxJGcw1U",
+    "step_sha256": "2d55c8193f361329b0e20e3df8e6c1c1934f170131d7e09640df06d595dd78cf"
+  },
+  {
+    "model_index": 72,
+    "original_index": 78,
+    "id": "PzcCc1wB0CwhrNpJwJKA",
+    "name": "VL3 Evolution",
+    "source_url": "https://airshow.openvsp.org/vsp/PzcCc1wB0CwhrNpJwJKA",
+    "step_sha256": "7ab571f23f9b0b338a55818d64d292ef3e6cacaa00a45c0ecc724bacf5145878"
+  },
+  {
+    "model_index": 73,
+    "original_index": 80,
+    "id": "woTZPH7nzddprsqEy3Np",
+    "name": "XB-17 Flying Fortress 2",
+    "source_url": "https://airshow.openvsp.org/vsp/woTZPH7nzddprsqEy3Np",
+    "step_sha256": "6cddacfc889b82d1c2c96bccd7126c53195ffde8ab7ad042b7cd1f14f94e5fe4"
+  },
+  {
+    "model_index": 74,
+    "original_index": 82,
+    "id": "rc_viswanatha",
+    "name": "RC-Airplane.STEP",
+    "source_url": "https://github.com/ViswanathaVishnu22/Aircraft-design",
+    "step_sha256": "8085df15388f480243fd0c1841b73eddbcb65fbb32a5e4ae0f722b34997f1974"
+  },
+  {
+    "model_index": 75,
+    "original_index": 83,
+    "id": "cessna_light",
+    "name": "Avion leger.step",
+    "source_url": "https://github.com/anas-iazza/cessna-aircraft-solidworks-model",
+    "step_sha256": "009dfa1d55a11a37a2dfbb8bd4a288750f7ac2ffc680f30fed48a5724c30bb86"
+  }
+]

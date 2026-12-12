@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "feature_schema": "all_shared_edges_without_raw_edge_segment_counts_v1",
+  "exporter_sha256": "97b5cf439400ff17a48e6cb4651e40aacd04fa1b5f38fce1c6e9b1cb68e938b3",
+  "source_sha256": "3195c848524f4db059777a581a968b457798f33e843f1094ddba83e14c2580d9",
+  "all_models_reexported": 100,
+  "dropped_model_input_columns": [
+    "numEdges",
+    "uniqueNeighborToEdgeRatio"
+  ],
+  "shared_length": "Sum unique topological edges for each adjacent face pair.",
+  "dihedral": "Arc-length-weighted first and second moments across shared edges.",
+  "representation_regression": {
+    "status": "PASS",
+    "model_input_columns": 46,
+    "node_max_standardized_difference": 7.331371307373047e-06,
+    "edge_max_standardized_difference": 4.470348358154297e-08,
+    "window_faces": 80,
+    "physical_geometry_unchanged": true,
+    "raw_edge_counts_excluded": true,
+    "summed_shared_boundary_length_verified": true,
+    "extractor_sha256": "97b5cf439400ff17a48e6cb4651e40aacd04fa1b5f38fce1c6e9b1cb68e938b3",
+    "trained_model_probability_max_difference": 8.36735125631094e-11,
+    "window_decisions_identical": true,
+    "one_edge_window_true_positives": 80,
+    "four_arc_window_true_positives": 80
+  },
+  "unit_tests": {
+    "total": 171,
+    "passed": 169,
+    "skipped": 2
+  }
+}

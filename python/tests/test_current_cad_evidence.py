@@ -4,25 +4,30 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
+import pandas as pd
+
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import cad.pipeline as experiment
 
 
 class EvidenceIntegrityTests(unittest.TestCase):
-    def test_cad_recovery_uses_the_configuration_from_the_selected_bundle(self):
-        import json
-        step = Path('current-aircraft.step')
-        manifest = json.loads((experiment.BUNDLE/'manifest.json').read_text(encoding='utf-8'))
-        expected = json.loads((experiment.BUNDLE/manifest['surface_recovery']['configuration']).read_text(encoding='utf-8'))
-        recovery = experiment.cad_recovery(step)
-        self.assertEqual(recovery.configuration, expected)
-        self.assertEqual(recovery.geometry, {step.name: step})
+    def test_cad_reads_formal_predictions_without_a_results_mirror(self):
+        test = pd.DataFrame(dict(model_name=['a.step'], id=[1], label=[2]))
+        predictions = pd.DataFrame(dict(model_name=['a.step'], face_id=[1],
+                                        true_label=[2], pred_label=[2]))
+        with patch.object(experiment.pd, 'read_csv', side_effect=[test, predictions]) as read:
+            actual = experiment.load_formal_predictions(dict(test_csv='test.csv'))
+        self.assertIs(actual, predictions)
+        self.assertEqual([call.args[0] for call in read.call_args_list],
+                         [experiment.BUNDLE/'test.csv', experiment.BUNDLE/'evaluation/predictions.csv'])
 
-    def test_disabled_recovery_does_not_construct_a_recovery_model(self):
-        with patch.object(experiment.json, 'loads', return_value={'surface_recovery': {'enabled': False}}):
-            with patch('recognition.recovery.DC10WindowRecovery') as constructor:
-                self.assertIsNone(experiment.cad_recovery(Path('current-aircraft.step')))
-                constructor.assert_not_called()
+    def test_formal_prediction_truth_must_match_the_test_data(self):
+        test = pd.DataFrame(dict(model_name=['a.step'], id=[1], label=[2]))
+        predictions = pd.DataFrame(dict(model_name=['a.step'], face_id=[1],
+                                        true_label=[0], pred_label=[0]))
+        with patch.object(experiment.pd, 'read_csv', side_effect=[test, predictions]):
+            with self.assertRaisesRegex(ValueError, 'truth labels'):
+                experiment.load_formal_predictions(dict(test_csv='test.csv'))
 
     def record(self):
         return dict(checkpoint_sha256='selected',

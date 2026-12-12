@@ -172,6 +172,9 @@ class ViewerInputTests(unittest.TestCase):
             {1: "window"},
         )
 
+    def test_unified_small_feature_labels_are_supported(self):
+        self.assertEqual(self.read_fixture([{'face_id':1,'semantic':'surface_feature'}]),{1:'surface_feature'})
+
     def test_duplicate_ids_are_rejected(self):
         with self.assertRaisesRegex(ValueError, "Duplicate"):
             self.read_fixture([

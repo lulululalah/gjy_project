@@ -1,0 +1,533 @@
+model_name,face_id,old_label,new_label,seed_face,paired_backing_face,reason
+221-cessna-model-grand-caravan STP_cessn CARAVAN v13_wing_rivets_decals.step,3651,0,2,3649,3650,reviewed_window_sidewall
+221-cessna-model-grand-caravan STP_cessn CARAVAN v13_wing_rivets_decals.step,3652,0,2,3649,3650,reviewed_window_sidewall
+221-cessna-model-grand-caravan STP_cessn CARAVAN v13_wing_rivets_decals.step,3653,0,2,3649,3650,reviewed_window_sidewall
+221-cessna-model-grand-caravan STP_cessn CARAVAN v13_wing_rivets_decals.step,3654,0,2,3649,3650,reviewed_window_sidewall
+221-cessna-model-grand-caravan STP_cessn CARAVAN v13_wing_rivets_decals.step,3655,0,2,3649,3650,reviewed_window_sidewall
+221-cessna-model-grand-caravan STP_cessn CARAVAN v13_wing_rivets_decals.step,3656,0,2,3649,3650,reviewed_window_sidewall
+221-cessna-model-grand-caravan STP_cessn CARAVAN v13_wing_rivets_decals.step,3657,0,2,3649,3650,reviewed_window_sidewall
+221-cessna-model-grand-caravan STP_cessn CARAVAN v13_wing_rivets_decals.step,3658,0,2,3649,3650,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,177,0,2,176,178,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,179,0,2,176,178,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,181,0,2,180,182,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,183,0,2,180,182,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,185,0,2,184,186,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,187,0,2,184,186,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,189,0,2,188,190,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,191,0,2,188,190,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,193,0,2,192,194,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,195,0,2,192,194,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,197,0,2,196,198,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,199,0,2,196,198,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,201,0,2,200,202,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,203,0,2,200,202,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,205,0,2,204,206,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,207,0,2,204,206,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,209,0,2,208,210,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,211,0,2,208,210,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,213,0,2,212,214,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,215,0,2,212,214,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,217,0,2,216,218,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,219,0,2,216,218,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,221,0,2,220,222,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,223,0,2,220,222,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,225,0,2,224,226,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,227,0,2,224,226,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,229,0,2,228,230,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,231,0,2,228,230,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,233,0,2,232,234,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,235,0,2,232,234,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,237,0,2,236,238,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,239,0,2,236,238,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,241,0,2,240,242,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,243,0,2,240,242,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,245,0,2,244,246,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,247,0,2,244,246,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,249,0,2,248,250,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,251,0,2,248,250,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,253,0,2,252,254,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,255,0,2,252,254,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,257,0,2,256,258,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,259,0,2,256,258,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,261,0,2,260,262,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,263,0,2,260,262,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,265,0,2,264,266,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,267,0,2,264,266,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,269,0,2,268,270,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,271,0,2,268,270,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,273,0,2,272,274,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,275,0,2,272,274,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,277,0,2,276,278,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,279,0,2,276,278,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,281,0,2,280,282,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,283,0,2,280,282,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,285,0,2,284,286,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,287,0,2,284,286,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,289,0,2,288,290,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,291,0,2,288,290,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,293,0,2,292,294,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,295,0,2,292,294,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,297,0,2,296,298,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,299,0,2,296,298,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,301,0,2,300,302,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,303,0,2,300,302,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,305,0,2,304,306,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,307,0,2,304,306,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,309,0,2,308,310,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,311,0,2,308,310,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,313,0,2,312,314,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,315,0,2,312,314,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,317,0,2,316,318,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,319,0,2,316,318,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,321,0,2,320,322,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,323,0,2,320,322,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,325,0,2,324,326,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,327,0,2,324,326,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,329,0,2,328,330,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,331,0,2,328,330,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,333,0,2,332,334,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,335,0,2,332,334,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,337,0,2,336,338,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,339,0,2,336,338,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,341,0,2,340,342,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,343,0,2,340,342,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,345,0,2,344,346,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,347,0,2,344,346,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,349,0,2,348,350,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,351,0,2,348,350,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,353,0,2,352,354,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,355,0,2,352,354,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,357,0,2,356,358,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,359,0,2,356,358,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,361,0,2,360,362,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,363,0,2,360,362,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,365,0,2,364,366,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,367,0,2,364,366,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,369,0,2,368,370,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,371,0,2,368,370,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,373,0,2,372,374,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,375,0,2,372,374,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,377,0,2,376,378,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,379,0,2,376,378,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,381,0,2,380,382,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,383,0,2,380,382,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,385,0,2,384,386,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,387,0,2,384,386,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,389,0,2,388,390,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,391,0,2,388,390,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,393,0,2,392,394,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,395,0,2,392,394,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,397,0,2,396,398,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,399,0,2,396,398,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,401,0,2,400,402,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,403,0,2,400,402,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,405,0,2,404,406,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,407,0,2,404,406,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,409,0,2,408,410,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,411,0,2,408,410,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,413,0,2,412,414,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,415,0,2,412,414,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,417,0,2,416,418,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,419,0,2,416,418,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,421,0,2,420,422,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,423,0,2,420,422,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,425,0,2,424,426,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,427,0,2,424,426,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,429,0,2,428,430,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,431,0,2,428,430,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,433,0,2,432,434,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,435,0,2,432,434,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,437,0,2,436,438,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,439,0,2,436,438,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,441,0,2,440,442,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,443,0,2,440,442,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,445,0,2,444,446,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,447,0,2,444,446,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,449,0,2,448,450,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,451,0,2,448,450,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,453,0,2,452,454,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,455,0,2,452,454,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,457,0,2,456,458,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,459,0,2,456,458,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,461,0,2,460,462,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,463,0,2,460,462,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,465,0,2,464,466,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,467,0,2,464,466,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,469,0,2,468,470,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,471,0,2,468,470,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,473,0,2,472,474,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,475,0,2,472,474,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,477,0,2,476,478,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,479,0,2,476,478,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,481,0,2,480,482,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,483,0,2,480,482,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,485,0,2,484,486,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,487,0,2,484,486,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,489,0,2,488,490,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,491,0,2,488,490,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,493,0,2,492,494,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,495,0,2,492,494,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,497,0,2,496,498,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,499,0,2,496,498,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,501,0,2,500,502,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,503,0,2,500,502,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,505,0,2,504,506,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,507,0,2,504,506,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,509,0,2,508,510,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,511,0,2,508,510,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,513,0,2,512,514,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,515,0,2,512,514,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,517,0,2,516,518,reviewed_window_sidewall
+91- 737-800 stp 3dm_737_wing_rivets.step,519,0,2,516,518,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,150,0,2,158,159,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,151,0,2,158,159,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,152,0,2,158,159,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,153,0,2,158,159,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,154,0,2,158,159,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,155,0,2,158,159,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,156,0,2,158,159,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,157,0,2,158,159,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,160,0,2,168,169,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,161,0,2,168,169,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,162,0,2,168,169,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,163,0,2,168,169,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,164,0,2,168,169,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,165,0,2,168,169,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,166,0,2,168,169,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,167,0,2,168,169,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,170,0,2,178,179,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,171,0,2,178,179,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,172,0,2,178,179,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,173,0,2,178,179,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,174,0,2,178,179,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,175,0,2,178,179,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,176,0,2,178,179,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,177,0,2,178,179,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,180,0,2,188,189,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,181,0,2,188,189,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,182,0,2,188,189,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,183,0,2,188,189,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,184,0,2,188,189,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,185,0,2,188,189,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,186,0,2,188,189,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,187,0,2,188,189,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,200,0,2,208,209,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,201,0,2,208,209,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,202,0,2,208,209,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,203,0,2,208,209,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,204,0,2,208,209,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,205,0,2,208,209,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,206,0,2,208,209,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,207,0,2,208,209,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,210,0,2,218,219,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,211,0,2,218,219,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,212,0,2,218,219,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,213,0,2,218,219,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,214,0,2,218,219,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,215,0,2,218,219,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,216,0,2,218,219,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,217,0,2,218,219,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,230,0,2,238,239,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,231,0,2,238,239,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,232,0,2,238,239,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,233,0,2,238,239,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,234,0,2,238,239,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,235,0,2,238,239,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,236,0,2,238,239,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,237,0,2,238,239,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,240,0,2,248,249,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,241,0,2,248,249,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,242,0,2,248,249,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,243,0,2,248,249,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,244,0,2,248,249,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,245,0,2,248,249,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,246,0,2,248,249,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,247,0,2,248,249,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,250,0,2,258,259,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,251,0,2,258,259,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,252,0,2,258,259,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,253,0,2,258,259,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,254,0,2,258,259,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,255,0,2,258,259,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,256,0,2,258,259,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,257,0,2,258,259,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,260,0,2,268,269,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,261,0,2,268,269,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,262,0,2,268,269,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,263,0,2,268,269,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,264,0,2,268,269,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,265,0,2,268,269,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,266,0,2,268,269,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,267,0,2,268,269,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,270,0,2,278,279,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,271,0,2,278,279,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,272,0,2,278,279,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,273,0,2,278,279,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,274,0,2,278,279,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,275,0,2,278,279,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,276,0,2,278,279,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,277,0,2,278,279,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,280,0,2,288,289,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,281,0,2,288,289,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,282,0,2,288,289,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,283,0,2,288,289,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,284,0,2,288,289,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,285,0,2,288,289,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,286,0,2,288,289,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,287,0,2,288,289,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,290,0,2,298,299,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,291,0,2,298,299,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,292,0,2,298,299,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,293,0,2,298,299,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,294,0,2,298,299,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,295,0,2,298,299,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,296,0,2,298,299,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,297,0,2,298,299,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,360,0,2,368,369,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,361,0,2,368,369,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,362,0,2,368,369,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,363,0,2,368,369,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,364,0,2,368,369,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,365,0,2,368,369,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,366,0,2,368,369,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,367,0,2,368,369,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,370,0,2,378,379,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,371,0,2,378,379,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,372,0,2,378,379,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,373,0,2,378,379,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,374,0,2,378,379,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,375,0,2,378,379,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,376,0,2,378,379,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,377,0,2,378,379,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,380,0,2,388,389,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,381,0,2,388,389,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,382,0,2,388,389,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,383,0,2,388,389,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,384,0,2,388,389,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,385,0,2,388,389,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,386,0,2,388,389,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,387,0,2,388,389,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,390,0,2,398,399,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,391,0,2,398,399,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,392,0,2,398,399,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,393,0,2,398,399,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,394,0,2,398,399,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,395,0,2,398,399,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,396,0,2,398,399,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,397,0,2,398,399,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,400,0,2,408,409,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,401,0,2,408,409,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,402,0,2,408,409,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,403,0,2,408,409,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,404,0,2,408,409,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,405,0,2,408,409,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,406,0,2,408,409,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,407,0,2,408,409,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,410,0,2,418,419,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,411,0,2,418,419,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,412,0,2,418,419,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,413,0,2,418,419,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,414,0,2,418,419,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,415,0,2,418,419,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,416,0,2,418,419,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,417,0,2,418,419,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,420,0,2,428,429,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,421,0,2,428,429,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,422,0,2,428,429,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,423,0,2,428,429,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,424,0,2,428,429,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,425,0,2,428,429,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,426,0,2,428,429,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,427,0,2,428,429,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,430,0,2,438,439,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,431,0,2,438,439,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,432,0,2,438,439,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,433,0,2,438,439,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,434,0,2,438,439,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,435,0,2,438,439,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,436,0,2,438,439,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,437,0,2,438,439,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,440,0,2,448,449,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,441,0,2,448,449,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,442,0,2,448,449,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,443,0,2,448,449,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,444,0,2,448,449,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,445,0,2,448,449,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,446,0,2,448,449,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,447,0,2,448,449,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,450,0,2,458,459,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,451,0,2,458,459,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,452,0,2,458,459,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,453,0,2,458,459,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,454,0,2,458,459,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,455,0,2,458,459,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,456,0,2,458,459,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,457,0,2,458,459,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,460,0,2,468,469,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,461,0,2,468,469,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,462,0,2,468,469,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,463,0,2,468,469,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,464,0,2,468,469,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,465,0,2,468,469,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,466,0,2,468,469,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,467,0,2,468,469,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,470,0,2,478,479,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,471,0,2,478,479,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,472,0,2,478,479,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,473,0,2,478,479,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,474,0,2,478,479,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,475,0,2,478,479,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,476,0,2,478,479,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,477,0,2,478,479,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,480,0,2,488,489,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,481,0,2,488,489,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,482,0,2,488,489,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,483,0,2,488,489,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,484,0,2,488,489,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,485,0,2,488,489,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,486,0,2,488,489,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,487,0,2,488,489,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,490,0,2,498,499,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,491,0,2,498,499,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,492,0,2,498,499,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,493,0,2,498,499,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,494,0,2,498,499,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,495,0,2,498,499,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,496,0,2,498,499,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,497,0,2,498,499,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,500,0,2,508,509,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,501,0,2,508,509,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,502,0,2,508,509,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,503,0,2,508,509,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,504,0,2,508,509,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,505,0,2,508,509,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,506,0,2,508,509,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,507,0,2,508,509,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,510,0,2,518,519,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,511,0,2,518,519,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,512,0,2,518,519,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,513,0,2,518,519,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,514,0,2,518,519,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,515,0,2,518,519,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,516,0,2,518,519,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,517,0,2,518,519,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,520,0,2,528,529,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,521,0,2,528,529,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,522,0,2,528,529,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,523,0,2,528,529,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,524,0,2,528,529,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,525,0,2,528,529,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,526,0,2,528,529,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,527,0,2,528,529,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,530,0,2,538,539,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,531,0,2,538,539,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,532,0,2,538,539,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,533,0,2,538,539,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,534,0,2,538,539,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,535,0,2,538,539,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,536,0,2,538,539,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,537,0,2,538,539,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,540,0,2,548,549,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,541,0,2,548,549,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,542,0,2,548,549,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,543,0,2,548,549,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,544,0,2,548,549,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,545,0,2,548,549,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,546,0,2,548,549,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,547,0,2,548,549,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,550,0,2,558,559,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,551,0,2,558,559,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,552,0,2,558,559,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,553,0,2,558,559,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,554,0,2,558,559,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,555,0,2,558,559,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,556,0,2,558,559,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,557,0,2,558,559,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,560,0,2,568,569,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,561,0,2,568,569,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,562,0,2,568,569,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,563,0,2,568,569,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,564,0,2,568,569,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,565,0,2,568,569,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,566,0,2,568,569,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,567,0,2,568,569,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,570,0,2,578,579,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,571,0,2,578,579,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,572,0,2,578,579,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,573,0,2,578,579,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,574,0,2,578,579,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,575,0,2,578,579,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,576,0,2,578,579,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,577,0,2,578,579,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,600,0,2,608,609,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,601,0,2,608,609,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,602,0,2,608,609,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,603,0,2,608,609,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,604,0,2,608,609,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,605,0,2,608,609,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,606,0,2,608,609,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,607,0,2,608,609,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,610,0,2,618,619,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,611,0,2,618,619,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,612,0,2,618,619,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,613,0,2,618,619,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,614,0,2,618,619,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,615,0,2,618,619,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,616,0,2,618,619,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,617,0,2,618,619,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,620,0,2,628,629,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,621,0,2,628,629,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,622,0,2,628,629,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,623,0,2,628,629,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,624,0,2,628,629,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,625,0,2,628,629,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,626,0,2,628,629,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,627,0,2,628,629,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,630,0,2,638,639,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,631,0,2,638,639,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,632,0,2,638,639,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,633,0,2,638,639,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,634,0,2,638,639,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,635,0,2,638,639,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,636,0,2,638,639,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,637,0,2,638,639,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,640,0,2,648,649,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,641,0,2,648,649,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,642,0,2,648,649,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,643,0,2,648,649,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,644,0,2,648,649,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,645,0,2,648,649,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,646,0,2,648,649,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,647,0,2,648,649,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,650,0,2,658,659,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,651,0,2,658,659,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,652,0,2,658,659,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,653,0,2,658,659,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,654,0,2,658,659,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,655,0,2,658,659,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,656,0,2,658,659,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,657,0,2,658,659,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,660,0,2,668,669,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,661,0,2,668,669,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,662,0,2,668,669,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,663,0,2,668,669,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,664,0,2,668,669,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,665,0,2,668,669,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,666,0,2,668,669,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,667,0,2,668,669,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,670,0,2,678,679,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,671,0,2,678,679,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,672,0,2,678,679,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,673,0,2,678,679,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,674,0,2,678,679,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,675,0,2,678,679,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,676,0,2,678,679,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,677,0,2,678,679,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,680,0,2,688,689,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,681,0,2,688,689,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,682,0,2,688,689,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,683,0,2,688,689,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,684,0,2,688,689,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,685,0,2,688,689,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,686,0,2,688,689,reviewed_window_sidewall
+CRJ-900_wing_rivets.step,687,0,2,688,689,reviewed_window_sidewall

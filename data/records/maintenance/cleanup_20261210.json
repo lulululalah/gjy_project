@@ -1,0 +1,323 @@
+{
+  "status": "PASS",
+  "removed_targets": 54,
+  "removed_files": 10318,
+  "removed_bytes": 12962744145,
+  "removed": [
+    {
+      "path": "work/079_label_review_20261210",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\079_label_review_20261210",
+      "bytes": 22906248,
+      "files": 24
+    },
+    {
+      "path": "work/a10_error_overlay_20261210",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\a10_error_overlay_20261210",
+      "bytes": 3657631,
+      "files": 15
+    },
+    {
+      "path": "work/aircraft100_legacy_weighted_20261209",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\aircraft100_legacy_weighted_20261209",
+      "bytes": 10366797,
+      "files": 150
+    },
+    {
+      "path": "work/aircraft100_legacy_weighted_20261209_checks",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\aircraft100_legacy_weighted_20261209_checks",
+      "bytes": 395821,
+      "files": 30
+    },
+    {
+      "path": "work/aircraft100_legacy_weighted_20261209_smoke",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\aircraft100_legacy_weighted_20261209_smoke",
+      "bytes": 2573484,
+      "files": 17
+    },
+    {
+      "path": "work/aircraft100_no_canopy_train200_20261210",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\aircraft100_no_canopy_train200_20261210",
+      "bytes": 15196237,
+      "files": 159
+    },
+    {
+      "path": "work/aircraft100_no_canopy_train200_20261210_checks",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\aircraft100_no_canopy_train200_20261210_checks",
+      "bytes": 258144,
+      "files": 8
+    },
+    {
+      "path": "work/aircraft100_resplit_train200_20261209",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\aircraft100_resplit_train200_20261209",
+      "bytes": 21320263,
+      "files": 323
+    },
+    {
+      "path": "work/aircraft100_resplit_train200_20261209.log",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\aircraft100_resplit_train200_20261209.log",
+      "bytes": 0,
+      "files": 1
+    },
+    {
+      "path": "work/aircraft100_resplit_train200_20261209_checks",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\aircraft100_resplit_train200_20261209_checks",
+      "bytes": 1211795,
+      "files": 57
+    },
+    {
+      "path": "work/aircraft100_shared_boundary_train200_20261210",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\aircraft100_shared_boundary_train200_20261210",
+      "bytes": 10957624,
+      "files": 73
+    },
+    {
+      "path": "work/aircraft100_shared_boundary_train200_20261210_checks",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\aircraft100_shared_boundary_train200_20261210_checks",
+      "bytes": 484451,
+      "files": 11
+    },
+    {
+      "path": "work/aircraft100_smoke_20261209",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\aircraft100_smoke_20261209",
+      "bytes": 2566438,
+      "files": 16
+    },
+    {
+      "path": "work/aircraft100_smoke_20261209_checks",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\aircraft100_smoke_20261209_checks",
+      "bytes": 13414,
+      "files": 10
+    },
+    {
+      "path": "work/aircraft100_smoke_20261209_verified",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\aircraft100_smoke_20261209_verified",
+      "bytes": 2566437,
+      "files": 16
+    },
+    {
+      "path": "work/aircraft100_train200_20261209",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\aircraft100_train200_20261209",
+      "bytes": 24824797,
+      "files": 317
+    },
+    {
+      "path": "work/aircraft100_train200_20261209_checks",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\aircraft100_train200_20261209_checks",
+      "bytes": 1161231,
+      "files": 55
+    },
+    {
+      "path": "work/aircraft_source_screening",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening",
+      "bytes": 7415335322,
+      "files": 5825
+    },
+    {
+      "path": "work/c295_label_correction_20261210",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\c295_label_correction_20261210",
+      "bytes": 43683946,
+      "files": 102
+    },
+    {
+      "path": "work/c295_visual_review_20261210",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\c295_visual_review_20261210",
+      "bytes": 2610717,
+      "files": 33
+    },
+    {
+      "path": "work/canopy_background_20261210",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\canopy_background_20261210",
+      "bytes": 90819745,
+      "files": 154
+    },
+    {
+      "path": "work/crj_geometry_audit_20261209",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\crj_geometry_audit_20261209",
+      "bytes": 5348526,
+      "files": 90
+    },
+    {
+      "path": "work/dataset_scope_tests",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\dataset_scope_tests",
+      "bytes": 0,
+      "files": 0
+    },
+    {
+      "path": "work/dataset_unit_tests",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\dataset_unit_tests",
+      "bytes": 0,
+      "files": 0
+    },
+    {
+      "path": "work/dc10_diagnosis_20261210",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\dc10_diagnosis_20261210",
+      "bytes": 102256,
+      "files": 5
+    },
+    {
+      "path": "work/existing_aircraft_brep_audit_20261208",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\existing_aircraft_brep_audit_20261208",
+      "bytes": 4682041,
+      "files": 38
+    },
+    {
+      "path": "work/long_training_tests_20261109",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\long_training_tests_20261109",
+      "bytes": 0,
+      "files": 0
+    },
+    {
+      "path": "work/low_score_model_review_20261210",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\low_score_model_review_20261210",
+      "bytes": 8252167,
+      "files": 168
+    },
+    {
+      "path": "work/merge_validation_train_20261210",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\merge_validation_train_20261210",
+      "bytes": 23744857,
+      "files": 15
+    },
+    {
+      "path": "work/project_cleanup_20261209",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\project_cleanup_20261209",
+      "bytes": 6407034,
+      "files": 9
+    },
+    {
+      "path": "work/replacement_078_20261209",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\replacement_078_20261209",
+      "bytes": 50849089,
+      "files": 40
+    },
+    {
+      "path": "work/replay_runner_tests",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\replay_runner_tests",
+      "bytes": 0,
+      "files": 0
+    },
+    {
+      "path": "work/rivet_injection_75_20261209",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\rivet_injection_75_20261209",
+      "bytes": 4998715833,
+      "files": 1478
+    },
+    {
+      "path": "work/shared_boundary_rollback_20261210",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\shared_boundary_rollback_20261210",
+      "bytes": 275105,
+      "files": 7
+    },
+    {
+      "path": "work/shared_edge_aggregation_20261210",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\shared_edge_aggregation_20261210",
+      "bytes": 112131732,
+      "files": 423
+    },
+    {
+      "path": "work/shared_edge_unit_tests",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\shared_edge_unit_tests",
+      "bytes": 0,
+      "files": 0
+    },
+    {
+      "path": "work/source_sampling_tests",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\source_sampling_tests",
+      "bytes": 0,
+      "files": 0
+    },
+    {
+      "path": "work/dataset_100_reorganization_20261209/export_logs",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\dataset_100_reorganization_20261209\\export_logs",
+      "bytes": 4775,
+      "files": 100
+    },
+    {
+      "path": "work/dataset_100_reorganization_20261209/folder_inventory_after.json",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\dataset_100_reorganization_20261209\\folder_inventory_after.json",
+      "bytes": 909,
+      "files": 1
+    },
+    {
+      "path": "work/dataset_100_reorganization_20261209/folder_inventory_before.json",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\dataset_100_reorganization_20261209\\folder_inventory_before.json",
+      "bytes": 906,
+      "files": 1
+    },
+    {
+      "path": "work/dataset_100_reorganization_20261209/git_status_before.txt",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\dataset_100_reorganization_20261209\\git_status_before.txt",
+      "bytes": 31119,
+      "files": 1
+    },
+    {
+      "path": "work/dataset_100_reorganization_20261209/legacy_labels_before",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\dataset_100_reorganization_20261209\\legacy_labels_before",
+      "bytes": 6942429,
+      "files": 25
+    },
+    {
+      "path": "work/dataset_100_reorganization_20261209/probe009_fixed.csv",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\dataset_100_reorganization_20261209\\probe009_fixed.csv",
+      "bytes": 247815,
+      "files": 1
+    },
+    {
+      "path": "work/dataset_100_reorganization_20261209/protected_formal_model_before.json",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\dataset_100_reorganization_20261209\\protected_formal_model_before.json",
+      "bytes": 837,
+      "files": 1
+    },
+    {
+      "path": "work/dataset_100_reorganization_20261209/remove_postprocessing.py",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\dataset_100_reorganization_20261209\\remove_postprocessing.py",
+      "bytes": 9507,
+      "files": 1
+    },
+    {
+      "path": "work/dataset_100_reorganization_20261209/runtime_verification.json",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\dataset_100_reorganization_20261209\\runtime_verification.json",
+      "bytes": 493,
+      "files": 1
+    },
+    {
+      "path": "work/dataset_100_reorganization_20261209/source_before",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\dataset_100_reorganization_20261209\\source_before",
+      "bytes": 203664,
+      "files": 14
+    },
+    {
+      "path": "work/dataset_100_reorganization_20261209/tests.log",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\dataset_100_reorganization_20261209\\tests.log",
+      "bytes": 20663,
+      "files": 1
+    },
+    {
+      "path": "work/dataset_100_reorganization_20261209/tests_before",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\dataset_100_reorganization_20261209\\tests_before",
+      "bytes": 109006,
+      "files": 20
+    },
+    {
+      "path": "work/dataset_100_reorganization_20261209/整理报告.json",
+      "absolute": "D:\\projects\\gjy_byproject\\work\\dataset_100_reorganization_20261209\\整理报告.json",
+      "bytes": 3468,
+      "files": 1
+    },
+    {
+      "path": "model/final_detection_model",
+      "absolute": "D:\\projects\\gjy_byproject\\model\\final_detection_model",
+      "bytes": 71749372,
+      "files": 481
+    }
+  ],
+  "failures": [],
+  "retained_provenance_files": 378,
+  "all_100_geometry_labels_features_sources_preserved": true,
+  "kept_work_directories": [
+    "work/current_training_75_25_20261210",
+    "work/dataset_100_reorganization_20261209"
+  ],
+  "old_model_results_removed": true,
+  "permission_restricted_temporary_directories_removed": true
+}

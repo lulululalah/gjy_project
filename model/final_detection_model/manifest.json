@@ -1,226 +1,1261 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "status": "VERIFIED_RUNNABLE",
-  "model_id": "single_three_class_distilled_finetune_h64_seed123",
+  "model_id": "gnn_local_no_geometry_skip_train75_test25_seed123_20261211",
+  "pipeline_id": "gnn_local_no_geometry_skip_train75_test25_seed123_20261211",
   "model_architecture": "three-class-mlp",
   "encoder_sharing": "shared",
-  "hidden_dim": 64,
-  "parameters": 318217,
-  "seed": 123,
-  "train_csv": "train_17_models.csv",
-  "test_csv": "test_9_models_frozen_truth.csv",
+  "decision": "argmax",
   "checkpoint": "model.pth",
   "stats": "stats.npz",
-  "train_aircraft": 17,
-  "test_aircraft": 9,
-  "train_faces": 48095,
-  "test_faces": 34162,
+  "train_csv": "../../data/splits/train.csv",
+  "test_csv": "../../data/splits/test.csv",
+  "train_aircraft": 75,
+  "test_aircraft": 25,
+  "train_faces": 53439,
+  "test_faces": 26420,
+  "local_only": true,
+  "local_core_size": 20,
+  "num_layers": 4,
+  "hidden_dim": 64,
+  "node_features": 46,
+  "edge_features": 6,
+  "parameters": 291143,
+  "seed": 123,
+  "epochs": 200,
+  "aggregation": "add",
+  "neighbor_gate": false,
+  "edge_direction": "legacy",
+  "postprocessing": "none",
   "output_labels": {
     "0": "background",
     "1": "rivet",
     "2": "surface_feature"
   },
-  "geometry": {
-    "109-ww1-standart-e-1-aircraft CATIA STP_standart-e1_wing_rivets_decals.step": {
-      "path": "..\\..\\data\\plane_model\\after_two\\109-ww1-standart-e-1-aircraft CATIA STP_standart-e1_wing_rivets_decals.step",
-      "sha256": "5c6dcc1665e3a676091897cebab18b50a238d4f1365c6ebca49563fe549dd970"
-    },
-    "27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.step": {
-      "path": "..\\..\\data\\plane_model\\after_two\\27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.step",
-      "sha256": "074d09a8d2ead427d0051020baf12a3150ab7db740cd618be4809b589ae11b23"
-    },
-    "87- 747-400 stp_beoing 747-400 v6_wing_rivets.stp": {
-      "path": "..\\..\\data\\plane_model\\after_two\\87- 747-400 stp_beoing 747-400 v6_wing_rivets.stp",
-      "sha256": "15f45bb8c17a68543ad4c9c90add1fb24777131c7f820eb3b5153325353a0583"
-    },
-    "AULIRA 2_wing_rivets.step": {
-      "path": "..\\..\\data\\plane_model\\after_two\\AULIRA 2_wing_rivets.step",
-      "sha256": "14553b9c5def46798d3238a1826bb84fdc468ef4b399393add9ffe87364b1541"
-    },
-    "Air Plane Idea A.step": {
-      "path": "..\\..\\data\\plane_model\\after_two\\Air Plane Idea A.step",
-      "sha256": "83048eb1bf22deec4e1bb8fa878188f149e325cf1f1b767469830b27681d01bb"
-    },
-    "Airbus_wing_rivets.step": {
-      "path": "..\\..\\data\\plane_model\\after_two\\Airbus_wing_rivets.step",
-      "sha256": "8574a354f15b0b3ab7925ac9d058db29a3aec31f73954b1e58013c8db5f075f5"
-    },
-    "Airplane body_wing_rivets.step": {
-      "path": "..\\..\\data\\plane_model\\after_two\\Airplane body_wing_rivets.step",
-      "sha256": "31b6276eafad2a2af1b79d1efaafd9bb5f6e0ea1ba25ac84f06b706a7b13f73f"
-    },
-    "Cessna Citation 2_wing_rivets.step": {
-      "path": "..\\..\\data\\plane_model\\after_two\\Cessna Citation 2_wing_rivets.step",
-      "sha256": "4d879b94232623e614d51770d916c28debfcaa41a45ac52d4c10c09c58b56b86"
-    },
-    "Gulfstream G280 v17_wing_rivets.step": {
-      "path": "..\\..\\data\\plane_model\\after_two\\Gulfstream G280 v17_wing_rivets.step",
-      "sha256": "6f22774ee215b073c3cf6ce137fc810e09701ccffca48b0349ae996d312d22bc"
-    }
-  },
-  "input_sha256": {
-    "train_17_models.csv": "0fb2a339c5a363388c0ec3141bc6f5327ca840304b64aa84283f0503f4c9fd5c",
-    "test_9_models_frozen_truth.csv": "39765eaa33f1c581b9c1779939f2a971c7db925c17e7c4233890fa0f3bc98948",
-    "model.pth": "7e7bed770ff66535e82278aa090779884995fa1249e9ddb18f12f0aa4d38ddda",
-    "stats.npz": "b4c0797a9fc0546a4b976983008a1ffb9014e28e3b12dc6e271322c2c5b77771",
-    "configuration.json": "caeab347ac165c0a7e9a6c754e389b636f44365b4afda32a3775b6892f4aa125",
-    "dc10_window_recovery.json": "db152bc1e016f1db25566b05a3291b1d85a19e6d426488bbb3caef1d6e7b0da8",
-    "training_assets\\auxiliary_three_class_logits.npz": "2b35d24e8a031bac9bdc966c62341d74252ed1dbb1405527ae684ef911eb475d",
-    "training_assets\\index.csv": "e332d8a01458678b88ba80042dd55716a76fbbc66ad202d6f29341da1bc80b60",
-    "training_assets\\initial_encoder.pth": "81968995dcebc3414f23d6f5a453ce1d34fb0e30361c795a3f127a18e000c35f",
-    "training_assets\\manifest.json": "5c884f01a76e640a6f45bcd1e13e20d8d3235fe4b71a3076226d18dd66944fb8",
-    "training_assets\\normalization.npz": "443e08276e8a4ffb15d702ff2d3e5d6a295a06f97d84c172d6a298fd46758f24",
-    "training_record\\architecture_audit.csv": "e0b5faf4441eb937642415d7e5379fba5a80d2dfe3a17cea8168e4661da22775",
-    "training_record\\cached_retraining_complete.json": "2858e14360655c313edeb7ed633a176e81193bb543dd40026947d887b43148fa",
-    "training_record\\cached_retraining_verification.json": "480fa6ae7fcddc38bd8c252dc838dd1c08dc31700dd31932c20c1710e9e39c8f",
-    "training_record\\original_comparison_metrics.csv": "0ae601164a89e72c3d0c99f41ac661b04fe8ed0a40e76b4055739410213f7680",
-    "training_record\\original_protocol.json": "aaca3e3f100e7ec5073f310c0c5220cc6cc655933803ac2f5e9f96d8084917f1",
-    "training_record\\original_replay_parity.csv": "abd318eda2bc296630a3ba358b1dbd0d7fe6ca0968989ccde0779e7883b455fc",
-    "training_record\\original_training.log": "195b20f9cb80bf7ebc9e14ec0636bcb830dd651a976b90c524c5f0a799ef9dc2",
-    "training_record\\original_training_stats.npz": "7230adf0de2b7dc32cd46f0501b5c858ad2fc439eda373e5b76e1135cc89dc9e",
-    "training_record\\original_viewer_parity.csv": "bd71975cb94561ed60d5b91bc650e0842ec5cf318fdd1b905d80cb9c1b354b87",
-    "training_record\\README.md": "bf1862c9a378ee50e42acc9e11db7d3fe91cd36c94096d2b6a0ce09ed1350bbe",
-    "training_record\\training_complete.json": "a671345f5ddeaa2bae24de58570b78a2fbaa201551868200c426927bde2f7598",
-    "training_record\\training_history.csv": "c8896e58eaa0dd22cca38572873840b273bef62635e4fb0d23f37f1e2448c9e7",
-    "training_record\\training_scope_audit.json": "38f7f0eace7cbc74d5ff3922333954b52040aec3fe42938c66ac1d596f473750",
-    "training_record\\training_target_audit.csv": "74fe83b0671003d9e4d6de2661c6396c1daf2cd990199c220b80d8f4f73f95bd"
-  },
+  "feature_schema": "all_shared_edges_without_raw_edge_segment_counts_v1",
+  "dataset_revision": "all_shared_edges_b787_095_20261210",
+  "dataset_manifest": "../../data/manifest.json",
+  "dataset_manifest_sha256": "f09f5be9f59e2aa77d1bfd456efd9de00d862b1922dc780a0acc5225439c9803",
+  "training_dataset_manifest_sha256": "f09f5be9f59e2aa77d1bfd456efd9de00d862b1922dc780a0acc5225439c9803",
+  "split_record": "../../data/splits/assignment.json",
+  "training_record": "training_record/protocol.json",
   "models": [
     {
-      "model": "109-ww1-standart-e-1-aircraft CATIA STP_standart-e1_wing_rivets",
+      "dataset_id": "001",
+      "name": "110 Passenger Jet Transport",
+      "origin": "added75",
+      "model_name": "aircraft_001_windows.step",
+      "split": "train",
+      "group_id": "airframe_001",
+      "source_sha256": "4945b6179f5635031525b2a77a91f9768a61480893ebf87730bd9e47cbf0f764",
+      "step_sha256": "99bebd85352f4462b8012c0d5c9768848801a3f9245315e4ad93c029d61d5f20",
+      "geometry_fingerprint": "999bc0ae16faf04a826650316304fb5db83c096f8a8a21e99747aace0d7b88cf"
+    },
+    {
+      "dataset_id": "002",
+      "name": "16-Passenger Business Jet Concept",
+      "origin": "added75",
+      "model_name": "aircraft_002_windows.step",
+      "split": "train",
+      "group_id": "airframe_002",
+      "source_sha256": "0dcd670e2863d26b6afe482d42940b7456026b21c00dc5bb4d54a53d06a0bf3a",
+      "step_sha256": "01939c5d48216261788e4a0858f98b45740fd8757e3a5600d95cdf539c46eca6",
+      "geometry_fingerprint": "22eea1f84b80eb1d941b8ed8d674a7533482287a421440dcb65f108847c90ed1"
+    },
+    {
+      "dataset_id": "003",
+      "name": "A380 800",
+      "origin": "added75",
+      "model_name": "aircraft_003_windows.step",
+      "split": "train",
+      "group_id": "airframe_003",
+      "source_sha256": "210f51c0cb7dcdcadae3ae69f50b2ded12be18476e632d677dd02713676cb357",
+      "step_sha256": "0551dcff442f668a6eb1a5e08c67a06f24b97a1fa24b448f82ad652cd2dd415c",
+      "geometry_fingerprint": "51ca69b3bad02ae00a99e60cc1ffd6f87d51cfc074ebb3e8f6681e12fe2736b4"
+    },
+    {
+      "dataset_id": "004",
+      "name": "Airbus Beluga XL",
+      "origin": "added75",
+      "model_name": "aircraft_004_windows.step",
+      "split": "train",
+      "group_id": "airframe_004",
+      "source_sha256": "5bfd78fb209fb7d286c304843dd772786624f9a2962aa1d183878ee9f445c4be",
+      "step_sha256": "55546835a884de17b1563609d91fb9a6b4ce80c23cff6377f621b6d00832ef22",
+      "geometry_fingerprint": "782444b1a0e17af8b58e86c5a830712e164aafe249eb73bcbcae40d1037a6366"
+    },
+    {
+      "dataset_id": "005",
+      "name": "Aquila A210/ Aquila AT01",
+      "origin": "added75",
+      "model_name": "aircraft_005_windows.step",
+      "split": "train",
+      "group_id": "airframe_005",
+      "source_sha256": "ac765741372f5f722798266bd3a940e8b2fde2c27545af44b1243049da5b63c4",
+      "step_sha256": "8cf9e485054b19b7bb706f0f9804ba093a9fde448f8188b690a88f30729616ef",
+      "geometry_fingerprint": "4faab45915e13ebb3c4d9bab33aaa89b0e42b618842282def6b18134740ca745"
+    },
+    {
+      "dataset_id": "006",
+      "name": "BAe Hawk",
+      "origin": "added75",
+      "model_name": "aircraft_006_windows.step",
+      "split": "train",
+      "group_id": "airframe_006",
+      "source_sha256": "86ab1efacd9c4e0d1ee43f2df5ed62674d9455ebc53d3e127201e8555754827f",
+      "step_sha256": "5f5526a2990f5175409ee90f23d4fdb22e14209cdba374b640d74d59207e5af3",
+      "geometry_fingerprint": "95c330a5f2f13714c7cba90b3d9ef305630f1c7800876dc66a096ee26a2fbb04"
+    },
+    {
+      "dataset_id": "007",
+      "name": "BD-6",
+      "origin": "added75",
+      "model_name": "aircraft_007_windows.step",
+      "split": "train",
+      "group_id": "airframe_007",
+      "source_sha256": "f6500269a9ff7fe50d065f31efbdd6b25ada8047e72add1bc72a06fa2e076e17",
+      "step_sha256": "13a6c6089ab926e379e4a18b6caca635b8a3c57121486b2c72852c401a7f0758",
+      "geometry_fingerprint": "40e6c246e43fe48be6055b3dd24a672473d3ca9ad4b61db944db07a7411b9caa"
+    },
+    {
+      "dataset_id": "008",
+      "name": "Boeing 737-800",
+      "origin": "added75",
+      "model_name": "aircraft_008_windows.step",
+      "split": "train",
+      "group_id": "airframe_008",
+      "source_sha256": "111cfacc63d2df7ee5a0eff3f917c96ba65e5c9e95367f8ee0910bc04cdf0e59",
+      "step_sha256": "195f96e246d9ce9507c5256bbae70325e60ade4e29fa4bf6d2101c3d350b281c",
+      "geometry_fingerprint": "ca39625b5ead5ffa4f665b8905fb99696bac4729619458a3f8e1b96c69f1c14a"
+    },
+    {
+      "dataset_id": "009",
+      "name": "Boeing 737-800 with winglets",
+      "origin": "added75",
+      "model_name": "aircraft_009_windows.step",
+      "split": "train",
+      "group_id": "airframe_008",
+      "source_sha256": "03086ff094b0953c22f2ff69cc490ee4f4e2d6ed62a7104fc0fd6c5521dd5bdb",
+      "step_sha256": "b394e78e5a6b1a5dac09c480358e0c57ab14e7c5c30af99c6f459544050b9c15",
+      "geometry_fingerprint": "3fd149f6ce6e4ccf2af5e50e3eb0428f4f0e6d8b1b9f90391757cbbca6cd0f0e"
+    },
+    {
+      "dataset_id": "010",
+      "name": "Boeing 777-200",
+      "origin": "added75",
+      "model_name": "aircraft_010_windows.step",
+      "split": "train",
+      "group_id": "airframe_010",
+      "source_sha256": "118824a7e075da784dda2a34c163931c277bdd58a2f466a16c88f5fd665c4e0c",
+      "step_sha256": "d32733a101444590262813e0d5d7b8677d31298dc5d81fd154101ce3d40f99aa",
+      "geometry_fingerprint": "360fcfa88740b2a4558c7289173ef90c5af0c70fa5b7302d49ae10ca2ec8cd3b"
+    },
+    {
+      "dataset_id": "011",
+      "name": "Boeing 777-200ER",
+      "origin": "added75",
+      "model_name": "aircraft_011_windows.step",
+      "split": "train",
+      "group_id": "airframe_010",
+      "source_sha256": "95fedbc8f59b359c91f163fcb8aca3a718793cdcc8b71e67d4bcc600bc40ceb8",
+      "step_sha256": "9a61d590d463b23c3fb2840306a789c11affefa68b5e46f57e5916b3519d9254",
+      "geometry_fingerprint": "4e721cae268668579c06d0b96b4cd33f37dcf6fd1310aa5cf9facd1bee98fad8"
+    },
+    {
+      "dataset_id": "012",
+      "name": "Boeing B 737-400",
+      "origin": "added75",
+      "model_name": "aircraft_012_windows.step",
+      "split": "train",
+      "group_id": "airframe_008",
+      "source_sha256": "66e1873bf6992399f5ba0d13f04c8c95c7393a7bf7521f61fb06f8e6e5327e89",
+      "step_sha256": "ca49c4b0c4ab7d90c982c9ba6ab325eae5520a685a9e639bfed463c613617a19",
+      "geometry_fingerprint": "2f84dc15b168aa23936a84b305a5f9d229789612cd1832f057632fe5ee9a5631"
+    },
+    {
+      "dataset_id": "013",
+      "name": "C-2 Greyhound",
+      "origin": "added75",
+      "model_name": "aircraft_013_windows.step",
+      "split": "train",
+      "group_id": "airframe_013",
+      "source_sha256": "e07adf1d85ea86974fdb76dd1bb1c7dbc42c6e7da0037d30b44615b61f22fd85",
+      "step_sha256": "2e984098c7127e44ee9987d3a99887b90317beceda424daeacc4f80551edf17a",
+      "geometry_fingerprint": "6a11144b3bc8804a390f10eff7a573f5da005e8e4be304dd151a867b3609a7cd"
+    },
+    {
+      "dataset_id": "014",
+      "name": "C-300  Avion de Transporte",
+      "origin": "added75",
+      "model_name": "aircraft_014_windows.step",
+      "split": "test",
+      "group_id": "airframe_014",
+      "source_sha256": "1fde631e01ad9d6da99f8fe66e0f2e9e1cdcdd7ec83340a441dc0117b9d8d114",
+      "step_sha256": "13da6b7d82b480062f67f5d88e3353e0c0ea2bfba63871390093b49bfb427b22",
+      "geometry_fingerprint": "458f2805742d51483c3b7ea0314446f366b968197c0c1f2ae763a860a3212a20"
+    },
+    {
+      "dataset_id": "015",
+      "name": "Cessna 172",
+      "origin": "added75",
+      "model_name": "aircraft_015_windows.step",
+      "split": "train",
+      "group_id": "airframe_015",
+      "source_sha256": "119a951dea11e3483d6837eaeee48b6f148fd558c81a6a0b7dd8057a3360f3b7",
+      "step_sha256": "ee7aeb9b19cf8ec28e807d72c86cef80731d36131c63515830fc8d8317e43d57",
+      "geometry_fingerprint": "5e7416ee0b949c0603c861e8ac2da400d6dfb43698f8479c7dfbf39c9acd36d0"
+    },
+    {
+      "dataset_id": "016",
+      "name": "Cessna 210 Centurion",
+      "origin": "added75",
+      "model_name": "aircraft_016_windows.step",
+      "split": "train",
+      "group_id": "airframe_016",
+      "source_sha256": "9b94de96dffbd8d4c74a23796d4087d80f3569b322ed96b7b30e572b71351c96",
+      "step_sha256": "4e46f0415d0e8a494cb19fa50fc5ee6fc32e00cfc03fcc401fe8b6fe3b0fb555",
+      "geometry_fingerprint": "051f6f755cace4578661a5b1356670e65cac642419dc223db58d63281c871300"
+    },
+    {
+      "dataset_id": "017",
+      "name": "Citation Latitude",
+      "origin": "added75",
+      "model_name": "aircraft_017_windows.step",
+      "split": "train",
+      "group_id": "airframe_017",
+      "source_sha256": "18e6c4710713d0125ed3c4f6c6cd0fa81d9148058bdb3b53f0a741b61c1097f0",
+      "step_sha256": "5e44ff32de68778c8c50676f2155f68703c7f73bbcd01a95ab8f1e8e7e13b034",
+      "geometry_fingerprint": "f82fe486d6f14eda4418a261dbe8e086519f9a205e0050310d32e1c803689bd4"
+    },
+    {
+      "dataset_id": "018",
+      "name": "CL415 firefighter",
+      "origin": "added75",
+      "model_name": "aircraft_018_windows.step",
+      "split": "train",
+      "group_id": "airframe_018",
+      "source_sha256": "31b245e49759c0f4536a19459f6dae407c3f21079d10350607e15f6ecbc1178b",
+      "step_sha256": "104ae9d74f8dbf69b1a2d99857a6db992d4bbfb43ade0d35a5bdbd6e85cb14ff",
+      "geometry_fingerprint": "17f58eeb6128bd9c0a4ab60a98a6ddd56e253c9e80453a16aee02dbcb3268520"
+    },
+    {
+      "dataset_id": "019",
+      "name": "Convair F-102A",
+      "origin": "added75",
+      "model_name": "aircraft_019_windows.step",
+      "split": "test",
+      "group_id": "airframe_019",
+      "source_sha256": "187d8500dc9cff9321a7bb47afbdb448bc7d07bcdf93efbd1ab181614ee58451",
+      "step_sha256": "a69b9a5d31136f745e357bf5e077ba976cf5483ac7a042f946ac540f8fddbac4",
+      "geometry_fingerprint": "da89fd2b63199dade62bfd6c8849af3f47853050516ce7871743f10724713523"
+    },
+    {
+      "dataset_id": "020",
+      "name": "Corsair",
+      "origin": "added75",
+      "model_name": "aircraft_020_windows.step",
+      "split": "train",
+      "group_id": "airframe_020",
+      "source_sha256": "c5def736c0872809bd02c8a2fce1e4557a38928780241d2a364c2881f7a71703",
+      "step_sha256": "c711b0acd9e07092ccd49a13e205d978b3255b81d4c8fcd7820a8fdaade7297d",
+      "geometry_fingerprint": "1cc6e99807ebc5dc2990d95c29571e00ef4f0457a03ca242f15233bd13d442d4"
+    },
+    {
+      "dataset_id": "021",
+      "name": "Cuban 800",
+      "origin": "added75",
+      "model_name": "aircraft_021_windows.step",
+      "split": "train",
+      "group_id": "airframe_021",
+      "source_sha256": "a14df7260498acc8aa086155f7f76ec39988332e077f9bf1dbed576757391985",
+      "step_sha256": "5d35b856d6eee2cc93360b0d7a988c43263b03d32de5b5e87d3e496be78a7f13",
+      "geometry_fingerprint": "d421622479b4aadff4753cde0cdcba826b4647ac4583256578101902a65f7c64"
+    },
+    {
+      "dataset_id": "022",
+      "name": "D328 eco",
+      "origin": "added75",
+      "model_name": "aircraft_022_windows.step",
+      "split": "train",
+      "group_id": "airframe_022",
+      "source_sha256": "1779f2ed7f601460d3871f90cfb869fa13fda71d3ecb7676655bfa244ad9e116",
+      "step_sha256": "fed2173952b4c8f9dbf778070a1aa21b0a9f9989f40514a51f7dd20476d23361",
+      "geometry_fingerprint": "49cd2c0e5b63fa0b11311932c88fde38b9752d3aee957a3044e3f98a72d883ba"
+    },
+    {
+      "dataset_id": "023",
+      "name": "Delanne Style Light Transport Airplane",
+      "origin": "added75",
+      "model_name": "aircraft_023_windows.step",
+      "split": "train",
+      "group_id": "airframe_023",
+      "source_sha256": "b728c6abd3f7d62db469ebdde409b738f045a7231958d65cf9c794abb1191a64",
+      "step_sha256": "9fd754d03ec8d1d8852da35571d86022047759d2bf41ece6cb1a1bcc6dfaa7cd",
+      "geometry_fingerprint": "88de89b6053bfca0fdd31f70dee7662a0faceca440c4d7fb2f396c17b99bea5e"
+    },
+    {
+      "dataset_id": "024",
+      "name": "DG-101G",
+      "origin": "added75",
+      "model_name": "aircraft_024_windows.step",
+      "split": "train",
+      "group_id": "airframe_024",
+      "source_sha256": "77f464be33aef2ec9f1f6798a1cc1e04d473abc960e49509c8c5d97a75edc155",
+      "step_sha256": "f672a08dec6ab6cdc799352d150758c83dd3b0477406f05d9a38ff57a0620d84",
+      "geometry_fingerprint": "e9b3991bbd88c49385de782699765f0e92a6a3e271d2d3cd9b4940c6d1f9344b"
+    },
+    {
+      "dataset_id": "025",
+      "name": "DHC-6 Twin Otter",
+      "origin": "added75",
+      "model_name": "aircraft_025_windows.step",
+      "split": "train",
+      "group_id": "airframe_025",
+      "source_sha256": "bc94826a919ba996862804d63d6f846d0defb2e6b2f6d8f664066cf1e84f6f70",
+      "step_sha256": "19ba13a213927d32a1b9aa81c314d6b1221ad32584815cf2b2abf10d800a53b2",
+      "geometry_fingerprint": "acc1712a55f6d0e26caff9c2f3a0303e940e2aa3383041f7bf99e49a7541c608"
+    },
+    {
+      "dataset_id": "026",
+      "name": "Diamond DA-42",
+      "origin": "added75",
+      "model_name": "aircraft_026_windows.step",
+      "split": "train",
+      "group_id": "airframe_026",
+      "source_sha256": "6fd947911b198da0d78afd7ae2f7b206fa0584aab6f96e1fdade20121cd000e0",
+      "step_sha256": "fee8bde8cf0b389bba19bd1d5c22a69c4fd9146afc9a4044b55e4c8e8300ad30",
+      "geometry_fingerprint": "cdc132d84ed343a3beedbb58db1fdf887d53e05a30657795b27a46fccaab24a7"
+    },
+    {
+      "dataset_id": "027",
+      "name": "Dornier 228",
+      "origin": "added75",
+      "model_name": "aircraft_027_windows.step",
+      "split": "test",
+      "group_id": "airframe_027",
+      "source_sha256": "96eaf4b8539eac9f06195881f2108f02f796ffac55fabbb8a8a66c148c26cdbd",
+      "step_sha256": "07383b1e503ccfce3c2a7ae210115cf7bebb7a0c480f29629fe3057663d1254e",
+      "geometry_fingerprint": "73cc5b562fd841b04697c417853495c3f8ec983a99550a3deca42085caf24aa0"
+    },
+    {
+      "dataset_id": "028",
+      "name": "Dornier Do 228",
+      "origin": "added75",
+      "model_name": "aircraft_028_windows.step",
+      "split": "test",
+      "group_id": "airframe_027",
+      "source_sha256": "50ada219b7186761f83f555f185ff102df3dbc6c59f12fb42bf64e4abcc390ad",
+      "step_sha256": "1cd26ee5de1f61015510273b34075d6af072d00ceeaf8119640b1e8e9e77aedc",
+      "geometry_fingerprint": "a64ae20f961d925c662e7e1174be205feae8d9c8773fa680f5d9092c1f277470"
+    },
+    {
+      "dataset_id": "029",
+      "name": "E195-E2",
+      "origin": "added75",
+      "model_name": "aircraft_029_windows.step",
+      "split": "test",
+      "group_id": "airframe_029",
+      "source_sha256": "10b91f7f11baa86ca5144a5455940f21d0071c22f10fdf94eb4a2f37003fe1be",
+      "step_sha256": "1faf538da86b5102b20b6af2d8469d157e68c3ccdbb49bfbf74d5621e78b1344",
+      "geometry_fingerprint": "2573a4698c5eca4414cb381c0721c886c73e22c5503eabed65a90a7ce46c932b"
+    },
+    {
+      "dataset_id": "030",
+      "name": "Embraer E175",
+      "origin": "added75",
+      "model_name": "aircraft_030_windows.step",
+      "split": "test",
+      "group_id": "airframe_030",
+      "source_sha256": "61cd940349a54bebf539688442d9e3c8ef77887c1e3c4911424b70d8141aaea9",
+      "step_sha256": "3f09b276166477a4aec160362651c0ba4950289030e3cd92b1ca252732cd5a33",
+      "geometry_fingerprint": "8694029c0d285daffb5ce14549e54aa7758afdb8c79bf8fe5a36be17925c84be"
+    },
+    {
+      "dataset_id": "031",
+      "name": "Embraer EMB-710C Carioca",
+      "origin": "added75",
+      "model_name": "aircraft_031_windows.step",
+      "split": "test",
+      "group_id": "airframe_031",
+      "source_sha256": "d15266c9a326501de12ee67147bb1bf2dc4eabbb7e1e37029514e99c91af225c",
+      "step_sha256": "b8db39a9003fea30db989cd26e32b7ff1e58702be8b672a8f9daf8911e080cf1",
+      "geometry_fingerprint": "2d8fde344ae308002dfdaa7d1daf253cb6c87fd523d946f9fe7f07edc2bfa655"
+    },
+    {
+      "dataset_id": "032",
+      "name": "EXTRA EA-500",
+      "origin": "added75",
+      "model_name": "aircraft_032_windows.step",
+      "split": "train",
+      "group_id": "airframe_032",
+      "source_sha256": "25989d59269200ba94c5e09f35c0faa1fa675969bd213ef205adc38550385143",
+      "step_sha256": "6c067a2f7b792f597367b1b5ad01c33cf5e4ec78f5b7d85e121f95413d9612bb",
+      "geometry_fingerprint": "f120e47084e7d752e945a33a9f7e68741d7d7cda4909ece37f26bc1e0c5e8e0f"
+    },
+    {
+      "dataset_id": "033",
+      "name": "F-16",
+      "origin": "added75",
+      "model_name": "aircraft_033_windows.step",
+      "split": "train",
+      "group_id": "airframe_033",
+      "source_sha256": "f11bacdf24e4aa37fbdeec5ee4db9fb1ba9feba23265e93e27f67989c7162c40",
+      "step_sha256": "66b347349cb64717752c2703cb974fbc86d36fe1ac895a06670de6b070ee4694",
+      "geometry_fingerprint": "ddece389e1fd14cef20789e0f55b2cf376228b17fe3a715a68c5e57e5ecf8e6d"
+    },
+    {
+      "dataset_id": "034",
+      "name": "F-16 \"Fighting Falcon\"",
+      "origin": "added75",
+      "model_name": "aircraft_034_windows.step",
+      "split": "train",
+      "group_id": "airframe_033",
+      "source_sha256": "92277fbc1cdc14045a18796720e293468fe44bf0c6cdcf336dc8898aa5afc6d9",
+      "step_sha256": "c0e064c06ae948deb03116454b5b418fc4802163b94e8d203128b287f88174d0",
+      "geometry_fingerprint": "ddece389e1fd14cef20789e0f55b2cf376228b17fe3a715a68c5e57e5ecf8e6d"
+    },
+    {
+      "dataset_id": "035",
+      "name": "F-16C Viper Block 50",
+      "origin": "added75",
+      "model_name": "aircraft_035_windows.step",
+      "split": "train",
+      "group_id": "airframe_033",
+      "source_sha256": "2bdf5b2a53d79a72a376cb091dcd7e6e5ca67320f455a3b441c37d863faad3bd",
+      "step_sha256": "cb12284de2b64c5b1847d6ac61c4483b2e168b5de23a50b8a18ce380c371347f",
+      "geometry_fingerprint": "a3a1ef6e4d568232623e3dca307ffe18fac29c0f7e28db07056e05f9b6313f65"
+    },
+    {
+      "dataset_id": "036",
+      "name": "F/A-18 Hornet",
+      "origin": "added75",
+      "model_name": "aircraft_036_windows.step",
+      "split": "test",
+      "group_id": "airframe_036",
+      "source_sha256": "4ee0180e2c3a9fe2fd1f50f9eeb4ca81dc50932f1960babc06e1b52fbce45e93",
+      "step_sha256": "ca42137d9cca28132048c0da401ac131486564096ea3c3ecd67bc876243516b7",
+      "geometry_fingerprint": "be911ef36c3a2e8b7465718c4ab7f5831226f85883188ca9d265fce7fb199960"
+    },
+    {
+      "dataset_id": "037",
+      "name": "F35",
+      "origin": "added75",
+      "model_name": "aircraft_037_windows.step",
+      "split": "train",
+      "group_id": "airframe_037",
+      "source_sha256": "7f4e0c04f6ec0a46c13abd294562f1dcf4e8422260055aa2f7a297279d628703",
+      "step_sha256": "56768ae59da87f271ac16b99fe66d70072991429142e1cff7c6c490e12918e4c",
+      "geometry_fingerprint": "a42cd5820fa196ad3ca57c59ae2ccdee21f0c2f99a9c7db219b3b96d91520f52"
+    },
+    {
+      "dataset_id": "038",
+      "name": "Falco F.8L",
+      "origin": "added75",
+      "model_name": "aircraft_038_windows.step",
+      "split": "train",
+      "group_id": "airframe_038",
+      "source_sha256": "9a194a4319bd8a4612c116311acf8542bc91df2abb43443f8690247aae046494",
+      "step_sha256": "cc8c5b3681269af5f8a5a55f1e690da3e42acce56170a061594a791b4f786ac8",
+      "geometry_fingerprint": "f55f27fa61056e704ca369054378ac501c11e5e71a22a20009b759aa51f87c2f"
+    },
+    {
+      "dataset_id": "039",
+      "name": "Fokker 50",
+      "origin": "added75",
+      "model_name": "aircraft_039_windows.step",
+      "split": "test",
+      "group_id": "airframe_039",
+      "source_sha256": "9cca80ddfd61d3cac63cec5a5619882291e714ba627249f2cb633da3ab575cbc",
+      "step_sha256": "94c411942dfe8b6f33c90167e32334f76464eda7b556c2c5947b3bc72cef61d3",
+      "geometry_fingerprint": "1f9a3d82008bb0e8994dd6d1dd09f5cbd0f07c16701e2615075bcaad771c6aff"
+    },
+    {
+      "dataset_id": "040",
+      "name": "Generic Transport",
+      "origin": "added75",
+      "model_name": "aircraft_040_windows.step",
+      "split": "train",
+      "group_id": "airframe_040",
+      "source_sha256": "310bb949e18fb2228640d0de854e0ea462481dbdc45a888d3b5adc794d7016e2",
+      "step_sha256": "141192e913a2c35fa0673b49ebc3082e0159e040c1e5bd10a7d2c31c5fa41997",
+      "geometry_fingerprint": "4756ed11137237c9cc8fbc5e1e25943e45f0e698dd548342de52c84005cb458e"
+    },
+    {
+      "dataset_id": "041",
+      "name": "Gulfstream G650",
+      "origin": "added75",
+      "model_name": "aircraft_041_windows.step",
+      "split": "train",
+      "group_id": "airframe_041",
+      "source_sha256": "a767cc2419e65b4027951cbda1ebc2b226deb26fa881795f8307408495c73c9f",
+      "step_sha256": "6db9d2b9fc6e8d5f20459884442343c42fd10956ee7383e5f057e65da7288434",
+      "geometry_fingerprint": "477b4d39269e2fe258a2f2878edb56ee808508177686a37e1179846da31ef606"
+    },
+    {
+      "dataset_id": "042",
+      "name": "Honda HA-420 Hondajet",
+      "origin": "added75",
+      "model_name": "aircraft_042_windows.step",
+      "split": "test",
+      "group_id": "airframe_042",
+      "source_sha256": "a7ddb4f5545e16faceaa85e6ca0e9f84a3e82b24c1c5b6d14a4f7239bd7ac9af",
+      "step_sha256": "f10f3e702509c019ad3a7300717abd106f18d05d88ee5685b490e7a862367fbc",
+      "geometry_fingerprint": "9ed968b12917345042de8463e01c9f9715121bfba310a8027a88507f878c387b"
+    },
+    {
+      "dataset_id": "043",
+      "name": "IAR-93B",
+      "origin": "added75",
+      "model_name": "aircraft_043_windows.step",
+      "split": "train",
+      "group_id": "airframe_043",
+      "source_sha256": "fc63090d3e571c103209e76eebc8f02b132ebf6838073db85e398e65f0952296",
+      "step_sha256": "e37d04e158d380d3983ba4acd074ee12de709729df640f80becdbb3c84811885",
+      "geometry_fingerprint": "e1bd8117bd259afe44f3d4f400b97864143445172e9fabe68ad7dc0cd405d341"
+    },
+    {
+      "dataset_id": "044",
+      "name": "J20",
+      "origin": "added75",
+      "model_name": "aircraft_044_windows.step",
+      "split": "test",
+      "group_id": "airframe_044",
+      "source_sha256": "7d9595d2109b8d64c9ecb672e6471c946dc075d182f15ec409623555392e7d6c",
+      "step_sha256": "4305004906e68f264a9df69e1e41a9e71e9979daf40c0cc65c38eedc1b002490",
+      "geometry_fingerprint": "45484aa2651d68aee3e1de6933e9db4d8a855d0ed7bbaf5fcdcc97663c97edf4"
+    },
+    {
+      "dataset_id": "045",
+      "name": "Light Sport Aircraft",
+      "origin": "added75",
+      "model_name": "aircraft_045_windows.step",
+      "split": "train",
+      "group_id": "airframe_045",
+      "source_sha256": "2295e9b57f55f93f9d28438546a8c5b5ba7caee27846ac7902cecee352392a33",
+      "step_sha256": "9c7e075281c560239427eede348b1c4c3fbbcb690f2fc859e244e4721efb1cc6",
+      "geometry_fingerprint": "34c262f2d4981f62174456fb2490b62e8defdbdb8b5af755f41d8a5a317acf7a"
+    },
+    {
+      "dataset_id": "046",
+      "name": "Lockheed L-1011 baseline for 30mm edf",
+      "origin": "added75",
+      "model_name": "aircraft_046_windows.step",
+      "split": "test",
+      "group_id": "airframe_046",
+      "source_sha256": "9fb0c11e9cd53432e289c86a965363c6fe074340135d01b4da990cc46ace9e58",
+      "step_sha256": "60cae5323fa686a8f1e0371c4bc94a0fe86bdd9f84b7f56afed4b01674563fa8",
+      "geometry_fingerprint": "d156749745ea79652f802e9319b438b22420a7dd14c802fd602a50030a5f6351"
+    },
+    {
+      "dataset_id": "047",
+      "name": "Lockheed Martin F-16 Fighting Falcon",
+      "origin": "added75",
+      "model_name": "aircraft_047_windows.step",
+      "split": "train",
+      "group_id": "airframe_033",
+      "source_sha256": "fdcb5e128820b194d01e716c847c2c1a064cf55a6a8d7c29bfea0b27fc3749bb",
+      "step_sha256": "e8dde7d2581d48eda634208213c4dcdcbc9c7862301f4b896a5fcf92b6ef7c0c",
+      "geometry_fingerprint": "73bd49f5c1b21ef5ebc903782be3901e37df094e5917cfae62fd9e6b16165aec"
+    },
+    {
+      "dataset_id": "048",
+      "name": "Mitsubishi_Zero",
+      "origin": "added75",
+      "model_name": "aircraft_048_windows.step",
+      "split": "test",
+      "group_id": "airframe_048",
+      "source_sha256": "945ddb63b598c19a30e02161a08112f028c67b983f71af68d5717c9b219127d2",
+      "step_sha256": "0d00a26ce17834aa0d66098eca6ce5fac4fc6c69de1548090d59a1725191f25f",
+      "geometry_fingerprint": "fa71c2f2cfc8cdef40b44290f16093a767408f11fb626c82071c4a77c0d02d57"
+    },
+    {
+      "dataset_id": "049",
+      "name": "Northrop FAB F-5EM Tiger II",
+      "origin": "added75",
+      "model_name": "aircraft_049_windows.step",
+      "split": "train",
+      "group_id": "airframe_049",
+      "source_sha256": "6d480113d8945b5751cac8ab5e95031e0406f0ead7ca1c6f21bd5165a28c0bf8",
+      "step_sha256": "d0ab5b14fc8892c15591c672a695d572a68602cc11eebe9078e0e3bb33893cdf",
+      "geometry_fingerprint": "1cc5a2356b1641662087c8a9e8c4cdf8a8b793e7ea249bca3f540828067ebc07"
+    },
+    {
+      "dataset_id": "050",
+      "name": "Piaggio Avanti P180",
+      "origin": "added75",
+      "model_name": "aircraft_050_windows.step",
+      "split": "train",
+      "group_id": "airframe_050",
+      "source_sha256": "8fa8878f18bd854ef87c85694899c7bfeff00bb581f7472dee9f706d479eef2b",
+      "step_sha256": "8ad1e084689cac991330378417d40352450de6178c09c98c4d33b374ce575dfe",
+      "geometry_fingerprint": "b01bf05bca824af6194810b15dc570601bcddfbab523cc02642365c80c38fba0"
+    },
+    {
+      "dataset_id": "051",
+      "name": "PLAAF Chengdu J-7G 'Fishbed' / MiG-21 Derivative",
+      "origin": "added75",
+      "model_name": "aircraft_051_windows.step",
+      "split": "train",
+      "group_id": "airframe_051",
+      "source_sha256": "3e04ad3249e2531b7626514ea8a8ff9bf4687935d05f1c99ca627936d223035c",
+      "step_sha256": "c8af791ae3a6c9280be8b8d827eae7237779bf48966e6b3f0eab7655801ba16e",
+      "geometry_fingerprint": "8afcecc9e233b249f32518a0306777d8c0c71abe026e1612243e32dfe4cf35ea"
+    },
+    {
+      "dataset_id": "052",
+      "name": "PW-5 Smyk",
+      "origin": "added75",
+      "model_name": "aircraft_052_windows.step",
+      "split": "test",
+      "group_id": "airframe_052",
+      "source_sha256": "0716aad9b165a4cbfed95bad2b82544b8fd68ec5f1600eade3eddee1927ad71f",
+      "step_sha256": "f3b9966d99c2fbed50628648d2ba2bc0c8ddb8542743c1576e51e4e7630fc0c8",
+      "geometry_fingerprint": "7760f57dcea0a4f8e4d0648e873f077a938769d5f98f2d40a43f93b96f6bd3fa"
+    },
+    {
+      "dataset_id": "053",
+      "name": "QueSST",
+      "origin": "added75",
+      "model_name": "aircraft_053_windows.step",
+      "split": "train",
+      "group_id": "airframe_053",
+      "source_sha256": "67b849c1472a266af166fa1a72e916e212c3bc833e12c958732dd33d248edd43",
+      "step_sha256": "f88cd22620033ef869c4e798db52f4cfadbabd42bba30ed279ddd148df6dbddb",
+      "geometry_fingerprint": "ecbe3e024fff0c8922bd23e8d796a451c0b507863bf2c45675b9f98c9405d19e"
+    },
+    {
+      "dataset_id": "054",
+      "name": "RAM1: Small Transport Jet",
+      "origin": "added75",
+      "model_name": "aircraft_054_windows.step",
+      "split": "train",
+      "group_id": "airframe_054",
+      "source_sha256": "f072d55bf65eb9b5960d41c55b4d06329ea48c77649d753147c894cdf460c65d",
+      "step_sha256": "fe804d88b7cb70bbfb9026ba7c43dbcc9dedf879c4d4c30fd26c63eedba21184",
+      "geometry_fingerprint": "2cb1506579b3820a6cdb9ce05609ba1ee446f44b1d6767f0f6e7e5057c79cbb0"
+    },
+    {
+      "dataset_id": "055",
+      "name": "RAM2: Large Transport Jet",
+      "origin": "added75",
+      "model_name": "aircraft_055_windows.step",
+      "split": "train",
+      "group_id": "airframe_055",
+      "source_sha256": "2610d7a687a724c627a9a40ca4882773b21fd402edcb71a1fd758352440393ea",
+      "step_sha256": "53b44e30de0fdf830ec53793600dded72cb3cd81168c52942eef6989f5581081",
+      "geometry_fingerprint": "1b8a362c393863b465e7e41e9594b6fc7a07bd2a6f3bff33974308ca967d4c63"
+    },
+    {
+      "dataset_id": "056",
+      "name": "RAM3: Transport Prop",
+      "origin": "added75",
+      "model_name": "aircraft_056_windows.step",
+      "split": "train",
+      "group_id": "airframe_056",
+      "source_sha256": "c1b58b6309f3ef9a3936f2d44306484763ebbec61cb81d20f1f5491f0ca75d1b",
+      "step_sha256": "89b67b95a6bb8c4b2e549810195e404cf4432abea36631021378ac3092b3fc6e",
+      "geometry_fingerprint": "4ecd4c1510e17095c7a7128d6cc1d9bdaf4d3306406b5d01afc5465e9ed408a7"
+    },
+    {
+      "dataset_id": "057",
+      "name": "RV-12",
+      "origin": "added75",
+      "model_name": "aircraft_057_windows.step",
+      "split": "test",
+      "group_id": "airframe_057",
+      "source_sha256": "d16d82ffc70ea6df6d5cd020221bfea43bae0c6689836f5d0c1584d3013391e4",
+      "step_sha256": "76833189239b001cc50ec11d4a1706e363e6814fb4e4fd87e1fa81d4bfd3de9b",
+      "geometry_fingerprint": "a4771cc2d81ac8319c89bcd9211662e92ba35a1f103acbfb2efb893819ee973c"
+    },
+    {
+      "dataset_id": "058",
+      "name": "RV-7",
+      "origin": "added75",
+      "model_name": "aircraft_058_windows.step",
+      "split": "train",
+      "group_id": "airframe_058",
+      "source_sha256": "91a0c7bf6b328448094bcad84ae9be45455ed53d4fe93cc7beb2cd6401e54fdc",
+      "step_sha256": "860e06ec658a9c90ada5364fce5a51f6e699191f6076222585a6166c1122aa73",
+      "geometry_fingerprint": "a7fd8bb39e630451f24ef9860ccdc2c05745ebb22e1257de94a6d789092931f4"
+    },
+    {
+      "dataset_id": "059",
+      "name": "S-3A Viking",
+      "origin": "added75",
+      "model_name": "aircraft_059_windows.step",
+      "split": "test",
+      "group_id": "airframe_059",
+      "source_sha256": "887e12960cdf339750fc0338dad9b9687b76d85cb9ef6356e8520213a01bd639",
+      "step_sha256": "66bc9a199db542d4f2eb446ad7d861f8121d7600dac84cd1544d26ecc3bf26cd",
+      "geometry_fingerprint": "64b365300e8cf6de33c36721a1c908f6ebd0cd3a6b71db2c15c0112f757453f4"
+    },
+    {
+      "dataset_id": "060",
+      "name": "SAAB J35D 'Draken'",
+      "origin": "added75",
+      "model_name": "aircraft_060_windows.step",
+      "split": "train",
+      "group_id": "airframe_060",
+      "source_sha256": "3166863865b274eeb04d6130c6c976146f5056ab4ba50221778fe840a977a27f",
+      "step_sha256": "17d68e3b8c62663e97fec6a4da8424c2f9cb6795347513e761d247283288fd2e",
+      "geometry_fingerprint": "4acfe435d83193ccc72eebbd1b86727a6eddd55624d7bbaee07fc4a98d5db533"
+    },
+    {
+      "dataset_id": "061",
+      "name": "Spitfire",
+      "origin": "added75",
+      "model_name": "aircraft_061_windows.step",
+      "split": "train",
+      "group_id": "airframe_061",
+      "source_sha256": "6b028f1ba77e39755922bbff7c5293e0489a234b6bc816855ec471b42b8b5b70",
+      "step_sha256": "0c37a51f99c4824390dfdf7cc0f6b8dc75e65bce498a2f8bf5e2aeb1a4db849b",
+      "geometry_fingerprint": "07be1403dd2edc7026de4ef88f65843bafface29a212b343fac9463ca1fb1a10"
+    },
+    {
+      "dataset_id": "062",
+      "name": "SSBJ-Capstone",
+      "origin": "added75",
+      "model_name": "aircraft_062_windows.step",
+      "split": "train",
+      "group_id": "airframe_062",
+      "source_sha256": "fcb662e6a5c85c45739d0477a9fe290cd2cb8ddeb73b8c7e702941cf67d41ac6",
+      "step_sha256": "936643bf50bf78c1e7d832a7606049ce19dafcaeeedcf1d2b789a0b522fbc597",
+      "geometry_fingerprint": "4422f743560ee1757ddddf9e7c21594b343d75600362d9d1b8ab97a50900ec20"
+    },
+    {
+      "dataset_id": "063",
+      "name": "SU 57",
+      "origin": "added75",
+      "model_name": "aircraft_063_windows.step",
+      "split": "train",
+      "group_id": "airframe_063",
+      "source_sha256": "82baac7a4694e506e78c3a32cfcaebc648a09b2c825ec4cf04df2497f0d3dc89",
+      "step_sha256": "32dbac4b2113241e85cf0cd3ce172c97942d206332bbb3b3d4a09f1bd1f477b6",
+      "geometry_fingerprint": "ecb09eb3eeff9253beaa2e74e8987d33965449f474581b3aa2d569dfc2c7b06d"
+    },
+    {
+      "dataset_id": "064",
+      "name": "Su-27 Flanker",
+      "origin": "added75",
+      "model_name": "aircraft_064_windows.step",
+      "split": "test",
+      "group_id": "airframe_064",
+      "source_sha256": "b6e8a2df0c4b240931ee9480b3eb6dcede2cd15b7a3d220191164d756d082094",
+      "step_sha256": "b633929f16ab85e2f9d10945352bf0cd3df5228c63180fecb039e0fc336de0bf",
+      "geometry_fingerprint": "93b3ccb8554f86ba79d767167f15fa16b3f8bf46d766655255bcd618f8a728ff"
+    },
+    {
+      "dataset_id": "065",
+      "name": "Sukboi Suk 31 SFB",
+      "origin": "added75",
+      "model_name": "aircraft_065_windows.step",
+      "split": "train",
+      "group_id": "airframe_065",
+      "source_sha256": "799d13ddd047aa79bf9f9aa5facbdaa50657795a23a835064654d882badf29a3",
+      "step_sha256": "b73a343882bee08aeb75089c87f81d293ee9bf4f9997a307c3ed002183d18162",
+      "geometry_fingerprint": "1f43f5faf1f8a27884ff6d961d94eadb44e08032be2bd39533c50523c320c2df"
+    },
+    {
+      "dataset_id": "066",
+      "name": "T-38_PMP",
+      "origin": "added75",
+      "model_name": "aircraft_066_windows.step",
+      "split": "train",
+      "group_id": "airframe_066",
+      "source_sha256": "152728e226cc90e1ec190878853001b544113363887befb4ebf88325b6318032",
+      "step_sha256": "4fff1cdd31e9adfb8d2a069d17bc9955e5bd8fc0a28ac0f090b13e3c8090938b",
+      "geometry_fingerprint": "3de6fd41c7e1454c03ba05c0c59cfdfa54b3c9123be883054f552e81c17c7eb9"
+    },
+    {
+      "dataset_id": "067",
+      "name": "T-7A (low fidelity)",
+      "origin": "added75",
+      "model_name": "aircraft_067_windows.step",
+      "split": "train",
+      "group_id": "airframe_067",
+      "source_sha256": "97ec28d5d15be429e16f0c8ddf5064635b34c8e3bba0381dba87007f2d3ecb0c",
+      "step_sha256": "e8f1f09f6c30a35f745173d9acbd6ff37f3404b3cc5ba8286490e2c794ce8588",
+      "geometry_fingerprint": "f3725180bee7c5a38396627ac80ba4ee20241ae5daa91e167f3a10b12bb71d53"
+    },
+    {
+      "dataset_id": "068",
+      "name": "Truss-Braced Wing Airliner",
+      "origin": "added75",
+      "model_name": "aircraft_068_windows.step",
+      "split": "train",
+      "group_id": "airframe_068",
+      "source_sha256": "00bd17a8757e17b6d536dcd3654bce2ab96206f38016b6464c47ee84a213faba",
+      "step_sha256": "7e2ad36b4f95ba07f26e7fb599b3add96f83d892e15eb50475d9aa9a32312b0a",
+      "geometry_fingerprint": "7abc65df5941cbd904548b408f039b760a206bc068860b44bdb2f862f249734f"
+    },
+    {
+      "dataset_id": "069",
+      "name": "Tu-22M3",
+      "origin": "added75",
+      "model_name": "aircraft_069_windows.step",
+      "split": "test",
+      "group_id": "airframe_069",
+      "source_sha256": "7ba84d892d23885900d3bcfd5c57327b71c7dd7fc322d23b4493a0472cb48037",
+      "step_sha256": "c24b9b09d1150f121568fb81198d426273971fca46062f9d8c4a400539460c96",
+      "geometry_fingerprint": "7d26345b001e55a8d4ed8b6b4e9cf8d86a73c41b3becef1bd397d939ab7a1dca"
+    },
+    {
+      "dataset_id": "070",
+      "name": "Vans RV-7",
+      "origin": "added75",
+      "model_name": "aircraft_070_windows.step",
+      "split": "train",
+      "group_id": "airframe_058",
+      "source_sha256": "47b634982cb27a3def114b075021a8ec053b679b7034588390deeb3f17c1d95e",
+      "step_sha256": "8ec6da6c5e7f85936e005216b5868c047a6eb533ff0eaa6d888d4368fc62d95d",
+      "geometry_fingerprint": "fc9ddd44b5db29c8c54767da4f812d9f68a936d1e16834ae285f1d833f0374d2"
+    },
+    {
+      "dataset_id": "071",
+      "name": "Vision Jet",
+      "origin": "added75",
+      "model_name": "aircraft_071_windows.step",
+      "split": "train",
+      "group_id": "airframe_071",
+      "source_sha256": "38cb8a78276737e30ff49efb4b33d5f449a2c1748f416ca88c914a39da111318",
+      "step_sha256": "8600dbfcdfe4b71971e69ff6ed2cc045124079e340cb1228e43a4b74dc53fc8f",
+      "geometry_fingerprint": "25ed666ebeb4506ae810a9f692b8dcfdd509a5183baa37b48c0fa1d48912077a"
+    },
+    {
+      "dataset_id": "072",
+      "name": "VL3 Evolution",
+      "origin": "added75",
+      "model_name": "aircraft_072_windows.step",
+      "split": "train",
+      "group_id": "airframe_072",
+      "source_sha256": "721585c596f64504cf9be5145c6ca0673e384e40030f893cbb42129b4fc4769d",
+      "step_sha256": "3ef41ddd8468bcb8d5d648e639bd32d1258c9a952a5c3b6662393a6a74adc3f9",
+      "geometry_fingerprint": "696199746712f6eb3d4770a8151153af45a4660f43cb849ce5ea33debee1fb81"
+    },
+    {
+      "dataset_id": "073",
+      "name": "XB-17 Flying Fortress 2",
+      "origin": "added75",
+      "model_name": "aircraft_073_windows.step",
+      "split": "train",
+      "group_id": "airframe_073",
+      "source_sha256": "4fd0c1452b8260e41c8941c643c0f23d0cfa65179363e368623715db4a790274",
+      "step_sha256": "0a919e9e647422675a53a89ab8648d224472c247c22543139fe7bde5d2dae27f",
+      "geometry_fingerprint": "122616a1d8e9764f462d269f7e3d4eff1214c8b9253eaf2b5c4b6ea64b3126f7"
+    },
+    {
+      "dataset_id": "074",
+      "name": "RC-Airplane.STEP",
+      "origin": "added75",
+      "model_name": "aircraft_074_windows.step",
+      "split": "train",
+      "group_id": "airframe_074",
+      "source_sha256": "2c498ea4664f478cceb55b866121fe5d37af7edac769b55b47a3229ae6582b42",
+      "step_sha256": "0ac9b2be5314ed8ef680e62b920b9dd1b84c8c9306d934e93c88cdd48ce0e8c4",
+      "geometry_fingerprint": "08a11b572fa7b6ace328abb18021c0ad84e57e3bc679613a03cf079b9e48677a"
+    },
+    {
+      "dataset_id": "075",
+      "name": "Avion leger.step",
+      "origin": "added75",
+      "model_name": "aircraft_075_windows.step",
+      "split": "test",
+      "group_id": "airframe_075",
+      "source_sha256": "3b616ccc759a5292fb37377682593905f0c78572b41ce8b29f46cf681fd4742b",
+      "step_sha256": "d0706055d6d4ba07f1712a28a3c0ec8cbbf4be557ad9d0de78c763f5fbab2aef",
+      "geometry_fingerprint": "240528d916b5505165890914222a1420f61c42dd9114d42fba924f78566d9ad7"
+    },
+    {
+      "dataset_id": "076",
+      "name": "109-ww1-standart-e-1-aircraft CATIA STP_standart-e1",
+      "origin": "legacy25",
       "model_name": "109-ww1-standart-e-1-aircraft CATIA STP_standart-e1_wing_rivets_decals.step",
-      "source_prediction_file": "model/final_detection_model/evaluation/predictions/109-ww1-standart-e-1-aircraft CATIA STP_standart-e1_wing_rivets.pred.csv",
-      "output_prediction_file": "model/final_detection_model/evaluation/predictions/109-ww1-standart-e-1-aircraft CATIA STP_standart-e1_wing_rivets.pred.csv",
-      "truth_file": "model/final_detection_model/evaluation/inputs/109-ww1-standart-e-1-aircraft CATIA STP_standart-e1_wing_rivets.features.csv",
-      "truth_faces": 1244
+      "split": "test",
+      "group_id": "airframe_076",
+      "source_sha256": "ab25e5f552cae29d26be2de5e4f52a5b6b5ac30abb1669e4e6e6203b35db5544",
+      "step_sha256": "5c6dcc1665e3a676091897cebab18b50a238d4f1365c6ebca49563fe549dd970",
+      "geometry_fingerprint": "ad346e0c0a1bda870f2613d5b14adc85c141f76ddfeecf0549cdd681d717952b"
     },
     {
-      "model": "27- DC-10 SolidWorks stp igs_DC 10_wing_rivets",
+      "dataset_id": "077",
+      "name": "116-TBF stp_TBM-1 Avenger v1",
+      "origin": "legacy25",
+      "model_name": "116-TBF stp_TBM-1 Avenger v1_wing_rivets.step",
+      "split": "train",
+      "group_id": "airframe_077",
+      "source_sha256": "4e66b23d361a9938a84f7c2a24ee0033660e70e8fbd70c3c5118d7a73381ae7f",
+      "step_sha256": "590bd649acf1c4e26d7725d76c6cda55681a3b77895151fd117d556a9a094a6a",
+      "geometry_fingerprint": "67b05b7548128692ad36263039357038a674b3dab7accf09e6a4c1af1267d8ac"
+    },
+    {
+      "dataset_id": "078",
+      "name": "Airplane - harshaltk (generic twin-engine transport)",
+      "origin": "replacement",
+      "model_name": "aircraft_078_transport.step",
+      "split": "train",
+      "group_id": "airframe_078",
+      "source_sha256": "13f962431759064551008f4a0b6afdcfd251a04bde5040323cfc19037ffa78ba",
+      "step_sha256": "13f962431759064551008f4a0b6afdcfd251a04bde5040323cfc19037ffa78ba",
+      "geometry_fingerprint": "c4c3c3c7ae3a1019b1f74a991c03a6869508a38981df8c547b452deca54ef434"
+    },
+    {
+      "dataset_id": "079",
+      "name": "1",
+      "origin": "legacy25",
+      "model_name": "1_wing_rivets_decals.step",
+      "split": "test",
+      "group_id": "airframe_079",
+      "source_sha256": "637cb233639f1107ff7ad2f7f2d340d59ce9ff878b354d7ecd1f1305c2e05f6b",
+      "step_sha256": "825bf8e6ed5bb82a3de5c71265ea7cf78df151e0dbffee663fc067909b196fba",
+      "geometry_fingerprint": "a908237dd01b875e77bcc862234c9b624bb6fd732a3b8607d01bf4af7f536e45"
+    },
+    {
+      "dataset_id": "080",
+      "name": "221-cessna-model-grand-caravan STP_cessn CARAVAN v13",
+      "origin": "legacy25",
+      "model_name": "221-cessna-model-grand-caravan STP_cessn CARAVAN v13_wing_rivets_decals.step",
+      "split": "train",
+      "group_id": "airframe_080",
+      "source_sha256": "2758bbdb652f0c4bb8422c489c9dc8108e09066ead6658ba57648cfeb124067e",
+      "step_sha256": "fdbe4e9b957272681575336157fb44c52ca2041c37d6bb3c2371312b88001b54",
+      "geometry_fingerprint": "a110b05ac315442401259a5c0ef1ef1f504c8d537e7b67dc24b38ea8f0622e61"
+    },
+    {
+      "dataset_id": "081",
+      "name": "237-an-124 STP STL_Antonov An-124 Rusian v2",
+      "origin": "legacy25",
+      "model_name": "237-an-124 STP STL_Antonov An-124 Rusian v2_wing_rivets_decals.step",
+      "split": "train",
+      "group_id": "airframe_081",
+      "source_sha256": "8216aa7d226c01890a746841e03e1fa49ee63f11d6df6b2dc9b7781d4658a2d1",
+      "step_sha256": "d039786f6b7ab600dc810c196db0170ab71e091f57b791837890fd905db4f4e3",
+      "geometry_fingerprint": "6220db4b5240dfe3e5a90848f6f3e5a5d80c4a30431491d3cea6457c011e544e"
+    },
+    {
+      "dataset_id": "082",
+      "name": "245-A-10 fairchild republic stp igs_A-10",
+      "origin": "legacy25",
+      "model_name": "245-A-10 fairchild republic stp igs_A-10_wing_rivets_decals.step",
+      "split": "test",
+      "group_id": "airframe_082",
+      "source_sha256": "bfa2dc67b067ad8a3daadca9fa3b7a60dd38de4834c1477deccd1f24145960d1",
+      "step_sha256": "e67510b78931600d53b1fa23c777449d7ed6a364311b177be3eb2deb61d4611d",
+      "geometry_fingerprint": "2c30f52d6c9e45200227f9d04b188c44f3aa8ba7ec2522dd830f6f655de95634"
+    },
+    {
+      "dataset_id": "083",
+      "name": "27- DC-10 SolidWorks stp igs_DC 10",
+      "origin": "legacy25",
       "model_name": "27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.step",
-      "source_prediction_file": "model/final_detection_model/evaluation/predictions/27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.pred.csv",
-      "output_prediction_file": "model/final_detection_model/evaluation/predictions/27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.pred.csv",
-      "truth_file": "model/final_detection_model/evaluation/inputs/27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.features.csv",
-      "truth_faces": 287
+      "split": "test",
+      "group_id": "airframe_083",
+      "source_sha256": "8c93800d99ae247a306b2a539d227b7f37fbcc383aecd5918d6ddf88b8e05d05",
+      "step_sha256": "074d09a8d2ead427d0051020baf12a3150ab7db740cd618be4809b589ae11b23",
+      "geometry_fingerprint": "f2d7b908915eaa9affe3d701f1dae74dccc962064cf1558ce70c272aaff8fb06"
     },
     {
-      "model": "87- 747-400 stp_beoing 747-400 v6_wing_rivets",
+      "dataset_id": "084",
+      "name": "4-20 xi-an y20 STP STL_Xian Y-20 v3",
+      "origin": "legacy25",
+      "model_name": "4-20 xi-an y20 STP STL_Xian Y-20 v3_wing_rivets.step",
+      "split": "train",
+      "group_id": "airframe_084",
+      "source_sha256": "4e382f8aa42c737fa6135515f346468124319cb3970ac339a640e1a9db1d1e2f",
+      "step_sha256": "a9d128c6e986e51bc61b5d8970101c858bb9cf7e2293a912ed1d4f7167624b05",
+      "geometry_fingerprint": "6f6fbe1e652de02b3ee7f2588967ffc14124bd98001da86a308623fc97063277"
+    },
+    {
+      "dataset_id": "085",
+      "name": "6--78 il-78 stp_IL-78 Fusion v19",
+      "origin": "legacy25",
+      "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+      "split": "train",
+      "group_id": "airframe_085",
+      "source_sha256": "44fea115afaf14e19c093399df76f9c3cad4b9492c4aeb128f4e0ad236048866",
+      "step_sha256": "bd56523683f62402aac4936f81d62c422fa5ff6b2cda7a5653b9de6394958718",
+      "geometry_fingerprint": "65ed5021308e4ae039ac81a105460c3f8c582bf85181b9ec8c68086715fafa4d"
+    },
+    {
+      "dataset_id": "086",
+      "name": "68- KC46 pegasus STP STL_Boeing KC-46 Peguses v4",
+      "origin": "legacy25",
+      "model_name": "68- KC46 pegasus STP STL_Boeing KC-46 Peguses v4_wing_rivets.step",
+      "split": "train",
+      "group_id": "airframe_086",
+      "source_sha256": "5d26d1b00f602f72b740dcc5726e83aa29d0ae395da481d0d7cf0ca4882cff20",
+      "step_sha256": "f4be3f8583b3ec19db7346f3a6bd056c4078f6c0e5d35ff893f69248492d582c",
+      "geometry_fingerprint": "f44bc863621b2d41a2818d5ad98ce022f51d465cb115c3b349b7365d6ce54762"
+    },
+    {
+      "dataset_id": "087",
+      "name": "80- 777-300 SolidWorks stp igs_B777",
+      "origin": "legacy25",
+      "model_name": "80- 777-300 SolidWorks stp igs_B777_wing_rivets.step",
+      "split": "train",
+      "group_id": "airframe_010",
+      "source_sha256": "8a6c525efea92cbe5856d5591b01cb3d66651413b1d2534d07c70b842c0e16f1",
+      "step_sha256": "5109809b0ed78e8d046dc9b0f3355db7f4ec86d16f8a9767a282402cc2dd551c",
+      "geometry_fingerprint": "bc0db8a4cec862af32d865e8304a1e435f88afeeac8aa844f0f0222987a47788"
+    },
+    {
+      "dataset_id": "088",
+      "name": "87- 747-400 stp_beoing 747-400 v6",
+      "origin": "legacy25",
       "model_name": "87- 747-400 stp_beoing 747-400 v6_wing_rivets.stp",
-      "source_prediction_file": "model/final_detection_model/evaluation/predictions/87- 747-400 stp_beoing 747-400 v6_wing_rivets.pred.csv",
-      "output_prediction_file": "model/final_detection_model/evaluation/predictions/87- 747-400 stp_beoing 747-400 v6_wing_rivets.pred.csv",
-      "truth_file": "model/final_detection_model/evaluation/inputs/87- 747-400 stp_beoing 747-400 v6_wing_rivets.features.csv",
-      "truth_faces": 1432
+      "split": "train",
+      "group_id": "airframe_088",
+      "source_sha256": "df7ec043777c7e25ee729061731a57ced741b1338c15d772f64f7cddfc4fe2ff",
+      "step_sha256": "15f45bb8c17a68543ad4c9c90add1fb24777131c7f820eb3b5153325353a0583",
+      "geometry_fingerprint": "d2842f2b308aa78408439f2f7467feaf62d6744223da0f663385dea5aed8b95d"
     },
     {
-      "model": "AULIRA 2_wing_rivets",
-      "model_name": "AULIRA 2_wing_rivets.step",
-      "source_prediction_file": "model/final_detection_model/evaluation/predictions/AULIRA 2_wing_rivets.pred.csv",
-      "output_prediction_file": "model/final_detection_model/evaluation/predictions/AULIRA 2_wing_rivets.pred.csv",
-      "truth_file": "model/final_detection_model/evaluation/inputs/AULIRA 2_wing_rivets.features.csv",
-      "truth_faces": 370
+      "dataset_id": "089",
+      "name": "91- 737-800 stp 3dm_737",
+      "origin": "legacy25",
+      "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+      "split": "train",
+      "group_id": "airframe_008",
+      "source_sha256": "46a37697c5931b51c5b6a0ecc7b6a5fae61822a790fe35683a7c17699a097de2",
+      "step_sha256": "58a285fde9f4720f20dcdaa8b98a1eb8443e23a1562f57d5573249981a8c7a9c",
+      "geometry_fingerprint": "fecdd18c2fbb45d11f988e59d6116c00350019328de2def064700fcb3515e44a"
     },
     {
-      "model": "Air Plane Idea A",
-      "model_name": "Air Plane Idea A.step",
-      "source_prediction_file": "model/final_detection_model/evaluation/predictions/Air Plane Idea A.pred.csv",
-      "output_prediction_file": "model/final_detection_model/evaluation/predictions/Air Plane Idea A.pred.csv",
-      "truth_file": "model/final_detection_model/evaluation/inputs/Air Plane Idea A.features.csv",
-      "truth_faces": 27366
+      "dataset_id": "090",
+      "name": "95- 737-800-4 CREO STP_boeing_737_cj",
+      "origin": "legacy25",
+      "model_name": "95- 737-800-4 CREO STP_boeing_737_cj_wing_rivets.step",
+      "split": "train",
+      "group_id": "airframe_008",
+      "source_sha256": "e46ee9cc933603fd4434ef1312803b2823c6718e3d82873b7bc332866ba52051",
+      "step_sha256": "fd540ca05e56fa991e512cb073af0b9cd16c0ef729e45de853989d6ca05937d8",
+      "geometry_fingerprint": "79f2739d3aa5b94e0250db582fcbebe8ec7dc9e7102f376c2dbdeadce937f1ed"
     },
     {
-      "model": "Airbus_wing_rivets",
+      "dataset_id": "091",
+      "name": "A220 v14",
+      "origin": "legacy25",
+      "model_name": "A220 v14_wing_rivets.step",
+      "split": "train",
+      "group_id": "airframe_091",
+      "source_sha256": "3274c8aabe7471579ee14c794e2e86c64fcd8dc540b44c590c617128dce831c5",
+      "step_sha256": "c78fb72ce3fa691d541bd4e129a314967e54d43f37ea8370462d02f510c7c182",
+      "geometry_fingerprint": "6593a7a0a3ed64ec9fe83c5b780764c8a36d12db252d8f00116b0fac0313b6b5"
+    },
+    {
+      "dataset_id": "092",
+      "name": "Airbus",
+      "origin": "legacy25",
       "model_name": "Airbus_wing_rivets.step",
-      "source_prediction_file": "model/final_detection_model/evaluation/predictions/Airbus_wing_rivets.pred.csv",
-      "output_prediction_file": "model/final_detection_model/evaluation/predictions/Airbus_wing_rivets.pred.csv",
-      "truth_file": "model/final_detection_model/evaluation/inputs/Airbus_wing_rivets.features.csv",
-      "truth_faces": 1775
+      "split": "train",
+      "group_id": "airframe_092",
+      "source_sha256": "80480ce1264dfcb0077522f5a879ca496d4525f2b8eb7fa2499a190beddb5898",
+      "step_sha256": "8574a354f15b0b3ab7925ac9d058db29a3aec31f73954b1e58013c8db5f075f5",
+      "geometry_fingerprint": "76975de43b8308aec88d5739e39d016d0984552f34e620c031c7341c52e38f97"
     },
     {
-      "model": "Airplane body_wing_rivets",
+      "dataset_id": "093",
+      "name": "Airplane body",
+      "origin": "legacy25",
       "model_name": "Airplane body_wing_rivets.step",
-      "source_prediction_file": "model/final_detection_model/evaluation/predictions/Airplane body_wing_rivets.pred.csv",
-      "output_prediction_file": "model/final_detection_model/evaluation/predictions/Airplane body_wing_rivets.pred.csv",
-      "truth_file": "model/final_detection_model/evaluation/inputs/Airplane body_wing_rivets.features.csv",
-      "truth_faces": 708
+      "split": "train",
+      "group_id": "airframe_093",
+      "source_sha256": "47ef400cfa329a1e4dae2d2e9f40622887aaff5332402b0658aba8aed172cad7",
+      "step_sha256": "31b6276eafad2a2af1b79d1efaafd9bb5f6e0ea1ba25ac84f06b706a7b13f73f",
+      "geometry_fingerprint": "2341f0068b46ce84e5fe96d4fd7613e224da91950c3bf53a0c87e1b0aea841cb"
     },
     {
-      "model": "Cessna Citation 2_wing_rivets",
+      "dataset_id": "094",
+      "name": "AULIRA 2",
+      "origin": "legacy25",
+      "model_name": "AULIRA 2_wing_rivets.step",
+      "split": "test",
+      "group_id": "airframe_094",
+      "source_sha256": "92aea6927231b17dc629038eeba6413f47b4651abb0563437b239999137a2f6e",
+      "step_sha256": "14553b9c5def46798d3238a1826bb84fdc468ef4b399393add9ffe87364b1541",
+      "geometry_fingerprint": "df0d08046437eedea6e88f156fda53d7a98999b27e3d430aacd00d60fdf6eb27"
+    },
+    {
+      "dataset_id": "095",
+      "name": "Boeing 787 Dreamliner - M. Mushaf Khan",
+      "origin": "replacement",
+      "model_name": "aircraft_095_b787.step",
+      "split": "test",
+      "group_id": "airframe_095",
+      "source_sha256": "768bd59f5e1b39c5d818fa8063eaeca20fd33c10ee134915fc2b278891d68f3e",
+      "step_sha256": "55d0af29fc00fabc748e386829d8f823633ac712a91061ca41ce53f840b8681b",
+      "geometry_fingerprint": "4bfa920c61194e8c36e33ab35629aeeeab785956f849ff1c90c41bd523f3f403"
+    },
+    {
+      "dataset_id": "096",
+      "name": "Cessna Citation 2",
+      "origin": "legacy25",
       "model_name": "Cessna Citation 2_wing_rivets.step",
-      "source_prediction_file": "model/final_detection_model/evaluation/predictions/Cessna Citation 2_wing_rivets.pred.csv",
-      "output_prediction_file": "model/final_detection_model/evaluation/predictions/Cessna Citation 2_wing_rivets.pred.csv",
-      "truth_file": "model/final_detection_model/evaluation/inputs/Cessna Citation 2_wing_rivets.features.csv",
-      "truth_faces": 312
+      "split": "train",
+      "group_id": "airframe_096",
+      "source_sha256": "6015584310c0c2930b32d20fdd2fb30f0ff3a8c959650741a091dae5980127a6",
+      "step_sha256": "4d879b94232623e614d51770d916c28debfcaa41a45ac52d4c10c09c58b56b86",
+      "geometry_fingerprint": "596eb84340741a6f2a55232baa8740ccb662ea96f43b6d38c0087167566e9db6"
     },
     {
-      "model": "Gulfstream G280 v17_wing_rivets",
+      "dataset_id": "097",
+      "name": "CRJ-900",
+      "origin": "legacy25",
+      "model_name": "CRJ-900_wing_rivets.step",
+      "split": "train",
+      "group_id": "airframe_097",
+      "source_sha256": "206d3a8ec66c37baddd870f3c138cc65df16f828e11de9866af731f0f8b25720",
+      "step_sha256": "0362c50665527d408413f4dccccbc7e702fdae1cc4771259f72fcea859ed5fbf",
+      "geometry_fingerprint": "1d29b1a52ea698e976d2aa669231be62dfb38e28c3fac6867c6523cfb34c4c1b"
+    },
+    {
+      "dataset_id": "098",
+      "name": "Gulfstream G280 v17",
+      "origin": "legacy25",
       "model_name": "Gulfstream G280 v17_wing_rivets.step",
-      "source_prediction_file": "model/final_detection_model/evaluation/predictions/Gulfstream G280 v17_wing_rivets.pred.csv",
-      "output_prediction_file": "model/final_detection_model/evaluation/predictions/Gulfstream G280 v17_wing_rivets.pred.csv",
-      "truth_file": "model/final_detection_model/evaluation/inputs/Gulfstream G280 v17_wing_rivets.features.csv",
-      "truth_faces": 668
+      "split": "train",
+      "group_id": "airframe_098",
+      "source_sha256": "9de768445e47a7cb9f1d2bcab493027e0e515dbe2e6fa5b2c63cbe0af1ef441b",
+      "step_sha256": "6f22774ee215b073c3cf6ce137fc810e09701ccffca48b0349ae996d312d22bc",
+      "geometry_fingerprint": "317080738cf8967f54108dd4b22000f47acce412bb646c973166e68f0400bf9a"
+    },
+    {
+      "dataset_id": "099",
+      "name": "MD-11F",
+      "origin": "legacy25",
+      "model_name": "MD-11F_wing_rivets.step",
+      "split": "train",
+      "group_id": "airframe_099",
+      "source_sha256": "1ca47f36894c971e4d326693dd194343dcf6c9e914f1f6766280a8bdd71cd349",
+      "step_sha256": "ae76ecfa52370f275764bfd81520b0c4af066607bf5636b0633efb393f0dac7f",
+      "geometry_fingerprint": "5c0c8f65db4bc8ec117d6fa756479bddbe8b91cbbdfd8fae630b0775a7157294"
+    },
+    {
+      "dataset_id": "100",
+      "name": "Tu-134",
+      "origin": "legacy25",
+      "model_name": "Tu-134.step",
+      "split": "train",
+      "group_id": "airframe_100",
+      "source_sha256": "7563fc8f5f640b9183cafb9bbb57b733fa4baaf44a4e1a7e68ca67bdcca8dfb0",
+      "step_sha256": "7563fc8f5f640b9183cafb9bbb57b733fa4baaf44a4e1a7e68ca67bdcca8dfb0",
+      "geometry_fingerprint": "29c95c4e3f73a4a9d6e39203e0fa0ec11a71a1c9d1ae71cb1fca34ecc2762b9a"
     }
   ],
-  "verification": {
-    "status": "PASS",
-    "model_id": "single_three_class_distilled_finetune_h64_seed123",
-    "encoder_count": 1,
-    "classifier_heads": 1,
-    "output_classes": 3,
-    "binary_heads": 0,
-    "teacher_used_at_inference": false,
-    "decision": "argmax",
-    "aircraft": 9,
-    "faces": 34162,
-    "truth_differences": 0,
-    "raw_label_differences": 0,
-    "final_label_differences": 0,
-    "max_probability_difference": 2.700000000244174e-07,
-    "viewer_label_differences": 0,
-    "viewer_max_probability_difference": 2.898353577140967e-07,
-    "normalization_matches_trained_pair": true,
-    "backup_hashes_match": true,
-    "invocation": "Historical replay; compact evidence retained in training_record/original_replay_parity.csv"
+  "geometry": {
+    "aircraft_014_windows.step": {
+      "path": "../../data/plane_model/after_two/aircraft_014_windows.step",
+      "sha256": "13da6b7d82b480062f67f5d88e3353e0c0ea2bfba63871390093b49bfb427b22"
+    },
+    "aircraft_019_windows.step": {
+      "path": "../../data/plane_model/after_two/aircraft_019_windows.step",
+      "sha256": "a69b9a5d31136f745e357bf5e077ba976cf5483ac7a042f946ac540f8fddbac4"
+    },
+    "aircraft_027_windows.step": {
+      "path": "../../data/plane_model/after_two/aircraft_027_windows.step",
+      "sha256": "07383b1e503ccfce3c2a7ae210115cf7bebb7a0c480f29629fe3057663d1254e"
+    },
+    "aircraft_028_windows.step": {
+      "path": "../../data/plane_model/after_two/aircraft_028_windows.step",
+      "sha256": "1cd26ee5de1f61015510273b34075d6af072d00ceeaf8119640b1e8e9e77aedc"
+    },
+    "aircraft_029_windows.step": {
+      "path": "../../data/plane_model/after_two/aircraft_029_windows.step",
+      "sha256": "1faf538da86b5102b20b6af2d8469d157e68c3ccdbb49bfbf74d5621e78b1344"
+    },
+    "aircraft_030_windows.step": {
+      "path": "../../data/plane_model/after_two/aircraft_030_windows.step",
+      "sha256": "3f09b276166477a4aec160362651c0ba4950289030e3cd92b1ca252732cd5a33"
+    },
+    "aircraft_031_windows.step": {
+      "path": "../../data/plane_model/after_two/aircraft_031_windows.step",
+      "sha256": "b8db39a9003fea30db989cd26e32b7ff1e58702be8b672a8f9daf8911e080cf1"
+    },
+    "aircraft_036_windows.step": {
+      "path": "../../data/plane_model/after_two/aircraft_036_windows.step",
+      "sha256": "ca42137d9cca28132048c0da401ac131486564096ea3c3ecd67bc876243516b7"
+    },
+    "aircraft_039_windows.step": {
+      "path": "../../data/plane_model/after_two/aircraft_039_windows.step",
+      "sha256": "94c411942dfe8b6f33c90167e32334f76464eda7b556c2c5947b3bc72cef61d3"
+    },
+    "aircraft_042_windows.step": {
+      "path": "../../data/plane_model/after_two/aircraft_042_windows.step",
+      "sha256": "f10f3e702509c019ad3a7300717abd106f18d05d88ee5685b490e7a862367fbc"
+    },
+    "aircraft_044_windows.step": {
+      "path": "../../data/plane_model/after_two/aircraft_044_windows.step",
+      "sha256": "4305004906e68f264a9df69e1e41a9e71e9979daf40c0cc65c38eedc1b002490"
+    },
+    "aircraft_046_windows.step": {
+      "path": "../../data/plane_model/after_two/aircraft_046_windows.step",
+      "sha256": "60cae5323fa686a8f1e0371c4bc94a0fe86bdd9f84b7f56afed4b01674563fa8"
+    },
+    "aircraft_048_windows.step": {
+      "path": "../../data/plane_model/after_two/aircraft_048_windows.step",
+      "sha256": "0d00a26ce17834aa0d66098eca6ce5fac4fc6c69de1548090d59a1725191f25f"
+    },
+    "aircraft_052_windows.step": {
+      "path": "../../data/plane_model/after_two/aircraft_052_windows.step",
+      "sha256": "f3b9966d99c2fbed50628648d2ba2bc0c8ddb8542743c1576e51e4e7630fc0c8"
+    },
+    "aircraft_057_windows.step": {
+      "path": "../../data/plane_model/after_two/aircraft_057_windows.step",
+      "sha256": "76833189239b001cc50ec11d4a1706e363e6814fb4e4fd87e1fa81d4bfd3de9b"
+    },
+    "aircraft_059_windows.step": {
+      "path": "../../data/plane_model/after_two/aircraft_059_windows.step",
+      "sha256": "66bc9a199db542d4f2eb446ad7d861f8121d7600dac84cd1544d26ecc3bf26cd"
+    },
+    "aircraft_064_windows.step": {
+      "path": "../../data/plane_model/after_two/aircraft_064_windows.step",
+      "sha256": "b633929f16ab85e2f9d10945352bf0cd3df5228c63180fecb039e0fc336de0bf"
+    },
+    "aircraft_069_windows.step": {
+      "path": "../../data/plane_model/after_two/aircraft_069_windows.step",
+      "sha256": "c24b9b09d1150f121568fb81198d426273971fca46062f9d8c4a400539460c96"
+    },
+    "aircraft_075_windows.step": {
+      "path": "../../data/plane_model/after_two/aircraft_075_windows.step",
+      "sha256": "d0706055d6d4ba07f1712a28a3c0ec8cbbf4be557ad9d0de78c763f5fbab2aef"
+    },
+    "109-ww1-standart-e-1-aircraft CATIA STP_standart-e1_wing_rivets_decals.step": {
+      "path": "../../data/plane_model/after_two/109-ww1-standart-e-1-aircraft CATIA STP_standart-e1_wing_rivets_decals.step",
+      "sha256": "5c6dcc1665e3a676091897cebab18b50a238d4f1365c6ebca49563fe549dd970"
+    },
+    "1_wing_rivets_decals.step": {
+      "path": "../../data/plane_model/after_two/1_wing_rivets_decals.step",
+      "sha256": "825bf8e6ed5bb82a3de5c71265ea7cf78df151e0dbffee663fc067909b196fba"
+    },
+    "245-A-10 fairchild republic stp igs_A-10_wing_rivets_decals.step": {
+      "path": "../../data/plane_model/after_two/245-A-10 fairchild republic stp igs_A-10_wing_rivets_decals.step",
+      "sha256": "e67510b78931600d53b1fa23c777449d7ed6a364311b177be3eb2deb61d4611d"
+    },
+    "27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.step": {
+      "path": "../../data/plane_model/after_two/27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.step",
+      "sha256": "074d09a8d2ead427d0051020baf12a3150ab7db740cd618be4809b589ae11b23"
+    },
+    "AULIRA 2_wing_rivets.step": {
+      "path": "../../data/plane_model/after_two/AULIRA 2_wing_rivets.step",
+      "sha256": "14553b9c5def46798d3238a1826bb84fdc468ef4b399393add9ffe87364b1541"
+    },
+    "aircraft_095_b787.step": {
+      "path": "../../data/plane_model/after_two/aircraft_095_b787.step",
+      "sha256": "55d0af29fc00fabc748e386829d8f823633ac712a91061ca41ce53f840b8681b"
+    }
   },
-  "model_checkpoint": "model/final_detection_model/model.pth",
-  "model_stats": "model/final_detection_model/stats.npz",
-  "runtime_sha256": {
-    "python/cad/candidates.py": "7947288107f9131bb6f8ded44b913be475730b7f8339e8cc210a6a64cd17b15c",
-    "python/cad/pipeline.py": "b99a6a97a3fcc87df344d815b23913e5344a7a3fc04c0f0deebb91f9f86b064d",
-    "python/cad/windows.py": "06432a077e442128600fea069e1f050987e3f5324bdf90f5c914306e66432bdc",
-    "python/geometry/measure.py": "931f6923a776b7a0d872504cad23446c22e16e57354d17c516d10eb74bc057b7",
-    "python/main.py": "21a0c29b4f5379d0812af94f6000d58c08cb62565a63da4eb323cdf4cfda2e4c",
-    "python/recognition/graph.py": "749d299ce41ccee76cd53805d7ec4a52812565a3c23f31c0b11914692202ee8c",
-    "python/recognition/model.py": "e1a8a1ef264b00c649bc9d3da3c4fc488c9aa3aea44731efccc44eedc0e1d0e3",
-    "python/recognition/postprocess.py": "ba240ead9643df94fec7cb67362f12aad4aec656d3e2bad3fc8130249c78cf0e",
-    "python/recognition/predict.py": "fd6629efa90e517dc4cbdd8564f42cfd8f08fc480404f411b9ac2229d167b225",
-    "python/recognition/recovery.py": "15be6ceb1e5cca96fb53749a20225b304b359d5c8da1574ae0451e10bb82a607",
-    "python/recognition/train.py": "f7584470544795a32b83c7bd1208c555c5900788c791406541e52688240d9dd2",
-    "python/tools/faces.py": "c98c796278af8817055a648f1f92abf732955e92771738f258cf1c60bd3890ec",
-    "python/tools/labels.py": "f8633b2cba8f29831395fefad145f512f17dd2c384ec163cedbe2608be5f3581",
-    "python/visualization/cad.py": "2078f4224be8602bce4eeac8f9251983c779b8aea72e247c1acfb8f6dc6d6f95",
-    "python/visualization/predictions.py": "0408850d2978923fdb4f3e7b83bd8da836e09304b1a7b8b9a03e68559f98dd78"
+  "normalization": "Refitted and independently verified on training75 only.",
+  "checkpoint_selection": "Fixed final epoch200. The user selected the architecture after the test-set ablation.",
+  "evaluation_note": "Developmental result on the previously inspected frozen25-aircraft split; architecture selection used this comparison. Replacement095 is a diagnostic sample, not independent external validation.",
+  "input_sha256": {
+    "model.pth": "a7f9cff8067646fc8ec603061b1af923fa6c2cee178c3ae374104957d3cabd08",
+    "stats.npz": "2e69dd5e78d2b64b1e8ec639a1c5adcec3bbd906a58b97cfd5d2a968f4d327f0",
+    "training_record/configuration.json": "6434a2a19c07c0486141c24aa310eee30a7b57e2c8b48d22d614ea9e7020b646",
+    "../../data/splits/train.csv": "6c8b6e5b4bc6315e70d26eac17d9ab44ae3f28c427fb450033e4fedb6f080945",
+    "../../data/splits/test.csv": "35830dff9d55be4d649c45efe10af69f1d5a78d2c9d4d7b7bba1a020a3cd72bf",
+    "../../data/manifest.json": "f09f5be9f59e2aa77d1bfd456efd9de00d862b1922dc780a0acc5225439c9803",
+    "../../data/splits/assignment.json": "4737a21986b32fcd99e28a9a9caa70072e1259e88793b78124214f8f17edbb92"
   },
-  "surface_recovery": {
-    "enabled": true,
-    "method": "dc10-window-topology",
-    "configuration": "dc10_window_recovery.json"
-  },
-  "pipeline_id": "single_three_class_distilled_finetune_h64_seed123_argmax_geometry_20261019",
-  "decision": "argmax",
-  "classifier_heads": 1,
-  "classifier_outputs": 3,
-  "old_dual_head_artifacts": "REMOVED; only current single-three-class runtime dependencies retained",
-  "cleanup_record": "work/current_three_class_cleanup_20261019/completion_audit.json",
-  "code_reorganisation": {
-    "date": "2026-10-21",
-    "entrypoint": "python/main.py",
-    "report": "work/python_refactor_20261021/整理报告.md",
-    "weights_stats_and_data_unchanged": true,
-    "training_protocol_unchanged": true,
-    "initialisation_and_gradient_parity": "PASS",
-    "baseline_faces": 34162,
-    "label_differences": 0,
-    "probability_tolerance": 1e-06,
-    "historical_training_hashes": "Original training_record hashes remain unchanged; new runtime paths are recorded here.",
-    "max_observed_probability_difference": 3.0000000006413785e-07
-  }
+  "preserve_local_geometry": false,
+  "head_input": 64,
+  "training_method": "supervised_local_from_scratch"
 }

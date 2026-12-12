@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "model_id": "gnn_local_no_geometry_skip_train75_test25_seed123_20261211",
+  "dataset_revision": "all_shared_edges_b787_095_20261210",
+  "epochs": 200,
+  "seed": 123,
+  "train_models": 75,
+  "test_models": 25,
+  "train_faces": 53439,
+  "test_faces": 26420,
+  "node_features": 46,
+  "parameters": 291143,
+  "head_input": 64,
+  "preserve_local_geometry": false,
+  "initialization": "random",
+  "postprocessing": "none",
+  "partitions": {
+    "test": {
+      "faces": 26420,
+      "confusion": [
+        [
+          24385,
+          4,
+          49
+        ],
+        [
+          0,
+          1170,
+          0
+        ],
+        [
+          160,
+          0,
+          652
+        ]
+      ],
+      "accuracy": 0.9919379258137775,
+      "rivet_f1": 0.9982935153583617,
+      "surface_feature_f1": 0.8618638466622605,
+      "foreground_macro_f1": 0.9300786810103111,
+      "background_fp": 53
+    }
+  },
+  "checkpoint_sha256": "a7f9cff8067646fc8ec603061b1af923fa6c2cee178c3ae374104957d3cabd08",
+  "stats_sha256": "2e69dd5e78d2b64b1e8ec639a1c5adcec3bbd906a58b97cfd5d2a968f4d327f0",
+  "training_history": "../training_record/training_history.csv",
+  "evaluation_note": "Developmental result on the previously inspected frozen25-aircraft split; architecture selection used this comparison. Replacement095 is a diagnostic sample, not independent external validation."
+}

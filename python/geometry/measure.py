@@ -28,6 +28,14 @@ def load_step(path: Path):
         raise RuntimeError(f"STEP contains no transferable shape: {path}")
     return shape
 
+def count_step_faces(path: Path) -> int:
+    from OCC.Core.TopExp import topexp
+    from OCC.Core.TopTools import TopTools_IndexedMapOfShape
+    faces = TopTools_IndexedMapOfShape()
+    topexp.MapShapes(load_step(path), TopAbs_FACE, faces)
+    return faces.Size()
+
+
 def bounding_box_diagonal(shape) -> float:
     box = Bnd_Box()
     brepbndlib.Add(shape, box)

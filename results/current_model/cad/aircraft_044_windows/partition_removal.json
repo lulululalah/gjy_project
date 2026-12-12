@@ -1,0 +1,83 @@
+{
+  "method": "same-support skin partition reconstruction",
+  "selected_face_ids": [
+    75,
+    76,
+    77,
+    78,
+    80,
+    86,
+    87,
+    88,
+    89,
+    91
+  ],
+  "removed_face_ids": [
+    75,
+    76,
+    77,
+    78,
+    80,
+    86,
+    87,
+    88,
+    89,
+    91
+  ],
+  "additional_coincident_partitions": [],
+  "hosts": [
+    {
+      "host_face_id": 79,
+      "merged_patch_ids": [
+        75,
+        76,
+        77,
+        78,
+        80
+      ],
+      "maximum_support_distance": 4.765363863756349e-12,
+      "area_before": 563433.2484227833,
+      "area_after": 563433.2484232944
+    },
+    {
+      "host_face_id": 90,
+      "merged_patch_ids": [
+        86,
+        87,
+        88,
+        89,
+        91
+      ],
+      "maximum_support_distance": 9.323013879825752e-13,
+      "area_before": 563433.2484306092,
+      "area_after": 563433.2484232847
+    }
+  ],
+  "support_tolerance": 8.043297726639623e-05,
+  "faces_before": 126,
+  "faces_after": 116,
+  "relative_integral_tolerance": 2e-05,
+  "ordinary_brep_valid": true,
+  "untouched_native_faces_preserved": 114,
+  "solid_count_preserved": 9,
+  "closed_solid_volumes": [
+    {
+      "solid_id": 4,
+      "before": 8492106.36067479,
+      "after": 8492106.361123433
+    },
+    {
+      "solid_id": 5,
+      "before": 8492106.364852635,
+      "after": 8492106.361124836
+    }
+  ],
+  "bounding_box_preserved": true,
+  "recognition_labels_modified": false,
+  "input_step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_044_windows\\aircraft_044_windows_rivet_removed.step",
+  "output_step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_044_windows\\surface_candidate.step",
+  "input_sha256": "4305004906e68f264a9df69e1e41a9e71e9979daf40c0cc65c38eedc1b002490",
+  "predictions_sha256": "d6647f2a6f3dd15bb809aed380ad1bc2a6a7fa6b7fcd179060291552fa31f393",
+  "output_sha256": "2d58a14f1dfaead675d8bd3dd7abd83fbe66fa5be4212ec96e8d60817516477a",
+  "exported_step_readback_valid": true
+}

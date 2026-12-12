@@ -22,7 +22,7 @@ from OCC.Display.SimpleGui import init_display
 
 ROOT = Path(__file__).resolve().parents[2]
 
-STEP_PATH = ROOT / "data/plane_model/new_data/Gulfstream G280 v17_wing_rivets.step"
+STEP_PATH = ROOT / "data/plane_model/after_two/Gulfstream G280 v17_wing_rivets.step"
 
 LABEL_PATH = ROOT / "data/plane_model/label/Gulfstream G280 v17_wing_rivets.labels.json"
 
@@ -33,6 +33,7 @@ FIGURE11_STYLE = {"body_rgb": (0.94, 0.96, 0.98),
 
 COLORS = {
     "rivet": Quantity_Color(0.02, 0.18, 0.95, Quantity_TOC_RGB),
+    "surface_feature": Quantity_Color(0.95, 0.28, 0.01, Quantity_TOC_RGB),
     "window": Quantity_Color(0.95, 0.28, 0.01, Quantity_TOC_RGB),
     "decal": Quantity_Color(0.95, 0.28, 0.01, Quantity_TOC_RGB),
 }
@@ -219,7 +220,7 @@ def export_figure6(output_dir, horizontal=False):
     surface_regions = select_surface_detail_regions([
         (face_id, loaded[0][4][face_id], bounds_of_faces({face_id: face}))
         for face_id, face in loaded[0][3].items()
-        if loaded[0][4][face_id] in ("window", "decal")
+        if loaded[0][4][face_id] in ("surface_feature", "window", "decal")
     ], side_separator_z=center[2], window_max_x=center[0]) if horizontal else []
     if horizontal:
         print(f"Surface detail regions: {json.dumps(surface_regions)}", flush=True)

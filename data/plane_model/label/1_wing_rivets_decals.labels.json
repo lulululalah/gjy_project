@@ -725,9 +725,9 @@
     },
     {
       "face_id": 121,
-      "semantic": "window",
-      "instance_id": 1121,
-      "operation": "manual_external_feature_review"
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
     },
     {
       "face_id": 122,
@@ -809,9 +809,9 @@
     },
     {
       "face_id": 135,
-      "semantic": "window",
-      "instance_id": 1135,
-      "operation": "manual_external_feature_review"
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
     },
     {
       "face_id": 136,
@@ -875,9 +875,9 @@
     },
     {
       "face_id": 146,
-      "semantic": "window",
-      "instance_id": 1146,
-      "operation": "manual_external_feature_review"
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
     },
     {
       "face_id": 147,
@@ -947,9 +947,9 @@
     },
     {
       "face_id": 158,
-      "semantic": "window",
-      "instance_id": 1158,
-      "operation": "manual_external_feature_review"
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
     },
     {
       "face_id": 159,
@@ -1037,9 +1037,9 @@
     },
     {
       "face_id": 173,
-      "semantic": "window",
-      "instance_id": 1173,
-      "operation": "manual_external_feature_review"
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
     },
     {
       "face_id": 174,
@@ -1127,9 +1127,9 @@
     },
     {
       "face_id": 188,
-      "semantic": "window",
-      "instance_id": 1188,
-      "operation": "manual_external_feature_review"
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
     },
     {
       "face_id": 189,
@@ -1199,9 +1199,9 @@
     },
     {
       "face_id": 200,
-      "semantic": "window",
-      "instance_id": 1200,
-      "operation": "manual_external_feature_review"
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
     },
     {
       "face_id": 201,
@@ -28421,9 +28421,9 @@
     },
     {
       "face_id": 4737,
-      "semantic": "window",
-      "instance_id": 5737,
-      "operation": "manual_external_feature_review"
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
     },
     {
       "face_id": 4738,
@@ -30521,21 +30521,21 @@
     },
     {
       "face_id": 5087,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 11,
+      "operation": "remove_decal_boundary"
     },
     {
       "face_id": 5088,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 11,
+      "operation": "remove_decal_boundary"
     },
     {
       "face_id": 5089,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 11,
+      "operation": "remove_decal_boundary"
     },
     {
       "face_id": 5090,
@@ -30857,21 +30857,21 @@
     },
     {
       "face_id": 5143,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 12,
+      "operation": "remove_decal_boundary"
     },
     {
       "face_id": 5144,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 12,
+      "operation": "remove_decal_boundary"
     },
     {
       "face_id": 5145,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "decal",
+      "instance_id": 12,
+      "operation": "remove_decal_boundary"
     },
     {
       "face_id": 5146,
@@ -32981,9 +32981,9 @@
     },
     {
       "face_id": 5497,
-      "semantic": "window",
-      "instance_id": 6497,
-      "operation": "manual_external_feature_review"
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
     },
     {
       "face_id": 5498,
@@ -54449,9 +54449,9 @@
     },
     {
       "face_id": 9075,
-      "semantic": "window",
-      "instance_id": 10075,
-      "operation": "manual_external_feature_review"
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
     },
     {
       "face_id": 9076,
@@ -54521,9 +54521,9 @@
     },
     {
       "face_id": 9087,
-      "semantic": "window",
-      "instance_id": 10087,
-      "operation": "manual_external_feature_review"
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
     },
     {
       "face_id": 9088,
@@ -54611,9 +54611,9 @@
     },
     {
       "face_id": 9102,
-      "semantic": "window",
-      "instance_id": 10102,
-      "operation": "manual_external_feature_review"
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
     },
     {
       "face_id": 9103,
@@ -54701,9 +54701,9 @@
     },
     {
       "face_id": 9117,
-      "semantic": "window",
-      "instance_id": 10117,
-      "operation": "manual_external_feature_review"
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
     },
     {
       "face_id": 9118,
@@ -54773,9 +54773,9 @@
     },
     {
       "face_id": 9129,
-      "semantic": "window",
-      "instance_id": 10129,
-      "operation": "manual_external_feature_review"
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
     },
     {
       "face_id": 9130,
@@ -54839,9 +54839,9 @@
     },
     {
       "face_id": 9140,
-      "semantic": "window",
-      "instance_id": 10140,
-      "operation": "manual_external_feature_review"
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
     },
     {
       "face_id": 9141,
@@ -54923,9 +54923,9 @@
     },
     {
       "face_id": 9154,
-      "semantic": "window",
-      "instance_id": 10154,
-      "operation": "manual_external_feature_review"
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
     },
     {
       "face_id": 9155,
@@ -55424,6 +55424,27 @@
         "radius": 1.0,
         "height": 0.0
       }
+    },
+    {
+      "instance_id": 11,
+      "type": "decal",
+      "face_ids": [
+        5087,
+        5088,
+        5089
+      ],
+      "review_record": "annotations/label_reviews/079_background_decal_20261210.json"
+    },
+    {
+      "instance_id": 12,
+      "type": "decal",
+      "face_ids": [
+        5143,
+        5144,
+        5145
+      ],
+      "review_record": "annotations/label_reviews/079_background_decal_20261210.json"
     }
-  ]
+  ],
+  "label_review_record": "annotations/label_reviews/079_background_decal_20261210.json"
 }

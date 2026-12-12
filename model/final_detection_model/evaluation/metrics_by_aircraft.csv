@@ -1,0 +1,76 @@
+﻿dataset_id,name,origin,split,class_id,class_name,support,tp,fp,fn,precision,recall,f1,iou
+076,109-ww1-standart-e-1-aircraft CATIA STP_standart-e1,legacy25,test,0,background,1217,1217,1,0,0.9991789819376026,1.0,0.9995893223819302,0.9991789819376026
+076,109-ww1-standart-e-1-aircraft CATIA STP_standart-e1,legacy25,test,1,rivet,26,26,0,0,1.0,1.0,1.0,1.0
+076,109-ww1-standart-e-1-aircraft CATIA STP_standart-e1,legacy25,test,2,surface_feature,1,0,0,1,0.0,0.0,0.0,0.0
+079,1,legacy25,test,0,background,9186,9186,2,0,0.999782324771441,1.0,0.9998911505388048,0.999782324771441
+079,1,legacy25,test,1,rivet,26,26,0,0,1.0,1.0,1.0,1.0
+079,1,legacy25,test,2,surface_feature,8,6,0,2,1.0,0.75,0.8571428571428571,0.75
+082,245-A-10 fairchild republic stp igs_A-10,legacy25,test,0,background,8340,8296,110,44,0.9869141089697835,0.9947242206235012,0.9908037740355906,0.9817751479289941
+082,245-A-10 fairchild republic stp igs_A-10,legacy25,test,1,rivet,52,52,4,0,0.9285714285714286,1.0,0.9629629629629629,0.9285714285714286
+082,245-A-10 fairchild republic stp igs_A-10,legacy25,test,2,surface_feature,110,0,40,110,0.0,0.0,0.0,0.0
+083,27- DC-10 SolidWorks stp igs_DC 10,legacy25,test,0,background,142,142,29,0,0.8304093567251462,1.0,0.9073482428115016,0.8304093567251462
+083,27- DC-10 SolidWorks stp igs_DC 10,legacy25,test,1,rivet,26,26,0,0,1.0,1.0,1.0,1.0
+083,27- DC-10 SolidWorks stp igs_DC 10,legacy25,test,2,surface_feature,119,90,0,29,1.0,0.7563025210084033,0.861244019138756,0.7563025210084033
+094,AULIRA 2,legacy25,test,0,background,218,217,0,1,1.0,0.9954128440366973,0.9977011494252873,0.9954128440366973
+094,AULIRA 2,legacy25,test,1,rivet,52,52,0,0,1.0,1.0,1.0,1.0
+094,AULIRA 2,legacy25,test,2,surface_feature,100,100,1,0,0.9900990099009901,1.0,0.9950248756218906,0.9900990099009901
+014,C-300  Avion de Transporte,added75,test,0,background,66,66,0,0,1.0,1.0,1.0,1.0
+014,C-300  Avion de Transporte,added75,test,1,rivet,52,52,0,0,1.0,1.0,1.0,1.0
+014,C-300  Avion de Transporte,added75,test,2,surface_feature,6,6,0,0,1.0,1.0,1.0,1.0
+019,Convair F-102A,added75,test,0,background,258,258,0,0,1.0,1.0,1.0,1.0
+019,Convair F-102A,added75,test,1,rivet,52,52,0,0,1.0,1.0,1.0,1.0
+019,Convair F-102A,added75,test,2,surface_feature,16,16,0,0,1.0,1.0,1.0,1.0
+027,Dornier 228,added75,test,0,background,680,680,0,0,1.0,1.0,1.0,1.0
+027,Dornier 228,added75,test,1,rivet,52,52,0,0,1.0,1.0,1.0,1.0
+027,Dornier 228,added75,test,2,surface_feature,20,20,0,0,1.0,1.0,1.0,1.0
+028,Dornier Do 228,added75,test,0,background,120,120,0,0,1.0,1.0,1.0,1.0
+028,Dornier Do 228,added75,test,1,rivet,52,52,0,0,1.0,1.0,1.0,1.0
+028,Dornier Do 228,added75,test,2,surface_feature,20,20,0,0,1.0,1.0,1.0,1.0
+029,E195-E2,added75,test,0,background,378,378,2,0,0.9947368421052631,1.0,0.9973614775725593,0.9947368421052631
+029,E195-E2,added75,test,1,rivet,52,52,0,0,1.0,1.0,1.0,1.0
+029,E195-E2,added75,test,2,surface_feature,80,78,0,2,1.0,0.975,0.9873417721518988,0.975
+030,Embraer E175,added75,test,0,background,320,320,0,0,1.0,1.0,1.0,1.0
+030,Embraer E175,added75,test,1,rivet,52,52,0,0,1.0,1.0,1.0,1.0
+030,Embraer E175,added75,test,2,surface_feature,64,64,0,0,1.0,1.0,1.0,1.0
+031,Embraer EMB-710C Carioca,added75,test,0,background,158,158,0,0,1.0,1.0,1.0,1.0
+031,Embraer EMB-710C Carioca,added75,test,1,rivet,52,52,0,0,1.0,1.0,1.0,1.0
+031,Embraer EMB-710C Carioca,added75,test,2,surface_feature,8,8,0,0,1.0,1.0,1.0,1.0
+036,F/A-18 Hornet,added75,test,0,background,976,976,0,0,1.0,1.0,1.0,1.0
+036,F/A-18 Hornet,added75,test,1,rivet,52,52,0,0,1.0,1.0,1.0,1.0
+036,F/A-18 Hornet,added75,test,2,surface_feature,16,16,0,0,1.0,1.0,1.0,1.0
+039,Fokker 50,added75,test,0,background,278,278,0,0,1.0,1.0,1.0,1.0
+039,Fokker 50,added75,test,1,rivet,52,52,0,0,1.0,1.0,1.0,1.0
+039,Fokker 50,added75,test,2,surface_feature,36,36,0,0,1.0,1.0,1.0,1.0
+042,Honda HA-420 Hondajet,added75,test,0,background,120,120,10,0,0.9230769230769231,1.0,0.96,0.9230769230769231
+042,Honda HA-420 Hondajet,added75,test,1,rivet,52,52,0,0,1.0,1.0,1.0,1.0
+042,Honda HA-420 Hondajet,added75,test,2,surface_feature,10,0,0,10,0.0,0.0,0.0,0.0
+044,J20,added75,test,0,background,64,64,0,0,1.0,1.0,1.0,1.0
+044,J20,added75,test,1,rivet,52,52,0,0,1.0,1.0,1.0,1.0
+044,J20,added75,test,2,surface_feature,10,10,0,0,1.0,1.0,1.0,1.0
+046,Lockheed L-1011 baseline for 30mm edf,added75,test,0,background,162,162,0,0,1.0,1.0,1.0,1.0
+046,Lockheed L-1011 baseline for 30mm edf,added75,test,1,rivet,52,52,0,0,1.0,1.0,1.0,1.0
+046,Lockheed L-1011 baseline for 30mm edf,added75,test,2,surface_feature,80,80,0,0,1.0,1.0,1.0,1.0
+048,Mitsubishi_Zero,added75,test,0,background,96,96,0,0,1.0,1.0,1.0,1.0
+048,Mitsubishi_Zero,added75,test,1,rivet,52,52,0,0,1.0,1.0,1.0,1.0
+048,Mitsubishi_Zero,added75,test,2,surface_feature,0,0,0,0,0.0,0.0,0.0,0.0
+052,PW-5 Smyk,added75,test,0,background,192,192,0,0,1.0,1.0,1.0,1.0
+052,PW-5 Smyk,added75,test,1,rivet,52,52,0,0,1.0,1.0,1.0,1.0
+052,PW-5 Smyk,added75,test,2,surface_feature,0,0,0,0,0.0,0.0,0.0,0.0
+057,RV-12,added75,test,0,background,142,142,0,0,1.0,1.0,1.0,1.0
+057,RV-12,added75,test,1,rivet,52,52,0,0,1.0,1.0,1.0,1.0
+057,RV-12,added75,test,2,surface_feature,0,0,0,0,0.0,0.0,0.0,0.0
+059,S-3A Viking,added75,test,0,background,118,118,0,0,1.0,1.0,1.0,1.0
+059,S-3A Viking,added75,test,1,rivet,52,52,0,0,1.0,1.0,1.0,1.0
+059,S-3A Viking,added75,test,2,surface_feature,6,6,0,0,1.0,1.0,1.0,1.0
+064,Su-27 Flanker,added75,test,0,background,124,124,0,0,1.0,1.0,1.0,1.0
+064,Su-27 Flanker,added75,test,1,rivet,52,52,0,0,1.0,1.0,1.0,1.0
+064,Su-27 Flanker,added75,test,2,surface_feature,10,10,0,0,1.0,1.0,1.0,1.0
+069,Tu-22M3,added75,test,0,background,450,450,0,0,1.0,1.0,1.0,1.0
+069,Tu-22M3,added75,test,1,rivet,52,52,0,0,1.0,1.0,1.0,1.0
+069,Tu-22M3,added75,test,2,surface_feature,6,6,0,0,1.0,1.0,1.0,1.0
+075,Avion leger.step,added75,test,0,background,372,372,6,0,0.9841269841269841,1.0,0.992,0.9841269841269841
+075,Avion leger.step,added75,test,1,rivet,52,52,0,0,1.0,1.0,1.0,1.0
+075,Avion leger.step,added75,test,2,surface_feature,6,0,0,6,0.0,0.0,0.0,0.0
+095,Boeing 787 Dreamliner - M. Mushaf Khan,replacement,test,0,background,261,253,0,8,1.0,0.9693486590038314,0.9844357976653697,0.9693486590038314
+095,Boeing 787 Dreamliner - M. Mushaf Khan,replacement,test,1,rivet,0,0,0,0,0.0,0.0,0.0,0.0
+095,Boeing 787 Dreamliner - M. Mushaf Khan,replacement,test,2,surface_feature,80,80,8,0,0.9090909090909091,1.0,0.9523809523809523,0.9090909090909091

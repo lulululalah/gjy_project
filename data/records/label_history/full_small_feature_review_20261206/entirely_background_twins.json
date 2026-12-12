@@ -1,0 +1,376 @@
+[
+  {
+    "model_name": "221-cessna-model-grand-caravan STP_cessn CARAVAN v13_wing_rivets_decals.step",
+    "background_ids": [
+      3875,
+      3876,
+      3877,
+      3878,
+      3879,
+      3880,
+      3881,
+      3882,
+      3883,
+      3884
+    ],
+    "matches": [
+      {
+        "reference_ids": [
+          3649,
+          3650,
+          3651,
+          3652,
+          3653,
+          3654,
+          3655,
+          3656,
+          3657,
+          3658
+        ],
+        "maximum_relative_descriptor_difference": 0.0
+      }
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "background_ids": [
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199
+    ],
+    "matches": [
+      {
+        "reference_ids": [
+          280,
+          281,
+          282,
+          283,
+          284,
+          285,
+          286,
+          287,
+          288,
+          289
+        ],
+        "maximum_relative_descriptor_difference": 0.0
+      },
+      {
+        "reference_ids": [
+          560,
+          561,
+          562,
+          563,
+          564,
+          565,
+          566,
+          567,
+          568,
+          569
+        ],
+        "maximum_relative_descriptor_difference": 0.0
+      }
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "background_ids": [
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229
+    ],
+    "matches": [
+      {
+        "reference_ids": [
+          260,
+          261,
+          262,
+          263,
+          264,
+          265,
+          266,
+          267,
+          268,
+          269
+        ],
+        "maximum_relative_descriptor_difference": 0.00343724893153933
+      },
+      {
+        "reference_ids": [
+          290,
+          291,
+          292,
+          293,
+          294,
+          295,
+          296,
+          297,
+          298,
+          299
+        ],
+        "maximum_relative_descriptor_difference": 0.0
+      },
+      {
+        "reference_ids": [
+          510,
+          511,
+          512,
+          513,
+          514,
+          515,
+          516,
+          517,
+          518,
+          519
+        ],
+        "maximum_relative_descriptor_difference": 0.0
+      },
+      {
+        "reference_ids": [
+          570,
+          571,
+          572,
+          573,
+          574,
+          575,
+          576,
+          577,
+          578,
+          579
+        ],
+        "maximum_relative_descriptor_difference": 0.00343724893153933
+      }
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "background_ids": [
+      300,
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309
+    ],
+    "matches": [
+      {
+        "reference_ids": [
+          260,
+          261,
+          262,
+          263,
+          264,
+          265,
+          266,
+          267,
+          268,
+          269
+        ],
+        "maximum_relative_descriptor_difference": 0.0
+      },
+      {
+        "reference_ids": [
+          290,
+          291,
+          292,
+          293,
+          294,
+          295,
+          296,
+          297,
+          298,
+          299
+        ],
+        "maximum_relative_descriptor_difference": 0.0034254747222103974
+      },
+      {
+        "reference_ids": [
+          510,
+          511,
+          512,
+          513,
+          514,
+          515,
+          516,
+          517,
+          518,
+          519
+        ],
+        "maximum_relative_descriptor_difference": 0.0034254747222103974
+      },
+      {
+        "reference_ids": [
+          570,
+          571,
+          572,
+          573,
+          574,
+          575,
+          576,
+          577,
+          578,
+          579
+        ],
+        "maximum_relative_descriptor_difference": 0.0
+      }
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "background_ids": [
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      318,
+      319
+    ],
+    "matches": [
+      {
+        "reference_ids": [
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169
+        ],
+        "maximum_relative_descriptor_difference": 0.0
+      },
+      {
+        "reference_ids": [
+          460,
+          461,
+          462,
+          463,
+          464,
+          465,
+          466,
+          467,
+          468,
+          469
+        ],
+        "maximum_relative_descriptor_difference": 0.0
+      }
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "background_ids": [
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327,
+      328,
+      329
+    ],
+    "matches": [
+      {
+        "reference_ids": [
+          200,
+          201,
+          202,
+          203,
+          204,
+          205,
+          206,
+          207,
+          208,
+          209
+        ],
+        "maximum_relative_descriptor_difference": 0.0
+      },
+      {
+        "reference_ids": [
+          490,
+          491,
+          492,
+          493,
+          494,
+          495,
+          496,
+          497,
+          498,
+          499
+        ],
+        "maximum_relative_descriptor_difference": 0.0
+      }
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "background_ids": [
+      330,
+      331,
+      332,
+      333,
+      334,
+      335,
+      336,
+      337,
+      338,
+      339
+    ],
+    "matches": [
+      {
+        "reference_ids": [
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159
+        ],
+        "maximum_relative_descriptor_difference": 0.0
+      },
+      {
+        "reference_ids": [
+          450,
+          451,
+          452,
+          453,
+          454,
+          455,
+          456,
+          457,
+          458,
+          459
+        ],
+        "maximum_relative_descriptor_difference": 0.0
+      }
+    ]
+  }
+]

@@ -1,0 +1,993 @@
+{
+  "crops": [
+    {
+      "group": "cad_109",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\cad_109_after.png",
+      "output": "figures/layout_20261211/cad_109_after.png",
+      "source_sha256": "9f635e4b636c609349d1a650ef92d3f54c469c832f30844a12b30ae1fec7f10f",
+      "output_sha256": "90648de8904b7836a1c0d0c790cc7239695270fcce22d28c466dd5206a07de19",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        649,
+        39,
+        1751,
+        676
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_109",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\cad_109_before.png",
+      "output": "figures/layout_20261211/cad_109_before.png",
+      "source_sha256": "0d2e818bcdc03a1fb18092ed4a276870349b0899b438ce1145aa858473d93ba8",
+      "output_sha256": "d69cc6e1f9c93146419da51df0914ba32c9faf9db97639705921568248636f2e",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        649,
+        39,
+        1751,
+        676
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_airplane_body",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\cad_airplane_body_after.png",
+      "output": "figures/layout_20261211/cad_airplane_body_after.png",
+      "source_sha256": "21eda41571f9b9e73e14c3f2f242f263b0ffd6da98c928681ed15ee32bbf4f6c",
+      "output_sha256": "25ff0a98711dd5270308a08d1b27261856407fa6ec485e83bf080efeb7204271",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        77,
+        74,
+        2323,
+        726
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_airplane_body",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\cad_airplane_body_before.png",
+      "output": "figures/layout_20261211/cad_airplane_body_before.png",
+      "source_sha256": "18b7c4944aa2273cb173d41eace682d132eee052350a0b35702dfb106b5b69db",
+      "output_sha256": "4d6acdfabfce3203fb9e79960487afa92701fef90f961449ac83105c885d39d3",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        77,
+        74,
+        2323,
+        726
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_airplane_body",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\fig12_crisp\\fig11_airplane_body_after_cad_overview.png",
+      "output": "figures/layout_20261211/fig12_crisp/fig11_airplane_body_after_cad_overview.png",
+      "source_sha256": "21eda41571f9b9e73e14c3f2f242f263b0ffd6da98c928681ed15ee32bbf4f6c",
+      "output_sha256": "25ff0a98711dd5270308a08d1b27261856407fa6ec485e83bf080efeb7204271",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        77,
+        74,
+        2323,
+        726
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_airplane_body",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\fig12_crisp\\fig11_airplane_body_after_mesh_overview.png",
+      "output": "figures/layout_20261211/fig12_crisp/fig11_airplane_body_after_mesh_overview.png",
+      "source_sha256": "5463596ba261dc24e74b1bef37f3da523f78bb708992a634ca9d196d462927e8",
+      "output_sha256": "68727a3652c01acdd298b113c1465ba4a86a0f610c5d9cf0273881289e6245b7",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        77,
+        74,
+        2323,
+        726
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_airplane_body",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\fig12_crisp\\fig11_airplane_body_before_cad_cad_overview.png",
+      "output": "figures/layout_20261211/fig12_crisp/fig11_airplane_body_before_cad_cad_overview.png",
+      "source_sha256": "18b7c4944aa2273cb173d41eace682d132eee052350a0b35702dfb106b5b69db",
+      "output_sha256": "4d6acdfabfce3203fb9e79960487afa92701fef90f961449ac83105c885d39d3",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        77,
+        74,
+        2323,
+        726
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_airplane_body",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\fig12_crisp\\fig11_airplane_body_before_mesh_overview.png",
+      "output": "figures/layout_20261211/fig12_crisp/fig11_airplane_body_before_mesh_overview.png",
+      "source_sha256": "588f290ec4986a21fdee983900b040046bd077a6a58cf4acbd4dc9b42c4ef78a",
+      "output_sha256": "37eaddee5dc44a1a7382677a201e3e42f3ccb3ae32910bcc6e3f1c27b8d60ed3",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        77,
+        74,
+        2323,
+        726
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_cessna",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\cad_cessna_after.png",
+      "output": "figures/layout_20261211/cad_cessna_after.png",
+      "source_sha256": "36ab65028a0f621427e6107774a8fcc653b8998753ed7e3d14cd164a1ea3df64",
+      "output_sha256": "1b626b59473ad47b86b2e3fae590686d873386c75abaaaf2b9ecae8a16c4e9f1",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        76,
+        78,
+        2324,
+        722
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_cessna",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\cad_cessna_before.png",
+      "output": "figures/layout_20261211/cad_cessna_before.png",
+      "source_sha256": "614ea8fd21309390570c9afc76b293a469ac93543d14a9e2e0a41145229ddfbb",
+      "output_sha256": "7094f6f37fb9e87d219e7428977f054ee6c341f0019640ccd4ea335e8877e381",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        76,
+        78,
+        2324,
+        722
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_dc10",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\cad_dc10_after.png",
+      "output": "figures/layout_20261211/cad_dc10_after.png",
+      "source_sha256": "1001a2419cb71230ab54fffc14108f043046019796739d694220753f3cc93435",
+      "output_sha256": "b9d750d4945b29fc7c9cb6f452a00c5f57561be6182ef1fcc4ae3fff49e9aecb",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        77,
+        44,
+        2323,
+        756
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_dc10",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\cad_dc10_before.png",
+      "output": "figures/layout_20261211/cad_dc10_before.png",
+      "source_sha256": "81971b764c530e4dea5137712a6fb9009e26ecdee59b32ac8be456e7d7ffffa4",
+      "output_sha256": "037a31b1ac3688798becf821aad552295f6b8265163b2dc8942a49d8846d4a8f",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        77,
+        44,
+        2323,
+        756
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_dc10",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\fig12_crisp\\fig11_dc10_after_cad_overview.png",
+      "output": "figures/layout_20261211/fig12_crisp/fig11_dc10_after_cad_overview.png",
+      "source_sha256": "1001a2419cb71230ab54fffc14108f043046019796739d694220753f3cc93435",
+      "output_sha256": "b9d750d4945b29fc7c9cb6f452a00c5f57561be6182ef1fcc4ae3fff49e9aecb",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        77,
+        44,
+        2323,
+        756
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_dc10",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\fig12_crisp\\fig11_dc10_after_mesh_overview.png",
+      "output": "figures/layout_20261211/fig12_crisp/fig11_dc10_after_mesh_overview.png",
+      "source_sha256": "e5a189bf3f25e87abba0ddfa01ee3709232e4d2e344f2f73de0393ee19edf150",
+      "output_sha256": "3ece0e89dd7bf0e31e1434fdeed3cb278cd30a00f5fff39409c1dd20650000a9",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        77,
+        44,
+        2323,
+        756
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_dc10",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\fig12_crisp\\fig11_dc10_before_cad_cad_overview.png",
+      "output": "figures/layout_20261211/fig12_crisp/fig11_dc10_before_cad_cad_overview.png",
+      "source_sha256": "81971b764c530e4dea5137712a6fb9009e26ecdee59b32ac8be456e7d7ffffa4",
+      "output_sha256": "037a31b1ac3688798becf821aad552295f6b8265163b2dc8942a49d8846d4a8f",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        77,
+        44,
+        2323,
+        756
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_dc10",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\fig12_crisp\\fig11_dc10_before_mesh_overview.png",
+      "output": "figures/layout_20261211/fig12_crisp/fig11_dc10_before_mesh_overview.png",
+      "source_sha256": "3e6abcc6792a4714529354884980471a332c93b952d0e644b4980f5f54862e37",
+      "output_sha256": "6e0ab7ddb8fe489f9619eb16d6d473e1b072795f0ccadb6d4e724f7a22df4dd2",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        77,
+        44,
+        2323,
+        756
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_airbus",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\fig12_crisp\\fig11_airbus_after_cad_overview.png",
+      "output": "figures/layout_20261211/fig12_crisp/fig11_airbus_after_cad_overview.png",
+      "source_sha256": "d870cdb09530bd73f5592201d0a24b37db0fe6da8c063f7a466ad4c2b6fee231",
+      "output_sha256": "72f004134d7370b60852bd9f3af58c0350eeea593f30a3b5a52245f699aa2aab",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        76,
+        33,
+        2323,
+        767
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_airbus",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\fig12_crisp\\fig11_airbus_after_mesh_overview.png",
+      "output": "figures/layout_20261211/fig12_crisp/fig11_airbus_after_mesh_overview.png",
+      "source_sha256": "161733d0058de0e9b01caa860df1863d2b26596c39ad45891f6341fcfe742caa",
+      "output_sha256": "79a63ca6c3ab342c067ee06720cfdb7d09e68193fc9e81aa19f9a81eada21be7",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        76,
+        33,
+        2323,
+        767
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_airbus",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\fig12_crisp\\fig11_airbus_before_cad_cad_overview.png",
+      "output": "figures/layout_20261211/fig12_crisp/fig11_airbus_before_cad_cad_overview.png",
+      "source_sha256": "bbe3f6fa5329cae9ec40d1252015ba4d668da45b0091226c14e0cf61fcc0eb34",
+      "output_sha256": "bdfb5a9bddbc105afc2be1ceafd85c0c1316e7bba5c2063895630d58997d46ba",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        76,
+        33,
+        2323,
+        767
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_airbus",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\fig12_crisp\\fig11_airbus_before_mesh_overview.png",
+      "output": "figures/layout_20261211/fig12_crisp/fig11_airbus_before_mesh_overview.png",
+      "source_sha256": "c8164ba1199e203e7fc577011619b3739e0535f83634f22157933074e3ab5502",
+      "output_sha256": "bfa2c51d9a6487f884162e02ecd84d86419d0a064a997ea17f3c4a40174f3521",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        76,
+        33,
+        2323,
+        767
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_aulira",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\fig12_crisp\\fig11_aulira_after_cad_overview.png",
+      "output": "figures/layout_20261211/fig12_crisp/fig11_aulira_after_cad_overview.png",
+      "source_sha256": "18856ebc310f451283f71565dca7bfb5330160a60edc257143df2bdb2aa49b37",
+      "output_sha256": "ae37e145fcd0e6575892f0f31adc83179751ce87ba4cb4ba9ead156ccf5510fd",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        76,
+        230,
+        2323,
+        570
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_aulira",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\fig12_crisp\\fig11_aulira_after_mesh_overview.png",
+      "output": "figures/layout_20261211/fig12_crisp/fig11_aulira_after_mesh_overview.png",
+      "source_sha256": "9a6e1e9f88928106238a3f106421f8c30c76f0ac7e6d9ba4fca609b786355f09",
+      "output_sha256": "5a6f7a6ee8c264c25c22a3d0d3753fc84fa7a7b99de3c4ce3cb4083389ed667f",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        76,
+        230,
+        2323,
+        570
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_aulira",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\fig12_crisp\\fig11_aulira_before_cad_cad_overview.png",
+      "output": "figures/layout_20261211/fig12_crisp/fig11_aulira_before_cad_cad_overview.png",
+      "source_sha256": "4ca03c7299de4cfe1c8bca01c60bb5433ff9e2d3c173fecb6bbf5f7912e67119",
+      "output_sha256": "2988e178674bc5d3c3bd974e4baca316cb61bc9555f8a627459b5074af220a3b",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        76,
+        230,
+        2323,
+        570
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_aulira",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\fig12_crisp\\fig11_aulira_before_mesh_overview.png",
+      "output": "figures/layout_20261211/fig12_crisp/fig11_aulira_before_mesh_overview.png",
+      "source_sha256": "89026233ddc93bd09310d8b74866eaa0f3224a5bd7dd53485b938130d80cf2fa",
+      "output_sha256": "112df36d73b4f14fd8640a4617c865e8153bd3964e361590f9d16774564bc430",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        76,
+        230,
+        2323,
+        570
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_gulfstream",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\fig12_crisp\\fig11_gulfstream_after_cad_overview.png",
+      "output": "figures/layout_20261211/fig12_crisp/fig11_gulfstream_after_cad_overview.png",
+      "source_sha256": "7ea2fb0284efe9db00e5fc1855599fc2b9c40ded7d7f40ff1912e308596981d1",
+      "output_sha256": "dda175ae0aac13e9eb48bd4925ca9c74a40e90d5aa6fb402216afdfb6e397322",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        77,
+        91,
+        2304,
+        709
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_gulfstream",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\fig12_crisp\\fig11_gulfstream_after_mesh_overview.png",
+      "output": "figures/layout_20261211/fig12_crisp/fig11_gulfstream_after_mesh_overview.png",
+      "source_sha256": "9432c7c957945908c4a7de3655ac111dcda78e1e5fa6f5182e65938f716c1235",
+      "output_sha256": "5e9492564bb33facac948463933c03fcb01397747d2929969c7dc96a94bd4e0f",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        77,
+        91,
+        2304,
+        709
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_gulfstream",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\fig12_crisp\\fig11_gulfstream_before_cad_cad_overview.png",
+      "output": "figures/layout_20261211/fig12_crisp/fig11_gulfstream_before_cad_cad_overview.png",
+      "source_sha256": "b2588a6d384af2b4f67c3982354dea3ca9e132ad6dcf62d1d78fb6663638d694",
+      "output_sha256": "c6a0e333e4012a3b7b208e1a8481c2ac225c2c2578d686b4cb65be38688d3e35",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        77,
+        91,
+        2304,
+        709
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "cad_gulfstream",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\fig12_crisp\\fig11_gulfstream_before_mesh_overview.png",
+      "output": "figures/layout_20261211/fig12_crisp/fig11_gulfstream_before_mesh_overview.png",
+      "source_sha256": "a5038685de63debd9fde59199f95fefd9f301d53b877c35a446f2e8b6e477c2e",
+      "output_sha256": "d4ff87bad5cc69f49b73105feb8289e71e45e71bb286b3e39760c05d1d375015",
+      "source_size": [
+        2400,
+        800
+      ],
+      "crop_box": [
+        77,
+        91,
+        2304,
+        709
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "recognition_b21ab36a7fcaf490c3da399061f8fa8b26cfba9822b1f3d241ead5e7ab1483b1",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\fig_res_b787_pred.png",
+      "output": "figures/layout_20261211/fig_res_b787_pred.png",
+      "source_sha256": "b21ab36a7fcaf490c3da399061f8fa8b26cfba9822b1f3d241ead5e7ab1483b1",
+      "output_sha256": "146401e34906705d703d40b71c03c1813889f234189e1b3544677268f1a19d54",
+      "source_size": [
+        1600,
+        1000
+      ],
+      "crop_box": [
+        48,
+        108,
+        1552,
+        891
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "recognition_b21ab36a7fcaf490c3da399061f8fa8b26cfba9822b1f3d241ead5e7ab1483b1",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\revision_20261210\\gallery_095.png",
+      "output": "figures/layout_20261211/revision_20261210/gallery_095.png",
+      "source_sha256": "b21ab36a7fcaf490c3da399061f8fa8b26cfba9822b1f3d241ead5e7ab1483b1",
+      "output_sha256": "146401e34906705d703d40b71c03c1813889f234189e1b3544677268f1a19d54",
+      "source_size": [
+        1600,
+        1000
+      ],
+      "crop_box": [
+        48,
+        108,
+        1552,
+        891
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "recognition_c935721f8e0fe7543a40876fc0d2e0198186e32b08975b8dbb35b3ba1905e7ca",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\fig_res_dc10_pred.png",
+      "output": "figures/layout_20261211/fig_res_dc10_pred.png",
+      "source_sha256": "c935721f8e0fe7543a40876fc0d2e0198186e32b08975b8dbb35b3ba1905e7ca",
+      "output_sha256": "25035fb2692afd91389996ff1d251fbf7f17df5b00b69ce05e3e8160fdaa7ac3",
+      "source_size": [
+        1600,
+        1000
+      ],
+      "crop_box": [
+        48,
+        259,
+        1552,
+        741
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "recognition_040fea8906d91e3b8f20d0bff0828e770933f29a5c94782c55f29e8b37871774",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\fig_res_e175_pred.png",
+      "output": "figures/layout_20261211/fig_res_e175_pred.png",
+      "source_sha256": "040fea8906d91e3b8f20d0bff0828e770933f29a5c94782c55f29e8b37871774",
+      "output_sha256": "08171d56611b4ff52f3dd789579546f31a73e1896cdc5574fc954eab400445db",
+      "source_size": [
+        1600,
+        1000
+      ],
+      "crop_box": [
+        48,
+        197,
+        1552,
+        802
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "recognition_040fea8906d91e3b8f20d0bff0828e770933f29a5c94782c55f29e8b37871774",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\revision_20261210\\gallery_030.png",
+      "output": "figures/layout_20261211/revision_20261210/gallery_030.png",
+      "source_sha256": "040fea8906d91e3b8f20d0bff0828e770933f29a5c94782c55f29e8b37871774",
+      "output_sha256": "08171d56611b4ff52f3dd789579546f31a73e1896cdc5574fc954eab400445db",
+      "source_size": [
+        1600,
+        1000
+      ],
+      "crop_box": [
+        48,
+        197,
+        1552,
+        802
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "recognition_e0e81ec2f21d21e444c99b39a41294822f453a1c744115bfc647c50eb9fe0a55",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\fig_res_fa18_pred.png",
+      "output": "figures/layout_20261211/fig_res_fa18_pred.png",
+      "source_sha256": "e0e81ec2f21d21e444c99b39a41294822f453a1c744115bfc647c50eb9fe0a55",
+      "output_sha256": "ee106ea60e3e0562a394761fb88470bcaa45e6d818bdad5ac58cf9894ee48bc7",
+      "source_size": [
+        1600,
+        1000
+      ],
+      "crop_box": [
+        48,
+        264,
+        1552,
+        736
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "recognition_e0e81ec2f21d21e444c99b39a41294822f453a1c744115bfc647c50eb9fe0a55",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\revision_20261210\\gallery_036.png",
+      "output": "figures/layout_20261211/revision_20261210/gallery_036.png",
+      "source_sha256": "e0e81ec2f21d21e444c99b39a41294822f453a1c744115bfc647c50eb9fe0a55",
+      "output_sha256": "ee106ea60e3e0562a394761fb88470bcaa45e6d818bdad5ac58cf9894ee48bc7",
+      "source_size": [
+        1600,
+        1000
+      ],
+      "crop_box": [
+        48,
+        264,
+        1552,
+        736
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "case_036",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\revision_20261210\\case_036_after_cad_overview.png",
+      "output": "figures/layout_20261211/revision_20261210/case_036_after_cad_overview.png",
+      "source_sha256": "9246d3b0712a6413cddef251e4a3de20fa3daa197bf735889b009971ae815869",
+      "output_sha256": "b2c5aa0c0df5c5882b1b2093733a923a4e5fd9de41d4a15ee50f1c4f17315b89",
+      "source_size": [
+        962,
+        328
+      ],
+      "crop_box": [
+        4,
+        4,
+        958,
+        324
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "case_036",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\revision_20261210\\case_036_after_mesh_overview.png",
+      "output": "figures/layout_20261211/revision_20261210/case_036_after_mesh_overview.png",
+      "source_sha256": "b34a918a52b8db310391c6b832e06c8184c35a57e12fe01d5605dab0ef97030d",
+      "output_sha256": "48df57f667c9879a665da06e0bc5e8f4f04ec2f60ed8cc1efef27529930bee5e",
+      "source_size": [
+        962,
+        328
+      ],
+      "crop_box": [
+        4,
+        4,
+        958,
+        324
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "case_036",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\revision_20261210\\case_036_before_cad_overview.png",
+      "output": "figures/layout_20261211/revision_20261210/case_036_before_cad_overview.png",
+      "source_sha256": "25433f2cce87578b9b72401cf742a76d880465a08e23a319fc1d8d94d61432a7",
+      "output_sha256": "6928e34a5bd1d1a99888a0e1f8e606d5ddd45996be2f968e7030766b94a9e5e2",
+      "source_size": [
+        962,
+        328
+      ],
+      "crop_box": [
+        4,
+        4,
+        958,
+        324
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "case_036",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\revision_20261210\\case_036_before_mesh_overview.png",
+      "output": "figures/layout_20261211/revision_20261210/case_036_before_mesh_overview.png",
+      "source_sha256": "608741afaa935c9f6444a468a6eca34b22fbe4eb93d73d392f6f0f4257135c7e",
+      "output_sha256": "bab4107e5a8f2fa400e9f946bd9f303d8194cc40e0ad9e22b87b307c15936123",
+      "source_size": [
+        962,
+        328
+      ],
+      "crop_box": [
+        4,
+        4,
+        958,
+        324
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "case_079",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\revision_20261210\\case_079_after_cad_overview.png",
+      "output": "figures/layout_20261211/revision_20261210/case_079_after_cad_overview.png",
+      "source_sha256": "b30c55023afbac28cbe0da4639d49e592b92d37f44445ce569aa4fded52c2808",
+      "output_sha256": "d5353437d662bcc4cff178bdd1e1528416fb0f85af20260688264710e6eae2b1",
+      "source_size": [
+        552,
+        356
+      ],
+      "crop_box": [
+        4,
+        4,
+        548,
+        352
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "case_079",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\revision_20261210\\case_079_after_mesh_overview.png",
+      "output": "figures/layout_20261211/revision_20261210/case_079_after_mesh_overview.png",
+      "source_sha256": "508ba200394a31fa2b4dc0aef52913d8459346c106f1335acb04de073f1dd987",
+      "output_sha256": "b59d2d493ee21404b542cf9fd01c1ef7ca656605613021906f178cb5f4c1f8ed",
+      "source_size": [
+        552,
+        356
+      ],
+      "crop_box": [
+        4,
+        4,
+        548,
+        352
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "case_079",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\revision_20261210\\case_079_before_cad_overview.png",
+      "output": "figures/layout_20261211/revision_20261210/case_079_before_cad_overview.png",
+      "source_sha256": "5f14b7079b28d54301fc450bdb66678bde00b8f6be5bddb2bf9aeafaf71e7023",
+      "output_sha256": "7c6a22fb8fde05945539c4f6ba2befec0dbd5a03bdd5f7ab7f3d88c55740f79f",
+      "source_size": [
+        552,
+        356
+      ],
+      "crop_box": [
+        4,
+        4,
+        548,
+        352
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "case_079",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\revision_20261210\\case_079_before_mesh_overview.png",
+      "output": "figures/layout_20261211/revision_20261210/case_079_before_mesh_overview.png",
+      "source_sha256": "2be5e4b5148cada86449397b6bc623b9963c05d84750fe0f8c51ed75a3d2eb67",
+      "output_sha256": "9e5b05044ccf94b76a74770d577bf2e9314285fa6320f578a382eecee3ce2dec",
+      "source_size": [
+        552,
+        356
+      ],
+      "crop_box": [
+        4,
+        4,
+        548,
+        352
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "recognition_58a2cab40c112a1d5e5a94c1923c5d1765d83eb40b10986eaa1dce46cba15d76",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\revision_20261210\\gallery_014.png",
+      "output": "figures/layout_20261211/revision_20261210/gallery_014.png",
+      "source_sha256": "58a2cab40c112a1d5e5a94c1923c5d1765d83eb40b10986eaa1dce46cba15d76",
+      "output_sha256": "66e6307194c3c26b4c7ee95c68415303530fb26cb0b4c078b32a86b48d9074bf",
+      "source_size": [
+        1600,
+        1000
+      ],
+      "crop_box": [
+        48,
+        226,
+        1552,
+        773
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "recognition_75488d5dd45f7df50e8f715a7b2964b00980615d789b0eadebc1150e7051f2e8",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\revision_20261210\\gallery_027.png",
+      "output": "figures/layout_20261211/revision_20261210/gallery_027.png",
+      "source_sha256": "75488d5dd45f7df50e8f715a7b2964b00980615d789b0eadebc1150e7051f2e8",
+      "output_sha256": "cff8b3d4ee17e00ecf63b07173758c83897512b710ffa54c3ab80c0a7ab01c71",
+      "source_size": [
+        1600,
+        1000
+      ],
+      "crop_box": [
+        48,
+        209,
+        1552,
+        791
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "recognition_f2a91df70e22386e09d08b2436e2583305d036281abb5e27928f52171853eb6b",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\revision_20261210\\gallery_029.png",
+      "output": "figures/layout_20261211/revision_20261210/gallery_029.png",
+      "source_sha256": "f2a91df70e22386e09d08b2436e2583305d036281abb5e27928f52171853eb6b",
+      "output_sha256": "ea42479d827f2debd563568a6a0eaa055aa487e1ab58e51d2fa10faddeefe886",
+      "source_size": [
+        1600,
+        1000
+      ],
+      "crop_box": [
+        48,
+        179,
+        1552,
+        820
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "recognition_6f63c1fd39f3b4d311441ec4a371878725c5e290676668041c01c827e99037cd",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\revision_20261210\\gallery_031.png",
+      "output": "figures/layout_20261211/revision_20261210/gallery_031.png",
+      "source_sha256": "6f63c1fd39f3b4d311441ec4a371878725c5e290676668041c01c827e99037cd",
+      "output_sha256": "c66c1c175f081bfa3415f54acdf7712a1402157a0a50ecd71eec7efbfeb6c939",
+      "source_size": [
+        1600,
+        1000
+      ],
+      "crop_box": [
+        48,
+        243,
+        1552,
+        757
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "recognition_a37951f00876faae869b544b5853537bd9e39ee36c47e1be4e70449b03d117b4",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\revision_20261210\\gallery_039.png",
+      "output": "figures/layout_20261211/revision_20261210/gallery_039.png",
+      "source_sha256": "a37951f00876faae869b544b5853537bd9e39ee36c47e1be4e70449b03d117b4",
+      "output_sha256": "1ad8d69d5d45300887d37066851e679e5d0cc41fb77f12e6f63a3cf9d65691f0",
+      "source_size": [
+        1600,
+        1000
+      ],
+      "crop_box": [
+        71,
+        63,
+        1529,
+        937
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "recognition_c6e92de790a7f1d1a29e2fbec0456f7fa9eb699a23292a38ff32f7c46fc40b2b",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\revision_20261210\\gallery_046.png",
+      "output": "figures/layout_20261211/revision_20261210/gallery_046.png",
+      "source_sha256": "c6e92de790a7f1d1a29e2fbec0456f7fa9eb699a23292a38ff32f7c46fc40b2b",
+      "output_sha256": "631002d395dd125658d9b66e77779f9c5f7650532a84d2bef42ce4a1ad262d59",
+      "source_size": [
+        1600,
+        1000
+      ],
+      "crop_box": [
+        48,
+        233,
+        1552,
+        767
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "recognition_849bf34b21cb13b2e69ea4cd39eaa673aec7d8f1fa59766e491fe54770ead0e2",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\revision_20261210\\gallery_069.png",
+      "output": "figures/layout_20261211/revision_20261210/gallery_069.png",
+      "source_sha256": "849bf34b21cb13b2e69ea4cd39eaa673aec7d8f1fa59766e491fe54770ead0e2",
+      "output_sha256": "9d0aa0e24e2705256f0cef6a7c13d4fe4a4f692536850397a9ecd1a69213954b",
+      "source_size": [
+        1600,
+        1000
+      ],
+      "crop_box": [
+        48,
+        161,
+        1552,
+        839
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "recognition_9a4d9f9e9521db18393f3e8e0ba06f2eb757840c6f375e4517657f3941d1fe96",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\revision_20261210\\gallery_075.png",
+      "output": "figures/layout_20261211/revision_20261210/gallery_075.png",
+      "source_sha256": "9a4d9f9e9521db18393f3e8e0ba06f2eb757840c6f375e4517657f3941d1fe96",
+      "output_sha256": "32856960165f049a50beff4fa13d5fabee1147ea8cac83a743b1e16e53e72723",
+      "source_size": [
+        1600,
+        1000
+      ],
+      "crop_box": [
+        59,
+        63,
+        1541,
+        937
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    },
+    {
+      "group": "recognition_16c1a52a46e7052562766f60f0c89921e41c88a7b3eefda6d3d044e2d33969bb",
+      "source": "paper\\manuscript\\figures\\unified_20261210\\revision_20261210\\gallery_094.png",
+      "output": "figures/layout_20261211/revision_20261210/gallery_094.png",
+      "source_sha256": "16c1a52a46e7052562766f60f0c89921e41c88a7b3eefda6d3d044e2d33969bb",
+      "output_sha256": "a6de9beeed138deae244d47ea1dedbe96bc46fe80dd295a6db44dfd8b224fa35",
+      "source_size": [
+        1600,
+        1000
+      ],
+      "crop_box": [
+        48,
+        382,
+        1552,
+        617
+      ],
+      "pixels_unchanged": true,
+      "removed_pixels_all_white": true
+    }
+  ],
+  "policy": "Pure-white margins only; identical crops per comparison group; no recolouring or pixel resampling."
+}

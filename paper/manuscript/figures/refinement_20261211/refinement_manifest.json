@@ -1,0 +1,388 @@
+{
+  "styles": [
+    {
+      "source": "work\\figure_refinement_20261211\\079_before_wide_native.png",
+      "source_sha256": "e98a4ce85cedca498d82440e6376784a3d12d34fb58f414ddc4f8bd6dff32cd9",
+      "output": "figures/refinement_20261211/079_before_wide.png",
+      "output_sha256": "05f22915296e3c61dccb4ea64851d16188dbd6f89c66735f898771d96249b795",
+      "size": [
+        1200,
+        700
+      ],
+      "pixel_coordinates_unchanged": true,
+      "foreground_mask_unchanged": true,
+      "semantic_colours": true,
+      "foreground_mask_sha256": "cd50661aff333f8beb7582d21a14fec6e1b0bd2951c41f3c6bc7af0f7161ebfe"
+    },
+    {
+      "source": "work\\figure_refinement_20261211\\079_after_wide_native.png",
+      "source_sha256": "00a6c08009d5a2e9327f96aaa93e38bd9d8fdd56ab8fef2d28209e5c18391a11",
+      "output": "figures/refinement_20261211/079_after_wide.png",
+      "output_sha256": "d106ecb49c453f87c714b87f4693fe9d8dde86379bac26509bd77b53fe6b8bea",
+      "size": [
+        1200,
+        700
+      ],
+      "pixel_coordinates_unchanged": true,
+      "foreground_mask_unchanged": true,
+      "semantic_colours": true,
+      "foreground_mask_sha256": "cd50661aff333f8beb7582d21a14fec6e1b0bd2951c41f3c6bc7af0f7161ebfe"
+    },
+    {
+      "source": "work\\figure_refinement_20261211\\gallery_059_native.png",
+      "source_sha256": "1f2defe6603863c77621961b1069cf9cc6a7f3339e09f9b4daf17b55d4aab6d7",
+      "output": "figures/refinement_20261211/gallery_059.png",
+      "output_sha256": "d1f6a31f28981bb16c2147ff30ed2ceaf78aba7a25f471636eabb4b57dec39bb",
+      "size": [
+        1600,
+        1000
+      ],
+      "pixel_coordinates_unchanged": true,
+      "foreground_mask_unchanged": true,
+      "semantic_colours": true,
+      "foreground_mask_sha256": "fb09453597904f29a506c9ce5f51d038c75ab21225185790a6d2830f6c7fb5ad"
+    }
+  ],
+  "crop": {
+    "source": "figures/refinement_20261211/gallery_059.png",
+    "source_sha256": "d1f6a31f28981bb16c2147ff30ed2ceaf78aba7a25f471636eabb4b57dec39bb",
+    "output": "figures/refinement_20261211/gallery_059_cropped.png",
+    "output_sha256": "92e418d9a49f8f5fe7788a5600c0568835e4e0741afbc2b0f4a9c5aa55e5abe3",
+    "crop_box": [
+      232,
+      411,
+      1320,
+      751
+    ],
+    "removed_pixels_pure_white": true,
+    "retained_pixels_unchanged": true
+  },
+  "gallery_examples": [
+    [
+      "figures/layout_20261211/revision_20261210/gallery_014.png",
+      "C-300 Transport"
+    ],
+    [
+      "figures/layout_20261211/revision_20261210/gallery_046.png",
+      "Lockheed L-1011"
+    ],
+    [
+      "figures/layout_20261211/revision_20261210/gallery_031.png",
+      "Embraer EMB-710C Carioca"
+    ],
+    [
+      "figures/layout_20261211/revision_20261210/gallery_036.png",
+      "F/A-18 Hornet"
+    ],
+    [
+      "figures/layout_20261211/revision_20261210/gallery_027.png",
+      "Dornier 228"
+    ],
+    [
+      "figures/layout_20261211/revision_20261210/gallery_029.png",
+      "Embraer E195-E2"
+    ],
+    [
+      "figures/layout_20261211/revision_20261210/gallery_030.png",
+      "Embraer E175"
+    ],
+    [
+      "figures/layout_20261211/revision_20261210/gallery_094.png",
+      "AULIRA 2"
+    ],
+    [
+      "figures/layout_20261211/revision_20261210/gallery_039.png",
+      "Fokker 50"
+    ],
+    [
+      "figures/layout_20261211/revision_20261210/gallery_095.png",
+      "Boeing 787 (diagnostic)"
+    ],
+    [
+      "figures/refinement_20261211/gallery_059_cropped.png",
+      "S-3A Viking"
+    ],
+    [
+      "figures/layout_20261211/fig_res_dc10_pred.png",
+      "DC-10"
+    ]
+  ],
+  "wider_pair": {
+    "dataset_id": "079",
+    "scale_factor": 1.65,
+    "original_camera": {
+      "center": [
+        -2.9318060212465014,
+        101.37612168385695,
+        -620.7173888347012
+      ],
+      "projection": [
+        -0.996900090275652,
+        0.15299765241166494,
+        0.07857615983639521
+      ],
+      "up": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "scale": 82.79000460686746
+    },
+    "matched_cameras": true,
+    "stages": [
+      {
+        "stage": "before",
+        "step": "data\\plane_model\\after_two\\1_wing_rivets_decals.step",
+        "step_sha256": "825bf8e6ed5bb82a3de5c71265ea7cf78df151e0dbffee663fc067909b196fba",
+        "faces": 9220,
+        "camera_input": {
+          "center": [
+            -2.9318060212465014,
+            101.37612168385695,
+            -620.7173888347012
+          ],
+          "projection": [
+            -0.996900090275652,
+            0.15299765241166494,
+            0.07857615983639521
+          ],
+          "up": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "scale": 136.6035076013313
+        },
+        "camera": {
+          "center": [
+            -2.931806021246075,
+            101.37612168385704,
+            -620.7173888347011
+          ],
+          "direction": [
+            0.9854408607765609,
+            -0.15123896542897783,
+            -0.07767293768052845
+          ],
+          "up": [
+            0.1507713442473402,
+            0.9884972308185657,
+            -0.01188387217524612
+          ],
+          "scale": 136.6035076013313,
+          "aspect": 1.7142857142857142
+        },
+        "image": "079_before_wide_native.png",
+        "image_sha256": "e98a4ce85cedca498d82440e6376784a3d12d34fb58f414ddc4f8bd6dff32cd9",
+        "geometry_modified": false,
+        "body_opacity": 1,
+        "palette": {
+          "0": [
+            0.8,
+            0.82,
+            0.85
+          ],
+          "1": [
+            0.07058823529411765,
+            0.3607843137254902,
+            0.9215686274509803
+          ],
+          "2": [
+            0.9607843137254902,
+            0.5607843137254902,
+            0.09019607843137255
+          ],
+          "3": [
+            0.8588235294117647,
+            0.10980392156862745,
+            0.4196078431372549
+          ],
+          "4": [
+            0.47843137254901963,
+            0.18823529411764706,
+            0.8
+          ]
+        },
+        "edge": [
+          0.12,
+          0.14,
+          0.18
+        ]
+      },
+      {
+        "stage": "after",
+        "step": "results\\paper_figure_cases_20261210\\cad\\1\\final.step",
+        "step_sha256": "9d633b968575b1875c9c4b1ca450b296e91c57e225600e45033e3e40372e5997",
+        "faces": 9212,
+        "camera_input": {
+          "center": [
+            -2.9318060212465014,
+            101.37612168385695,
+            -620.7173888347012
+          ],
+          "projection": [
+            -0.996900090275652,
+            0.15299765241166494,
+            0.07857615983639521
+          ],
+          "up": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "scale": 136.6035076013313
+        },
+        "camera": {
+          "center": [
+            -2.931806021246075,
+            101.37612168385704,
+            -620.7173888347011
+          ],
+          "direction": [
+            0.9854408607765609,
+            -0.15123896542897783,
+            -0.07767293768052845
+          ],
+          "up": [
+            0.1507713442473402,
+            0.9884972308185657,
+            -0.01188387217524612
+          ],
+          "scale": 136.6035076013313,
+          "aspect": 1.7142857142857142
+        },
+        "image": "079_after_wide_native.png",
+        "image_sha256": "00a6c08009d5a2e9327f96aaa93e38bd9d8fdd56ab8fef2d28209e5c18391a11",
+        "geometry_modified": false,
+        "body_opacity": 1,
+        "palette": {
+          "0": [
+            0.8,
+            0.82,
+            0.85
+          ],
+          "1": [
+            0.07058823529411765,
+            0.3607843137254902,
+            0.9215686274509803
+          ],
+          "2": [
+            0.9607843137254902,
+            0.5607843137254902,
+            0.09019607843137255
+          ],
+          "3": [
+            0.8588235294117647,
+            0.10980392156862745,
+            0.4196078431372549
+          ],
+          "4": [
+            0.47843137254901963,
+            0.18823529411764706,
+            0.8
+          ]
+        },
+        "edge": [
+          0.12,
+          0.14,
+          0.18
+        ]
+      }
+    ]
+  },
+  "gallery_059": {
+    "dataset_id": "059",
+    "faces": 176,
+    "step_sha256": "66bc9a199db542d4f2eb446ad7d861f8121d7600dac84cd1544d26ecc3bf26cd",
+    "labels_sha256": "cd6dbc05099c3fa31b03e44fb22e77304fba4252240140a4e1ef4882664f1af9",
+    "predictions_sha256": "4bc9374feb1888e9b8533017033a88d57db4163dc6498e491b3ad103031ea513",
+    "camera": {
+      "center": [
+        8220.017098780001,
+        0.0,
+        1958.3399999614999
+      ],
+      "projection": [
+        1.0,
+        0.55,
+        0.5
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 17724.323986232863
+    },
+    "captured_camera": {
+      "center": [
+        8220.017098780001,
+        -4.547473508864641e-13,
+        1958.3399999614994
+      ],
+      "direction": [
+        -0.802572353905128,
+        -0.44141479464782046,
+        -0.401286176952564
+      ],
+      "up": [
+        -0.35161333217786866,
+        -0.19338733269782776,
+        0.9159527303233479
+      ],
+      "scale": 17724.323986232863,
+      "aspect": 1.6
+    },
+    "image_sha256": "1f2defe6603863c77621961b1069cf9cc6a7f3339e09f9b4daf17b55d4aab6d7",
+    "groups": {
+      "0": 118,
+      "1": 52,
+      "2": 6,
+      "3": 0,
+      "4": 0
+    },
+    "geometry_modified": false,
+    "body_opacity": 1,
+    "palette": {
+      "0": [
+        0.8,
+        0.82,
+        0.85
+      ],
+      "1": [
+        0.07058823529411765,
+        0.3607843137254902,
+        0.9215686274509803
+      ],
+      "2": [
+        0.9607843137254902,
+        0.5607843137254902,
+        0.09019607843137255
+      ],
+      "3": [
+        0.8588235294117647,
+        0.10980392156862745,
+        0.4196078431372549
+      ],
+      "4": [
+        0.47843137254901963,
+        0.18823529411764706,
+        0.8
+      ]
+    },
+    "edge": [
+      0.12,
+      0.14,
+      0.18
+    ]
+  },
+  "figure10_overview_viewport_mm": [
+    43,
+    29
+  ],
+  "remaining_viewport_mm": [
+    37,
+    20
+  ],
+  "geometry_modified": false
+}

@@ -5783,39 +5783,39 @@
     },
     {
       "face_id": 964,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 1970,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 965,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 1970,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 966,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 1970,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 967,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 1970,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 968,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 1970,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 969,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 1970,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 970,
@@ -5825,33 +5825,33 @@
     },
     {
       "face_id": 971,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 1976,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 972,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 1976,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 973,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 1976,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 974,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 1976,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 975,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 1976,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 976,
@@ -5861,33 +5861,33 @@
     },
     {
       "face_id": 977,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 1982,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 978,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 1982,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 979,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 1982,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 980,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 1982,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 981,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 1982,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 982,

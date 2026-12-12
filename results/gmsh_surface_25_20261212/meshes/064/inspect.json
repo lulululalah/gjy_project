@@ -1,0 +1,37 @@
+{
+  "step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_064_windows.step",
+  "step_sha256": "b633929f16ab85e2f9d10945352bf0cd3df5228c63180fecb039e0fc336de0bf",
+  "gmsh_version": "4.15.2",
+  "status": "INSPECTED",
+  "runs": [],
+  "phase": "FINISHED",
+  "import_seconds": 1.2495775999996113,
+  "imported_bounds": [
+    -1.000001172514457e-07,
+    -2340.1502743379997,
+    -248.6027906125,
+    7084.456260075003,
+    2340.1502743379997,
+    1291.9216013100001
+  ],
+  "cad_surface_count": 186,
+  "cad_volume_count": 14,
+  "gmsh_messages": [],
+  "worker_finished": true,
+  "worker_returncode": 0,
+  "worker_wall_seconds": 1.512302200004342,
+  "worker_source_sha256": "282fe795dba2da8581cf0ab1bc71d5ed3e38cd0b86311cbf8c5be29bd54f75b0",
+  "command": [
+    "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+    "-B",
+    "D:\\projects\\gjy_byproject\\results\\gmsh_surface_25_20261212\\source\\gmsh_surface.py",
+    "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_064_windows.step",
+    "--gmsh-module-dir",
+    "D:\\projects\\gjy_byproject\\work\\gmsh_surface_pilot_20261212\\runtime",
+    "--repeats",
+    "1",
+    "--output",
+    "D:\\projects\\gjy_byproject\\results\\gmsh_surface_25_20261212\\meshes\\064\\inspect.json",
+    "--inspect"
+  ]
+}

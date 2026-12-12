@@ -1,0 +1,16 @@
+[
+  "D:/Anaconda/envs/cad_graph_env/python.exe",
+  "-u",
+  "-B",
+  "python/main.py",
+  "train",
+  "--from-scratch",
+  "--local",
+  "--local-core-size",
+  "20",
+  "--data-bundle",
+  "data",
+  "--no-geometry-skip",
+  "--output-dir",
+  "work/geometry_skip_ablation_seed123_20261211/no_skip"
+]

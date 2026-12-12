@@ -1,0 +1,200 @@
+{
+  "status": "PASS",
+  "selected_model": "gnn_boundary_invariant_train75_test25_seed123_20261210",
+  "removed_targets": 24,
+  "removed_files": 550,
+  "removed_bytes": 184218354,
+  "removed": [
+    {
+      "path": "work/current_training_75_25_20261210",
+      "files": 11,
+      "bytes": 694096
+    },
+    {
+      "path": "work/improved_boundary_model_20261210",
+      "files": 484,
+      "bytes": 148399888
+    },
+    {
+      "path": "work/replacement_095_20261210",
+      "files": 40,
+      "bytes": 34332426
+    },
+    {
+      "path": "model/final_detection_model/comparison.json",
+      "files": 1,
+      "bytes": 3115
+    },
+    {
+      "path": "work/boundary_representation_tests",
+      "files": 0,
+      "bytes": 0
+    },
+    {
+      "path": "work/dataset_scope_tests",
+      "files": 0,
+      "bytes": 0
+    },
+    {
+      "path": "work/dataset_unit_tests",
+      "files": 0,
+      "bytes": 0
+    },
+    {
+      "path": "work/long_training_tests_20261109",
+      "files": 0,
+      "bytes": 0
+    },
+    {
+      "path": "work/replay_runner_tests",
+      "files": 0,
+      "bytes": 0
+    },
+    {
+      "path": "work/source_sampling_tests",
+      "files": 0,
+      "bytes": 0
+    },
+    {
+      "path": "work/current_error_review_20261210/apply_c295_scope.py",
+      "files": 1,
+      "bytes": 13206
+    },
+    {
+      "path": "work/current_error_review_20261210/audit_c295_surfaces.py",
+      "files": 1,
+      "bytes": 2990
+    },
+    {
+      "path": "work/current_error_review_20261210/c295_exterior_decisions.csv",
+      "files": 1,
+      "bytes": 72988
+    },
+    {
+      "path": "work/current_error_review_20261210/c295_exterior_evidence.py",
+      "files": 1,
+      "bytes": 5174
+    },
+    {
+      "path": "work/current_error_review_20261210/c295_ray_samples.json",
+      "files": 1,
+      "bytes": 248509
+    },
+    {
+      "path": "work/current_error_review_20261210/c295_scope_acceptance.json",
+      "files": 1,
+      "bytes": 1187
+    },
+    {
+      "path": "work/current_error_review_20261210/c295_scope_protected.json",
+      "files": 1,
+      "bytes": 62130
+    },
+    {
+      "path": "work/current_error_review_20261210/c295_surface_geometry.csv",
+      "files": 1,
+      "bytes": 380111
+    },
+    {
+      "path": "work/current_error_review_20261210/viewer.log",
+      "files": 1,
+      "bytes": 845
+    },
+    {
+      "path": "work/current_error_review_20261210/viewer_c295_scope.log",
+      "files": 1,
+      "bytes": 844
+    },
+    {
+      "path": "work/current_error_review_20261210/viewer_c295_scope_error.log",
+      "files": 1,
+      "bytes": 0
+    },
+    {
+      "path": "work/current_error_review_20261210/viewer_desktop.log",
+      "files": 1,
+      "bytes": 845
+    },
+    {
+      "path": "work/current_error_review_20261210/viewer_desktop_error.log",
+      "files": 1,
+      "bytes": 0
+    },
+    {
+      "path": "work/current_error_review_20261210/viewer_error.log",
+      "files": 1,
+      "bytes": 0
+    }
+  ],
+  "retained_current_records": [
+    "model/final_detection_model/training_record/training.log",
+    "model/final_detection_model/training_record/invocation.json",
+    "model/final_detection_model/training_record/training_acceptance.json",
+    "model/final_detection_model/training_record/staging_acceptance.json",
+    "data/annotations/provenance/replacement095/source_README.md",
+    "data/annotations/provenance/replacement095/source.json"
+  ],
+  "current_data_model_and_prediction_hashes_unchanged": true,
+  "protected_files": 522,
+  "old_model_and_comparisons_removed": true,
+  "final_folder_cleanup": {
+    "status": "PASS",
+    "time": "2026-12-10T16:06:54",
+    "targets": [
+      {
+        "path": "build/Detector.dir",
+        "files": 18,
+        "bytes": 9297208,
+        "reason": "Reproducible build intermediates or completed one-time cleanup script"
+      },
+      {
+        "path": "build/x64",
+        "files": 5,
+        "bytes": 4179,
+        "reason": "Reproducible build intermediates or completed one-time cleanup script"
+      },
+      {
+        "path": "build/Release/Detector.exp",
+        "files": 1,
+        "bytes": 1236,
+        "reason": "Reproducible build intermediates or completed one-time cleanup script"
+      },
+      {
+        "path": "build/Release/Detector.lib",
+        "files": 1,
+        "bytes": 2638,
+        "reason": "Reproducible build intermediates or completed one-time cleanup script"
+      },
+      {
+        "path": "work/cleanup_selected_model_20261210.py",
+        "files": 1,
+        "bytes": 8576,
+        "reason": "Reproducible build intermediates or completed one-time cleanup script"
+      },
+      {
+        "path": "build/ALL_BUILD.dir",
+        "files": 0,
+        "bytes": 0,
+        "reason": "Reproducible build intermediates or completed one-time cleanup script"
+      },
+      {
+        "path": "build/ZERO_CHECK.dir",
+        "files": 0,
+        "bytes": 0,
+        "reason": "Reproducible build intermediates or completed one-time cleanup script"
+      }
+    ],
+    "removed_files": 26,
+    "removed_bytes": 9313837,
+    "empty_directories_removed": [
+      "build/CMakeFiles/4.4.0-rc2/CompilerIdC/tmp",
+      "build/CMakeFiles/4.4.0-rc2/CompilerIdCXX/tmp",
+      "build/CMakeFiles/4.4.0-rc2/x64/Debug",
+      "build/CMakeFiles/4.4.0-rc2/x64",
+      "build/CMakeFiles/pkgRedirects"
+    ],
+    "retained_files_verified": 10192,
+    "retained_sha256_unchanged": true,
+    "retained_hash_inventory_sha256": "4a07edeade09d9a573e66be7c328b540f08993f1ec830d7ce93f613a215e8180"
+  }
+}

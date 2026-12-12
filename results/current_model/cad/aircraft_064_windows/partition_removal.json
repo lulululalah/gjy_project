@@ -1,0 +1,83 @@
+{
+  "method": "same-support skin partition reconstruction",
+  "selected_face_ids": [
+    107,
+    108,
+    109,
+    110,
+    112,
+    120,
+    121,
+    122,
+    123,
+    125
+  ],
+  "removed_face_ids": [
+    107,
+    108,
+    109,
+    110,
+    112,
+    120,
+    121,
+    122,
+    123,
+    125
+  ],
+  "additional_coincident_partitions": [],
+  "hosts": [
+    {
+      "host_face_id": 111,
+      "merged_patch_ids": [
+        107,
+        108,
+        109,
+        110,
+        112
+      ],
+      "maximum_support_distance": 6.489118819822732e-12,
+      "area_before": 932365.4804554152,
+      "area_after": 932365.481054763
+    },
+    {
+      "host_face_id": 124,
+      "merged_patch_ids": [
+        120,
+        121,
+        122,
+        123,
+        125
+      ],
+      "maximum_support_distance": 1.5504817494031448e-12,
+      "area_before": 932365.4809120765,
+      "area_after": 932365.4810546901
+    }
+  ],
+  "support_tolerance": 8.609448375757778e-05,
+  "faces_before": 186,
+  "faces_after": 176,
+  "relative_integral_tolerance": 2e-05,
+  "ordinary_brep_valid": true,
+  "untouched_native_faces_preserved": 174,
+  "solid_count_preserved": 14,
+  "closed_solid_volumes": [
+    {
+      "solid_id": 7,
+      "before": 35684532.96823613,
+      "after": 35684533.258791074
+    },
+    {
+      "solid_id": 8,
+      "before": 35684533.253376305,
+      "after": 35684533.2587917
+    }
+  ],
+  "bounding_box_preserved": true,
+  "recognition_labels_modified": false,
+  "input_step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_064_windows\\aircraft_064_windows_rivet_removed.step",
+  "output_step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_064_windows\\surface_candidate.step",
+  "input_sha256": "b633929f16ab85e2f9d10945352bf0cd3df5228c63180fecb039e0fc336de0bf",
+  "predictions_sha256": "456ff1ebf39fc1e71d2e932f6ff7139941636ad9bef7d191eaf5e90f51bcfa8b",
+  "output_sha256": "5234192c7aa6d401f625403cb53c7f75a12e9e245410820716cded88ae46604b",
+  "exported_step_readback_valid": true
+}

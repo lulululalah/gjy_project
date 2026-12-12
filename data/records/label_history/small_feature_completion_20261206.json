@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-06",
+  "revision": "small_feature_completion_20261206",
+  "unified_class": {
+    "id": 2,
+    "name": "small_feature",
+    "internal_model_name": "surface_feature"
+  },
+  "corrected_faces": 131,
+  "corrections_by_aircraft": {
+    "221-cessna-model-grand-caravan STP_cessn CARAVAN v13_wing_rivets_decals.step": 1,
+    "91- 737-800 stp 3dm_737_wing_rivets.step": 86,
+    "CRJ-900_wing_rivets.step": 44
+  },
+  "criterion": "Complete all faces of each reviewed local small-feature solid. No window/decal subclasses in training or evaluation.",
+  "evidence": "131 independent closed valid solids, each previously containing one background face and otherwise only class-2 faces; all paired native CAD views inspected.",
+  "raw_json_compatibility": "Existing semantic and operation strings copied from the same instance; both historical surface semantic aliases map to class 2.",
+  "geometry_faces_checked": 6505,
+  "geometry_identity_failures": 0,
+  "dataset_aircraft_checked": 25,
+  "before_csv_json_mismatches": 0,
+  "changes": "small_feature_review_20261206/changes.csv",
+  "review_report": "small_feature_review_20261206/review_report.txt",
+  "old_train_sha256": "32012a00122249a78d0ff031b29d85e924938e8872f876b8188ddd417220f230",
+  "new_train_sha256": "f4acc8d4fffe20057899bfe402efddd2447188c148011766ef1508e53da3aaf0",
+  "checkpoint_train_sha256": "0fb2a339c5a363388c0ec3141bc6f5327ca840304b64aa84283f0503f4c9fd5c",
+  "checkpoint_uses_current_labels": false,
+  "training_executed": false,
+  "pending_faces_from_original_131_list": 0,
+  "full_dataset_semantic_completeness_certified": false
+}

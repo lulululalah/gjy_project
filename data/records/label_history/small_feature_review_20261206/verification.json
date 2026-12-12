@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "corrected_faces": 131,
+  "reviewed_complete_groups": 131,
+  "csv_non_label_fields_unchanged": true,
+  "csv_non_target_labels_unchanged": true,
+  "json_only_target_faces_changed": true,
+  "csv_json_aircraft_checked": 25,
+  "csv_json_faces_checked": 54891,
+  "csv_json_mismatches": 0,
+  "same_instance_full_component_class2": true,
+  "model_stats_test_and_other_json_unchanged": true,
+  "original_training_bytes_restored": true,
+  "restored_labels": 663,
+  "restored_train_sha256": "0fb2a339c5a363388c0ec3141bc6f5327ca840304b64aa84283f0503f4c9fd5c",
+  "current_train_sha256": "f4acc8d4fffe20057899bfe402efddd2447188c148011766ef1508e53da3aaf0",
+  "remaining_from_original_131_list": 0,
+  "training_executed": false,
+  "full_dataset_semantic_completeness_certified": false
+}

@@ -38,12 +38,19 @@ Thumbs.db
 # GNN artifacts
 *.pth
 *.npz
+!model/final_detection_model/training_record/initial_random_model.pth
+!results/gmsh_surface_25_20261212/**/*.npz
 
 # Generated inference/export files
 data/current_inference.csv
 data/current_faces.json
 dirty_models_report.csv
 work/
+
+# Local document authoring and preview artifacts
+/tmp/
+/output/
+/.chart-data-*/
 
 # Large local aircraft datasets and generated rivet outputs
 data/plane_model/**/*.step

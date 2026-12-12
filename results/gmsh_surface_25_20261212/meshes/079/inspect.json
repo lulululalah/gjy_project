@@ -1,0 +1,37 @@
+{
+  "step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\1_wing_rivets_decals.step",
+  "step_sha256": "825bf8e6ed5bb82a3de5c71265ea7cf78df151e0dbffee663fc067909b196fba",
+  "gmsh_version": "4.15.2",
+  "status": "INSPECTED",
+  "runs": [],
+  "phase": "FINISHED",
+  "import_seconds": 13.013754400002654,
+  "imported_bounds": [
+    -472.21076402913224,
+    -148.36608701666307,
+    -713.3606177051322,
+    472.21076402913224,
+    179.44953993510572,
+    48.17430671217553
+  ],
+  "cad_surface_count": 9220,
+  "cad_volume_count": 45,
+  "gmsh_messages": [],
+  "worker_finished": true,
+  "worker_returncode": 0,
+  "worker_wall_seconds": 13.560253500007093,
+  "worker_source_sha256": "282fe795dba2da8581cf0ab1bc71d5ed3e38cd0b86311cbf8c5be29bd54f75b0",
+  "command": [
+    "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+    "-B",
+    "D:\\projects\\gjy_byproject\\results\\gmsh_surface_25_20261212\\source\\gmsh_surface.py",
+    "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\1_wing_rivets_decals.step",
+    "--gmsh-module-dir",
+    "D:\\projects\\gjy_byproject\\work\\gmsh_surface_pilot_20261212\\runtime",
+    "--repeats",
+    "1",
+    "--output",
+    "D:\\projects\\gjy_byproject\\results\\gmsh_surface_25_20261212\\meshes\\079\\inspect.json",
+    "--inspect"
+  ]
+}

@@ -148,7 +148,78 @@ def main():
     parser.add_argument('--output-dir', type=Path, default=OUTPUT)
     parser.add_argument('--variant', choices=list(VARIANTS), default='distilled_finetune')
     parser.add_argument('--smoke', action='store_true', help='Two training epochs, no test evaluation')
+    parser.add_argument('--from-scratch', action='store_true',
+                        help='Random initialisation and supervised training without cached assets')
+    parser.add_argument('--hours', type=float, help='Actual optimization hours for long from-scratch training')
+    parser.add_argument('--resume', action='store_true', help='Resume a saved long training run in --output-dir')
+    parser.add_argument('--local', action='store_true', help='Train local face cores with neighboring context')
+    parser.add_argument('--local-core-size', type=int, help='Target faces per local block (default: 20)')
+    parser.add_argument('--window-structure', action='store_true',
+                        help='Add label-free thin-pair and complete-group inputs to fixed-epoch scratch training')
+    parser.add_argument('--no-geometry-skip', action='store_true',
+                        help='Ablate the raw face-attribute skip in fixed-epoch scratch training')
+    parser.add_argument('--geometry-skip', action='store_true',
+                        help='Enable the raw face-attribute skip for a fixed-epoch comparison; default is disabled')
+    parser.add_argument('--data-bundle', type=Path,
+                        help='Use a separately prepared dataset manifest for scratch training')
+    parser.add_argument('--edge-direction', choices=['legacy','neighbor_to_face'],
+                        help='Graph direction for scratch training (default: legacy)')
+    parser.add_argument('--legacy-sampling-weight', type=float, default=1.,
+                        help='Relative sampling weight for legacy25 training patches (default: 1)')
+    parser.add_argument('--validation-only', action='store_true',
+                        help='Evaluate validation only after fixed-epoch scratch training; skip test inference')
     args = parser.parse_args()
+    current_manifest = ACTIVE/'manifest.json'
+    if not args.from_scratch and current_manifest.exists():
+        current = json.loads(current_manifest.read_text(encoding='utf-8'))
+        if current.get('training_method') == 'supervised_local_from_scratch':
+            args.from_scratch = True
+            if args.hours is None and not args.resume:
+                args.local = True
+            if args.output_dir == OUTPUT:
+                args.output_dir = ROOT/'work/local20_training'
+    if args.local_core_size is not None and (not args.local or args.local_core_size < 1):
+        parser.error('--local-core-size requires --local and a positive integer')
+    if args.local and (not args.from_scratch or args.hours is not None or args.resume):
+        parser.error('--local requires --from-scratch and uses the fixed-epoch training path')
+    if args.window_structure and (not args.from_scratch or args.hours is not None or args.resume):
+        parser.error('--window-structure requires fixed-epoch --from-scratch training')
+    if args.no_geometry_skip and (not args.from_scratch or args.hours is not None or args.resume):
+        parser.error('--no-geometry-skip requires fixed-epoch --from-scratch training')
+    if args.geometry_skip and (not args.from_scratch or args.hours is not None or args.resume):
+        parser.error('--geometry-skip requires fixed-epoch --from-scratch training')
+    if args.geometry_skip and args.no_geometry_skip:
+        parser.error('--geometry-skip and --no-geometry-skip cannot be combined')
+    if args.data_bundle is not None and not args.from_scratch:
+        parser.error('--data-bundle requires --from-scratch')
+    if args.edge_direction is not None and (not args.from_scratch or args.hours is not None or args.resume):
+        parser.error('--edge-direction requires fixed-epoch --from-scratch')
+    if not math.isfinite(args.legacy_sampling_weight) or args.legacy_sampling_weight <= 0:
+        parser.error('--legacy-sampling-weight must be positive and finite')
+    if args.legacy_sampling_weight != 1. and not args.local:
+        parser.error('--legacy-sampling-weight requires --local')
+    if args.validation_only and (not args.from_scratch or args.hours is not None or args.resume):
+        parser.error('--validation-only requires fixed-epoch --from-scratch')
+    if args.hours is not None or args.resume:
+        if not args.from_scratch or args.smoke:
+            parser.error('--hours/--resume requires --from-scratch and cannot be used with --smoke')
+        from recognition.train_long import run as run_long
+        extra = {'data_bundle': args.data_bundle} if args.data_bundle is not None else {}
+        return run_long(args.output_dir, hours=args.hours, resume=args.resume, **extra)
+    if args.from_scratch:
+        from recognition.train_scratch import run
+        extra = {'window_structure': True} if args.window_structure else {}
+        extra['preserve_local_geometry'] = args.geometry_skip
+        if args.data_bundle is not None:
+            extra['data_bundle'] = args.data_bundle
+        if args.edge_direction is not None:
+            extra['edge_direction'] = args.edge_direction
+        if args.legacy_sampling_weight != 1.:
+            extra['legacy_sampling_weight'] = args.legacy_sampling_weight
+        if args.validation_only:
+            extra['validation_only'] = True
+        return run(args.output_dir, smoke=args.smoke, local=args.local,
+                   local_core_size=args.local_core_size if args.local_core_size is not None else 20, **extra)
     output = args.output_dir.resolve()
     torch.set_num_threads(4)
     device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
@@ -162,17 +233,17 @@ def main():
             raise ValueError(f'Training asset changed: {name}')
     variants = [args.variant]
     sources = ['recognition/train.py', 'recognition/model.py', 'recognition/graph.py',
-        'recognition/predict.py', 'recognition/recovery.py', 'recognition/postprocess.py']
+        'recognition/predict.py']
     protocol = dict(configuration=CONFIG, variants=variants, smoke=args.smoke, seed=123,
         input_sha256=manifest['input_sha256'], training_assets=asset_manifest,
         source_sha256={name: sha256(ROOT/'python'/name) for name in sources},
         architecture='one shared GNN, one shared 192-to-192 MLP, one 192-to-3 classifier, softmax argmax',
         training='Train-17 real labels plus cached train-only categorical auxiliary logits; no old recognition checkpoint loaded.',
         checkpoint='Fixed epoch 200 for both; no test threshold, checkpoint, or epoch selection.',
-        promotion='Both screened class F1 >= current categorical F1 and foreground mean strictly greater; among eligible candidates choose greatest foreground mean, then fewer background FP.',
+        promotion='No automatic promotion; report raw GNN metrics only.',
         target='Preserve the selected single-three-class formulation and cached-training protocol.',
         scope='Explicit development selection on the known nine-aircraft comparison set; not independent confirmatory evaluation.',
-        postprocessing='Existing fixed recovery and all geometry guards, uniformly applied to all nine aircraft.', official_bundle_replaced=False)
+        postprocessing='None; GNN softmax argmax only.', official_bundle_replaced=False)
     output.mkdir(parents=True, exist_ok=True)
     if (output/'protocol.json').exists():
         if json.loads((output/'protocol.json').read_text(encoding='utf-8')) != protocol:
@@ -211,10 +282,10 @@ def main():
         for relative, expected in done['output_sha256'].items():
             if sha256(folder/'evaluation'/relative) != expected:
                 raise ValueError('Evaluation output changed')
-        for stage in ['raw', 'screened']:
+        for stage in ['raw']:
             summary = json.loads((folder/'evaluation'/f'{stage}_summary.json').read_text(encoding='utf-8'))
             results.append(dict(variant=name, stage=stage, **{k: v for k, v in summary.items() if k != 'confusion'}))
-        print(pd.DataFrame(results[-2:]).to_string(index=False), flush=True)
+        print(pd.DataFrame(results[-1:]).to_string(index=False), flush=True)
     pd.DataFrame(results).to_csv(output/'comparison.csv', index=False)
     for name, expected in protocol['input_sha256'].items():
         if sha256(ACTIVE/name) != expected:

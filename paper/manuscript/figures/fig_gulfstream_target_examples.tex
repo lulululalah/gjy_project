@@ -1,35 +1,29 @@
-\begingroup
-\setlength{\fboxsep}{0pt}
-\setlength{\fboxrule}{0.35pt}
-\newsavebox{\targetInsetBox}
-\newcommand{\targetInset}[1]{%
-  \sbox{\targetInsetBox}{\includegraphics[height=2.35cm]{#1}}%
-  \fbox{\includegraphics[width=\dimexpr\wd\targetInsetBox+2.4pt\relax,height=\dimexpr2.35cm+2.4pt\relax]{#1}}%
-}
-\centering
-\begin{minipage}[t]{0.58\linewidth}
-  \centering
-  \includegraphics[trim=1mm 0 0 0,clip,width=0.99\linewidth]{figures/fig4_gulfstream_overview_main.png}
-  \par\vspace{1mm}{\rmfamily\small (A) Side view}
-\end{minipage}\hfill
-\begin{minipage}[t]{0.38\linewidth}
-  \centering
-  \includegraphics[width=0.99\linewidth]{figures/fig4_gulfstream_overview_top.png}
-  \par\vspace{1mm}{\rmfamily\small (B) Top view}
-\end{minipage}\\[1mm]
-\begin{minipage}[t]{0.30\linewidth}
-  \centering
-  \targetInset{figures/fig4_gulfstream_decal_inset.png}
-  \par\vspace{1mm}{\rmfamily\small (C) Cosmetic feature 1}
-\end{minipage}\hfill
-\begin{minipage}[t]{0.32\linewidth}
-  \centering
-  \targetInset{figures/fig4_gulfstream_window_inset.png}
-  \par\vspace{1mm}{\rmfamily\small (D) Cosmetic feature 2}
-\end{minipage}\hfill
-\begin{minipage}[t]{0.30\linewidth}
-  \centering
-  \targetInset{figures/fig4_gulfstream_rivet_closeup.png}
-  \par\vspace{1mm}{\rmfamily\small (E) Rivet}
-\end{minipage}
+\begingroup\setstretch{1}
+\definecolor{panelCosmetic}{HTML}{F0A042}\definecolor{panelRivet}{HTML}{3C76E6}
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box] (0,16) rectangle (160,-67);
+\node[font=\sffamily\fontsize{8}{9.5}\selectfont] at (80,13) {
+\textcolor[HTML]{CBD0D6}{\rule{2mm}{2mm}} Background\quad
+\textcolor[HTML]{3C76E6}{\rule{2mm}{2mm}} Rivet\quad
+\textcolor[HTML]{F0A042}{\rule{2mm}{2mm}} Cosmetic feature};
+\node[inner sep=0pt] at (19,0) {\aircraftpanel{figures/muted_cad_20261211/unified_20261210/fig1_g280_teaser_iso.png}};
+\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (19,-16) {(A) G280 B-Rep};
+\node[inner sep=0pt] at (60,0) {\aircraftpanel{figures/muted_cad_20261211/unified_20261210/fig1_g280_window_clean.png}};
+\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (60,-16) {(B) Cabin windows};
+\node[inner sep=0pt] at (101,0) {\aircraftpanel{figures/muted_cad_20261211/unified_20261210/fig1_g280_rivet_clean.png}};
+\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (101,-16) {(C) Wing rivet};
+\node[inner sep=0pt] at (142,0) {\aircraftpanel{figures/muted_cad_20261211/unified_20261210/fig1_g280_decal_clean.png}};
+\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (142,-16) {(D) Tail decal};
+\draw[draw=panelCosmetic,line width=.4pt] (14.350041,-2.962503) rectangle (18.287459,-1.350001);
+\node[font=\sffamily\fontsize{6}{7}\selectfont,anchor=south] at (16.318803,-1.350001) {B};
+\draw[draw=panelRivet,line width=.4pt] (22.150041,-7.725004) rectangle (23.425024,-6.487502);
+\node[font=\sffamily\fontsize{6}{7}\selectfont,anchor=south] at (22.787532,-6.487502) {C};
+\draw[draw=panelCosmetic,line width=.4pt] (28.524959,0.975000) rectangle (33.099976,4.200005);
+\node[font=\sffamily\fontsize{6}{7}\selectfont,anchor=south] at (30.812468,4.200005) {D};
+\node[inner sep=0pt] at (60,-38) {\aircraftpanel{figures/gmsh_20261212/095_before_mesh_detail.png}};
+\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (60,-52) {Original mesh};
+\node[inner sep=0pt] at (101,-38) {\aircraftpanel{figures/gmsh_20261212/095_after_mesh_detail.png}};
+\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (101,-52) {Simplified mesh};
+\node[align=center,text width=140mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (80,-63) {(E) Boeing 787: local Gmsh comparison};
+\end{tikzpicture}
 \endgroup

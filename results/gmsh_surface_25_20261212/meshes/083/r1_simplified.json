@@ -1,0 +1,96 @@
+{
+  "step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\27-_DC-10_SolidWorks_stp_igs_DC_10\\final.step",
+  "step_sha256": "8a6ca631348db3bf66477694c2ac66dc8e99fa1a196be23fcfe8e9b65d3f9e40",
+  "gmsh_version": "4.15.2",
+  "status": "SUCCESS",
+  "runs": [
+    {
+      "repeat": 0,
+      "mesh_seconds": 34.09039359999588,
+      "import_seconds": 3.476927700001397,
+      "triangle_count": 134790,
+      "referenced_node_count": 67397,
+      "degenerate_triangle_count": 0,
+      "minimum_angle_deg": 0.10779200505153569,
+      "minimum_angle_p05_deg": 18.612487356634404,
+      "mean_ratio_min": 0.0032585341308086734,
+      "mean_ratio_p05": 0.5124062742940053,
+      "mean_ratio_median": 0.9352931534658755,
+      "adjacent_size_ratio_p95": 1.6240197337183278,
+      "adjacent_size_ratio_max": 48.22532399064411,
+      "adjacent_size_ratio_definition": "max/min equivalent equilateral edge length across each shared triangle edge",
+      "boundary_mesh_edges": 0,
+      "nonmanifold_mesh_edges": 0,
+      "minSICN_min": 0.003258534130763812,
+      "minSICN_p05": 0.5124062742940084
+    }
+  ],
+  "phase": "FINISHED",
+  "import_seconds": 3.476927700001397,
+  "imported_bounds": [
+    -188.6897470036,
+    -30.304246451690002,
+    -447.7323765235,
+    188.68974700363,
+    109.58591901912999,
+    0.0980377972579
+  ],
+  "cad_surface_count": 260,
+  "cad_volume_count": 0,
+  "controls": {
+    "reference_bounds": [
+      -188.69069888729223,
+      -30.305198335382237,
+      -447.73332840719223,
+      188.69069888732224,
+      109.58687090282223,
+      0.09898968095013724
+    ],
+    "reference_diagonal": 602.1131916394687,
+    "level": "medium",
+    "size_max": 13.38029314754375,
+    "size_local": 5.352117259017501,
+    "size_min": 0.1338029314754375,
+    "transition_width": 48.169055331157494,
+    "refinement_regions": [
+      [
+        -188.69069888729223,
+        -30.305198335382237,
+        -447.73332840719223,
+        188.69069888732224,
+        109.58687090282223,
+        -380.55848069397086
+      ],
+      [
+        -188.69069888729223,
+        -30.305198335382237,
+        -67.07585803227121,
+        188.69069888732224,
+        109.58687090282223,
+        0.09898968095013724
+      ]
+    ],
+    "region_policy": "longest-axis end bands, 15% at each end"
+  },
+  "last_mesh_seconds": 34.09039359999588,
+  "mesh_seconds_median": 34.09039359999588,
+  "gmsh_messages": [],
+  "worker_finished": true,
+  "worker_returncode": 0,
+  "worker_wall_seconds": 38.237723400001414,
+  "worker_source_sha256": "282fe795dba2da8581cf0ab1bc71d5ed3e38cd0b86311cbf8c5be29bd54f75b0",
+  "command": [
+    "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+    "-B",
+    "D:\\projects\\gjy_byproject\\results\\gmsh_surface_25_20261212\\source\\gmsh_surface.py",
+    "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\27-_DC-10_SolidWorks_stp_igs_DC_10\\final.step",
+    "--gmsh-module-dir",
+    "D:\\projects\\gjy_byproject\\work\\gmsh_surface_pilot_20261212\\runtime",
+    "--repeats",
+    "1",
+    "--output",
+    "D:\\projects\\gjy_byproject\\results\\gmsh_surface_25_20261212\\meshes\\083\\r1_simplified.json",
+    "--controls",
+    "D:\\projects\\gjy_byproject\\results\\gmsh_surface_25_20261212\\meshes\\083\\controls.json"
+  ]
+}

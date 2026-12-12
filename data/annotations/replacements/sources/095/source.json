@@ -1,0 +1,30 @@
+{
+  "repository": "Mushaf-Khan072/aircraft-cad-portfolio",
+  "commit": "1eb7f8ccb10c38e686d5ee380afb4483785c90bd",
+  "source_url": "https://github.com/Mushaf-Khan072/aircraft-cad-portfolio",
+  "author": "M. Mushaf Khan",
+  "license": "No explicit license found in repository; no redistribution or CC license claimed.",
+  "files": [
+    {
+      "repository_path": "Boeing 787 Dreamliner/Boeing 787 Dreamliner.stp",
+      "local_file": "candidate_787.stp",
+      "url": "https://raw.githubusercontent.com/Mushaf-Khan072/aircraft-cad-portfolio/1eb7f8ccb10c38e686d5ee380afb4483785c90bd/Boeing%20787%20Dreamliner/Boeing%20787%20Dreamliner.stp",
+      "bytes": 4903535,
+      "sha256": "768bd59f5e1b39c5d818fa8063eaeca20fd33c10ee134915fc2b278891d68f3e"
+    },
+    {
+      "repository_path": "Boeing 787 Dreamliner/Boeing 787 Dreamliner - Isometric.png",
+      "local_file": "source_787.png",
+      "url": "https://raw.githubusercontent.com/Mushaf-Khan072/aircraft-cad-portfolio/1eb7f8ccb10c38e686d5ee380afb4483785c90bd/Boeing%20787%20Dreamliner/Boeing%20787%20Dreamliner%20-%20Isometric.png",
+      "bytes": 528878,
+      "sha256": "c620d086ec6c8a7dbd8ee5783d2a0d2b2998809519b65bad6ae8ef01ecc0ae78"
+    },
+    {
+      "repository_path": "README.md",
+      "local_file": "source_README.md",
+      "url": "https://raw.githubusercontent.com/Mushaf-Khan072/aircraft-cad-portfolio/1eb7f8ccb10c38e686d5ee380afb4483785c90bd/README.md",
+      "bytes": 1500,
+      "sha256": "8db98d10353de8221ef68fcecf840383122d2af914ad6241ad2d1b75bf7aee96"
+    }
+  ]
+}

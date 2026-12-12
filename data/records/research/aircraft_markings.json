@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-09",
+  "scope": "量产战斗机的公开外观标识与三维展示模型候选调研；未注入贴花。",
+  "conclusion": "战斗机有风挡和透明座舱罩，也常有涂装或贴花标识；展示纹理不能证明STEP中存在独立标识面。",
+  "aircraft": [
+    {
+      "type": "F-16",
+      "current_indices": [
+        35,
+        36,
+        37,
+        49
+      ],
+      "glazing": "单座或双座泡形座舱罩；按具体型号区分。",
+      "marking": "尾翼贴花与部队标识；座舱罩旁可有人名标识。",
+      "suggestion": "优先参考同一部队、同一架次照片中的尾翼编号或徽记；不要把整片尾翼染色当作贴花。",
+      "sources": [
+        "F16_canopy",
+        "F16_paint",
+        "F16_names"
+      ]
+    },
+    {
+      "type": "F/A-18F Super Hornet",
+      "current_indices": [],
+      "related_indices": [
+        38
+      ],
+      "glazing": "F型为双座版本；长座舱罩。",
+      "marking": "模型厂商提供具体涂装版本的机身、机翼与尾翼贴花定位图。",
+      "suggestion": "Revell图中的VFA-103版本可作为贴花定位参考；现库38号是F/A-18 Hornet，型号与几何不同，不直接套用F型涂装。",
+      "sources": [
+        "F18_service",
+        "F18_kit"
+      ]
+    },
+    {
+      "type": "F-35",
+      "current_indices": [
+        39
+      ],
+      "glazing": "单座战斗机座舱罩；不是客机式成排舷窗。",
+      "marking": "所查AFMC文件列出灰色徽记、单位代号和尾部编号等。",
+      "suggestion": "优先低对比度、小范围标记。所引文件有部队和年代适用范围，不外推为全球所有F-35的统一现行规定。",
+      "sources": [
+        "F35_airframe",
+        "F35_mark"
+      ]
+    },
+    {
+      "type": "Eurofighter Typhoon",
+      "current_indices": [],
+      "glazing": "按单座、双座具体版本匹配座舱罩。",
+      "marking": "RAF资料显示部队标识；具体位置与配色按公开实机照片确定。",
+      "suggestion": "普通服役涂装与展示机、周年纪念涂装分开记录，不能把特殊展示涂装当作该机型默认方案。",
+      "sources": [
+        "Typhoon_service",
+        "Typhoon_airframe"
+      ]
+    },
+    {
+      "type": "Dassault Rafale",
+      "current_indices": [],
+      "glazing": "按C/B/M等具体版本核对单座或双座构型。",
+      "marking": "原厂纸模和实机照片提供国籍圆徽、编号与其他小标记的外观依据。",
+      "suggestion": "先选定法国或具体出口国版本，再确定标识；纸模只作平面布置参考，实机照片用于交叉核对。",
+      "sources": [
+        "Rafale_delivery",
+        "Rafale_layout",
+        "Rafale_photo"
+      ]
+    }
+  ],
+  "model_candidates": [
+    {
+      "type": "F-16",
+      "author": "k.botond431",
+      "url": "https://sketchfab.com/3d-models/f-16-fighting-falcon-f4a4568d8a624026a675090852fb9546",
+      "evidence": "作者页面说明有4K纹理、PBR材质和UV展开。",
+      "license": "具体许可需在下载前核对",
+      "representation": "带纹理的渲染模型候选，文件未下载核验"
+    },
+    {
+      "type": "F-35",
+      "author": "andertan",
+      "url": "https://sketchfab.com/3d-models/lockheed-martin-f35-lightning-ii-db911de503c74285a8d506951df786d6",
+      "evidence": "模型页面列出约8.32万三角形，提供Download入口。",
+      "license": "页面标注CC Attribution",
+      "representation": "三角网格展示模型，未验证B-Rep"
+    },
+    {
+      "type": "Rafale",
+      "author": "andertan",
+      "url": "https://sketchfab.com/3d-models/dassault-rafale-fabb8472bc2e413282c80406b13ff1a7",
+      "evidence": "模型页面列出约1.6万三角形及textured标签，提供Download入口。",
+      "license": "页面标注CC Attribution",
+      "representation": "三角网格展示模型，未验证B-Rep"
+    },
+    {
+      "type": "Rafale",
+      "author": "fauzan_3d / mbooo1",
+      "url": "https://sketchfab.com/3d-models/dassault-rafale-ef444e93505c4310b36e69e894011c66",
+      "evidence": "作者说明使用Blender建模、Substance Painter绘制纹理、Photoshop补充细节；约6.54万三角形。",
+      "license": "页面标注CC Attribution",
+      "representation": "三角网格及纹理展示模型，未验证B-Rep"
+    }
+  ],
+  "sources": {
+    "F16_canopy": [
+      "美国空军：F-16座舱罩",
+      "https://www.osan.af.mil/About-Us/Fact-Sheets/Display/Article/1757435/f-16-fighting-falcon/"
+    ],
+    "F16_paint": [
+      "美国空军：F-16尾翼涂装、贴花及标识",
+      "https://www.af.mil/News/Article-Display/Article/671579/painting-squadron-pride/"
+    ],
+    "F16_names": [
+      "美国空军：座舱罩旁人员姓名标识",
+      "https://www.af.mil/News/Photos/igphoto/2001574537/"
+    ],
+    "F18_service": [
+      "美国海军VFA-103：F/A-18F",
+      "https://www.airlant.usff.navy.mil/vfa103/"
+    ],
+    "F18_kit": [
+      "Revell 04864：F/A-18F模型说明书，第11—12页贴花定位图",
+      "https://downloads.revell.com/Manuals-Modelkits/CM_04864.pdf#page=11"
+    ],
+    "F35_mark": [
+      "AFMC 2023标识文件：F-35条目，印刷第27页",
+      "https://static.e-publishing.af.mil/production/1/afmc/publication/afmci21-105/afmci21-105.pdf#page=27"
+    ],
+    "F35_airframe": [
+      "美国空军：F-35A单座构型实机照片",
+      "https://www.af.mil/News/Photos/igphoto/2003350284/"
+    ],
+    "Typhoon_service": [
+      "RAF Typhoon：第12中队外观标识与照片",
+      "https://www.raf.mod.uk/news/articles/uk-qatari-typhoons-take-off-as-joint-squadron/"
+    ],
+    "Typhoon_airframe": [
+      "RAF：Typhoon FGR4及官方可旋转三维模型",
+      "https://www.raf.mod.uk/aircraft/current-aircraft/typhoon-fgr41/"
+    ],
+    "Rafale_delivery": [
+      "Dassault：Rafale B359交付记录",
+      "https://www.dassault-aviation.com/en/group/press/press-kits/resumption-of-rafale-deliveries-to-france/"
+    ],
+    "Rafale_layout": [
+      "Dassault原厂Rafale C纸模：标记分布参考",
+      "https://www.dassault-aviation.com/wp-content/blogs.dir/1/files/2019/04/Papercraft_Rafale-C_notice_montage.pdf#page=10"
+    ],
+    "Rafale_photo": [
+      "Dassault 2025年报：实机照片参考",
+      "https://www.dassault-aviation.com/wp-content/blogs.dir/2/files/2026/06/2025-Annual-Report.pdf#page=20"
+    ]
+  },
+  "limitations": [
+    "部分模型详情页面直连受限；候选信息来自可检索的作者或模型页面。",
+    "未登录、未下载三维候选文件，下载可达性、实际文件格式、完整程度和标记纹理均未作文件级核验。",
+    "不把这些候选报告为B-Rep合法数据；不自动加入训练库。",
+    "模型厂商贴花定位图不等于原厂飞机CAD；同机型不同国家、部队、批次及涂装应分别核对。"
+  ],
+  "next_step": "优先对现库F-16和F-35选定有照片依据的具体外观版本，再将少量尾翼标识轮廓映射为独立曲面分区，逐个检查B-Rep。"
+}

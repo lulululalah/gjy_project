@@ -3461,33 +3461,33 @@
                   },
                   {
                       "face_id":  577,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  23,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  578,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  23,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  579,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  23,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  580,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  23,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  581,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  23,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  582,
@@ -3497,33 +3497,33 @@
                   },
                   {
                       "face_id":  583,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  36,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  584,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  36,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  585,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  36,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  586,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  36,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  587,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  36,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  588,
@@ -3533,33 +3533,33 @@
                   },
                   {
                       "face_id":  589,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  22,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  590,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  22,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  591,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  22,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  592,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  22,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  593,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  22,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  594,
@@ -3569,33 +3569,33 @@
                   },
                   {
                       "face_id":  595,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  35,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  596,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  35,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  597,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  35,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  598,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  35,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  599,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  35,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  600,
@@ -3605,33 +3605,33 @@
                   },
                   {
                       "face_id":  601,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  21,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  602,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  21,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  603,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  21,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  604,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  21,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  605,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  21,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  606,
@@ -3641,33 +3641,33 @@
                   },
                   {
                       "face_id":  607,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  34,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  608,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  34,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  609,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  34,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  610,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  34,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  611,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  34,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  612,
@@ -3677,33 +3677,33 @@
                   },
                   {
                       "face_id":  613,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  20,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  614,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  20,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  615,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  20,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  616,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  20,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  617,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  20,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  618,
@@ -3713,33 +3713,33 @@
                   },
                   {
                       "face_id":  619,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  33,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  620,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  33,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  621,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  33,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  622,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  33,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  623,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  33,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  624,
@@ -3749,33 +3749,33 @@
                   },
                   {
                       "face_id":  625,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  19,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  626,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  19,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  627,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  19,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  628,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  19,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  629,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  19,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  630,
@@ -3785,33 +3785,33 @@
                   },
                   {
                       "face_id":  631,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  32,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  632,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  32,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  633,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  32,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  634,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  32,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  635,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  32,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  636,
@@ -3821,33 +3821,33 @@
                   },
                   {
                       "face_id":  637,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  18,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  638,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  18,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  639,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  18,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  640,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  18,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  641,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  18,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  642,
@@ -3857,33 +3857,33 @@
                   },
                   {
                       "face_id":  643,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  31,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  644,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  31,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  645,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  31,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  646,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  31,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  647,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  31,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  648,
@@ -3893,33 +3893,33 @@
                   },
                   {
                       "face_id":  649,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  17,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  650,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  17,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  651,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  17,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  652,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  17,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  653,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  17,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  654,
@@ -3929,33 +3929,33 @@
                   },
                   {
                       "face_id":  655,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  30,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  656,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  30,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  657,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  30,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  658,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  30,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  659,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  30,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  660,
@@ -3965,75 +3965,75 @@
                   },
                   {
                       "face_id":  661,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  37,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  662,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  37,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  663,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  37,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  664,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  37,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  665,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  37,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  666,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  37,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  667,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  37,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  668,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  37,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  669,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  37,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  670,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  37,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  671,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  37,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  672,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  37,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  673,
@@ -4049,57 +4049,57 @@
                   },
                   {
                       "face_id":  675,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  24,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  676,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  24,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  677,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  24,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  678,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  24,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  679,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  24,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  680,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  24,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  681,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  24,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  682,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  24,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  683,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  24,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  684,
@@ -4109,75 +4109,75 @@
                   },
                   {
                       "face_id":  685,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  38,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  686,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  38,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  687,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  38,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  688,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  38,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  689,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  38,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  690,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  38,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  691,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  38,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  692,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  38,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  693,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  38,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  694,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  38,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  695,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  38,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  696,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  38,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  697,
@@ -4193,57 +4193,57 @@
                   },
                   {
                       "face_id":  699,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  29,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  700,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  29,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  701,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  29,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  702,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  29,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  703,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  29,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  704,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  29,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  705,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  29,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  706,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  29,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  707,
-                      "semantic":  "background",
-                      "instance_id":  -1,
-                      "operation":  "keep"
+                      "semantic":  "window",
+                      "instance_id":  29,
+                      "operation":  "native_window"
                   },
                   {
                       "face_id":  708,

@@ -1,0 +1,118 @@
+{
+  "crops": [
+    {
+      "model": "airbus",
+      "stage": "before",
+      "source": "figures/muted_cad_20261211/unified_20261210/fig7_airbus_original_overview_fixed.png",
+      "source_sha256": "154b809a731df6882ff2c01c4b0256c758d12ed4dcd7aa0c0011df598e72ba4e",
+      "source_size": [
+        2416,
+        2139
+      ],
+      "normalised_viewport_box": [
+        -0.48865023709343486,
+        -0.4692486475656181,
+        0.48865023709343486,
+        0.4692486475656181
+      ],
+      "crop_box": [
+        162,
+        65,
+        2254,
+        2074
+      ],
+      "output": "figures/figure10_overview_20261211/airbus_before.png",
+      "output_sha256": "e1435c19bba299d553b55708f9df898ce04ae0706ce5a4b170d85432b70028ef",
+      "removed_pixels_pure_white": true,
+      "retained_pixels_unchanged": true
+    },
+    {
+      "model": "airbus",
+      "stage": "after",
+      "source": "figures/unified_20261210/fig7_airbus_rivet_removed_overview_fixed.png",
+      "source_sha256": "5a1d80062daeb75610cc04efadc660955c551fd04cf9f1229929286c60809309",
+      "source_size": [
+        2400,
+        2100
+      ],
+      "normalised_viewport_box": [
+        -0.48865023709343486,
+        -0.4692486475656181,
+        0.48865023709343486,
+        0.4692486475656181
+      ],
+      "crop_box": [
+        173,
+        64,
+        2227,
+        2036
+      ],
+      "output": "figures/figure10_overview_20261211/airbus_after.png",
+      "output_sha256": "8d6081dc7e6aa550d219b5f701ee501cf1612e9925c0282cc67df2a9ce005c09",
+      "removed_pixels_pure_white": true,
+      "retained_pixels_unchanged": true
+    },
+    {
+      "model": "cessna",
+      "stage": "before",
+      "source": "figures/muted_cad_20261211/unified_20261210/fig7_cessna_original_overview_fixed.png",
+      "source_sha256": "92fdd2d28ddd77e7bd6bcf7ff855265bbc488290a307ddca7b78bf91872daf84",
+      "source_size": [
+        2400,
+        2100
+      ],
+      "normalised_viewport_box": [
+        -0.5352380952380952,
+        -0.15333333333333335,
+        0.5352380952380952,
+        0.15333333333333335
+      ],
+      "crop_box": [
+        76,
+        728,
+        2324,
+        1372
+      ],
+      "output": "figures/figure10_overview_20261211/cessna_before.png",
+      "output_sha256": "949e9026a92ebf75a6b5fda18ff9670a172173737cc68cd996a1e16b31ebb1f6",
+      "removed_pixels_pure_white": true,
+      "retained_pixels_unchanged": true
+    },
+    {
+      "model": "cessna",
+      "stage": "after",
+      "source": "figures/unified_20261210/fig7_cessna_rivet_removed_overview_fixed.png",
+      "source_sha256": "bf3b9bf2e5b9eb7ca2c526ed737e68eb8b58dd03d7c50369cc41475766a6c779",
+      "source_size": [
+        2400,
+        2100
+      ],
+      "normalised_viewport_box": [
+        -0.5352380952380952,
+        -0.15333333333333335,
+        0.5352380952380952,
+        0.15333333333333335
+      ],
+      "crop_box": [
+        76,
+        728,
+        2324,
+        1372
+      ],
+      "output": "figures/figure10_overview_20261211/cessna_after.png",
+      "output_sha256": "623c9ef2d89e211466555f1e5ebda1ed90fe2ffb9bb06e3a22cad2b7abbcf37f",
+      "removed_pixels_pure_white": true,
+      "retained_pixels_unchanged": true
+    }
+  ],
+  "overview_column_mm": 70,
+  "overview_viewport_mm": [
+    68,
+    36
+  ],
+  "detail_viewport_mm": [
+    27,
+    16
+  ],
+  "geometry_modified": false
+}

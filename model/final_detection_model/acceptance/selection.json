@@ -1,0 +1,8 @@
+{
+  "status": "SELECTED",
+  "authority": "User requested switching to the no-geometry-skip model after the ablation.",
+  "ablation": "work/geometry_skip_ablation_seed123_20261211/comparison.json",
+  "checkpoint_sha256": "a7f9cff8067646fc8ec603061b1af923fa6c2cee178c3ae374104957d3cabd08",
+  "single_seed": true,
+  "architecture_selected_using_developmental_test_scores": true
+}

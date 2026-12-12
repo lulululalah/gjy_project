@@ -1,0 +1,26 @@
+﻿split,model_name,csv_faces,json_faces,missing_ids,extra_ids,mismatched_face_ids,mismatch_count,small_feature_faces
+train,116-TBF stp_TBM-1 Avenger v1_wing_rivets.step,841,841,,,,0,15
+train,144-P-80A Shooting Star STP STL_P-80A Shooting Star v1_wing_rivets_decals.step,932,932,,,,0,12
+train,1_wing_rivets_decals.step,9220,9220,,,,0,18
+train,221-cessna-model-grand-caravan STP_cessn CARAVAN v13_wing_rivets_decals.step,3942,3942,,,,0,30
+train,237-an-124 STP STL_Antonov An-124 Rusian v2_wing_rivets_decals.step,994,994,,,,0,5
+train,245-A-10 fairchild republic stp igs_A-10_wing_rivets_decals.step,8502,8502,,,,0,19
+train,4-20 xi-an y20 STP STL_Xian Y-20 v3_wing_rivets.step,357,357,,,,0,17
+train,6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step,4708,4708,,,,0,66
+train,68- KC46 pegasus STP STL_Boeing KC-46 Peguses v4_wing_rivets.step,1113,1113,,,,0,39
+train,80- 777-300 SolidWorks stp igs_B777_wing_rivets.step,834,834,,,,0,521
+train,91- 737-800 stp 3dm_737_wing_rivets.step,1564,1564,,,,0,376
+train,95- 737-800-4 CREO STP_boeing_737_cj_wing_rivets.step,3578,3578,,,,0,466
+train,A220 v14_wing_rivets.step,2589,2589,,,,0,113
+train,CRJ-900_wing_rivets.step,999,999,,,,0,411
+train,MD-11F_wing_rivets.step,1302,1302,,,,0,775
+train,Tu-134.step,2950,2950,,,,0,67
+train,c295 1 v14q_wing_rivets.step,3670,3670,,,,0,308
+test,109-ww1-standart-e-1-aircraft CATIA STP_standart-e1_wing_rivets_decals.step,1244,1244,,,,0,1
+test,27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.step,287,287,,,,0,119
+test,87- 747-400 stp_beoing 747-400 v6_wing_rivets.stp,1432,1432,,,,0,244
+test,AULIRA 2_wing_rivets.step,370,370,,,,0,100
+test,Airbus_wing_rivets.step,1775,1775,,,,0,904
+test,Airplane body_wing_rivets.step,708,708,,,,0,20
+test,Cessna Citation 2_wing_rivets.step,312,312,,,,0,19
+test,Gulfstream G280 v17_wing_rivets.step,668,668,,,,0,36

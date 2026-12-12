@@ -1,0 +1,3528 @@
+{
+  "dataset_id": "003",
+  "model_id": "aircraft_003_windows",
+  "base_model": "aircraft_003_source.step",
+  "output_step": "data\\plane_model\\after_two\\aircraft_003_windows.step",
+  "step_sha256": "0551dcff442f668a6eb1a5e08c67a06f24b97a1fa24b448f82ad652cd2dd415c",
+  "face_order": "OCCT unique FACE map, one-based; verified against current C++ export",
+  "class_map": {
+    "background": 0,
+    "rivet": 1,
+    "surface_feature": 2
+  },
+  "annotation_origin": "User-approved admission of reviewed window/type-text face partitions",
+  "synthetic_enhancement": true,
+  "faces": [
+    {
+      "face_id": 1,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 2,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 3,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 4,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 5,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 6,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 7,
+      "semantic": "surface_feature",
+      "instance_id": 1,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 8,
+      "semantic": "surface_feature",
+      "instance_id": 2,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 9,
+      "semantic": "surface_feature",
+      "instance_id": 3,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 10,
+      "semantic": "surface_feature",
+      "instance_id": 4,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 11,
+      "semantic": "surface_feature",
+      "instance_id": 5,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 12,
+      "semantic": "surface_feature",
+      "instance_id": 6,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 13,
+      "semantic": "surface_feature",
+      "instance_id": 7,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 14,
+      "semantic": "surface_feature",
+      "instance_id": 8,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 15,
+      "semantic": "surface_feature",
+      "instance_id": 9,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 16,
+      "semantic": "surface_feature",
+      "instance_id": 10,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 17,
+      "semantic": "surface_feature",
+      "instance_id": 11,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 18,
+      "semantic": "surface_feature",
+      "instance_id": 12,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 19,
+      "semantic": "surface_feature",
+      "instance_id": 13,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 20,
+      "semantic": "surface_feature",
+      "instance_id": 14,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 21,
+      "semantic": "surface_feature",
+      "instance_id": 15,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 22,
+      "semantic": "surface_feature",
+      "instance_id": 16,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 23,
+      "semantic": "surface_feature",
+      "instance_id": 17,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 24,
+      "semantic": "surface_feature",
+      "instance_id": 18,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 25,
+      "semantic": "surface_feature",
+      "instance_id": 19,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 26,
+      "semantic": "surface_feature",
+      "instance_id": 20,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 27,
+      "semantic": "surface_feature",
+      "instance_id": 21,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 28,
+      "semantic": "surface_feature",
+      "instance_id": 22,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 29,
+      "semantic": "surface_feature",
+      "instance_id": 23,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 30,
+      "semantic": "surface_feature",
+      "instance_id": 24,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 31,
+      "semantic": "surface_feature",
+      "instance_id": 25,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 32,
+      "semantic": "surface_feature",
+      "instance_id": 26,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 33,
+      "semantic": "surface_feature",
+      "instance_id": 27,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 34,
+      "semantic": "surface_feature",
+      "instance_id": 28,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 35,
+      "semantic": "surface_feature",
+      "instance_id": 29,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 36,
+      "semantic": "surface_feature",
+      "instance_id": 30,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 37,
+      "semantic": "surface_feature",
+      "instance_id": 31,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 38,
+      "semantic": "surface_feature",
+      "instance_id": 32,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 39,
+      "semantic": "surface_feature",
+      "instance_id": 33,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 40,
+      "semantic": "surface_feature",
+      "instance_id": 34,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 41,
+      "semantic": "surface_feature",
+      "instance_id": 35,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 42,
+      "semantic": "surface_feature",
+      "instance_id": 36,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 43,
+      "semantic": "surface_feature",
+      "instance_id": 37,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 44,
+      "semantic": "surface_feature",
+      "instance_id": 38,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 45,
+      "semantic": "surface_feature",
+      "instance_id": 39,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 46,
+      "semantic": "surface_feature",
+      "instance_id": 40,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 47,
+      "semantic": "surface_feature",
+      "instance_id": 41,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 48,
+      "semantic": "surface_feature",
+      "instance_id": 42,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 49,
+      "semantic": "surface_feature",
+      "instance_id": 43,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 50,
+      "semantic": "surface_feature",
+      "instance_id": 44,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 51,
+      "semantic": "surface_feature",
+      "instance_id": 45,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 52,
+      "semantic": "surface_feature",
+      "instance_id": 46,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 53,
+      "semantic": "surface_feature",
+      "instance_id": 47,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 54,
+      "semantic": "surface_feature",
+      "instance_id": 48,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 55,
+      "semantic": "surface_feature",
+      "instance_id": 49,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 56,
+      "semantic": "surface_feature",
+      "instance_id": 50,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 57,
+      "semantic": "surface_feature",
+      "instance_id": 51,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 58,
+      "semantic": "surface_feature",
+      "instance_id": 52,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 59,
+      "semantic": "surface_feature",
+      "instance_id": 53,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 60,
+      "semantic": "surface_feature",
+      "instance_id": 54,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 61,
+      "semantic": "surface_feature",
+      "instance_id": 55,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 62,
+      "semantic": "surface_feature",
+      "instance_id": 56,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 63,
+      "semantic": "surface_feature",
+      "instance_id": 57,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 64,
+      "semantic": "surface_feature",
+      "instance_id": 58,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 65,
+      "semantic": "surface_feature",
+      "instance_id": 59,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 66,
+      "semantic": "surface_feature",
+      "instance_id": 60,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 67,
+      "semantic": "surface_feature",
+      "instance_id": 61,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 68,
+      "semantic": "surface_feature",
+      "instance_id": 62,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 69,
+      "semantic": "surface_feature",
+      "instance_id": 63,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 70,
+      "semantic": "surface_feature",
+      "instance_id": 64,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 71,
+      "semantic": "surface_feature",
+      "instance_id": 65,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 72,
+      "semantic": "surface_feature",
+      "instance_id": 66,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 73,
+      "semantic": "surface_feature",
+      "instance_id": 67,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 74,
+      "semantic": "surface_feature",
+      "instance_id": 68,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 75,
+      "semantic": "surface_feature",
+      "instance_id": 69,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 76,
+      "semantic": "surface_feature",
+      "instance_id": 70,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 77,
+      "semantic": "surface_feature",
+      "instance_id": 71,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 78,
+      "semantic": "surface_feature",
+      "instance_id": 72,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 79,
+      "semantic": "surface_feature",
+      "instance_id": 73,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 80,
+      "semantic": "surface_feature",
+      "instance_id": 74,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 81,
+      "semantic": "surface_feature",
+      "instance_id": 75,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 82,
+      "semantic": "surface_feature",
+      "instance_id": 76,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 83,
+      "semantic": "surface_feature",
+      "instance_id": 77,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 84,
+      "semantic": "surface_feature",
+      "instance_id": 78,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 85,
+      "semantic": "surface_feature",
+      "instance_id": 79,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 86,
+      "semantic": "surface_feature",
+      "instance_id": 80,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 87,
+      "semantic": "surface_feature",
+      "instance_id": 81,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 88,
+      "semantic": "surface_feature",
+      "instance_id": 82,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 89,
+      "semantic": "surface_feature",
+      "instance_id": 83,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 90,
+      "semantic": "surface_feature",
+      "instance_id": 84,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 91,
+      "semantic": "surface_feature",
+      "instance_id": 85,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 92,
+      "semantic": "surface_feature",
+      "instance_id": 86,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 93,
+      "semantic": "surface_feature",
+      "instance_id": 87,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 94,
+      "semantic": "surface_feature",
+      "instance_id": 88,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 95,
+      "semantic": "surface_feature",
+      "instance_id": 89,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 96,
+      "semantic": "surface_feature",
+      "instance_id": 90,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 97,
+      "semantic": "surface_feature",
+      "instance_id": 91,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 98,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 99,
+      "semantic": "surface_feature",
+      "instance_id": 92,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 100,
+      "semantic": "surface_feature",
+      "instance_id": 93,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 101,
+      "semantic": "surface_feature",
+      "instance_id": 94,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 102,
+      "semantic": "surface_feature",
+      "instance_id": 95,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 103,
+      "semantic": "surface_feature",
+      "instance_id": 96,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 104,
+      "semantic": "surface_feature",
+      "instance_id": 97,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 105,
+      "semantic": "surface_feature",
+      "instance_id": 98,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 106,
+      "semantic": "surface_feature",
+      "instance_id": 99,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 107,
+      "semantic": "surface_feature",
+      "instance_id": 100,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 108,
+      "semantic": "surface_feature",
+      "instance_id": 101,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 109,
+      "semantic": "surface_feature",
+      "instance_id": 102,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 110,
+      "semantic": "surface_feature",
+      "instance_id": 103,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 111,
+      "semantic": "surface_feature",
+      "instance_id": 104,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 112,
+      "semantic": "surface_feature",
+      "instance_id": 105,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 113,
+      "semantic": "surface_feature",
+      "instance_id": 106,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 114,
+      "semantic": "surface_feature",
+      "instance_id": 107,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 115,
+      "semantic": "surface_feature",
+      "instance_id": 108,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 116,
+      "semantic": "surface_feature",
+      "instance_id": 109,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 117,
+      "semantic": "surface_feature",
+      "instance_id": 110,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 118,
+      "semantic": "surface_feature",
+      "instance_id": 111,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 119,
+      "semantic": "surface_feature",
+      "instance_id": 112,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 120,
+      "semantic": "surface_feature",
+      "instance_id": 113,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 121,
+      "semantic": "surface_feature",
+      "instance_id": 114,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 122,
+      "semantic": "surface_feature",
+      "instance_id": 115,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 123,
+      "semantic": "surface_feature",
+      "instance_id": 116,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 124,
+      "semantic": "surface_feature",
+      "instance_id": 117,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 125,
+      "semantic": "surface_feature",
+      "instance_id": 118,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 126,
+      "semantic": "surface_feature",
+      "instance_id": 119,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 127,
+      "semantic": "surface_feature",
+      "instance_id": 120,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 128,
+      "semantic": "surface_feature",
+      "instance_id": 121,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 129,
+      "semantic": "surface_feature",
+      "instance_id": 122,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 130,
+      "semantic": "surface_feature",
+      "instance_id": 123,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 131,
+      "semantic": "surface_feature",
+      "instance_id": 124,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 132,
+      "semantic": "surface_feature",
+      "instance_id": 125,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 133,
+      "semantic": "surface_feature",
+      "instance_id": 126,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 134,
+      "semantic": "surface_feature",
+      "instance_id": 127,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 135,
+      "semantic": "surface_feature",
+      "instance_id": 128,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 136,
+      "semantic": "surface_feature",
+      "instance_id": 129,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 137,
+      "semantic": "surface_feature",
+      "instance_id": 130,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 138,
+      "semantic": "surface_feature",
+      "instance_id": 131,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 139,
+      "semantic": "surface_feature",
+      "instance_id": 132,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 140,
+      "semantic": "surface_feature",
+      "instance_id": 133,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 141,
+      "semantic": "surface_feature",
+      "instance_id": 134,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 142,
+      "semantic": "surface_feature",
+      "instance_id": 135,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 143,
+      "semantic": "surface_feature",
+      "instance_id": 136,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 144,
+      "semantic": "surface_feature",
+      "instance_id": 137,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 145,
+      "semantic": "surface_feature",
+      "instance_id": 138,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 146,
+      "semantic": "surface_feature",
+      "instance_id": 139,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 147,
+      "semantic": "surface_feature",
+      "instance_id": 140,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 148,
+      "semantic": "surface_feature",
+      "instance_id": 141,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 149,
+      "semantic": "surface_feature",
+      "instance_id": 142,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 150,
+      "semantic": "surface_feature",
+      "instance_id": 143,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 151,
+      "semantic": "surface_feature",
+      "instance_id": 144,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 152,
+      "semantic": "surface_feature",
+      "instance_id": 145,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 153,
+      "semantic": "surface_feature",
+      "instance_id": 146,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 154,
+      "semantic": "surface_feature",
+      "instance_id": 147,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 155,
+      "semantic": "surface_feature",
+      "instance_id": 148,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 156,
+      "semantic": "surface_feature",
+      "instance_id": 149,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 157,
+      "semantic": "surface_feature",
+      "instance_id": 150,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 158,
+      "semantic": "surface_feature",
+      "instance_id": 151,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 159,
+      "semantic": "surface_feature",
+      "instance_id": 152,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 160,
+      "semantic": "surface_feature",
+      "instance_id": 153,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 161,
+      "semantic": "surface_feature",
+      "instance_id": 154,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 162,
+      "semantic": "surface_feature",
+      "instance_id": 155,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 163,
+      "semantic": "surface_feature",
+      "instance_id": 156,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 164,
+      "semantic": "surface_feature",
+      "instance_id": 157,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 165,
+      "semantic": "surface_feature",
+      "instance_id": 158,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 166,
+      "semantic": "surface_feature",
+      "instance_id": 159,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 167,
+      "semantic": "surface_feature",
+      "instance_id": 160,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 168,
+      "semantic": "surface_feature",
+      "instance_id": 161,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 169,
+      "semantic": "surface_feature",
+      "instance_id": 162,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 170,
+      "semantic": "surface_feature",
+      "instance_id": 163,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 171,
+      "semantic": "surface_feature",
+      "instance_id": 164,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 172,
+      "semantic": "surface_feature",
+      "instance_id": 165,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 173,
+      "semantic": "surface_feature",
+      "instance_id": 166,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 174,
+      "semantic": "surface_feature",
+      "instance_id": 167,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 175,
+      "semantic": "surface_feature",
+      "instance_id": 168,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 176,
+      "semantic": "surface_feature",
+      "instance_id": 169,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 177,
+      "semantic": "surface_feature",
+      "instance_id": 170,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 178,
+      "semantic": "surface_feature",
+      "instance_id": 171,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 179,
+      "semantic": "surface_feature",
+      "instance_id": 172,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 180,
+      "semantic": "surface_feature",
+      "instance_id": 173,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 181,
+      "semantic": "surface_feature",
+      "instance_id": 174,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 182,
+      "semantic": "surface_feature",
+      "instance_id": 175,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 183,
+      "semantic": "surface_feature",
+      "instance_id": 176,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 184,
+      "semantic": "surface_feature",
+      "instance_id": 177,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 185,
+      "semantic": "surface_feature",
+      "instance_id": 178,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 186,
+      "semantic": "surface_feature",
+      "instance_id": 179,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 187,
+      "semantic": "surface_feature",
+      "instance_id": 180,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 188,
+      "semantic": "surface_feature",
+      "instance_id": 181,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 189,
+      "semantic": "surface_feature",
+      "instance_id": 182,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 190,
+      "semantic": "surface_feature",
+      "instance_id": 183,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 191,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 192,
+      "semantic": "surface_feature",
+      "instance_id": 184,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 193,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 194,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 195,
+      "semantic": "surface_feature",
+      "instance_id": 185,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 196,
+      "semantic": "surface_feature",
+      "instance_id": 186,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 197,
+      "semantic": "surface_feature",
+      "instance_id": 187,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 198,
+      "semantic": "surface_feature",
+      "instance_id": 188,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 199,
+      "semantic": "surface_feature",
+      "instance_id": 189,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 200,
+      "semantic": "surface_feature",
+      "instance_id": 190,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 201,
+      "semantic": "surface_feature",
+      "instance_id": 191,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 202,
+      "semantic": "surface_feature",
+      "instance_id": 192,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 203,
+      "semantic": "surface_feature",
+      "instance_id": 193,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 204,
+      "semantic": "surface_feature",
+      "instance_id": 194,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 205,
+      "semantic": "surface_feature",
+      "instance_id": 195,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 206,
+      "semantic": "surface_feature",
+      "instance_id": 196,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 207,
+      "semantic": "surface_feature",
+      "instance_id": 197,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 208,
+      "semantic": "surface_feature",
+      "instance_id": 198,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 209,
+      "semantic": "surface_feature",
+      "instance_id": 199,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 210,
+      "semantic": "surface_feature",
+      "instance_id": 200,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 211,
+      "semantic": "surface_feature",
+      "instance_id": 201,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 212,
+      "semantic": "surface_feature",
+      "instance_id": 202,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 213,
+      "semantic": "surface_feature",
+      "instance_id": 203,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 214,
+      "semantic": "surface_feature",
+      "instance_id": 204,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 215,
+      "semantic": "surface_feature",
+      "instance_id": 205,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 216,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 217,
+      "semantic": "surface_feature",
+      "instance_id": 206,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 218,
+      "semantic": "surface_feature",
+      "instance_id": 207,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 219,
+      "semantic": "surface_feature",
+      "instance_id": 208,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 220,
+      "semantic": "surface_feature",
+      "instance_id": 209,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 221,
+      "semantic": "surface_feature",
+      "instance_id": 210,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 222,
+      "semantic": "surface_feature",
+      "instance_id": 211,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 223,
+      "semantic": "surface_feature",
+      "instance_id": 212,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 224,
+      "semantic": "surface_feature",
+      "instance_id": 213,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 225,
+      "semantic": "surface_feature",
+      "instance_id": 214,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 226,
+      "semantic": "surface_feature",
+      "instance_id": 215,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 227,
+      "semantic": "surface_feature",
+      "instance_id": 216,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 228,
+      "semantic": "surface_feature",
+      "instance_id": 217,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 229,
+      "semantic": "surface_feature",
+      "instance_id": 218,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 230,
+      "semantic": "surface_feature",
+      "instance_id": 219,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 231,
+      "semantic": "surface_feature",
+      "instance_id": 220,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 232,
+      "semantic": "surface_feature",
+      "instance_id": 221,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 233,
+      "semantic": "surface_feature",
+      "instance_id": 222,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 234,
+      "semantic": "surface_feature",
+      "instance_id": 223,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 235,
+      "semantic": "surface_feature",
+      "instance_id": 224,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 236,
+      "semantic": "surface_feature",
+      "instance_id": 225,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 237,
+      "semantic": "surface_feature",
+      "instance_id": 226,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 238,
+      "semantic": "surface_feature",
+      "instance_id": 227,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 239,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 240,
+      "semantic": "surface_feature",
+      "instance_id": 228,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 241,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 242,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 243,
+      "semantic": "surface_feature",
+      "instance_id": 229,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 244,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 245,
+      "semantic": "surface_feature",
+      "instance_id": 230,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 246,
+      "semantic": "surface_feature",
+      "instance_id": 231,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 247,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 248,
+      "semantic": "surface_feature",
+      "instance_id": 232,
+      "operation": "remove_surface_feature"
+    },
+    {
+      "face_id": 249,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 250,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 251,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 252,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 253,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 254,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 255,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 256,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 257,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 258,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 259,
+      "semantic": "rivet",
+      "instance_id": 242,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 260,
+      "semantic": "rivet",
+      "instance_id": 243,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 261,
+      "semantic": "rivet",
+      "instance_id": 244,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 262,
+      "semantic": "rivet",
+      "instance_id": 245,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 263,
+      "semantic": "rivet",
+      "instance_id": 245,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 264,
+      "semantic": "rivet",
+      "instance_id": 245,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 265,
+      "semantic": "rivet",
+      "instance_id": 245,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 266,
+      "semantic": "rivet",
+      "instance_id": 245,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 267,
+      "semantic": "rivet",
+      "instance_id": 245,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 268,
+      "semantic": "rivet",
+      "instance_id": 246,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 269,
+      "semantic": "rivet",
+      "instance_id": 247,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 270,
+      "semantic": "rivet",
+      "instance_id": 248,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 271,
+      "semantic": "rivet",
+      "instance_id": 249,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 272,
+      "semantic": "rivet",
+      "instance_id": 249,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 273,
+      "semantic": "rivet",
+      "instance_id": 249,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 274,
+      "semantic": "rivet",
+      "instance_id": 249,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 275,
+      "semantic": "rivet",
+      "instance_id": 249,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 276,
+      "semantic": "rivet",
+      "instance_id": 249,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 277,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 278,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 279,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 280,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 281,
+      "semantic": "rivet",
+      "instance_id": 234,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 282,
+      "semantic": "rivet",
+      "instance_id": 235,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 283,
+      "semantic": "rivet",
+      "instance_id": 236,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 284,
+      "semantic": "rivet",
+      "instance_id": 237,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 285,
+      "semantic": "rivet",
+      "instance_id": 237,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 286,
+      "semantic": "rivet",
+      "instance_id": 237,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 287,
+      "semantic": "rivet",
+      "instance_id": 237,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 288,
+      "semantic": "rivet",
+      "instance_id": 237,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 289,
+      "semantic": "rivet",
+      "instance_id": 237,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 290,
+      "semantic": "rivet",
+      "instance_id": 238,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 291,
+      "semantic": "rivet",
+      "instance_id": 239,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 292,
+      "semantic": "rivet",
+      "instance_id": 240,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 293,
+      "semantic": "rivet",
+      "instance_id": 241,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 294,
+      "semantic": "rivet",
+      "instance_id": 241,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 295,
+      "semantic": "rivet",
+      "instance_id": 241,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 296,
+      "semantic": "rivet",
+      "instance_id": 241,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 297,
+      "semantic": "rivet",
+      "instance_id": 241,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 298,
+      "semantic": "rivet",
+      "instance_id": 241,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 299,
+      "semantic": "rivet",
+      "instance_id": 242,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 300,
+      "semantic": "rivet",
+      "instance_id": 243,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 301,
+      "semantic": "rivet",
+      "instance_id": 244,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 302,
+      "semantic": "rivet",
+      "instance_id": 245,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 303,
+      "semantic": "rivet",
+      "instance_id": 246,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 304,
+      "semantic": "rivet",
+      "instance_id": 247,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 305,
+      "semantic": "rivet",
+      "instance_id": 248,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 306,
+      "semantic": "rivet",
+      "instance_id": 249,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 307,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 308,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 309,
+      "semantic": "rivet",
+      "instance_id": 234,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 310,
+      "semantic": "rivet",
+      "instance_id": 235,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 311,
+      "semantic": "rivet",
+      "instance_id": 236,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 312,
+      "semantic": "rivet",
+      "instance_id": 237,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 313,
+      "semantic": "rivet",
+      "instance_id": 238,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 314,
+      "semantic": "rivet",
+      "instance_id": 239,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 315,
+      "semantic": "rivet",
+      "instance_id": 240,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 316,
+      "semantic": "rivet",
+      "instance_id": 241,
+      "operation": "remove_protrusion"
+    },
+    {
+      "face_id": 317,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 318,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 319,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 320,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 321,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 322,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 323,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 324,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 325,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 326,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 327,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 328,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 329,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 330,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 331,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 332,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 333,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 334,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 335,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 336,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 337,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 338,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 339,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 340,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 341,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 342,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 343,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 344,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 345,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 346,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 347,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 348,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 349,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 350,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 351,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 352,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 353,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 354,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 355,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 356,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 357,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 358,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 359,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 360,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 361,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    },
+    {
+      "face_id": 362,
+      "semantic": "background",
+      "instance_id": -1,
+      "operation": "keep"
+    }
+  ],
+  "instances": [
+    {
+      "instance_id": 1,
+      "name": "cockpit_-1_1",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 2,
+      "name": "cockpit_-1_2",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 3,
+      "name": "cabin_deck1_-1_001",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 4,
+      "name": "cabin_deck1_-1_002",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 5,
+      "name": "cabin_deck1_-1_003",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 6,
+      "name": "cabin_deck1_-1_004",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 7,
+      "name": "cabin_deck1_-1_005",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 8,
+      "name": "cabin_deck1_-1_006",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 9,
+      "name": "cabin_deck1_-1_007",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 10,
+      "name": "cabin_deck1_-1_008",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 11,
+      "name": "cabin_deck1_-1_009",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 12,
+      "name": "cabin_deck1_-1_010",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 13,
+      "name": "cabin_deck1_-1_011",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 14,
+      "name": "cabin_deck1_-1_012",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 15,
+      "name": "cabin_deck1_-1_013",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 16,
+      "name": "cabin_deck1_-1_014",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 17,
+      "name": "cabin_deck1_-1_015",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 18,
+      "name": "cabin_deck1_-1_016",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 19,
+      "name": "cabin_deck1_-1_017",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 20,
+      "name": "cabin_deck1_-1_018",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 21,
+      "name": "cabin_deck1_-1_019",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 22,
+      "name": "cabin_deck1_-1_020",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 23,
+      "name": "cabin_deck1_-1_021",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 24,
+      "name": "cabin_deck1_-1_022",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 25,
+      "name": "cabin_deck1_-1_023",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 26,
+      "name": "cabin_deck1_-1_024",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 27,
+      "name": "cabin_deck1_-1_025",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 28,
+      "name": "cabin_deck1_-1_026",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 29,
+      "name": "cabin_deck1_-1_027",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 30,
+      "name": "cabin_deck1_-1_028",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 31,
+      "name": "cabin_deck1_-1_029",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 32,
+      "name": "cabin_deck1_-1_030",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 33,
+      "name": "cabin_deck1_-1_031",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 34,
+      "name": "cabin_deck1_-1_032",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 35,
+      "name": "cabin_deck1_-1_033",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 36,
+      "name": "cabin_deck1_-1_034",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 37,
+      "name": "cabin_deck1_-1_035",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 38,
+      "name": "cabin_deck1_-1_036",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 39,
+      "name": "cabin_deck1_-1_037",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 40,
+      "name": "cabin_deck1_-1_038",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 41,
+      "name": "cabin_deck1_-1_039",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 42,
+      "name": "cabin_deck1_-1_040",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 43,
+      "name": "cabin_deck1_-1_041",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 44,
+      "name": "cabin_deck1_-1_042",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 45,
+      "name": "cabin_deck1_-1_043",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 46,
+      "name": "cabin_deck1_-1_044",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 47,
+      "name": "cabin_deck1_-1_045",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 48,
+      "name": "cabin_deck1_-1_046",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 49,
+      "name": "cabin_deck1_-1_047",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 50,
+      "name": "cabin_deck2_-1_001",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 51,
+      "name": "cabin_deck2_-1_002",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 52,
+      "name": "cabin_deck2_-1_003",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 53,
+      "name": "cabin_deck2_-1_004",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 54,
+      "name": "cabin_deck2_-1_005",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 55,
+      "name": "cabin_deck2_-1_006",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 56,
+      "name": "cabin_deck2_-1_007",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 57,
+      "name": "cabin_deck2_-1_008",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 58,
+      "name": "cabin_deck2_-1_009",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 59,
+      "name": "cabin_deck2_-1_010",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 60,
+      "name": "cabin_deck2_-1_011",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 61,
+      "name": "cabin_deck2_-1_012",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 62,
+      "name": "cabin_deck2_-1_013",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 63,
+      "name": "cabin_deck2_-1_014",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 64,
+      "name": "cabin_deck2_-1_015",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 65,
+      "name": "cabin_deck2_-1_016",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 66,
+      "name": "cabin_deck2_-1_017",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 67,
+      "name": "cabin_deck2_-1_018",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 68,
+      "name": "cabin_deck2_-1_019",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 69,
+      "name": "cabin_deck2_-1_020",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 70,
+      "name": "cabin_deck2_-1_021",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 71,
+      "name": "cabin_deck2_-1_022",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 72,
+      "name": "cabin_deck2_-1_023",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 73,
+      "name": "cabin_deck2_-1_024",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 74,
+      "name": "cabin_deck2_-1_025",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 75,
+      "name": "cabin_deck2_-1_026",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 76,
+      "name": "cabin_deck2_-1_027",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 77,
+      "name": "cabin_deck2_-1_028",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 78,
+      "name": "cabin_deck2_-1_029",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 79,
+      "name": "cabin_deck2_-1_030",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 80,
+      "name": "cabin_deck2_-1_031",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 81,
+      "name": "cabin_deck2_-1_032",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 82,
+      "name": "cabin_deck2_-1_033",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 83,
+      "name": "cabin_deck2_-1_034",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 84,
+      "name": "cabin_deck2_-1_035",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 85,
+      "name": "cabin_deck2_-1_036",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 86,
+      "name": "cabin_deck2_-1_037",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 87,
+      "name": "cabin_deck2_-1_038",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 88,
+      "name": "cabin_deck2_-1_039",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 89,
+      "name": "cabin_deck2_-1_040",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 90,
+      "name": "cabin_deck2_-1_041",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 91,
+      "name": "cabin_deck2_-1_042",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 92,
+      "name": "cabin_deck2_-1_043",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 93,
+      "name": "cockpit_+1_1",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 94,
+      "name": "cockpit_+1_2",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 95,
+      "name": "cabin_deck1_+1_001",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 96,
+      "name": "cabin_deck1_+1_002",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 97,
+      "name": "cabin_deck1_+1_003",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 98,
+      "name": "cabin_deck1_+1_004",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 99,
+      "name": "cabin_deck1_+1_005",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 100,
+      "name": "cabin_deck1_+1_006",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 101,
+      "name": "cabin_deck1_+1_007",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 102,
+      "name": "cabin_deck1_+1_008",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 103,
+      "name": "cabin_deck1_+1_009",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 104,
+      "name": "cabin_deck1_+1_010",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 105,
+      "name": "cabin_deck1_+1_011",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 106,
+      "name": "cabin_deck1_+1_012",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 107,
+      "name": "cabin_deck1_+1_013",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 108,
+      "name": "cabin_deck1_+1_014",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 109,
+      "name": "cabin_deck1_+1_015",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 110,
+      "name": "cabin_deck1_+1_016",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 111,
+      "name": "cabin_deck1_+1_017",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 112,
+      "name": "cabin_deck1_+1_018",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 113,
+      "name": "cabin_deck1_+1_019",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 114,
+      "name": "cabin_deck1_+1_020",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 115,
+      "name": "cabin_deck1_+1_021",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 116,
+      "name": "cabin_deck1_+1_022",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 117,
+      "name": "cabin_deck1_+1_023",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 118,
+      "name": "cabin_deck1_+1_024",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 119,
+      "name": "cabin_deck1_+1_025",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 120,
+      "name": "cabin_deck1_+1_026",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 121,
+      "name": "cabin_deck1_+1_027",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 122,
+      "name": "cabin_deck1_+1_028",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 123,
+      "name": "cabin_deck1_+1_029",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 124,
+      "name": "cabin_deck1_+1_030",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 125,
+      "name": "cabin_deck1_+1_031",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 126,
+      "name": "cabin_deck1_+1_032",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 127,
+      "name": "cabin_deck1_+1_033",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 128,
+      "name": "cabin_deck1_+1_034",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 129,
+      "name": "cabin_deck1_+1_035",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 130,
+      "name": "cabin_deck1_+1_036",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 131,
+      "name": "cabin_deck1_+1_037",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 132,
+      "name": "cabin_deck1_+1_038",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 133,
+      "name": "cabin_deck1_+1_039",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 134,
+      "name": "cabin_deck1_+1_040",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 135,
+      "name": "cabin_deck1_+1_041",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 136,
+      "name": "cabin_deck1_+1_042",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 137,
+      "name": "cabin_deck1_+1_043",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 138,
+      "name": "cabin_deck1_+1_044",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 139,
+      "name": "cabin_deck1_+1_045",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 140,
+      "name": "cabin_deck1_+1_046",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 141,
+      "name": "cabin_deck1_+1_047",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 142,
+      "name": "cabin_deck2_+1_001",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 143,
+      "name": "cabin_deck2_+1_002",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 144,
+      "name": "cabin_deck2_+1_003",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 145,
+      "name": "cabin_deck2_+1_004",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 146,
+      "name": "cabin_deck2_+1_005",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 147,
+      "name": "cabin_deck2_+1_006",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 148,
+      "name": "cabin_deck2_+1_007",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 149,
+      "name": "cabin_deck2_+1_008",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 150,
+      "name": "cabin_deck2_+1_009",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 151,
+      "name": "cabin_deck2_+1_010",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 152,
+      "name": "cabin_deck2_+1_011",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 153,
+      "name": "cabin_deck2_+1_012",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 154,
+      "name": "cabin_deck2_+1_013",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 155,
+      "name": "cabin_deck2_+1_014",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 156,
+      "name": "cabin_deck2_+1_015",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 157,
+      "name": "cabin_deck2_+1_016",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 158,
+      "name": "cabin_deck2_+1_017",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 159,
+      "name": "cabin_deck2_+1_018",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 160,
+      "name": "cabin_deck2_+1_019",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 161,
+      "name": "cabin_deck2_+1_020",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 162,
+      "name": "cabin_deck2_+1_021",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 163,
+      "name": "cabin_deck2_+1_022",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 164,
+      "name": "cabin_deck2_+1_023",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 165,
+      "name": "cabin_deck2_+1_024",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 166,
+      "name": "cabin_deck2_+1_025",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 167,
+      "name": "cabin_deck2_+1_026",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 168,
+      "name": "cabin_deck2_+1_027",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 169,
+      "name": "cabin_deck2_+1_028",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 170,
+      "name": "cabin_deck2_+1_029",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 171,
+      "name": "cabin_deck2_+1_030",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 172,
+      "name": "cabin_deck2_+1_031",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 173,
+      "name": "cabin_deck2_+1_032",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 174,
+      "name": "cabin_deck2_+1_033",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 175,
+      "name": "cabin_deck2_+1_034",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 176,
+      "name": "cabin_deck2_+1_035",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 177,
+      "name": "cabin_deck2_+1_036",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 178,
+      "name": "cabin_deck2_+1_037",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 179,
+      "name": "cabin_deck2_+1_038",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 180,
+      "name": "cabin_deck2_+1_039",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 181,
+      "name": "cabin_deck2_+1_040",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 182,
+      "name": "cabin_deck2_+1_041",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 183,
+      "name": "cabin_deck2_+1_042",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 184,
+      "name": "cabin_deck2_+1_043",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 185,
+      "name": "cabin_deck1_-1_048",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 186,
+      "name": "cabin_deck1_-1_049",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 187,
+      "name": "cabin_deck1_-1_050",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 188,
+      "name": "cabin_deck1_-1_051",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 189,
+      "name": "cabin_deck1_-1_052",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 190,
+      "name": "cabin_deck1_-1_053",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 191,
+      "name": "cabin_deck1_-1_054",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 192,
+      "name": "cabin_deck1_-1_055",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 193,
+      "name": "cabin_deck1_-1_056",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 194,
+      "name": "cabin_deck1_-1_057",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 195,
+      "name": "cabin_deck1_-1_058",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 196,
+      "name": "cabin_deck1_-1_059",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 197,
+      "name": "cabin_deck2_-1_044",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 198,
+      "name": "cabin_deck2_-1_045",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 199,
+      "name": "cabin_deck2_-1_046",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 200,
+      "name": "cabin_deck2_-1_047",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 201,
+      "name": "cabin_deck2_-1_048",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 202,
+      "name": "cabin_deck2_-1_049",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 203,
+      "name": "cabin_deck2_-1_050",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 204,
+      "name": "cabin_deck2_-1_051",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 205,
+      "name": "cabin_deck2_-1_052",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 206,
+      "name": "cabin_deck2_-1_053",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 207,
+      "name": "cabin_deck1_+1_048",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 208,
+      "name": "cabin_deck1_+1_049",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 209,
+      "name": "cabin_deck1_+1_050",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 210,
+      "name": "cabin_deck1_+1_051",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 211,
+      "name": "cabin_deck1_+1_052",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 212,
+      "name": "cabin_deck1_+1_053",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 213,
+      "name": "cabin_deck1_+1_054",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 214,
+      "name": "cabin_deck1_+1_055",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 215,
+      "name": "cabin_deck1_+1_056",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 216,
+      "name": "cabin_deck1_+1_057",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 217,
+      "name": "cabin_deck1_+1_058",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 218,
+      "name": "cabin_deck1_+1_059",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 219,
+      "name": "cabin_deck2_+1_044",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 220,
+      "name": "cabin_deck2_+1_045",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 221,
+      "name": "cabin_deck2_+1_046",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 222,
+      "name": "cabin_deck2_+1_047",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 223,
+      "name": "cabin_deck2_+1_048",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 224,
+      "name": "cabin_deck2_+1_049",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 225,
+      "name": "cabin_deck2_+1_050",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 226,
+      "name": "cabin_deck2_+1_051",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 227,
+      "name": "cabin_deck2_+1_052",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 228,
+      "name": "cabin_deck2_+1_053",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 229,
+      "name": "cabin_deck1_-1_060",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 230,
+      "name": "cabin_deck2_-1_054",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 231,
+      "name": "cabin_deck1_+1_060",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 232,
+      "name": "cabin_deck2_+1_054",
+      "semantic": "surface_feature"
+    },
+    {
+      "instance_id": 234,
+      "type": "rivet",
+      "host_face_before_injection": 260,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 3.631857276708001,
+        "height": 2.3607072298602008
+      },
+      "footprint": "round"
+    },
+    {
+      "instance_id": 235,
+      "type": "rivet",
+      "host_face_before_injection": 260,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 3.631857276708001,
+        "height": 2.3607072298602008
+      },
+      "footprint": "round"
+    },
+    {
+      "instance_id": 236,
+      "type": "rivet",
+      "host_face_before_injection": 260,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 3.631857276708001,
+        "height": 2.3607072298602008
+      },
+      "footprint": "round"
+    },
+    {
+      "instance_id": 237,
+      "type": "rivet",
+      "host_face_before_injection": 260,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 3.631857276708001,
+        "height": 2.3607072298602008
+      },
+      "footprint": "hexagon"
+    },
+    {
+      "instance_id": 238,
+      "type": "rivet",
+      "host_face_before_injection": 260,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 3.631857276708001,
+        "height": 2.3607072298602008
+      },
+      "footprint": "round"
+    },
+    {
+      "instance_id": 239,
+      "type": "rivet",
+      "host_face_before_injection": 260,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 3.631857276708001,
+        "height": 2.3607072298602008
+      },
+      "footprint": "round"
+    },
+    {
+      "instance_id": 240,
+      "type": "rivet",
+      "host_face_before_injection": 260,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 3.631857276708001,
+        "height": 2.3607072298602008
+      },
+      "footprint": "round"
+    },
+    {
+      "instance_id": 241,
+      "type": "rivet",
+      "host_face_before_injection": 260,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 3.631857276708001,
+        "height": 2.3607072298602008
+      },
+      "footprint": "hexagon"
+    },
+    {
+      "instance_id": 242,
+      "type": "rivet",
+      "host_face_before_injection": 254,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 3.631857276708001,
+        "height": 2.3607072298602008
+      },
+      "footprint": "round"
+    },
+    {
+      "instance_id": 243,
+      "type": "rivet",
+      "host_face_before_injection": 254,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 3.631857276708001,
+        "height": 2.3607072298602008
+      },
+      "footprint": "round"
+    },
+    {
+      "instance_id": 244,
+      "type": "rivet",
+      "host_face_before_injection": 254,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 3.631857276708001,
+        "height": 2.3607072298602008
+      },
+      "footprint": "round"
+    },
+    {
+      "instance_id": 245,
+      "type": "rivet",
+      "host_face_before_injection": 254,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 3.631857276708001,
+        "height": 2.3607072298602008
+      },
+      "footprint": "hexagon"
+    },
+    {
+      "instance_id": 246,
+      "type": "rivet",
+      "host_face_before_injection": 254,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 3.631857276708001,
+        "height": 2.3607072298602008
+      },
+      "footprint": "round"
+    },
+    {
+      "instance_id": 247,
+      "type": "rivet",
+      "host_face_before_injection": 254,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 3.631857276708001,
+        "height": 2.3607072298602008
+      },
+      "footprint": "round"
+    },
+    {
+      "instance_id": 248,
+      "type": "rivet",
+      "host_face_before_injection": 254,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 3.631857276708001,
+        "height": 2.3607072298602008
+      },
+      "footprint": "round"
+    },
+    {
+      "instance_id": 249,
+      "type": "rivet",
+      "host_face_before_injection": 254,
+      "inverse_op": {
+        "kind": "remove_protrusion",
+        "radius": 3.631857276708001,
+        "height": 2.3607072298602008
+      },
+      "footprint": "hexagon"
+    }
+  ],
+  "rivet_injection_record": "annotations/rivets/003.json"
+}

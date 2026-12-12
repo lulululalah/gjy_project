@@ -1,0 +1,95 @@
+{
+  "model_name": "1_wing_rivets_decals.step",
+  "model_id": "gnn_boundary_invariant_train75_test25_seed123_20261210",
+  "protocol_id": "raw-three-class-cad-v5",
+  "checkpoint_sha256": "554094b99ad35a3cb977033d2140e75e8f35e4b4a115df160eecde1271871ef5",
+  "original": {
+    "path": "data\\plane_model\\after_two\\1_wing_rivets_decals.step",
+    "sha256": "825bf8e6ed5bb82a3de5c71265ea7cf78df151e0dbffee663fc067909b196fba",
+    "faces": 9220,
+    "edges": 22382
+  },
+  "original_predictions_sha256": "30136bc1ff6b6b16451fe58456f06d0ace9c64bc05bb598998a4dc9ac65bbc8e",
+  "rivet_candidates": 26,
+  "original_surface_candidates": 6,
+  "route": "generic",
+  "reconstruction_profile": "generic",
+  "prediction_policy": "softmax argmax only",
+  "detector_sha256": "97b5cf439400ff17a48e6cb4651e40aacd04fa1b5f38fce1c6e9b1cb68e938b3",
+  "operations": [
+    {
+      "returncode": 1,
+      "seconds": 450.5719893000205,
+      "command": [
+        "D:\\projects\\gjy_byproject\\build\\Release\\Detector.exe",
+        "--remove-predicted-rivets",
+        "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\1_wing_rivets_decals.step",
+        "D:\\projects\\gjy_byproject\\results\\paper_figure_cases_20261210\\cad\\1\\original.pred.csv",
+        "D:\\projects\\gjy_byproject\\results\\paper_figure_cases_20261210\\cad\\1\\1_rivet_removed.step"
+      ],
+      "log": "results\\paper_figure_cases_20261210\\cad\\1\\rivet.log"
+    },
+    {
+      "returncode": 0,
+      "seconds": 122.40818190004211,
+      "command": [
+        "D:\\projects\\gjy_byproject\\build\\Release\\Detector.exe",
+        "--predict",
+        "D:\\projects\\gjy_byproject\\results\\paper_figure_cases_20261210\\cad\\1\\1_rivet_removed.step",
+        "D:\\projects\\gjy_byproject\\results\\paper_figure_cases_20261210\\cad\\1\\intermediate_features.csv"
+      ],
+      "log": "results\\paper_figure_cases_20261210\\cad\\1\\export.log"
+    },
+    {
+      "returncode": 1,
+      "seconds": 44.34848260000581,
+      "command": [
+        "D:\\projects\\gjy_byproject\\build\\Release\\Detector.exe",
+        "--remove-predicted-surface-features",
+        "D:\\projects\\gjy_byproject\\results\\paper_figure_cases_20261210\\cad\\1\\1_rivet_removed.step",
+        "D:\\projects\\gjy_byproject\\results\\paper_figure_cases_20261210\\cad\\1\\surface_candidates.csv",
+        "D:\\projects\\gjy_byproject\\results\\paper_figure_cases_20261210\\cad\\1\\surface_candidate.step"
+      ],
+      "log": "results\\paper_figure_cases_20261210\\cad\\1\\surface.log"
+    },
+    {
+      "returncode": 0,
+      "command": [
+        "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+        "python/main.py",
+        "remove-surface-partitions",
+        "data\\plane_model\\after_two\\1_wing_rivets_decals.step",
+        "results\\paper_figure_cases_20261210\\cad\\1\\original.pred.csv",
+        "work\\decal_removal_20261210\\079_clean.step",
+        "--record",
+        "work\\decal_removal_20261210\\079_clean.json"
+      ],
+      "record": "results\\paper_figure_cases_20261210\\cad\\1\\partition_removal.json",
+      "scope": "Cosmetic partitions removed; original rivet geometry retained after the failed rivet stage."
+    }
+  ],
+  "rivet_failure": true,
+  "rivet_endpoint": {
+    "path": "results\\paper_figure_cases_20261210\\cad\\1\\1_rivet_removed.step",
+    "sha256": "825bf8e6ed5bb82a3de5c71265ea7cf78df151e0dbffee663fc067909b196fba",
+    "faces": 9220,
+    "edges": 22382
+  },
+  "intermediate_predictions_sha256": "2972913cec27d11fe297e847f731b95dfae08e2d3c9aa10fea9b14f433e1a3b5",
+  "intermediate_features_sha256": "fa36f01504cb990a53404d4e76f0a997647ef2dd15e602170b3f3c7630c78932",
+  "surface_candidates": 6,
+  "operator_candidates": 6,
+  "operator_predictions_sha256": "2972913cec27d11fe297e847f731b95dfae08e2d3c9aa10fea9b14f433e1a3b5",
+  "surface_operation_succeeded": true,
+  "final": {
+    "path": "results\\paper_figure_cases_20261210\\cad\\1\\final.step",
+    "sha256": "9d633b968575b1875c9c4b1ca450b296e91c57e225600e45033e3e40372e5997",
+    "faces": 9212
+  },
+  "complete": true,
+  "surface_operation_method": "same-support skin partition reconstruction",
+  "removed_cosmetic_faces": 8,
+  "rivet_stage_succeeded": false,
+  "partition_removal_record": "results\\paper_figure_cases_20261210\\cad\\1\\partition_removal.json",
+  "successful_surface_operator_predictions_sha256": "30136bc1ff6b6b16451fe58456f06d0ace9c64bc05bb598998a4dc9ac65bbc8e"
+}

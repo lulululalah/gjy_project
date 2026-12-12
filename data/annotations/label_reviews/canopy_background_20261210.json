@@ -1,0 +1,765 @@
+{
+  "status": "PASS",
+  "rule": "Canopy is background=0, not surface_feature=2",
+  "changed_models": 33,
+  "changed_faces": 100,
+  "changes": [
+    {
+      "dataset_id": "005",
+      "name": "Aquila A210/ Aquila AT01",
+      "model_name": "aircraft_005_windows.step",
+      "split": "train",
+      "face_ids": [
+        12,
+        14
+      ],
+      "groups": [
+        {
+          "instance_id": 1,
+          "name": "canopy_group_1",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_005_windows.labels.json",
+      "features": "features/005.csv",
+      "before_labels_sha256": "dedf14112f3a5c7d085e33721d649825b688b5030ca886580cfd065b96ea75ac",
+      "before_features_sha256": "ebde23eb516c935dfa35f8616148a1ef9d1a298a39a450a10782742a8df1fd29"
+    },
+    {
+      "dataset_id": "006",
+      "name": "BAe Hawk",
+      "model_name": "aircraft_006_windows.step",
+      "split": "train",
+      "face_ids": [
+        15,
+        17,
+        18,
+        20
+      ],
+      "groups": [
+        {
+          "instance_id": 1,
+          "name": "canopy_group_1",
+          "semantic": "surface_feature"
+        },
+        {
+          "instance_id": 2,
+          "name": "canopy_group_2",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_006_windows.labels.json",
+      "features": "features/006.csv",
+      "before_labels_sha256": "97221ad075ef880e06dc2cccd2f82eca48ffa7d851d703e92cf5547c609da02d",
+      "before_features_sha256": "66ad7a2f8af6c73ba4de79c5587301888d558c0d5e570f9ca35964f4e985dd12"
+    },
+    {
+      "dataset_id": "007",
+      "name": "BD-6",
+      "model_name": "aircraft_007_windows.step",
+      "split": "train",
+      "face_ids": [
+        28,
+        30
+      ],
+      "groups": [
+        {
+          "instance_id": 1,
+          "name": "canopy_group_1",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_007_windows.labels.json",
+      "features": "features/007.csv",
+      "before_labels_sha256": "40cf1142ec032b7a924223060f671dba3988296ee6cd233b0d2da017b3367e48",
+      "before_features_sha256": "d17111ffe63666ec743fd87a56bbcbf40c1bc07f531f9536f62b3576c30359d8"
+    },
+    {
+      "dataset_id": "019",
+      "name": "Convair F-102A",
+      "model_name": "aircraft_019_windows.step",
+      "split": "test",
+      "face_ids": [
+        103,
+        106,
+        107,
+        110
+      ],
+      "groups": [
+        {
+          "instance_id": 3,
+          "name": "source_canopy",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_019_windows.labels.json",
+      "features": "features/019.csv",
+      "before_labels_sha256": "2fed287f2b10a6885d16407821a283e3d6822fee522935a0f35f808a101a6b30",
+      "before_features_sha256": "4a13d3882cceb563e2446e05d39e710746e6fe93fa7cf878a61060eb3274a7ca"
+    },
+    {
+      "dataset_id": "020",
+      "name": "Corsair",
+      "model_name": "aircraft_020_windows.step",
+      "split": "train",
+      "face_ids": [
+        20,
+        22
+      ],
+      "groups": [
+        {
+          "instance_id": 1,
+          "name": "canopy_group_1",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_020_windows.labels.json",
+      "features": "features/020.csv",
+      "before_labels_sha256": "6bcdb45e72a0473c47d9555e397b6d5eec2305904c63b35c88375258e8b58a7f",
+      "before_features_sha256": "d83f18eb896caba51f3b28fc384f53d57cc8ea0a8645bc2a2554991104fd4f2d"
+    },
+    {
+      "dataset_id": "024",
+      "name": "DG-101G",
+      "model_name": "aircraft_024_windows.step",
+      "split": "train",
+      "face_ids": [
+        4,
+        6
+      ],
+      "groups": [
+        {
+          "instance_id": 1,
+          "name": "canopy_group_1",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_024_windows.labels.json",
+      "features": "features/024.csv",
+      "before_labels_sha256": "7b8a22d6965180329dbdc4ef105cc0352713f8b3c482d66c54e5c7b41a74a8d3",
+      "before_features_sha256": "04675c05661c7d4d1e1fab3577f8f0d73d2132adbdb22cb06c98894fb2236f74"
+    },
+    {
+      "dataset_id": "033",
+      "name": "F-16",
+      "model_name": "aircraft_033_windows.step",
+      "split": "train",
+      "face_ids": [
+        206,
+        207,
+        210,
+        211
+      ],
+      "groups": [
+        {
+          "instance_id": 3,
+          "name": "source_canopy",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_033_windows.labels.json",
+      "features": "features/033.csv",
+      "before_labels_sha256": "a681580bb5d407ecef79f58444e268a1684ee9782973a775f38649b345cbc391",
+      "before_features_sha256": "2004c8308c9a83b0ca23cb568e4b51fdbc4ac058928943882f5216273602b065"
+    },
+    {
+      "dataset_id": "034",
+      "name": "F-16 \"Fighting Falcon\"",
+      "model_name": "aircraft_034_windows.step",
+      "split": "train",
+      "face_ids": [
+        206,
+        207,
+        210,
+        211
+      ],
+      "groups": [
+        {
+          "instance_id": 3,
+          "name": "source_canopy",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_034_windows.labels.json",
+      "features": "features/034.csv",
+      "before_labels_sha256": "67db53f469a028f41cee1d4b6255c9b86789c6b49b86ade1b58eb9ad9cc43912",
+      "before_features_sha256": "d343518a8613543c19a0567e2488cac621ff27fcd90399c9e9d61b901a545a5b"
+    },
+    {
+      "dataset_id": "035",
+      "name": "F-16C Viper Block 50",
+      "model_name": "aircraft_035_windows.step",
+      "split": "train",
+      "face_ids": [
+        1457,
+        1458,
+        1461,
+        1462
+      ],
+      "groups": [
+        {
+          "instance_id": 3,
+          "name": "source_canopy",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_035_windows.labels.json",
+      "features": "features/035.csv",
+      "before_labels_sha256": "f04ada1353a0d823fdc55a6cdb9dd19252b4bba1ed21da688807eadd052fced3",
+      "before_features_sha256": "e00642847358779abed473738ffd62a9ee6b579bafb7cc617594e7c21261b306"
+    },
+    {
+      "dataset_id": "036",
+      "name": "F/A-18 Hornet",
+      "model_name": "aircraft_036_windows.step",
+      "split": "test",
+      "face_ids": [
+        132,
+        133,
+        137,
+        138
+      ],
+      "groups": [
+        {
+          "instance_id": 1,
+          "name": "source_canopy",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_036_windows.labels.json",
+      "features": "features/036.csv",
+      "before_labels_sha256": "8f77ce5d28e82a86c58c9205adb0364e219ccca1d72d79240c3f5a4804a5f761",
+      "before_features_sha256": "40583f864c0b0f004441f1a6894d2c96b1f91dcf25f49ed884b0762f050e49e1"
+    },
+    {
+      "dataset_id": "037",
+      "name": "F35",
+      "model_name": "aircraft_037_windows.step",
+      "split": "train",
+      "face_ids": [
+        111,
+        112,
+        115,
+        116
+      ],
+      "groups": [
+        {
+          "instance_id": 3,
+          "name": "source_canopy",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_037_windows.labels.json",
+      "features": "features/037.csv",
+      "before_labels_sha256": "e427a46720386df5286a0dd98d707f890f5d1d32538da908df1d391244b71d26",
+      "before_features_sha256": "82d2c3d119263bd63e4988e2f3f8753c4424ca191b75f142ac65bd7f19d7d2f9"
+    },
+    {
+      "dataset_id": "038",
+      "name": "Falco F.8L",
+      "model_name": "aircraft_038_windows.step",
+      "split": "train",
+      "face_ids": [
+        43,
+        44
+      ],
+      "groups": [
+        {
+          "instance_id": 1,
+          "name": "source_canopy",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_038_windows.labels.json",
+      "features": "features/038.csv",
+      "before_labels_sha256": "58ded72d73b67eddde297a84c806b15e78ab27355489142744067a0285ead40d",
+      "before_features_sha256": "4e3c545416b4efaa6d48dd52598a249892ab70a3a35fd9adc1ceb2890f328157"
+    },
+    {
+      "dataset_id": "043",
+      "name": "IAR-93B",
+      "model_name": "aircraft_043_windows.step",
+      "split": "train",
+      "face_ids": [
+        52,
+        54
+      ],
+      "groups": [
+        {
+          "instance_id": 1,
+          "name": "canopy_group_1",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_043_windows.labels.json",
+      "features": "features/043.csv",
+      "before_labels_sha256": "52548c28a5c38c37ce3f2ca611defd987a533d9f31b16f94425c851d3ad537f9",
+      "before_features_sha256": "4393d7a8c0c054569b96998c9e41c7133c83c4649b107e5f0bc063ac8b347cfd"
+    },
+    {
+      "dataset_id": "044",
+      "name": "J20",
+      "model_name": "aircraft_044_windows.step",
+      "split": "test",
+      "face_ids": [
+        105,
+        106,
+        109,
+        110
+      ],
+      "groups": [
+        {
+          "instance_id": 3,
+          "name": "source_canopy",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_044_windows.labels.json",
+      "features": "features/044.csv",
+      "before_labels_sha256": "81f10ff50deabb217f7bd79148d828edadda506db54d7d8d7f4a787b1969e6a0",
+      "before_features_sha256": "2b63efefd454213144f798db017f618f3384da99882ec43245232f566c81a1e7"
+    },
+    {
+      "dataset_id": "045",
+      "name": "Light Sport Aircraft",
+      "model_name": "aircraft_045_windows.step",
+      "split": "train",
+      "face_ids": [
+        122,
+        124
+      ],
+      "groups": [
+        {
+          "instance_id": 1,
+          "name": "canopy_group_1",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_045_windows.labels.json",
+      "features": "features/045.csv",
+      "before_labels_sha256": "646cfc6157da7d16605a8768e6bc27a91d4b064c1128da9df0b0e038037119c3",
+      "before_features_sha256": "a43064fba7327b729e76e829cc36e29481c52b38012f424ec32a634ee0354c7c"
+    },
+    {
+      "dataset_id": "047",
+      "name": "Lockheed Martin F-16 Fighting Falcon",
+      "model_name": "aircraft_047_windows.step",
+      "split": "train",
+      "face_ids": [
+        115,
+        116,
+        119,
+        120
+      ],
+      "groups": [
+        {
+          "instance_id": 3,
+          "name": "source_canopy",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_047_windows.labels.json",
+      "features": "features/047.csv",
+      "before_labels_sha256": "2439d18e82a381e8d10d42406f57bdd0ac89c4b4d6960256d46cebd918695c30",
+      "before_features_sha256": "f367f1e9d9494b35d0aaa6f7f9033ec7ec52b3eaee1d0f338c2b7643e53440d7"
+    },
+    {
+      "dataset_id": "048",
+      "name": "Mitsubishi_Zero",
+      "model_name": "aircraft_048_windows.step",
+      "split": "test",
+      "face_ids": [
+        25,
+        28,
+        29,
+        32
+      ],
+      "groups": [
+        {
+          "instance_id": 1,
+          "name": "source_canopy",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_048_windows.labels.json",
+      "features": "features/048.csv",
+      "before_labels_sha256": "d3963e8fa245f052ea835b99b9ed2156bfdcc474aab2574b296df5bc2ea7dadd",
+      "before_features_sha256": "26350bc7f9b5a169d1ef7f69e5ab4483793e1c7a8a82550a9b5f5e393645b6d9"
+    },
+    {
+      "dataset_id": "049",
+      "name": "Northrop FAB F-5EM Tiger II",
+      "model_name": "aircraft_049_windows.step",
+      "split": "train",
+      "face_ids": [
+        361,
+        362,
+        365,
+        366
+      ],
+      "groups": [
+        {
+          "instance_id": 3,
+          "name": "source_canopy",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_049_windows.labels.json",
+      "features": "features/049.csv",
+      "before_labels_sha256": "d55c13deb0e30cc73a871c6ca3427f4db8ae9d0cda4b8b6718835fbabbaa0178",
+      "before_features_sha256": "9e90e3ad0d62b2b9296e9ae8baef549dba11f4aff2993ac55cf5ffbdc7bbe9f2"
+    },
+    {
+      "dataset_id": "051",
+      "name": "PLAAF Chengdu J-7G 'Fishbed' / MiG-21 Derivative",
+      "model_name": "aircraft_051_windows.step",
+      "split": "train",
+      "face_ids": [
+        200,
+        202
+      ],
+      "groups": [
+        {
+          "instance_id": 1,
+          "name": "canopy_group_1",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_051_windows.labels.json",
+      "features": "features/051.csv",
+      "before_labels_sha256": "8fc5acc94bb7f31c70247aa70bc83eaa6adf8f3f34499c5bdf5944c8854a4b0a",
+      "before_features_sha256": "6c8ec275283d3e657e5bab2da1f25b79a319c9822f9b31444212462e1cec188c"
+    },
+    {
+      "dataset_id": "052",
+      "name": "PW-5 Smyk",
+      "model_name": "aircraft_052_windows.step",
+      "split": "test",
+      "face_ids": [
+        230,
+        232
+      ],
+      "groups": [
+        {
+          "instance_id": 1,
+          "name": "canopy_group_1",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_052_windows.labels.json",
+      "features": "features/052.csv",
+      "before_labels_sha256": "142776a8e978d0733b188c507eb855e975d55d2ec9b69b299b639aca9d93b6dc",
+      "before_features_sha256": "4c0be88382b88a0b25a65a2d40fb64edfa9457e65cef1080716ba5ff9f5105d3"
+    },
+    {
+      "dataset_id": "053",
+      "name": "QueSST",
+      "model_name": "aircraft_053_windows.step",
+      "split": "train",
+      "face_ids": [
+        8,
+        10
+      ],
+      "groups": [
+        {
+          "instance_id": 1,
+          "name": "canopy_group_1",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_053_windows.labels.json",
+      "features": "features/053.csv",
+      "before_labels_sha256": "3d288758d981dfedffd2b316d62a73606908d28bd3855f6dc3ad7675df2a9f7c",
+      "before_features_sha256": "1916a48ea68977627a4ec34f0fba7faf17c278dc7cf54b4cc45ab73fdd426490"
+    },
+    {
+      "dataset_id": "057",
+      "name": "RV-12",
+      "model_name": "aircraft_057_windows.step",
+      "split": "test",
+      "face_ids": [
+        24,
+        26
+      ],
+      "groups": [
+        {
+          "instance_id": 1,
+          "name": "canopy_group_1",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_057_windows.labels.json",
+      "features": "features/057.csv",
+      "before_labels_sha256": "1e0204facb8bbb46ef3cffce238bdbda109893476e3d919f4eb88f8d2f5decbd",
+      "before_features_sha256": "b085dfbc2327d10cc711cc00f2e6c54297e585eac83a5f46a106b756c2f026c8"
+    },
+    {
+      "dataset_id": "058",
+      "name": "RV-7",
+      "model_name": "aircraft_058_windows.step",
+      "split": "train",
+      "face_ids": [
+        167,
+        168,
+        171,
+        172
+      ],
+      "groups": [
+        {
+          "instance_id": 1,
+          "name": "source_canopy",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_058_windows.labels.json",
+      "features": "features/058.csv",
+      "before_labels_sha256": "4ca60979c1f2c1fb3112f3ada107de3951022c752bc07129d551ca67b19461dd",
+      "before_features_sha256": "55d872488cc5f4dbee9a329364ef92c98b9330a87f062852816381fa1df6fbb8"
+    },
+    {
+      "dataset_id": "060",
+      "name": "SAAB J35D 'Draken'",
+      "model_name": "aircraft_060_windows.step",
+      "split": "train",
+      "face_ids": [
+        156,
+        158
+      ],
+      "groups": [
+        {
+          "instance_id": 1,
+          "name": "canopy_group_1",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_060_windows.labels.json",
+      "features": "features/060.csv",
+      "before_labels_sha256": "155e95ef7003142fc4d9a7e46bc3f5254cf2924da11ae75144a034c12730fed8",
+      "before_features_sha256": "8630a6775ce53d8fb44a6f81bc6cd3d5aa3f6aaff98b0d9637703761c7cfda14"
+    },
+    {
+      "dataset_id": "061",
+      "name": "Spitfire",
+      "model_name": "aircraft_061_windows.step",
+      "split": "validation",
+      "face_ids": [
+        12,
+        14
+      ],
+      "groups": [
+        {
+          "instance_id": 1,
+          "name": "canopy_group_1",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_061_windows.labels.json",
+      "features": "features/061.csv",
+      "before_labels_sha256": "3641d61bf7f2cdb7c2223387027cf61fe63acc4d6a3a264d22f5b18975457262",
+      "before_features_sha256": "863a1e0f072f4e9e85811de8a9dcbd0112d9ad92de518e54c1b02b1694924df8"
+    },
+    {
+      "dataset_id": "063",
+      "name": "SU 57",
+      "model_name": "aircraft_063_windows.step",
+      "split": "train",
+      "face_ids": [
+        137,
+        138,
+        141,
+        142
+      ],
+      "groups": [
+        {
+          "instance_id": 3,
+          "name": "source_canopy",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_063_windows.labels.json",
+      "features": "features/063.csv",
+      "before_labels_sha256": "d8a7f34dc26fa4f8ce07fe61aefd664292d44eb3d951452d3cc7c0c89cb7270e",
+      "before_features_sha256": "f53996c908ca94ff86d4dd381ca650a2ea82aeecec5f274ecd4a7d6fa9d16896"
+    },
+    {
+      "dataset_id": "064",
+      "name": "Su-27 Flanker",
+      "model_name": "aircraft_064_windows.step",
+      "split": "test",
+      "face_ids": [
+        157,
+        158,
+        161,
+        162
+      ],
+      "groups": [
+        {
+          "instance_id": 3,
+          "name": "source_canopy",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_064_windows.labels.json",
+      "features": "features/064.csv",
+      "before_labels_sha256": "2c9a545fcd408739e81f94aa84392b73d7d9e65e80d91d1fc4e88dad67d025eb",
+      "before_features_sha256": "0b1bc3fe286b3a73639d7fbc70b689058c577eba47c569a71f3779f6a8c4f9ea"
+    },
+    {
+      "dataset_id": "065",
+      "name": "Sukboi Suk 31 SFB",
+      "model_name": "aircraft_065_windows.step",
+      "split": "train",
+      "face_ids": [
+        15,
+        16,
+        19,
+        20
+      ],
+      "groups": [
+        {
+          "instance_id": 1,
+          "name": "source_canopy",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_065_windows.labels.json",
+      "features": "features/065.csv",
+      "before_labels_sha256": "16789e7c5bd27f0ebfbf7385b5416c0f8194fd8be9f5c4fd5f746efec76d2281",
+      "before_features_sha256": "8b6f00f0ba0a1cfb0bba59d04598e2c9dc0df4336dad46d262fcd7d39d0cd6eb"
+    },
+    {
+      "dataset_id": "066",
+      "name": "T-38_PMP",
+      "model_name": "aircraft_066_windows.step",
+      "split": "train",
+      "face_ids": [
+        3,
+        5,
+        6,
+        8
+      ],
+      "groups": [
+        {
+          "instance_id": 1,
+          "name": "canopy_group_1",
+          "semantic": "surface_feature"
+        },
+        {
+          "instance_id": 2,
+          "name": "canopy_group_2",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_066_windows.labels.json",
+      "features": "features/066.csv",
+      "before_labels_sha256": "fe89deae587c51d5d08636d8dfd3dc4c6b5a425080410a8faaa12adf4abf839c",
+      "before_features_sha256": "ff33eda0021539d0ee31edeac1514e45f957ae391b8de4862d7808b193ffc196"
+    },
+    {
+      "dataset_id": "067",
+      "name": "T-7A (low fidelity)",
+      "model_name": "aircraft_067_windows.step",
+      "split": "validation",
+      "face_ids": [
+        31,
+        33,
+        34,
+        36
+      ],
+      "groups": [
+        {
+          "instance_id": 1,
+          "name": "canopy_group_1",
+          "semantic": "surface_feature"
+        },
+        {
+          "instance_id": 2,
+          "name": "canopy_group_2",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_067_windows.labels.json",
+      "features": "features/067.csv",
+      "before_labels_sha256": "8ca95b8bc2aaf26e4402e6215fbe9ba34f1e39dbcac1068022bc19b422d70328",
+      "before_features_sha256": "9863f61e26971e304bb0d236b0de8dd4fb4c6b76ded4af94aab6e12a7626916b"
+    },
+    {
+      "dataset_id": "070",
+      "name": "Vans RV-7",
+      "model_name": "aircraft_070_windows.step",
+      "split": "train",
+      "face_ids": [
+        16,
+        18
+      ],
+      "groups": [
+        {
+          "instance_id": 1,
+          "name": "canopy_group_1",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_070_windows.labels.json",
+      "features": "features/070.csv",
+      "before_labels_sha256": "66f75676f8ca2f648542b2fb2b5309c460b75490e3af45cbd616ce07cb668f45",
+      "before_features_sha256": "33104779754557f65d1b164ed741ac2277b0dd8f2c7fc0b9a1a006425a0f7ec6"
+    },
+    {
+      "dataset_id": "072",
+      "name": "VL3 Evolution",
+      "model_name": "aircraft_072_windows.step",
+      "split": "train",
+      "face_ids": [
+        8,
+        10
+      ],
+      "groups": [
+        {
+          "instance_id": 1,
+          "name": "canopy_group_1",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_072_windows.labels.json",
+      "features": "features/072.csv",
+      "before_labels_sha256": "c785546cea773bd75a89b082434a9eb8bfa2ab0e5d2fc03367c40d198a215ace",
+      "before_features_sha256": "f95814b9a016fec0b64f00a01261a125ae95e5e40d4ec457be91b7d7ece851ad"
+    },
+    {
+      "dataset_id": "074",
+      "name": "RC-Airplane.STEP",
+      "model_name": "aircraft_074_windows.step",
+      "split": "train",
+      "face_ids": [
+        62,
+        82
+      ],
+      "groups": [
+        {
+          "instance_id": 1,
+          "name": "canopy_group_1",
+          "semantic": "surface_feature"
+        }
+      ],
+      "labels": "plane_model/label/aircraft_074_windows.labels.json",
+      "features": "features/074.csv",
+      "before_labels_sha256": "de05be7ae94e506d0294dde80526d18101377252fc6d14f1b0c806d9865d3287",
+      "before_features_sha256": "5dd9bce4013db9e63ef9092b2373094258dc4eb4767e5d69a22425e97ac68c4a"
+    }
+  ],
+  "split_changed_faces": {
+    "train": 70,
+    "test": 24,
+    "validation": 6
+  },
+  "previous_revision": "c295_window_labels_20261210",
+  "revision": "canopy_background_20261210",
+  "cad_modified": false,
+  "normalization_modified": false,
+  "checkpoints_modified": false,
+  "predicted_classes_or_probabilities_modified": false,
+  "training_rerun": false,
+  "retraining_required": true,
+  "ordinary_separate_windows_preserved": true,
+  "tail_graphics_and_rivets_preserved": true
+}

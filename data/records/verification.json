@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "models": 100,
+  "revision": "all_shared_edges_b787_095_20261210",
+  "partitions": {
+    "train": {
+      "models": 75,
+      "faces": 53439,
+      "class_counts": {
+        "0": 42418,
+        "1": 3608,
+        "2": 7413
+      },
+      "origins": {
+        "added75": 56,
+        "legacy25": 18,
+        "replacement": 1
+      }
+    },
+    "test": {
+      "models": 25,
+      "faces": 26420,
+      "class_counts": {
+        "0": 24438,
+        "1": 1170,
+        "2": 812
+      },
+      "origins": {
+        "added75": 19,
+        "legacy25": 5,
+        "replacement": 1
+      }
+    }
+  },
+  "all_exported_labels_bound_to_step": true,
+  "source_groups_crossing_splits": [],
+  "duplicate_geometry_crossing_splits": [],
+  "replacement_default_brep_valid": true,
+  "replacement095_faces": 341,
+  "replacement095_small_feature_faces": 80,
+  "exact_mode_run": false,
+  "other_99_geometry_and_labels_unchanged": true,
+  "new_training_performed": true,
+  "current_model_present": true,
+  "retraining_required": false,
+  "postprocessing": "none",
+  "unit_tests_total": 175,
+  "unit_tests_passed": 172,
+  "unit_tests_skipped": 3,
+  "bundle_runtime_readback": "PASS",
+  "training_status_record": "training_status.json",
+  "replacement_record": "../annotations/replacements/095.json",
+  "feature_revision_record": "../annotations/feature_revisions/boundary_invariant_20261210.json",
+  "training_checkpoint_sha256": "a7f9cff8067646fc8ec603061b1af923fa6c2cee178c3ae374104957d3cabd08",
+  "final_dataset_binding_verification": "PASS",
+  "default_prediction_artifact_verification": "PASS",
+  "last_organization_check": "2026-12-11",
+  "provenance_records_verified": 143,
+  "directory_organization_changed_dataset_assets": false,
+  "organization_record": "maintenance/organization_20261211.json",
+  "annotation_model_index": "../annotations/model_index.csv",
+  "annotation_model_index_models": 100,
+  "current_model_id": "gnn_local_no_geometry_skip_train75_test25_seed123_20261211",
+  "preserve_local_geometry": false,
+  "parameters": 291143,
+  "normalization_matches_frozen_training_statistics": true,
+  "selected_model_update": "User selected the no-geometry-skip variant after the seed123 ablation.",
+  "default_classifier_input": 64,
+  "geometry_skip_default": false
+}

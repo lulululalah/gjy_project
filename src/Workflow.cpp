@@ -3,6 +3,7 @@
 #include "FeatureExtractor.h"
 
 #include <STEPControl_Reader.hxx>
+#include <Standard_Failure.hxx>
 
 #include <filesystem>
 #include <fstream>
@@ -70,9 +71,17 @@ namespace
             return {};
         }
 
-        FeatureExtractor extractor(shape);
-        extractor.Extract();
-        return extractor.GetResults();
+        try
+        {
+            FeatureExtractor extractor(shape);
+            extractor.Extract();
+            return extractor.GetResults();
+        }
+        catch (const Standard_Failure &error)
+        {
+            std::cerr << ">>> Feature extraction failed: " << error.GetMessageString() << std::endl;
+            return {};
+        }
     }
 
     void WriteFaceCsvHeader(std::ofstream &dataFile)
@@ -122,7 +131,7 @@ namespace
         {
             return 1;
         }
-        if (semantic == "decal" || semantic == "window")
+        if (semantic == "surface_feature" || semantic == "decal" || semantic == "window")
         {
             return 2;
         }

@@ -1,0 +1,96 @@
+{
+  "method": "same-support skin partition reconstruction",
+  "selected_face_ids": [
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    100
+  ],
+  "removed_face_ids": [
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    100
+  ],
+  "additional_coincident_partitions": [],
+  "hosts": [
+    {
+      "host_face_id": 90,
+      "merged_patch_ids": [
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        91
+      ],
+      "maximum_support_distance": 9.26245329617668e-13,
+      "area_before": 249261.17108766656,
+      "area_after": 249261.1711746517
+    },
+    {
+      "host_face_id": 99,
+      "merged_patch_ids": [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        100
+      ],
+      "maximum_support_distance": 4.598611849735878e-13,
+      "area_before": 249261.17275783,
+      "area_after": 249261.17117465008
+    }
+  ],
+  "support_tolerance": 4.775600843654358e-05,
+  "faces_before": 326,
+  "faces_after": 310,
+  "relative_integral_tolerance": 2e-05,
+  "ordinary_brep_valid": true,
+  "untouched_native_faces_preserved": 308,
+  "solid_count_preserved": 25,
+  "closed_solid_volumes": [
+    {
+      "solid_id": 5,
+      "before": 6803824.163974907,
+      "after": 6803824.138230426
+    }
+  ],
+  "bounding_box_preserved": true,
+  "recognition_labels_modified": false,
+  "input_step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_019_windows\\aircraft_019_windows_rivet_removed.step",
+  "output_step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_019_windows\\surface_candidate.step",
+  "input_sha256": "a69b9a5d31136f745e357bf5e077ba976cf5483ac7a042f946ac540f8fddbac4",
+  "predictions_sha256": "e8d1e65efcaf546757bb2c7b113eb6507cf449a4644a430325a0c6aa1f823644",
+  "output_sha256": "b9038efc9d88c40e2925156a0d4616ef07d0c21a174b2829d2660d50f68472a6",
+  "exported_step_readback_valid": true
+}

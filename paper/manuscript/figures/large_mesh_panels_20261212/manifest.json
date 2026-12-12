@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "095",
+    "source": "figures/enlarged_overview_095_20261212/095_before_cad_overview.png",
+    "output": "figures/large_mesh_panels_20261212/095_before_cad_overview.png",
+    "source_sha256": "c9e91d17bedb60840c7b9da5635c48ce2e2a379e71ee17dccebea6037769a8ba",
+    "output_sha256": "7fdeb76b131d9fad478125be06e7c500412589fe59f6f0f4f87f750e140e4055",
+    "crop": [
+      11,
+      3,
+      1089,
+      545
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      393,
+      193,
+      1471,
+      735
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        0.0,
+        -90.66112759999993,
+        58.90451880570887
+      ],
+      "projection": [
+        -0.95,
+        0.45,
+        0.65
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 949.4729943706016
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_095_b787.step",
+    "source_step_sha256": "55d0af29fc00fabc748e386829d8f823633ac712a91061ca41ce53f840b8681b",
+    "source_retained": false
+  },
+  {
+    "id": "095",
+    "source": "figures/enlarged_overview_095_20261212/095_after_cad_overview.png",
+    "output": "figures/large_mesh_panels_20261212/095_after_cad_overview.png",
+    "source_sha256": "a8c0cc3ed2210a13cf82fd56f2b6e3e195dbdfbfdd1e1b83de5cd02e449708b2",
+    "output_sha256": "6eec4ff7cde50efa848c730007d9fa563405f523b31576cbc64a0559d1d33332",
+    "crop": [
+      11,
+      3,
+      1089,
+      545
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      393,
+      193,
+      1471,
+      735
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        0.0,
+        -90.66112759999993,
+        58.90451880570887
+      ],
+      "projection": [
+        -0.95,
+        0.45,
+        0.65
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 949.4729943706016
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_095_b787\\final.step",
+    "source_step_sha256": "b19b96678bb91c29520084ab29368210efc2451dace89a81e22cb8aaabf23b2f",
+    "source_retained": false
+  },
+  {
+    "id": "095",
+    "source": "figures/enlarged_overview_095_20261212/095_before_mesh_overview.png",
+    "output": "figures/large_mesh_panels_20261212/095_before_mesh_overview.png",
+    "source_sha256": "9e007cf9b56948266cd7edd4fe30edd5d0698945e675d6cf32a2b9fa6795efe7",
+    "output_sha256": "dde5041445ef9985d77ec5835c0e0fd0f2705e134bff8a2d214203a267689510",
+    "crop": [
+      11,
+      3,
+      1089,
+      545
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      393,
+      193,
+      1471,
+      735
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        0.0,
+        -90.66112759999993,
+        58.90451880570887
+      ],
+      "projection": [
+        -0.95,
+        0.45,
+        0.65
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 949.4729943706016
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_095_b787.step",
+    "source_step_sha256": "55d0af29fc00fabc748e386829d8f823633ac712a91061ca41ce53f840b8681b",
+    "source_mesh_npz": "results/gmsh_surface_25_20261212/meshes/095/r1_original.npz",
+    "source_mesh_npz_sha256": "b9e0b38032794b5aeddcddf87b736561c1bbabc5f2329bb8024e50bff7f2bfe3",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.0,
+    "source_retained": false
+  },
+  {
+    "id": "095",
+    "source": "figures/enlarged_overview_095_20261212/095_after_mesh_overview.png",
+    "output": "figures/large_mesh_panels_20261212/095_after_mesh_overview.png",
+    "source_sha256": "6fa75a908e9ff580abf681a76dcecb5dfa6aab356b2829001b32adbcd3bdf351",
+    "output_sha256": "9d615137a94225251d195c70d221a97f447cfe4b49627909ca7736fa8249338d",
+    "crop": [
+      11,
+      3,
+      1089,
+      545
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      393,
+      193,
+      1471,
+      735
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        0.0,
+        -90.66112759999993,
+        58.90451880570887
+      ],
+      "projection": [
+        -0.95,
+        0.45,
+        0.65
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 949.4729943706016
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_095_b787\\final.step",
+    "source_step_sha256": "b19b96678bb91c29520084ab29368210efc2451dace89a81e22cb8aaabf23b2f",
+    "source_mesh_npz": "results/gmsh_surface_25_20261212/meshes/095/r1_simplified.npz",
+    "source_mesh_npz_sha256": "513ac9064847c497de66b203d79b2fb0ba3c5bd82fc8ae250a767cad801a5968",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.0,
+    "source_retained": false
+  },
+  {
+    "id": "036",
+    "source": "figures/enlarged_20261212/036_before_cad_overview.png",
+    "output": "figures/large_mesh_panels_20261212/036_before_cad_overview.png",
+    "source_sha256": "5d7ee00c88f993af4ac50ca9601c64820d42e4c7cbded34b758352761ae59634",
+    "output_sha256": "48481493a247108b64188512be80a2386186dac6ae7c99a5d7cf633ec46b1739",
+    "crop": [
+      347,
+      61,
+      1149,
+      795
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      428,
+      105,
+      1230,
+      839
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        3964.132412432706,
+        0.0,
+        343.01229854635
+      ],
+      "projection": [
+        -1.0,
+        0.4,
+        0.65
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 7063.785508344077
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_036_windows.step",
+    "source_step_sha256": "ca42137d9cca28132048c0da401ac131486564096ea3c3ecd67bc876243516b7",
+    "source_retained": false
+  },
+  {
+    "id": "036",
+    "source": "figures/enlarged_20261212/036_after_cad_overview.png",
+    "output": "figures/large_mesh_panels_20261212/036_after_cad_overview.png",
+    "source_sha256": "4cfadd664bc0172fd772e49d888cbf71206ad00819d221e7fb6c8e4d5bfbfcf7",
+    "output_sha256": "d3a18340f8e37a6f0dd513615ea320c85d9a651410656fa8fb7b968d29b7780e",
+    "crop": [
+      347,
+      61,
+      1149,
+      795
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      428,
+      105,
+      1230,
+      839
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        3964.132412432706,
+        0.0,
+        343.01229854635
+      ],
+      "projection": [
+        -1.0,
+        0.4,
+        0.65
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 7063.785508344077
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_036_windows\\final.step",
+    "source_step_sha256": "708d5a480ae9000bbec3df8e34bb20acebce60e08cc8fab0d5e35a76c1f6426b",
+    "source_retained": false
+  },
+  {
+    "id": "036",
+    "source": "figures/mesh_edges_strong_20261212/036_before_mesh_overview.png",
+    "output": "figures/large_mesh_panels_20261212/036_before_mesh_overview.png",
+    "source_sha256": "55836c2a9975ff972dbdce4bffd3e8211e67df95bb43cb8fbf1118d2612f63f4",
+    "output_sha256": "02ca02d6bccceb0c775714942c1f9f40b32cf2832b58379777f4ec80243f715d",
+    "crop": [
+      347,
+      61,
+      1149,
+      795
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      428,
+      105,
+      1230,
+      839
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        3964.132412432706,
+        0.0,
+        343.01229854635
+      ],
+      "projection": [
+        -1.0,
+        0.4,
+        0.65
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 7063.785508344077
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_036_windows.step",
+    "source_step_sha256": "ca42137d9cca28132048c0da401ac131486564096ea3c3ecd67bc876243516b7",
+    "source_mesh_npz": "results/gmsh_surface_25_20261212/meshes/036/r1_original.npz",
+    "source_mesh_npz_sha256": "fc2a1e6d6faeaeff382f2d755fb392322abb18f73becc2219894a4866e911a6b",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.0,
+    "source_retained": false
+  },
+  {
+    "id": "036",
+    "source": "figures/mesh_edges_strong_20261212/036_after_mesh_overview.png",
+    "output": "figures/large_mesh_panels_20261212/036_after_mesh_overview.png",
+    "source_sha256": "c6e0abf746c26e16e4841d25adfb72a69c064ffeb02da979b4c45edf0c501741",
+    "output_sha256": "d2f63c4249a03b01b2ceaf520aa982a4d55344662303ebdb6cfadcf595af361b",
+    "crop": [
+      347,
+      61,
+      1149,
+      795
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      428,
+      105,
+      1230,
+      839
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        3964.132412432706,
+        0.0,
+        343.01229854635
+      ],
+      "projection": [
+        -1.0,
+        0.4,
+        0.65
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 7063.785508344077
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_036_windows\\final.step",
+    "source_step_sha256": "708d5a480ae9000bbec3df8e34bb20acebce60e08cc8fab0d5e35a76c1f6426b",
+    "source_mesh_npz": "results/gmsh_surface_25_20261212/meshes/036/r1_simplified.npz",
+    "source_mesh_npz_sha256": "a406889b9255179cd185df9cb7d51ed32737b07df4e09cd3c5a3274f9963d597",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.0,
+    "source_retained": false
+  },
+  {
+    "id": "030",
+    "source": "figures/enlarged_20261212/030_before_cad_overview.png",
+    "output": "figures/large_mesh_panels_20261212/030_before_cad_overview.png",
+    "source_sha256": "ddd555576708cde732cbfe63540be7091222a5d46fae976899bb00ba3dd42427",
+    "output_sha256": "6e2239c18a100ba3af842de05246486b1b44edf78e7b07a356b0b0baa5d1d109",
+    "crop": [
+      299,
+      277,
+      1381,
+      734
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      380,
+      321,
+      1462,
+      778
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        4828.032000000002,
+        0.0,
+        844.4659649525001
+      ],
+      "projection": [
+        0.45,
+        -0.95,
+        0.65
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 9083.79058187227
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_030_windows.step",
+    "source_step_sha256": "3f09b276166477a4aec160362651c0ba4950289030e3cd92b1ca252732cd5a33",
+    "source_retained": false
+  },
+  {
+    "id": "030",
+    "source": "figures/enlarged_20261212/030_after_cad_overview.png",
+    "output": "figures/large_mesh_panels_20261212/030_after_cad_overview.png",
+    "source_sha256": "a78370a40833edd69b4d2ad23da03d045b5496d24019128d0c81462a193c9559",
+    "output_sha256": "83df08f3a96f0fe3a1e432ff45b73d869eb1c8ff5a9050e4e900b91e4f31e42c",
+    "crop": [
+      299,
+      277,
+      1381,
+      734
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      380,
+      321,
+      1462,
+      778
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        4828.032000000002,
+        0.0,
+        844.4659649525001
+      ],
+      "projection": [
+        0.45,
+        -0.95,
+        0.65
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 9083.79058187227
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_030_windows\\final.step",
+    "source_step_sha256": "4ee5df7f8d2ca3ffaaae292e2ad153f337091fe23bd2ec97308e5b4fe3093100",
+    "source_retained": false
+  },
+  {
+    "id": "030",
+    "source": "figures/mesh_edges_strong_20261212/030_before_mesh_overview.png",
+    "output": "figures/large_mesh_panels_20261212/030_before_mesh_overview.png",
+    "source_sha256": "a453e5ffb390f8ea8c756caf187151382a151cd4afc32107290b084a666d056f",
+    "output_sha256": "4d864a7080409d842dd1bb8661ee8e660dc6ba4a26754f593afca9639fbee35c",
+    "crop": [
+      299,
+      277,
+      1381,
+      734
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      380,
+      321,
+      1462,
+      778
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        4828.032000000002,
+        0.0,
+        844.4659649525001
+      ],
+      "projection": [
+        0.45,
+        -0.95,
+        0.65
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 9083.79058187227
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_030_windows.step",
+    "source_step_sha256": "3f09b276166477a4aec160362651c0ba4950289030e3cd92b1ca252732cd5a33",
+    "source_mesh_npz": "results/gmsh_surface_25_20261212/meshes/030/r1_original.npz",
+    "source_mesh_npz_sha256": "3d0eeb655128534861faad6339be07c1a8064493cb39175410d8b7402c6492c9",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.0,
+    "source_retained": false
+  },
+  {
+    "id": "030",
+    "source": "figures/mesh_edges_strong_20261212/030_after_mesh_overview.png",
+    "output": "figures/large_mesh_panels_20261212/030_after_mesh_overview.png",
+    "source_sha256": "e4c89beec4b08d059da103375d281c7e8513565bb1136a6abec751037c189ed3",
+    "output_sha256": "7f3fc36b63b98e4702955f5866d32554ebe639cb0c7c0b16db82a06c54aee900",
+    "crop": [
+      299,
+      277,
+      1381,
+      734
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      380,
+      321,
+      1462,
+      778
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        4828.032000000002,
+        0.0,
+        844.4659649525001
+      ],
+      "projection": [
+        0.45,
+        -0.95,
+        0.65
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 9083.79058187227
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_030_windows\\final.step",
+    "source_step_sha256": "4ee5df7f8d2ca3ffaaae292e2ad153f337091fe23bd2ec97308e5b4fe3093100",
+    "source_mesh_npz": "results/gmsh_surface_25_20261212/meshes/030/r1_simplified.npz",
+    "source_mesh_npz_sha256": "a8dd461d732d43f32f35af4dd9cabb94711157bb181add9a8e5a206984dd574a",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.0,
+    "source_retained": false
+  },
+  {
+    "id": "083",
+    "source": "figures/enlarged_20261212/083_before_cad_overview.png",
+    "output": "figures/large_mesh_panels_20261212/083_before_cad_overview.png",
+    "source_sha256": "40fa46fa178e54feb9ad08ee6a890d709c95eaf20d21785451084327a3db08bd",
+    "output_sha256": "de5aa5a8b1be96d532be86f3b0a5cd4ff6f8d65db37d697feb93cb3fbeeb48d9",
+    "crop": [
+      0,
+      150,
+      1674,
+      737
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      63,
+      194,
+      1737,
+      781
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        2.638955720613012e-11,
+        38.807116861520235,
+        -222.21795229003413
+      ],
+      "projection": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "scale": 259.9951978258078
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.step",
+    "source_step_sha256": "074d09a8d2ead427d0051020baf12a3150ab7db740cd618be4809b589ae11b23",
+    "source_retained": false
+  },
+  {
+    "id": "083",
+    "source": "figures/enlarged_20261212/083_after_cad_overview.png",
+    "output": "figures/large_mesh_panels_20261212/083_after_cad_overview.png",
+    "source_sha256": "40b419e61b33a15f78dfbc52d0fa8707998c91e93e090ce12bc3b39b384525ae",
+    "output_sha256": "ded35823c7b785149482a8a2af7b716fb1b429d8a4937e68143f0dd8802cff5e",
+    "crop": [
+      0,
+      150,
+      1674,
+      737
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      63,
+      194,
+      1737,
+      781
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        2.638955720613012e-11,
+        38.807116861520235,
+        -222.21795229003413
+      ],
+      "projection": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "scale": 259.9951978258078
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\27-_DC-10_SolidWorks_stp_igs_DC_10\\final.step",
+    "source_step_sha256": "8a6ca631348db3bf66477694c2ac66dc8e99fa1a196be23fcfe8e9b65d3f9e40",
+    "source_retained": false
+  },
+  {
+    "id": "083",
+    "source": "figures/mesh_edges_strong_20261212/083_before_mesh_overview.png",
+    "output": "figures/large_mesh_panels_20261212/083_before_mesh_overview.png",
+    "source_sha256": "d67abb053a5f88e0a996c8f90be288cfc664580ccd61b499bdf11504c0312687",
+    "output_sha256": "c42409a390b6681aa6088a7f5dc904c7847237b8cd31cfd3e39324671e07ead1",
+    "crop": [
+      0,
+      150,
+      1674,
+      737
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      63,
+      194,
+      1737,
+      781
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        2.638955720613012e-11,
+        38.807116861520235,
+        -222.21795229003413
+      ],
+      "projection": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "scale": 259.9951978258078
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.step",
+    "source_step_sha256": "074d09a8d2ead427d0051020baf12a3150ab7db740cd618be4809b589ae11b23",
+    "source_mesh_npz": "results/gmsh_surface_25_20261212/meshes/083/r1_original.npz",
+    "source_mesh_npz_sha256": "30df144fc966a40d768927fa1fe15238260361a83be8ef15ada1dcccb5a00802",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.0,
+    "source_retained": false
+  },
+  {
+    "id": "083",
+    "source": "figures/mesh_edges_strong_20261212/083_after_mesh_overview.png",
+    "output": "figures/large_mesh_panels_20261212/083_after_mesh_overview.png",
+    "source_sha256": "c7686ddfc6e11b39fe8993889dcfc34eef96d9058550f52c3c55d0c099a4108e",
+    "output_sha256": "1c47b0e13eeb8c8531a081aed6fb9f61ad8db69adbe6ab57a2fe4f555cd7dfeb",
+    "crop": [
+      0,
+      150,
+      1674,
+      737
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      63,
+      194,
+      1737,
+      781
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        2.638955720613012e-11,
+        38.807116861520235,
+        -222.21795229003413
+      ],
+      "projection": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "scale": 259.9951978258078
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\27-_DC-10_SolidWorks_stp_igs_DC_10\\final.step",
+    "source_step_sha256": "8a6ca631348db3bf66477694c2ac66dc8e99fa1a196be23fcfe8e9b65d3f9e40",
+    "source_mesh_npz": "results/gmsh_surface_25_20261212/meshes/083/r1_simplified.npz",
+    "source_mesh_npz_sha256": "aba600704af46c7c431f88c64718a8ae1b2e755dde496e0cad3732cb9c8b090b",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.0,
+    "source_retained": false
+  },
+  {
+    "id": "029",
+    "source": "figures/enlarged_20261212/029_before_cad_overview.png",
+    "output": "figures/large_mesh_panels_20261212/029_before_cad_overview.png",
+    "source_sha256": "eca2a6145e2facf392ba39022e3b6054db81bc746f70592c84051cc53c4c5306",
+    "output_sha256": "305255b128872f64205258db9fa6919a4a26fc71f910506ad46afe0d4787daa0",
+    "crop": [
+      273,
+      245,
+      1403,
+      750
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      354,
+      289,
+      1484,
+      794
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        6339.84,
+        0.0,
+        575.5762005924803
+      ],
+      "projection": [
+        0.45,
+        -0.95,
+        0.65
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 11317.486009280665
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_029_windows.step",
+    "source_step_sha256": "1faf538da86b5102b20b6af2d8469d157e68c3ccdbb49bfbf74d5621e78b1344",
+    "source_retained": false
+  },
+  {
+    "id": "029",
+    "source": "figures/enlarged_20261212/029_after_cad_overview.png",
+    "output": "figures/large_mesh_panels_20261212/029_after_cad_overview.png",
+    "source_sha256": "3eaceedd120bb5966ed3263e0cc88631dbf643c4aecaaa02781f03af5dcc7cb6",
+    "output_sha256": "68381507e09c7a5e5ac86007804ea3fcd92f11513cf53dd06bbe40a849e54791",
+    "crop": [
+      273,
+      245,
+      1403,
+      750
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      354,
+      289,
+      1484,
+      794
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        6339.84,
+        0.0,
+        575.5762005924803
+      ],
+      "projection": [
+        0.45,
+        -0.95,
+        0.65
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 11317.486009280665
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_029_windows\\final.step",
+    "source_step_sha256": "e5485f9694012878006d07717e41941e936c4e573a2126bd07a976b190e607a2",
+    "source_retained": false
+  },
+  {
+    "id": "029",
+    "source": "figures/mesh_edges_strong_20261212/029_before_mesh_overview.png",
+    "output": "figures/large_mesh_panels_20261212/029_before_mesh_overview.png",
+    "source_sha256": "9ad6fc4f55247cf5c96d1aa45edcabb6a0f290531635369d1350da04543336be",
+    "output_sha256": "3bdc60315f8f622e26fd4c106bbbb00b6a9bf40aad65a0cf0ecf70db42746711",
+    "crop": [
+      273,
+      245,
+      1403,
+      750
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      354,
+      289,
+      1484,
+      794
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        6339.84,
+        0.0,
+        575.5762005924803
+      ],
+      "projection": [
+        0.45,
+        -0.95,
+        0.65
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 11317.486009280665
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_029_windows.step",
+    "source_step_sha256": "1faf538da86b5102b20b6af2d8469d157e68c3ccdbb49bfbf74d5621e78b1344",
+    "source_mesh_npz": "results/gmsh_surface_25_20261212/meshes/029/r1_original.npz",
+    "source_mesh_npz_sha256": "5f4cf29a3cfd3445fd7da9b5d2d93dc5e44b4fed4d87d2d7afcc03780c67d43d",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.0,
+    "source_retained": false
+  },
+  {
+    "id": "029",
+    "source": "figures/mesh_edges_strong_20261212/029_after_mesh_overview.png",
+    "output": "figures/large_mesh_panels_20261212/029_after_mesh_overview.png",
+    "source_sha256": "10f38c73df562e83a10d3175759e29c10d395033f6d45b98141ce328a3d409b3",
+    "output_sha256": "10c6f37ca2862338cba5c2a02bdb177786d132d2506451fe228b20adc136e435",
+    "crop": [
+      273,
+      245,
+      1403,
+      750
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      354,
+      289,
+      1484,
+      794
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        6339.84,
+        0.0,
+        575.5762005924803
+      ],
+      "projection": [
+        0.45,
+        -0.95,
+        0.65
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 11317.486009280665
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_029_windows\\final.step",
+    "source_step_sha256": "e5485f9694012878006d07717e41941e936c4e573a2126bd07a976b190e607a2",
+    "source_mesh_npz": "results/gmsh_surface_25_20261212/meshes/029/r1_simplified.npz",
+    "source_mesh_npz_sha256": "133a23bd42f6f41b41ef78460420b1e00d8fdf6c24bb9888cde1a741766982f7",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.0,
+    "source_retained": false
+  },
+  {
+    "id": "094",
+    "source": "figures/enlarged_20261212/094_before_cad_overview.png",
+    "output": "figures/large_mesh_panels_20261212/094_before_cad_overview.png",
+    "source_sha256": "ff4f6af1ae5fa33688721cd69659305020ec5c2817fa853868ca1b1f9cf303aa",
+    "output_sha256": "c5b29795f8f43ade1504714d730f3b7ed71c50a2feb73bfd2fd9b200779ee723",
+    "crop": [
+      0,
+      308,
+      1674,
+      579
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      63,
+      352,
+      1737,
+      623
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        0.0,
+        11.183185161,
+        -142.5
+      ],
+      "projection": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "scale": 213.52500011700005
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\AULIRA 2_wing_rivets.step",
+    "source_step_sha256": "14553b9c5def46798d3238a1826bb84fdc468ef4b399393add9ffe87364b1541",
+    "source_retained": false
+  },
+  {
+    "id": "094",
+    "source": "figures/enlarged_20261212/094_after_cad_overview.png",
+    "output": "figures/large_mesh_panels_20261212/094_after_cad_overview.png",
+    "source_sha256": "7286f08144dd54864506c25fbae6151b10becac4a11dac7c13deda927a91c0b2",
+    "output_sha256": "7c358218379e18339b1de6f6567f016afbfffa55330226b4db8f982278e9f981",
+    "crop": [
+      0,
+      308,
+      1674,
+      579
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      63,
+      352,
+      1737,
+      623
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        0.0,
+        11.183185161,
+        -142.5
+      ],
+      "projection": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "scale": 213.52500011700005
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\AULIRA_2\\final.step",
+    "source_step_sha256": "05a78429e6ca0093248a6504b44d3a9a9c1fd248e8faab786d59cf9adb31016e",
+    "source_retained": false
+  },
+  {
+    "id": "094",
+    "source": "figures/mesh_edges_strong_20261212/094_before_mesh_overview.png",
+    "output": "figures/large_mesh_panels_20261212/094_before_mesh_overview.png",
+    "source_sha256": "ced34b4d6a49a52c853554d263e49cb1407a1a029de7b3f4ab2b1d2bb47db2c7",
+    "output_sha256": "5128fda098d2586c65f3803a3ed75d780a3ba296212dada7a3cad3ae3307df64",
+    "crop": [
+      0,
+      308,
+      1674,
+      579
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      63,
+      352,
+      1737,
+      623
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        0.0,
+        11.183185161,
+        -142.5
+      ],
+      "projection": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "scale": 213.52500011700005
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\AULIRA 2_wing_rivets.step",
+    "source_step_sha256": "14553b9c5def46798d3238a1826bb84fdc468ef4b399393add9ffe87364b1541",
+    "source_mesh_npz": "results/gmsh_surface_25_20261212/meshes/094/r1_original.npz",
+    "source_mesh_npz_sha256": "22d3e2e8b83f6a520e0c55cd07e8a2640f964e18071dce807b30b0e6b64b6667",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.0,
+    "source_retained": false
+  },
+  {
+    "id": "094",
+    "source": "figures/mesh_edges_strong_20261212/094_after_mesh_overview.png",
+    "output": "figures/large_mesh_panels_20261212/094_after_mesh_overview.png",
+    "source_sha256": "a01c1edd2355653bdb0f17fd850e0388d1079a4ead53a20093832bbb6f211d08",
+    "output_sha256": "0db441bcb61fcdea3d3fb2ad2315ce9373f540d17bc8124ed1acf8a9d6472bbb",
+    "crop": [
+      0,
+      308,
+      1674,
+      579
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      63,
+      352,
+      1737,
+      623
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        0.0,
+        11.183185161,
+        -142.5
+      ],
+      "projection": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "scale": 213.52500011700005
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\AULIRA_2\\final.step",
+    "source_step_sha256": "05a78429e6ca0093248a6504b44d3a9a9c1fd248e8faab786d59cf9adb31016e",
+    "source_mesh_npz": "results/gmsh_surface_25_20261212/meshes/094/r1_simplified.npz",
+    "source_mesh_npz_sha256": "62d7875d07d0fe882062db89126cf07df2d821f221a643f47f5a8b0e47d182df",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.0,
+    "source_retained": false
+  },
+  {
+    "id": "027",
+    "source": "figures/enlarged_20261212/027_before_cad_overview.png",
+    "output": "figures/large_mesh_panels_20261212/027_before_cad_overview.png",
+    "source_sha256": "64369a4badc9439cf4d145c51d5369f735991953ea7ce27ff0e2c6d54ef6b71f",
+    "output_sha256": "871bae7900c3aeac101a4a06f4684a1c781a1a62b59eb87116105a8ccb990b35",
+    "crop": [
+      248,
+      277,
+      1453,
+      747
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      329,
+      321,
+      1534,
+      791
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        4750.284044177,
+        0.0,
+        746.3717894762596
+      ],
+      "projection": [
+        0.45,
+        -0.95,
+        0.65
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 8136.294751989123
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_027_windows.step",
+    "source_step_sha256": "07383b1e503ccfce3c2a7ae210115cf7bebb7a0c480f29629fe3057663d1254e",
+    "source_retained": false
+  },
+  {
+    "id": "027",
+    "source": "figures/enlarged_20261212/027_after_cad_overview.png",
+    "output": "figures/large_mesh_panels_20261212/027_after_cad_overview.png",
+    "source_sha256": "9a64246683677209006190fe3de1294f5947d6bbd8980461e95823aa4db8d795",
+    "output_sha256": "c26e2fd5b5730dc08c41b8dcb1fdaf195a6ed7550c90db582900d213622abfd8",
+    "crop": [
+      248,
+      277,
+      1453,
+      747
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      329,
+      321,
+      1534,
+      791
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        4750.284044177,
+        0.0,
+        746.3717894762596
+      ],
+      "projection": [
+        0.45,
+        -0.95,
+        0.65
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 8136.294751989123
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_027_windows\\final.step",
+    "source_step_sha256": "06a08db0945a94b65d5d52061a9a55018b498dce5f37de2c068c7dd5fc7bf892",
+    "source_retained": false
+  },
+  {
+    "id": "027",
+    "source": "figures/mesh_edges_strong_20261212/027_before_mesh_overview.png",
+    "output": "figures/large_mesh_panels_20261212/027_before_mesh_overview.png",
+    "source_sha256": "13c666257fb0ff76e56e0c91e38b77dbfb3cf12ee8e5def1b3d7ecd76072b387",
+    "output_sha256": "2f2b5afe8cc30befdbd0b47dd088439a635798a94e2dd3c51a644bdb50fe7efe",
+    "crop": [
+      248,
+      277,
+      1453,
+      747
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      329,
+      321,
+      1534,
+      791
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        4750.284044177,
+        0.0,
+        746.3717894762596
+      ],
+      "projection": [
+        0.45,
+        -0.95,
+        0.65
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 8136.294751989123
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_027_windows.step",
+    "source_step_sha256": "07383b1e503ccfce3c2a7ae210115cf7bebb7a0c480f29629fe3057663d1254e",
+    "source_mesh_npz": "results/gmsh_surface_25_20261212/meshes/027/r1_original.npz",
+    "source_mesh_npz_sha256": "74cea7258b129632a651e4f1235190a09280e2860faebe14ecad77aff6f68368",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.0,
+    "source_retained": false
+  },
+  {
+    "id": "027",
+    "source": "figures/mesh_edges_strong_20261212/027_after_mesh_overview.png",
+    "output": "figures/large_mesh_panels_20261212/027_after_mesh_overview.png",
+    "source_sha256": "74c30969f1ca55161ce743c53b12dd7a51b7f2033578838c91409d4aa03cb43f",
+    "output_sha256": "6b7bb893935b60cf68f93371032f2168c87d79c786cd58a24e0bb9e01352aecf",
+    "crop": [
+      248,
+      277,
+      1453,
+      747
+    ],
+    "all_removed_pixels_white": true,
+    "paired_scale_identical": true,
+    "native_crop": [
+      329,
+      321,
+      1534,
+      791
+    ],
+    "native_image_size": [
+      1800,
+      975
+    ],
+    "camera": {
+      "center": [
+        4750.284044177,
+        0.0,
+        746.3717894762596
+      ],
+      "projection": [
+        0.45,
+        -0.95,
+        0.65
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 8136.294751989123
+    },
+    "source_step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_027_windows\\final.step",
+    "source_step_sha256": "06a08db0945a94b65d5d52061a9a55018b498dce5f37de2c068c7dd5fc7bf892",
+    "source_mesh_npz": "results/gmsh_surface_25_20261212/meshes/027/r1_simplified.npz",
+    "source_mesh_npz_sha256": "fa45f7e60ee4c2bfcc7a6305d61b034864bf2f44ffef1fb185159b442eec0171",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.0,
+    "source_retained": false
+  }
+]

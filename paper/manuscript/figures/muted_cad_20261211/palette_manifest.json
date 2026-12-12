@@ -1,0 +1,2221 @@
+{
+  "palette": {
+    "rivet": "#3C76E6",
+    "cosmetic": "#F0A042"
+  },
+  "policy": "From original images: reduce annotation saturation by 20% and value by 2%; preserve hue, all unselected pixels, image dimensions and background masks.",
+  "source_images_preserved": true,
+  "images": [
+    {
+      "source": "figures/fig5_e175_input.png",
+      "source_sha256": "3b514cab53e1d93d11453d9ce19dae8ae581bf3a80e818f8767962cb2d851fcd",
+      "size": [
+        1200,
+        720
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/fig5_e175_input.png",
+      "output_sha256": "3b514cab53e1d93d11453d9ce19dae8ae581bf3a80e818f8767962cb2d851fcd",
+      "changed": false
+    },
+    {
+      "source": "figures/fig5_e175_output.png",
+      "source_sha256": "c3d9d38c43a38be5d7d406f18f013ea38057e71ae024b6ceb82e72ef28ce9dc9",
+      "size": [
+        1200,
+        720
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 7535
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/fig5_e175_output.png",
+      "output_sha256": "3151eaf5941bca62eecc284813d9441f10beb4743dd5c64c0b7196b978b631cb",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "07e14d4c1b504ddf2587f5e4f80fa9b600956db2bfbe4f6fb275061ec20abca2"
+    },
+    {
+      "source": "figures/figure13_details_20261211/109_after_detail.png",
+      "source_sha256": "7b6d6bef6252924f3126ae0b223907c77fd8815d931aa693f4db022ef2ddfc67",
+      "size": [
+        2400,
+        800
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/figure13_details_20261211/109_after_detail.png",
+      "output_sha256": "7b6d6bef6252924f3126ae0b223907c77fd8815d931aa693f4db022ef2ddfc67",
+      "changed": false
+    },
+    {
+      "source": "figures/figure13_details_20261211/109_before_detail.png",
+      "source_sha256": "86f6ca5e15fedd6b0d474085eb07ff89b87d8a1cd3b4df589df204f96fc98b98",
+      "size": [
+        2400,
+        800
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 190969
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/figure13_details_20261211/109_before_detail.png",
+      "output_sha256": "2010d65ba3414a7efa4ee4ee4677f43969430d09ad76b47fc656162c5ca92ef4",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "ed023cedeb8c4d89872532570ceba66c2bd6ad6a9ed5c44823000516bf573c39"
+    },
+    {
+      "source": "figures/layout_20261211/cad_109_after.png",
+      "source_sha256": "90648de8904b7836a1c0d0c790cc7239695270fcce22d28c466dd5206a07de19",
+      "size": [
+        1102,
+        637
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/layout_20261211/cad_109_after.png",
+      "output_sha256": "90648de8904b7836a1c0d0c790cc7239695270fcce22d28c466dd5206a07de19",
+      "changed": false
+    },
+    {
+      "source": "figures/layout_20261211/cad_109_before.png",
+      "source_sha256": "d69cc6e1f9c93146419da51df0914ba32c9faf9db97639705921568248636f2e",
+      "size": [
+        1102,
+        637
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 854
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/layout_20261211/cad_109_before.png",
+      "output_sha256": "af3a3a46981ec6dd3283c954237e8a0f1b5a2801a121742c96e32b749748cfcd",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "637173459014d8f81eda4151b69ed1b4db0588512458bb6bce328824f559d141"
+    },
+    {
+      "source": "figures/layout_20261211/cad_airplane_body_after.png",
+      "source_sha256": "25ff0a98711dd5270308a08d1b27261856407fa6ec485e83bf080efeb7204271",
+      "size": [
+        2246,
+        652
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/layout_20261211/cad_airplane_body_after.png",
+      "output_sha256": "25ff0a98711dd5270308a08d1b27261856407fa6ec485e83bf080efeb7204271",
+      "changed": false
+    },
+    {
+      "source": "figures/layout_20261211/cad_airplane_body_before.png",
+      "source_sha256": "4d6acdfabfce3203fb9e79960487afa92701fef90f961449ac83105c885d39d3",
+      "size": [
+        2246,
+        652
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 11247
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/layout_20261211/cad_airplane_body_before.png",
+      "output_sha256": "92ab52119c5e4b6bb224b13f5097d4cd62b5e11656312581a524b7914b735d99",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "c3fdfa2d477d40cf6657bf4ca3aaae51b2c499e543b725378a8182668e7d50d7"
+    },
+    {
+      "source": "figures/layout_20261211/cad_cessna_after.png",
+      "source_sha256": "1b626b59473ad47b86b2e3fae590686d873386c75abaaaf2b9ecae8a16c4e9f1",
+      "size": [
+        2248,
+        644
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/layout_20261211/cad_cessna_after.png",
+      "output_sha256": "1b626b59473ad47b86b2e3fae590686d873386c75abaaaf2b9ecae8a16c4e9f1",
+      "changed": false
+    },
+    {
+      "source": "figures/layout_20261211/cad_cessna_before.png",
+      "source_sha256": "7094f6f37fb9e87d219e7428977f054ee6c341f0019640ccd4ea335e8877e381",
+      "size": [
+        2248,
+        644
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 17073
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/layout_20261211/cad_cessna_before.png",
+      "output_sha256": "e8ffb0a0448acd191cd54561e4826491c3173131228458b2a2ffd89d473bdae8",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "00ff66be1174ff53496d9614badabd50109702da62d6c6cd989c819dde1c65d9"
+    },
+    {
+      "source": "figures/layout_20261211/cad_dc10_after.png",
+      "source_sha256": "b9d750d4945b29fc7c9cb6f452a00c5f57561be6182ef1fcc4ae3fff49e9aecb",
+      "size": [
+        2246,
+        712
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/layout_20261211/cad_dc10_after.png",
+      "output_sha256": "b9d750d4945b29fc7c9cb6f452a00c5f57561be6182ef1fcc4ae3fff49e9aecb",
+      "changed": false
+    },
+    {
+      "source": "figures/layout_20261211/cad_dc10_before.png",
+      "source_sha256": "037a31b1ac3688798becf821aad552295f6b8265163b2dc8942a49d8846d4a8f",
+      "size": [
+        2246,
+        712
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 32270
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/layout_20261211/cad_dc10_before.png",
+      "output_sha256": "91081847f02b3d1a99939b247585694f0f41a300045cec0128f63f4ca8f78432",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "e26e40aa45608c7624134e5a6ad9e58357fd03f28927eec53a590952d2f041ea"
+    },
+    {
+      "source": "figures/layout_20261211/fig12_crisp/fig11_airbus_after_cad_overview.png",
+      "source_sha256": "72f004134d7370b60852bd9f3af58c0350eeea593f30a3b5a52245f699aa2aab",
+      "size": [
+        2247,
+        734
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/layout_20261211/fig12_crisp/fig11_airbus_after_cad_overview.png",
+      "output_sha256": "72f004134d7370b60852bd9f3af58c0350eeea593f30a3b5a52245f699aa2aab",
+      "changed": false
+    },
+    {
+      "source": "figures/layout_20261211/fig12_crisp/fig11_airbus_after_mesh_overview.png",
+      "source_sha256": "79a63ca6c3ab342c067ee06720cfdb7d09e68193fc9e81aa19f9a81eada21be7",
+      "size": [
+        2247,
+        734
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/layout_20261211/fig12_crisp/fig11_airbus_after_mesh_overview.png",
+      "output_sha256": "79a63ca6c3ab342c067ee06720cfdb7d09e68193fc9e81aa19f9a81eada21be7",
+      "changed": false
+    },
+    {
+      "source": "figures/layout_20261211/fig12_crisp/fig11_airbus_before_cad_cad_overview.png",
+      "source_sha256": "bdfb5a9bddbc105afc2be1ceafd85c0c1316e7bba5c2063895630d58997d46ba",
+      "size": [
+        2247,
+        734
+      ],
+      "annotation_pixels": {
+        "rivet": 4,
+        "cosmetic": 6937
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/layout_20261211/fig12_crisp/fig11_airbus_before_cad_cad_overview.png",
+      "output_sha256": "53c625cb1fe7ec81ec1c8f729c0188269107a77833d554c4ceee748239794af8",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "82db29c308dd23d7be406efb7c558f39ec5df5e753f1381d2fd9dfc2338831b0"
+    },
+    {
+      "source": "figures/layout_20261211/fig12_crisp/fig11_airbus_before_mesh_overview.png",
+      "source_sha256": "bfa2c51d9a6487f884162e02ecd84d86419d0a064a997ea17f3c4a40174f3521",
+      "size": [
+        2247,
+        734
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/layout_20261211/fig12_crisp/fig11_airbus_before_mesh_overview.png",
+      "output_sha256": "bfa2c51d9a6487f884162e02ecd84d86419d0a064a997ea17f3c4a40174f3521",
+      "changed": false
+    },
+    {
+      "source": "figures/layout_20261211/fig12_crisp/fig11_airplane_body_after_cad_overview.png",
+      "source_sha256": "25ff0a98711dd5270308a08d1b27261856407fa6ec485e83bf080efeb7204271",
+      "size": [
+        2246,
+        652
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/layout_20261211/fig12_crisp/fig11_airplane_body_after_cad_overview.png",
+      "output_sha256": "25ff0a98711dd5270308a08d1b27261856407fa6ec485e83bf080efeb7204271",
+      "changed": false
+    },
+    {
+      "source": "figures/layout_20261211/fig12_crisp/fig11_airplane_body_after_mesh_overview.png",
+      "source_sha256": "68727a3652c01acdd298b113c1465ba4a86a0f610c5d9cf0273881289e6245b7",
+      "size": [
+        2246,
+        652
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/layout_20261211/fig12_crisp/fig11_airplane_body_after_mesh_overview.png",
+      "output_sha256": "68727a3652c01acdd298b113c1465ba4a86a0f610c5d9cf0273881289e6245b7",
+      "changed": false
+    },
+    {
+      "source": "figures/layout_20261211/fig12_crisp/fig11_airplane_body_before_cad_cad_overview.png",
+      "source_sha256": "4d6acdfabfce3203fb9e79960487afa92701fef90f961449ac83105c885d39d3",
+      "size": [
+        2246,
+        652
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 11247
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/layout_20261211/fig12_crisp/fig11_airplane_body_before_cad_cad_overview.png",
+      "output_sha256": "92ab52119c5e4b6bb224b13f5097d4cd62b5e11656312581a524b7914b735d99",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "c3fdfa2d477d40cf6657bf4ca3aaae51b2c499e543b725378a8182668e7d50d7"
+    },
+    {
+      "source": "figures/layout_20261211/fig12_crisp/fig11_airplane_body_before_mesh_overview.png",
+      "source_sha256": "37eaddee5dc44a1a7382677a201e3e42f3ccb3ae32910bcc6e3f1c27b8d60ed3",
+      "size": [
+        2246,
+        652
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/layout_20261211/fig12_crisp/fig11_airplane_body_before_mesh_overview.png",
+      "output_sha256": "37eaddee5dc44a1a7382677a201e3e42f3ccb3ae32910bcc6e3f1c27b8d60ed3",
+      "changed": false
+    },
+    {
+      "source": "figures/layout_20261211/fig12_crisp/fig11_aulira_after_cad_overview.png",
+      "source_sha256": "ae37e145fcd0e6575892f0f31adc83179751ce87ba4cb4ba9ead156ccf5510fd",
+      "size": [
+        2247,
+        340
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/layout_20261211/fig12_crisp/fig11_aulira_after_cad_overview.png",
+      "output_sha256": "ae37e145fcd0e6575892f0f31adc83179751ce87ba4cb4ba9ead156ccf5510fd",
+      "changed": false
+    },
+    {
+      "source": "figures/layout_20261211/fig12_crisp/fig11_aulira_after_mesh_overview.png",
+      "source_sha256": "5a6f7a6ee8c264c25c22a3d0d3753fc84fa7a7b99de3c4ce3cb4083389ed667f",
+      "size": [
+        2247,
+        340
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/layout_20261211/fig12_crisp/fig11_aulira_after_mesh_overview.png",
+      "output_sha256": "5a6f7a6ee8c264c25c22a3d0d3753fc84fa7a7b99de3c4ce3cb4083389ed667f",
+      "changed": false
+    },
+    {
+      "source": "figures/layout_20261211/fig12_crisp/fig11_aulira_before_cad_cad_overview.png",
+      "source_sha256": "2988e178674bc5d3c3bd974e4baca316cb61bc9555f8a627459b5074af220a3b",
+      "size": [
+        2247,
+        340
+      ],
+      "annotation_pixels": {
+        "rivet": 3,
+        "cosmetic": 3064
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/layout_20261211/fig12_crisp/fig11_aulira_before_cad_cad_overview.png",
+      "output_sha256": "7cc5929b0b3bad16c29b8f88b53207e75ed4ffbab7ed54117f8f68a1a6889cb2",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "333b1610e5515d4859c7cf789782c5b1b46a88df9340ee71bf90bf52b49c4250"
+    },
+    {
+      "source": "figures/layout_20261211/fig12_crisp/fig11_aulira_before_mesh_overview.png",
+      "source_sha256": "112df36d73b4f14fd8640a4617c865e8153bd3964e361590f9d16774564bc430",
+      "size": [
+        2247,
+        340
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/layout_20261211/fig12_crisp/fig11_aulira_before_mesh_overview.png",
+      "output_sha256": "112df36d73b4f14fd8640a4617c865e8153bd3964e361590f9d16774564bc430",
+      "changed": false
+    },
+    {
+      "source": "figures/layout_20261211/fig12_crisp/fig11_dc10_after_cad_overview.png",
+      "source_sha256": "b9d750d4945b29fc7c9cb6f452a00c5f57561be6182ef1fcc4ae3fff49e9aecb",
+      "size": [
+        2246,
+        712
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/layout_20261211/fig12_crisp/fig11_dc10_after_cad_overview.png",
+      "output_sha256": "b9d750d4945b29fc7c9cb6f452a00c5f57561be6182ef1fcc4ae3fff49e9aecb",
+      "changed": false
+    },
+    {
+      "source": "figures/layout_20261211/fig12_crisp/fig11_dc10_after_mesh_overview.png",
+      "source_sha256": "3ece0e89dd7bf0e31e1434fdeed3cb278cd30a00f5fff39409c1dd20650000a9",
+      "size": [
+        2246,
+        712
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/layout_20261211/fig12_crisp/fig11_dc10_after_mesh_overview.png",
+      "output_sha256": "3ece0e89dd7bf0e31e1434fdeed3cb278cd30a00f5fff39409c1dd20650000a9",
+      "changed": false
+    },
+    {
+      "source": "figures/layout_20261211/fig12_crisp/fig11_dc10_before_cad_cad_overview.png",
+      "source_sha256": "037a31b1ac3688798becf821aad552295f6b8265163b2dc8942a49d8846d4a8f",
+      "size": [
+        2246,
+        712
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 32270
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/layout_20261211/fig12_crisp/fig11_dc10_before_cad_cad_overview.png",
+      "output_sha256": "91081847f02b3d1a99939b247585694f0f41a300045cec0128f63f4ca8f78432",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "e26e40aa45608c7624134e5a6ad9e58357fd03f28927eec53a590952d2f041ea"
+    },
+    {
+      "source": "figures/layout_20261211/fig12_crisp/fig11_dc10_before_mesh_overview.png",
+      "source_sha256": "6e0ab7ddb8fe489f9619eb16d6d473e1b072795f0ccadb6d4e724f7a22df4dd2",
+      "size": [
+        2246,
+        712
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/layout_20261211/fig12_crisp/fig11_dc10_before_mesh_overview.png",
+      "output_sha256": "6e0ab7ddb8fe489f9619eb16d6d473e1b072795f0ccadb6d4e724f7a22df4dd2",
+      "changed": false
+    },
+    {
+      "source": "figures/layout_20261211/fig12_crisp/fig11_gulfstream_after_cad_overview.png",
+      "source_sha256": "dda175ae0aac13e9eb48bd4925ca9c74a40e90d5aa6fb402216afdfb6e397322",
+      "size": [
+        2227,
+        618
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/layout_20261211/fig12_crisp/fig11_gulfstream_after_cad_overview.png",
+      "output_sha256": "dda175ae0aac13e9eb48bd4925ca9c74a40e90d5aa6fb402216afdfb6e397322",
+      "changed": false
+    },
+    {
+      "source": "figures/layout_20261211/fig12_crisp/fig11_gulfstream_after_mesh_overview.png",
+      "source_sha256": "5e9492564bb33facac948463933c03fcb01397747d2929969c7dc96a94bd4e0f",
+      "size": [
+        2227,
+        618
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/layout_20261211/fig12_crisp/fig11_gulfstream_after_mesh_overview.png",
+      "output_sha256": "5e9492564bb33facac948463933c03fcb01397747d2929969c7dc96a94bd4e0f",
+      "changed": false
+    },
+    {
+      "source": "figures/layout_20261211/fig12_crisp/fig11_gulfstream_before_cad_cad_overview.png",
+      "source_sha256": "c6a0e333e4012a3b7b208e1a8481c2ac225c2c2578d686b4cb65be38688d3e35",
+      "size": [
+        2227,
+        618
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 23596
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/layout_20261211/fig12_crisp/fig11_gulfstream_before_cad_cad_overview.png",
+      "output_sha256": "df1db2d2572a2b0e4fbd95d4ada4e1710501daa9a3103b529ad09d6db2037fb0",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "282f7d9198607c2a9ac55b7e61c1cce3db165085187e463fe668ff3f0c35bfc1"
+    },
+    {
+      "source": "figures/layout_20261211/fig12_crisp/fig11_gulfstream_before_mesh_overview.png",
+      "source_sha256": "d4ff87bad5cc69f49b73105feb8289e71e45e71bb286b3e39760c05d1d375015",
+      "size": [
+        2227,
+        618
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/layout_20261211/fig12_crisp/fig11_gulfstream_before_mesh_overview.png",
+      "output_sha256": "d4ff87bad5cc69f49b73105feb8289e71e45e71bb286b3e39760c05d1d375015",
+      "changed": false
+    },
+    {
+      "source": "figures/layout_20261211/fig_res_b787_pred.png",
+      "source_sha256": "146401e34906705d703d40b71c03c1813889f234189e1b3544677268f1a19d54",
+      "size": [
+        1504,
+        783
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 2632
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/layout_20261211/fig_res_b787_pred.png",
+      "output_sha256": "49333dbc926fd93b7049cfd56ac88604c43bfa9ef632262649af3eace402e66c",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "20ee4cb956bce7ff4d0a285aee0b6fd7a3f144c7ed21ef85a02e710f2dd3e09d"
+    },
+    {
+      "source": "figures/layout_20261211/fig_res_dc10_pred.png",
+      "source_sha256": "25035fb2692afd91389996ff1d251fbf7f17df5b00b69ce05e3e8160fdaa7ac3",
+      "size": [
+        1504,
+        482
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 7364
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/layout_20261211/fig_res_dc10_pred.png",
+      "output_sha256": "85e34ac785ce592ccd7768ad11a1a8b54e49621adbc3d7970b113feedf70da30",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "fe6f8e2c269a46fc79ccabccd908e0f2f0774317740d64fb5a530bbe943f92fc"
+    },
+    {
+      "source": "figures/layout_20261211/fig_res_e175_pred.png",
+      "source_sha256": "08171d56611b4ff52f3dd789579546f31a73e1896cdc5574fc954eab400445db",
+      "size": [
+        1504,
+        605
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 12896
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/layout_20261211/fig_res_e175_pred.png",
+      "output_sha256": "50f79b2b11c56ed8d879fc358b1a606ab6490b4e9e3b4dcc7be6c7d5d1567dcd",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "cb5cf1fba81b632b832676e5a7efef0e36ab840973df7caf24c2cbc899eebd25"
+    },
+    {
+      "source": "figures/layout_20261211/fig_res_fa18_pred.png",
+      "source_sha256": "ee106ea60e3e0562a394761fb88470bcaa45e6d818bdad5ac58cf9894ee48bc7",
+      "size": [
+        1504,
+        472
+      ],
+      "annotation_pixels": {
+        "rivet": 2,
+        "cosmetic": 1510
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/layout_20261211/fig_res_fa18_pred.png",
+      "output_sha256": "4ad3aa78d50278698090ae2d4ab9e405675a3fe182f8686d77e9f80fc65a3f26",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "f645219090ddc15755edb084b43eba527a8a71134cab387a673474770b35ea19"
+    },
+    {
+      "source": "figures/layout_20261211/revision_20261210/case_036_after_cad_overview.png",
+      "source_sha256": "b2c5aa0c0df5c5882b1b2093733a923a4e5fd9de41d4a15ee50f1c4f17315b89",
+      "size": [
+        954,
+        320
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/layout_20261211/revision_20261210/case_036_after_cad_overview.png",
+      "output_sha256": "b2c5aa0c0df5c5882b1b2093733a923a4e5fd9de41d4a15ee50f1c4f17315b89",
+      "changed": false
+    },
+    {
+      "source": "figures/layout_20261211/revision_20261210/case_036_after_mesh_overview.png",
+      "source_sha256": "48df57f667c9879a665da06e0bc5e8f4f04ec2f60ed8cc1efef27529930bee5e",
+      "size": [
+        954,
+        320
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/layout_20261211/revision_20261210/case_036_after_mesh_overview.png",
+      "output_sha256": "48df57f667c9879a665da06e0bc5e8f4f04ec2f60ed8cc1efef27529930bee5e",
+      "changed": false
+    },
+    {
+      "source": "figures/layout_20261211/revision_20261210/case_036_before_cad_overview.png",
+      "source_sha256": "6928e34a5bd1d1a99888a0e1f8e606d5ddd45996be2f968e7030766b94a9e5e2",
+      "size": [
+        954,
+        320
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 507
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/layout_20261211/revision_20261210/case_036_before_cad_overview.png",
+      "output_sha256": "69b64a5ffd5cf3993fc6fbddd502398832fd0729d88846d6e50e50abc13776ce",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "9641e01f61344978ba3743adcf2e720ec492186d1603a0605840b98a46a17a5e"
+    },
+    {
+      "source": "figures/layout_20261211/revision_20261210/case_036_before_mesh_overview.png",
+      "source_sha256": "bab4107e5a8f2fa400e9f946bd9f303d8194cc40e0ad9e22b87b307c15936123",
+      "size": [
+        954,
+        320
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/layout_20261211/revision_20261210/case_036_before_mesh_overview.png",
+      "output_sha256": "bab4107e5a8f2fa400e9f946bd9f303d8194cc40e0ad9e22b87b307c15936123",
+      "changed": false
+    },
+    {
+      "source": "figures/layout_20261211/revision_20261210/case_079_after_cad_overview.png",
+      "source_sha256": "d5353437d662bcc4cff178bdd1e1528416fb0f85af20260688264710e6eae2b1",
+      "size": [
+        544,
+        348
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/layout_20261211/revision_20261210/case_079_after_cad_overview.png",
+      "output_sha256": "d5353437d662bcc4cff178bdd1e1528416fb0f85af20260688264710e6eae2b1",
+      "changed": false
+    },
+    {
+      "source": "figures/layout_20261211/revision_20261210/case_079_after_mesh_overview.png",
+      "source_sha256": "b59d2d493ee21404b542cf9fd01c1ef7ca656605613021906f178cb5f4c1f8ed",
+      "size": [
+        544,
+        348
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/layout_20261211/revision_20261210/case_079_after_mesh_overview.png",
+      "output_sha256": "b59d2d493ee21404b542cf9fd01c1ef7ca656605613021906f178cb5f4c1f8ed",
+      "changed": false
+    },
+    {
+      "source": "figures/layout_20261211/revision_20261210/case_079_before_cad_overview.png",
+      "source_sha256": "7c6a22fb8fde05945539c4f6ba2befec0dbd5a03bdd5f7ab7f3d88c55740f79f",
+      "size": [
+        544,
+        348
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 1467
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/layout_20261211/revision_20261210/case_079_before_cad_overview.png",
+      "output_sha256": "8571fca46a4bec5d6599f82d8da4611a6aa17f421bd169d6e3717b118863ef9e",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "f9419726c6b5d7d1b6739847e598759f1fa2989e72292656a51b23516a333092"
+    },
+    {
+      "source": "figures/layout_20261211/revision_20261210/case_079_before_mesh_overview.png",
+      "source_sha256": "9e5b05044ccf94b76a74770d577bf2e9314285fa6320f578a382eecee3ce2dec",
+      "size": [
+        544,
+        348
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/layout_20261211/revision_20261210/case_079_before_mesh_overview.png",
+      "output_sha256": "9e5b05044ccf94b76a74770d577bf2e9314285fa6320f578a382eecee3ce2dec",
+      "changed": false
+    },
+    {
+      "source": "figures/layout_20261211/revision_20261210/gallery_014.png",
+      "source_sha256": "66e6307194c3c26b4c7ee95c68415303530fb26cb0b4c078b32a86b48d9074bf",
+      "size": [
+        1504,
+        547
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 4173
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/layout_20261211/revision_20261210/gallery_014.png",
+      "output_sha256": "ad04cb0e68a02b9f303fa27b162edfe4173e1de7c13134df8142b8ed306178d7",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "70f8853c25a895f45a8c66bacb09694a70a3d8a4189210a38168242a77cd1ca5"
+    },
+    {
+      "source": "figures/layout_20261211/revision_20261210/gallery_027.png",
+      "source_sha256": "cff8b3d4ee17e00ecf63b07173758c83897512b710ffa54c3ab80c0a7ab01c71",
+      "size": [
+        1504,
+        582
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 6748
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/layout_20261211/revision_20261210/gallery_027.png",
+      "output_sha256": "1054da9b23d4bcab44c39d93095d27d4085fd4c3a830da9910fe19744dc5c9e3",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "0a8d3291167111fce6c962132ecf085a58ade9deccb27d9f2f1f253b6f372c87"
+    },
+    {
+      "source": "figures/layout_20261211/revision_20261210/gallery_029.png",
+      "source_sha256": "ea42479d827f2debd563568a6a0eaa055aa487e1ab58e51d2fa10faddeefe886",
+      "size": [
+        1504,
+        641
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 10744
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/layout_20261211/revision_20261210/gallery_029.png",
+      "output_sha256": "3c01316aff9f76c43ac25810ce43dacb1d9b03f1686ea6a0021a7969223958ed",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "482c267c525b30e4220e3ce42e7921f5d9e3c9b00fd7c1bc7e0565a253114130"
+    },
+    {
+      "source": "figures/layout_20261211/revision_20261210/gallery_030.png",
+      "source_sha256": "08171d56611b4ff52f3dd789579546f31a73e1896cdc5574fc954eab400445db",
+      "size": [
+        1504,
+        605
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 12896
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/layout_20261211/revision_20261210/gallery_030.png",
+      "output_sha256": "50f79b2b11c56ed8d879fc358b1a606ab6490b4e9e3b4dcc7be6c7d5d1567dcd",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "cb5cf1fba81b632b832676e5a7efef0e36ab840973df7caf24c2cbc899eebd25"
+    },
+    {
+      "source": "figures/layout_20261211/revision_20261210/gallery_031.png",
+      "source_sha256": "c66c1c175f081bfa3415f54acdf7712a1402157a0a50ecd71eec7efbfeb6c939",
+      "size": [
+        1504,
+        514
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 3613
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/layout_20261211/revision_20261210/gallery_031.png",
+      "output_sha256": "a7a2ee736781107b07e309943f4f53e750a6626667e962c6dd252e4bcd24d382",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "8316d215f4d3787405a3da471b38a30e73d99fb45c62e65fec1a58d2f1b9c9ab"
+    },
+    {
+      "source": "figures/layout_20261211/revision_20261210/gallery_036.png",
+      "source_sha256": "ee106ea60e3e0562a394761fb88470bcaa45e6d818bdad5ac58cf9894ee48bc7",
+      "size": [
+        1504,
+        472
+      ],
+      "annotation_pixels": {
+        "rivet": 2,
+        "cosmetic": 1510
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/layout_20261211/revision_20261210/gallery_036.png",
+      "output_sha256": "4ad3aa78d50278698090ae2d4ab9e405675a3fe182f8686d77e9f80fc65a3f26",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "f645219090ddc15755edb084b43eba527a8a71134cab387a673474770b35ea19"
+    },
+    {
+      "source": "figures/layout_20261211/revision_20261210/gallery_039.png",
+      "source_sha256": "1ad8d69d5d45300887d37066851e679e5d0cc41fb77f12e6f63a3cf9d65691f0",
+      "size": [
+        1458,
+        874
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 9585
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/layout_20261211/revision_20261210/gallery_039.png",
+      "output_sha256": "fdbc8391b04e02f29d105274c1b8610a680be4b5c2ffb2d98ff697adb8813d5f",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "415843246ea3979f8f51d85bb9ad51ee8be32d902fa2a69ce226b7e865464eff"
+    },
+    {
+      "source": "figures/layout_20261211/revision_20261210/gallery_046.png",
+      "source_sha256": "631002d395dd125658d9b66e77779f9c5f7650532a84d2bef42ce4a1ad262d59",
+      "size": [
+        1504,
+        534
+      ],
+      "annotation_pixels": {
+        "rivet": 2,
+        "cosmetic": 10313
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/layout_20261211/revision_20261210/gallery_046.png",
+      "output_sha256": "17045bf0e4e8fa02a38b2db0cfbcdcfe4976c26643245aa6b6d3a9d8dde5024c",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "0a3d5be7fff621fb69ad2837d22d28b9dc04e57f75338fc8dfed526b429cdbb1"
+    },
+    {
+      "source": "figures/layout_20261211/revision_20261210/gallery_094.png",
+      "source_sha256": "a6de9beeed138deae244d47ea1dedbe96bc46fe80dd295a6db44dfd8b224fa35",
+      "size": [
+        1504,
+        235
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 1327
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/layout_20261211/revision_20261210/gallery_094.png",
+      "output_sha256": "87f3e9786c2cb170ec666a1434c0776a940353a358c9bf4c4f9bc055c338db20",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "4a770da447a279cb303cd5710a371391c2a1148af49b3d2ea64aa0b7eaac4139"
+    },
+    {
+      "source": "figures/layout_20261211/revision_20261210/gallery_095.png",
+      "source_sha256": "146401e34906705d703d40b71c03c1813889f234189e1b3544677268f1a19d54",
+      "size": [
+        1504,
+        783
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 2632
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/layout_20261211/revision_20261210/gallery_095.png",
+      "output_sha256": "49333dbc926fd93b7049cfd56ac88604c43bfa9ef632262649af3eace402e66c",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "20ee4cb956bce7ff4d0a285aee0b6fd7a3f144c7ed21ef85a02e710f2dd3e09d"
+    },
+    {
+      "source": "figures/refinement_20261211/079_after_wide.png",
+      "source_sha256": "d106ecb49c453f87c714b87f4693fe9d8dde86379bac26509bd77b53fe6b8bea",
+      "size": [
+        1200,
+        700
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/refinement_20261211/079_after_wide.png",
+      "output_sha256": "d106ecb49c453f87c714b87f4693fe9d8dde86379bac26509bd77b53fe6b8bea",
+      "changed": false
+    },
+    {
+      "source": "figures/refinement_20261211/079_before_wide.png",
+      "source_sha256": "05f22915296e3c61dccb4ea64851d16188dbd6f89c66735f898771d96249b795",
+      "size": [
+        1200,
+        700
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 10068
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/refinement_20261211/079_before_wide.png",
+      "output_sha256": "dcd529c80e620184f7ccd1998bd43444cc87c79a878f8f1a6a43e71ec8f8d7bc",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "0a147ed3f0976b36bacd0335962465c5d0b6b689f2c0dd7885245b771d11128b"
+    },
+    {
+      "source": "figures/refinement_20261211/gallery_059_cropped.png",
+      "source_sha256": "92e418d9a49f8f5fe7788a5600c0568835e4e0741afbc2b0f4a9c5aa55e5abe3",
+      "size": [
+        1088,
+        340
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 586
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/refinement_20261211/gallery_059_cropped.png",
+      "output_sha256": "6831a96b3a61d5336bf6827fbd6a6da061bfb65dbc82e95d939c0ac1a35d4dd1",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "ec1cf594de0016c95290dfa1b362dbb0c179c43c6cf52b47b59214bda7b61eaf"
+    },
+    {
+      "source": "figures/unified_20261210/fig11_gulfstream_after_mesh_detail.png",
+      "source_sha256": "f4f9f596616a8faff3d1858d0430256304285d89b3f807518a88b491eca4c210",
+      "size": [
+        2400,
+        800
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig11_gulfstream_after_mesh_detail.png",
+      "output_sha256": "f4f9f596616a8faff3d1858d0430256304285d89b3f807518a88b491eca4c210",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig11_gulfstream_before_mesh_detail.png",
+      "source_sha256": "21cbf9de6294953608891436dbfdf03e5351aa53ed3a27581c352b34fe2b431a",
+      "size": [
+        2400,
+        800
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig11_gulfstream_before_mesh_detail.png",
+      "output_sha256": "21cbf9de6294953608891436dbfdf03e5351aa53ed3a27581c352b34fe2b431a",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig12_crisp/fig11_airbus_after_cad_detail.png",
+      "source_sha256": "4b845f25f2e9c80825a08c4499868c9063aaa2e62b1c6365fa22b982710bd282",
+      "size": [
+        2416,
+        839
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig12_crisp/fig11_airbus_after_cad_detail.png",
+      "output_sha256": "4b845f25f2e9c80825a08c4499868c9063aaa2e62b1c6365fa22b982710bd282",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig12_crisp/fig11_airbus_after_mesh_detail.png",
+      "source_sha256": "909731c456138471d654ad5d500c64ce1b810a637e70e55c69edcbca4e682bcd",
+      "size": [
+        2400,
+        800
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig12_crisp/fig11_airbus_after_mesh_detail.png",
+      "output_sha256": "909731c456138471d654ad5d500c64ce1b810a637e70e55c69edcbca4e682bcd",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig12_crisp/fig11_airbus_before_cad_cad_detail.png",
+      "source_sha256": "fb24fddd095e930509ca21f6a342101d00efc5f50f0a9b75ddb929bc7e3c9ada",
+      "size": [
+        2400,
+        800
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 140643
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/unified_20261210/fig12_crisp/fig11_airbus_before_cad_cad_detail.png",
+      "output_sha256": "b0746fdb0c42761b310fdcb94ea0511b7fe769e060fd0cdbaede55e8a3efe597",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "cc871144a0d7aa7ff777c35501cd50de3ebc3f62a76ba7353d20ea2c18861aa4"
+    },
+    {
+      "source": "figures/unified_20261210/fig12_crisp/fig11_airbus_before_mesh_detail.png",
+      "source_sha256": "bd9bcc94c68cc46fb7cb6115c5abe18552a56d91afc6fd94203ab5a87e37b141",
+      "size": [
+        2400,
+        800
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig12_crisp/fig11_airbus_before_mesh_detail.png",
+      "output_sha256": "bd9bcc94c68cc46fb7cb6115c5abe18552a56d91afc6fd94203ab5a87e37b141",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig12_crisp/fig11_airplane_body_after_cad_detail.png",
+      "source_sha256": "2d6054208f5165aa54823b08c089db50062fa845713fc13995eea58aeb152419",
+      "size": [
+        2400,
+        800
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig12_crisp/fig11_airplane_body_after_cad_detail.png",
+      "output_sha256": "2d6054208f5165aa54823b08c089db50062fa845713fc13995eea58aeb152419",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig12_crisp/fig11_airplane_body_after_mesh_detail.png",
+      "source_sha256": "0047c299d0f2c36b8f105957dc8ff0e486a50541afcef444de4ea64cb989ccc6",
+      "size": [
+        2400,
+        800
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig12_crisp/fig11_airplane_body_after_mesh_detail.png",
+      "output_sha256": "0047c299d0f2c36b8f105957dc8ff0e486a50541afcef444de4ea64cb989ccc6",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig12_crisp/fig11_airplane_body_before_cad_cad_detail.png",
+      "source_sha256": "ae0190cd9857060dadee29065ebc8a55f34b67707e542c1c98f1902eeaff062a",
+      "size": [
+        2400,
+        800
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 206898
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/unified_20261210/fig12_crisp/fig11_airplane_body_before_cad_cad_detail.png",
+      "output_sha256": "654079148a955dc71e0b5884d698b4de925b2176320c6d894f787452d4434be4",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "dbb87fa97c5caa8bbcb04aa6d5c112184c2b521dd56f9ada9f293998f90539f1"
+    },
+    {
+      "source": "figures/unified_20261210/fig12_crisp/fig11_airplane_body_before_mesh_detail.png",
+      "source_sha256": "5e0ff1d7055f6587dfb852f3f6e5f42c9835791bb369c92885a062955b37928b",
+      "size": [
+        2400,
+        800
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig12_crisp/fig11_airplane_body_before_mesh_detail.png",
+      "output_sha256": "5e0ff1d7055f6587dfb852f3f6e5f42c9835791bb369c92885a062955b37928b",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig12_crisp/fig11_aulira_after_cad_detail.png",
+      "source_sha256": "a3695f6c95f80a71a2192e0d57a14899e63101ab51c9219443ca5ca504d3c78e",
+      "size": [
+        2400,
+        800
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig12_crisp/fig11_aulira_after_cad_detail.png",
+      "output_sha256": "a3695f6c95f80a71a2192e0d57a14899e63101ab51c9219443ca5ca504d3c78e",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig12_crisp/fig11_aulira_after_mesh_detail.png",
+      "source_sha256": "76aea52f07768087e3492512973e2ee144b4b565f2f5bfc77d5b67cf43560f6b",
+      "size": [
+        2400,
+        800
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig12_crisp/fig11_aulira_after_mesh_detail.png",
+      "output_sha256": "76aea52f07768087e3492512973e2ee144b4b565f2f5bfc77d5b67cf43560f6b",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig12_crisp/fig11_aulira_before_cad_cad_detail.png",
+      "source_sha256": "87d84374f61464f3c6564f3759dada8dd7116c0a409f0eee05080a86ec007f16",
+      "size": [
+        2400,
+        800
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 76990
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/unified_20261210/fig12_crisp/fig11_aulira_before_cad_cad_detail.png",
+      "output_sha256": "bc48560d2f2efc7d0c0d2ce68df155433f184d32a8ba5e04d3533b3b917c107f",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "d5966d7743aa91ba57f4117ac4402e182eadcf766f6519aca3f8a19dbb6776fd"
+    },
+    {
+      "source": "figures/unified_20261210/fig12_crisp/fig11_aulira_before_mesh_detail.png",
+      "source_sha256": "30389eb422cbaada3f672786bf7d338218e6ec51c19adda0804ff611606dc1e4",
+      "size": [
+        2400,
+        800
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig12_crisp/fig11_aulira_before_mesh_detail.png",
+      "output_sha256": "30389eb422cbaada3f672786bf7d338218e6ec51c19adda0804ff611606dc1e4",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig12_crisp/fig11_dc10_after_cad_detail.png",
+      "source_sha256": "fd16967f6689ae321ff7f0223cabc97746688d0358f1cfad6ee4a7617a800cb6",
+      "size": [
+        2400,
+        800
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig12_crisp/fig11_dc10_after_cad_detail.png",
+      "output_sha256": "fd16967f6689ae321ff7f0223cabc97746688d0358f1cfad6ee4a7617a800cb6",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig12_crisp/fig11_dc10_after_mesh_detail.png",
+      "source_sha256": "567bf799cbb7bfc6771ac3bc9a5de5fd4e593450b266916ccf61c8ddc320ff23",
+      "size": [
+        2400,
+        800
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig12_crisp/fig11_dc10_after_mesh_detail.png",
+      "output_sha256": "567bf799cbb7bfc6771ac3bc9a5de5fd4e593450b266916ccf61c8ddc320ff23",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig12_crisp/fig11_dc10_before_cad_cad_detail.png",
+      "source_sha256": "afcb291c98a26a268a3e66b5bb5fdbf276626c17f4c0ba00a585258e56a742ea",
+      "size": [
+        2400,
+        800
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 277616
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/unified_20261210/fig12_crisp/fig11_dc10_before_cad_cad_detail.png",
+      "output_sha256": "2010a13d1960b00c50f8cd4d89c89d2d29bafc69728cfe8e04a079fa3fc4dcab",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "12c82972c7518b57c737f1c428a6046a7f13cb2cc93300529bccdee81afc0237"
+    },
+    {
+      "source": "figures/unified_20261210/fig12_crisp/fig11_dc10_before_mesh_detail.png",
+      "source_sha256": "f28657593393b165a843c655b13b4e87eb8b7d569874c5e32e6696495f7324d7",
+      "size": [
+        2400,
+        800
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig12_crisp/fig11_dc10_before_mesh_detail.png",
+      "output_sha256": "f28657593393b165a843c655b13b4e87eb8b7d569874c5e32e6696495f7324d7",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig12_crisp/fig11_gulfstream_after_cad_detail.png",
+      "source_sha256": "19d894c2dc33eaa9c46f55fc639fb5d00a6ce95ed2aee17a4ee4c68be5230a54",
+      "size": [
+        2400,
+        800
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig12_crisp/fig11_gulfstream_after_cad_detail.png",
+      "output_sha256": "19d894c2dc33eaa9c46f55fc639fb5d00a6ce95ed2aee17a4ee4c68be5230a54",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig12_crisp/fig11_gulfstream_after_mesh_detail.png",
+      "source_sha256": "f4f9f596616a8faff3d1858d0430256304285d89b3f807518a88b491eca4c210",
+      "size": [
+        2400,
+        800
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig12_crisp/fig11_gulfstream_after_mesh_detail.png",
+      "output_sha256": "f4f9f596616a8faff3d1858d0430256304285d89b3f807518a88b491eca4c210",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig12_crisp/fig11_gulfstream_before_cad_cad_detail.png",
+      "source_sha256": "5bdbfbec0c87230d43cf46e5ad3b5803a595a93200b74b43544c83299d997a31",
+      "size": [
+        2400,
+        800
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 155370
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/unified_20261210/fig12_crisp/fig11_gulfstream_before_cad_cad_detail.png",
+      "output_sha256": "8fa5641a9a4c522ca63711f503a18ac0942aa675935f2071a956c89763cb89d5",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "a3be06bfbd5eac8cdce8e7eb44108929a8aa6a0b8bad9ede1c1f8187c721b4a8"
+    },
+    {
+      "source": "figures/unified_20261210/fig12_crisp/fig11_gulfstream_before_mesh_detail.png",
+      "source_sha256": "21cbf9de6294953608891436dbfdf03e5351aa53ed3a27581c352b34fe2b431a",
+      "size": [
+        2400,
+        800
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig12_crisp/fig11_gulfstream_before_mesh_detail.png",
+      "output_sha256": "21cbf9de6294953608891436dbfdf03e5351aa53ed3a27581c352b34fe2b431a",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig1_g280_decal_clean.png",
+      "source_sha256": "ed50801bef889401377de5d1b009cf73d946e08296633722b71002318b2fac93",
+      "size": [
+        1000,
+        720
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 68967
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/unified_20261210/fig1_g280_decal_clean.png",
+      "output_sha256": "64a142ade403d3e8224ff7b8aaa5bcb9427ffbc3a1518be8ce34e42796d5df07",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "542b48af20f659d556d659948741a239ce7f8d1020ef4e13f12d3a2931da1257"
+    },
+    {
+      "source": "figures/unified_20261210/fig1_g280_rivet_clean.png",
+      "source_sha256": "107a0b7bf3f4ce84aa30d979b8f2e55b680c79458873cd68061539efc691fb35",
+      "size": [
+        1000,
+        720
+      ],
+      "annotation_pixels": {
+        "rivet": 15145,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/unified_20261210/fig1_g280_rivet_clean.png",
+      "output_sha256": "b62a2fa05853a3b745b7396398ecc9f9776879d469b349caf43a6dcdd70d26d6",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "e387a35701f2e7dc5122df3bc9d37a91a67c28dcdbcb3926bf6b8cc5d3098751"
+    },
+    {
+      "source": "figures/unified_20261210/fig1_g280_teaser_iso.png",
+      "source_sha256": "754a64999671adbb0eea9ea95ea5e8c28dbc3a957a4833730000895b2507ec4c",
+      "size": [
+        2400,
+        1250
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 28246
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/unified_20261210/fig1_g280_teaser_iso.png",
+      "output_sha256": "e1de784cb9aaa4eb5f67cc6fd170ec4006cd7288f789747402d270abaf346fd0",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "e1bd29d00c01393950dfc27b9662e2520e93d8809d2fe3f720c927562abb52b4"
+    },
+    {
+      "source": "figures/unified_20261210/fig1_g280_window_clean.png",
+      "source_sha256": "080af6c98805343154f2fb49067de4986139beb7a71b536bacdc316d81d56d0d",
+      "size": [
+        1000,
+        720
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 49857
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/unified_20261210/fig1_g280_window_clean.png",
+      "output_sha256": "037d67f9fdcfbb4c4f9ef6cd1f3bbcf69c1ea9943c192127efaefd64b30909f1",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "bd78a22903b848990afc666e202aa63d5eb8ddddd5a359493a4644c9a7b2ec66"
+    },
+    {
+      "source": "figures/unified_20261210/fig6_g280_horizontal_original_decal_fixed.png",
+      "source_sha256": "c9fdb487dbe414b522910602a3a085e08c00b10a904698b961e21ce2b910c5db",
+      "size": [
+        900,
+        900
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 35984
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/unified_20261210/fig6_g280_horizontal_original_decal_fixed.png",
+      "output_sha256": "c5235053d0eb95e10a0c67f00cab2dbd4760bab4e2706ea4c87aa29a0708fae2",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "61548d4c66e55f23f825763982558810dbf868a90d3742b47659ad448e0ac91b"
+    },
+    {
+      "source": "figures/unified_20261210/fig6_g280_horizontal_original_detail_1_fixed.png",
+      "source_sha256": "2a75b2d515b0e3b2110684e30a2ad71922362b4fbad97dfe51bb5a71542687dc",
+      "size": [
+        900,
+        900
+      ],
+      "annotation_pixels": {
+        "rivet": 17641,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/unified_20261210/fig6_g280_horizontal_original_detail_1_fixed.png",
+      "output_sha256": "027925b71ab44896c7c39284293fb82680de808f3bbcf99739f3aa9493218cb1",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "69b134c5d28a598711629218ef44ebba03e7292d35786df771b0f61a590b86a6"
+    },
+    {
+      "source": "figures/unified_20261210/fig6_g280_horizontal_original_detail_2_fixed.png",
+      "source_sha256": "c499f8dfbb2806ab6229e8cc632a6713ea013e39a5a6779552fb103181ab7a66",
+      "size": [
+        900,
+        900
+      ],
+      "annotation_pixels": {
+        "rivet": 23442,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/unified_20261210/fig6_g280_horizontal_original_detail_2_fixed.png",
+      "output_sha256": "f1ad5f0ba5f9a957119ed0d1f0cca0d063ceaa25e34a3d5b6974ae15dd779c2f",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "277a8fcf26fcf3fa26d4be709a96b9a6bdc6d28641f6f8892251a9adf98fb5cf"
+    },
+    {
+      "source": "figures/unified_20261210/fig6_g280_horizontal_original_detail_3_fixed.png",
+      "source_sha256": "15e0d73b78812d27ad677c163d38bafd84d5ea39c26efd917894084c9cdd42ea",
+      "size": [
+        900,
+        900
+      ],
+      "annotation_pixels": {
+        "rivet": 23686,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/unified_20261210/fig6_g280_horizontal_original_detail_3_fixed.png",
+      "output_sha256": "fe8b9abad53e9ce9b03080677dfd7011ecd39e373cbb1d89d856890cbdba09d2",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "54e26acfc8a176bbd9dc9e4de0c3520525743db4f8efc70e0e3707cd86faabf1"
+    },
+    {
+      "source": "figures/unified_20261210/fig6_g280_horizontal_original_window_fixed.png",
+      "source_sha256": "dcdf776a6174e4629f5f6974f9be6cea34bfe8fc7a2a2203c010665db9573661",
+      "size": [
+        900,
+        900
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 194818
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/unified_20261210/fig6_g280_horizontal_original_window_fixed.png",
+      "output_sha256": "df5616df51ac2a9f290df674545cd7c21d4777e441a162a008d38aa26198e20d",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "6d3ef577d5382f7d277c6e124eb25e2a7741f266c9508c8a4ab7bd251df17b82"
+    },
+    {
+      "source": "figures/unified_20261210/fig6_g280_horizontal_rivet_removed_decal_fixed.png",
+      "source_sha256": "4107599ba68dcd5b8e191346ec1fe22911b0b8407432db08733d324d8530a4b9",
+      "size": [
+        900,
+        900
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig6_g280_horizontal_rivet_removed_decal_fixed.png",
+      "output_sha256": "4107599ba68dcd5b8e191346ec1fe22911b0b8407432db08733d324d8530a4b9",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig6_g280_horizontal_rivet_removed_detail_1_fixed.png",
+      "source_sha256": "d105f6b5070d64ff47869aaf4e69e6c3bccfe0743feeeed43020bfb71863c786",
+      "size": [
+        900,
+        900
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig6_g280_horizontal_rivet_removed_detail_1_fixed.png",
+      "output_sha256": "d105f6b5070d64ff47869aaf4e69e6c3bccfe0743feeeed43020bfb71863c786",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig6_g280_horizontal_rivet_removed_detail_2_fixed.png",
+      "source_sha256": "3c24d857c4e3c909fd078be12e00229b294a5b8f48d051d7ba18b2d2b7a19633",
+      "size": [
+        900,
+        900
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig6_g280_horizontal_rivet_removed_detail_2_fixed.png",
+      "output_sha256": "3c24d857c4e3c909fd078be12e00229b294a5b8f48d051d7ba18b2d2b7a19633",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig6_g280_horizontal_rivet_removed_detail_3_fixed.png",
+      "source_sha256": "dc7007ea2daed1517a8bcec2631be153ceaba89c2c8843b8e35cf4bb5491f8eb",
+      "size": [
+        900,
+        900
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig6_g280_horizontal_rivet_removed_detail_3_fixed.png",
+      "output_sha256": "dc7007ea2daed1517a8bcec2631be153ceaba89c2c8843b8e35cf4bb5491f8eb",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig6_g280_horizontal_rivet_removed_window_fixed.png",
+      "source_sha256": "3eeb7e6357f78d9ab4f12128931537f9ea07537d891933dc202d9f74394ce24c",
+      "size": [
+        900,
+        900
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig6_g280_horizontal_rivet_removed_window_fixed.png",
+      "output_sha256": "3eeb7e6357f78d9ab4f12128931537f9ea07537d891933dc202d9f74394ce24c",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig6_g280_horizontal_surface_processed_decal_fixed.png",
+      "source_sha256": "24045563f25a61232dc8455e8db9ec995d4d2d88dfa1b292c428711123592872",
+      "size": [
+        900,
+        900
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig6_g280_horizontal_surface_processed_decal_fixed.png",
+      "output_sha256": "24045563f25a61232dc8455e8db9ec995d4d2d88dfa1b292c428711123592872",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig6_g280_horizontal_surface_processed_window_fixed.png",
+      "source_sha256": "1683d455cf40cf1ead693e5a6ed6261af10621f86220999c0e7d4908e240a841",
+      "size": [
+        900,
+        900
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig6_g280_horizontal_surface_processed_window_fixed.png",
+      "output_sha256": "1683d455cf40cf1ead693e5a6ed6261af10621f86220999c0e7d4908e240a841",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig6_g280_original_top_fixed.png",
+      "source_sha256": "4e55cd053f87ac65a47c75bf238d93ac4f1fbfca32257021f6da84406d83a111",
+      "size": [
+        2416,
+        2139
+      ],
+      "annotation_pixels": {
+        "rivet": 1,
+        "cosmetic": 21092
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/unified_20261210/fig6_g280_original_top_fixed.png",
+      "output_sha256": "6d215a91360daf7ccd39f3735ea64526afaca941a7a702216ac757076ed268e2",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "bd6a1e513b727f2b316a94a898431e0eeffa5d57459593ade4292770153ae1e2"
+    },
+    {
+      "source": "figures/unified_20261210/fig6_g280_rivet_removed_top_fixed.png",
+      "source_sha256": "c86a663bf32c55ba49702f8cc1c950420f76bd243bd89d15f12e04d060890353",
+      "size": [
+        2400,
+        2100
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig6_g280_rivet_removed_top_fixed.png",
+      "output_sha256": "c86a663bf32c55ba49702f8cc1c950420f76bd243bd89d15f12e04d060890353",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig6_g280_surface_processed_top_fixed.png",
+      "source_sha256": "aefe8a88c3eb7596c93bb96f248170c1b4516cc69d85d716cc2aa7cf2323286f",
+      "size": [
+        2400,
+        2100
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig6_g280_surface_processed_top_fixed.png",
+      "output_sha256": "aefe8a88c3eb7596c93bb96f248170c1b4516cc69d85d716cc2aa7cf2323286f",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig7_airbus_original_detail_1_fixed.png",
+      "source_sha256": "56acb7344214d23e074746479861d1d70cd02733f8ab7cd54935647d967c245e",
+      "size": [
+        900,
+        900
+      ],
+      "annotation_pixels": {
+        "rivet": 1542,
+        "cosmetic": 54922
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/unified_20261210/fig7_airbus_original_detail_1_fixed.png",
+      "output_sha256": "84c22f8d78dfa27f10cb34328f556eed7316b1e9109227b23706b36dbc907455",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "8ec4e021410f9c024c7c39030b3ff2a9c003edb60e52499654db767a2c3ef94d"
+    },
+    {
+      "source": "figures/unified_20261210/fig7_airbus_original_detail_2_fixed.png",
+      "source_sha256": "ba967c069d1c696f420f5648e98129ccc3e6ad5d5e15dd36578e2e4980c09ff4",
+      "size": [
+        900,
+        900
+      ],
+      "annotation_pixels": {
+        "rivet": 1541,
+        "cosmetic": 52608
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/unified_20261210/fig7_airbus_original_detail_2_fixed.png",
+      "output_sha256": "1a9d7dd201c342a3141364995b461663f424caf4762d5c046461ec75b8127a8a",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "663b297c2f9dc1389e5dd2aa056b2ff726ad70a4f5713411b93d5c0a3ec54dbf"
+    },
+    {
+      "source": "figures/unified_20261210/fig7_airbus_original_detail_3_fixed.png",
+      "source_sha256": "a95c224802aeb9d8967159ebc92689c6b0b20e79149ed6e4e79af9d751ab1ebd",
+      "size": [
+        900,
+        900
+      ],
+      "annotation_pixels": {
+        "rivet": 1292,
+        "cosmetic": 56834
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/unified_20261210/fig7_airbus_original_detail_3_fixed.png",
+      "output_sha256": "fda319b7aafb8a5fee0dc2827b64fa58a3ed74a9a981e0beec0d7e639b65faca",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "394ad69ec0e3949d302359199865673ccc50d21e1cd3dd63becf8961d9eec5b7"
+    },
+    {
+      "source": "figures/unified_20261210/fig7_airbus_original_overview_fixed.png",
+      "source_sha256": "383f139497a963ad21341d8c3e29154765154d17d7264e7c1badc02a2ef8318a",
+      "size": [
+        2416,
+        2139
+      ],
+      "annotation_pixels": {
+        "rivet": 24,
+        "cosmetic": 2677
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/unified_20261210/fig7_airbus_original_overview_fixed.png",
+      "output_sha256": "154b809a731df6882ff2c01c4b0256c758d12ed4dcd7aa0c0011df598e72ba4e",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "2d6176970e64927947bd3c7d3ac605d9c438fd29897de1cddbd1443683c416a7"
+    },
+    {
+      "source": "figures/unified_20261210/fig7_airbus_rivet_removed_detail_1_fixed.png",
+      "source_sha256": "a3e8cad787533bb4a8adc823db8b8cdf8ef85ee6f0cb2146150bdeaf4b42c96a",
+      "size": [
+        900,
+        900
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig7_airbus_rivet_removed_detail_1_fixed.png",
+      "output_sha256": "a3e8cad787533bb4a8adc823db8b8cdf8ef85ee6f0cb2146150bdeaf4b42c96a",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig7_airbus_rivet_removed_detail_2_fixed.png",
+      "source_sha256": "d925216dca7ffc47f35ebd8c1d58315530a15c91bde0034c46fdb1143695c014",
+      "size": [
+        900,
+        900
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig7_airbus_rivet_removed_detail_2_fixed.png",
+      "output_sha256": "d925216dca7ffc47f35ebd8c1d58315530a15c91bde0034c46fdb1143695c014",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig7_airbus_rivet_removed_detail_3_fixed.png",
+      "source_sha256": "96fd2017e6e0fab640f1ee7ea12b226c24338252533b5e5a969ee8f61f31c27d",
+      "size": [
+        900,
+        900
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig7_airbus_rivet_removed_detail_3_fixed.png",
+      "output_sha256": "96fd2017e6e0fab640f1ee7ea12b226c24338252533b5e5a969ee8f61f31c27d",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig7_airbus_rivet_removed_overview_fixed.png",
+      "source_sha256": "5a1d80062daeb75610cc04efadc660955c551fd04cf9f1229929286c60809309",
+      "size": [
+        2400,
+        2100
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig7_airbus_rivet_removed_overview_fixed.png",
+      "output_sha256": "5a1d80062daeb75610cc04efadc660955c551fd04cf9f1229929286c60809309",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig7_cessna_original_detail_1_fixed.png",
+      "source_sha256": "223df76ea9f2c9615cd3e736d51bad7248cb765fbefb6bff61a376f05a624ae0",
+      "size": [
+        900,
+        900
+      ],
+      "annotation_pixels": {
+        "rivet": 26807,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/unified_20261210/fig7_cessna_original_detail_1_fixed.png",
+      "output_sha256": "b9b8c5b1ef9719cea1b58fe1c48feebd2955f73914885b4ebbc32baec8d8554d",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "8f0f1cb3c1d2b634b3ae892bde9c3b5bfd0544f38278a8faf09fac6b84413145"
+    },
+    {
+      "source": "figures/unified_20261210/fig7_cessna_original_detail_2_fixed.png",
+      "source_sha256": "ce0ad015b9cec63eabd6d0e0762a0a4f948681ed76ffb78c31da28564711f318",
+      "size": [
+        900,
+        900
+      ],
+      "annotation_pixels": {
+        "rivet": 26339,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/unified_20261210/fig7_cessna_original_detail_2_fixed.png",
+      "output_sha256": "bcb299466284602320bd58b32a6bcb9b1a6c029c9afd992669c25b63a87fddb1",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "97fa373bd1c7b4d596d04ab099773098b58c962b4a53b38e8c02b2770cc9b6a3"
+    },
+    {
+      "source": "figures/unified_20261210/fig7_cessna_original_detail_3_fixed.png",
+      "source_sha256": "d083ce3fee2f0db00e77f974a09970d23fa3bd97ace4aea1d45523f2e8559109",
+      "size": [
+        900,
+        900
+      ],
+      "annotation_pixels": {
+        "rivet": 19454,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/unified_20261210/fig7_cessna_original_detail_3_fixed.png",
+      "output_sha256": "599a23e372cee79cc026873cebe04568944e7d5a1ec9326e58b71f4875f09570",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "ce1b225665150db2944862280a7a3c5eeb792311ac8ec0fdf305b0c89a15a3d3"
+    },
+    {
+      "source": "figures/unified_20261210/fig7_cessna_original_overview_fixed.png",
+      "source_sha256": "da3e9cc4aabad4a8cf8736df1823c78596320874f29a7c685cd61e48c34d9c47",
+      "size": [
+        2400,
+        2100
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 17037
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/unified_20261210/fig7_cessna_original_overview_fixed.png",
+      "output_sha256": "92fdd2d28ddd77e7bd6bcf7ff855265bbc488290a307ddca7b78bf91872daf84",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "3187fc4719ca7630430bb6f72a7ce897f9221a529ea25f9adfd195a6062a3342"
+    },
+    {
+      "source": "figures/unified_20261210/fig7_cessna_rivet_removed_detail_1_fixed.png",
+      "source_sha256": "dd151211010aab77e6ad3747f6bbd0d8eac48244680ad1fd70991eea5244935f",
+      "size": [
+        900,
+        900
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig7_cessna_rivet_removed_detail_1_fixed.png",
+      "output_sha256": "dd151211010aab77e6ad3747f6bbd0d8eac48244680ad1fd70991eea5244935f",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig7_cessna_rivet_removed_detail_2_fixed.png",
+      "source_sha256": "dd151211010aab77e6ad3747f6bbd0d8eac48244680ad1fd70991eea5244935f",
+      "size": [
+        900,
+        900
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig7_cessna_rivet_removed_detail_2_fixed.png",
+      "output_sha256": "dd151211010aab77e6ad3747f6bbd0d8eac48244680ad1fd70991eea5244935f",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig7_cessna_rivet_removed_detail_3_fixed.png",
+      "source_sha256": "399df2dd994f99757be4c72aab1990a097759b354d967073cff26149d054521f",
+      "size": [
+        900,
+        900
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig7_cessna_rivet_removed_detail_3_fixed.png",
+      "output_sha256": "399df2dd994f99757be4c72aab1990a097759b354d967073cff26149d054521f",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig7_cessna_rivet_removed_overview_fixed.png",
+      "source_sha256": "bf3b9bf2e5b9eb7ca2c526ed737e68eb8b58dd03d7c50369cc41475766a6c779",
+      "size": [
+        2400,
+        2100
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/fig7_cessna_rivet_removed_overview_fixed.png",
+      "output_sha256": "bf3b9bf2e5b9eb7ca2c526ed737e68eb8b58dd03d7c50369cc41475766a6c779",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/fig_res_b787_window_closeup.png",
+      "source_sha256": "d775a85de32d4d2082c3c1d7e2922d8f41c2d073bd61b6f619b0a25da443a2d9",
+      "size": [
+        900,
+        600
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 61882
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/unified_20261210/fig_res_b787_window_closeup.png",
+      "output_sha256": "8d9e004e3d07296dea6e33826b646b97f42d0358d27c7b25e295acfb58a7658f",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "d5bfa953ca273006b95f2c06ce32e80be19d528c7625dae3e0f2c1e84ed2f4e1"
+    },
+    {
+      "source": "figures/unified_20261210/revision_20261210/case_036_after_cad_detail.png",
+      "source_sha256": "d7b9883ab8e7b4a146ba9906724250423f0fe8df940792e111566761c1ec5558",
+      "size": [
+        1200,
+        700
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/revision_20261210/case_036_after_cad_detail.png",
+      "output_sha256": "d7b9883ab8e7b4a146ba9906724250423f0fe8df940792e111566761c1ec5558",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/revision_20261210/case_036_after_mesh_detail.png",
+      "source_sha256": "e5fcf7eba010495b5b84670cd883cf57e9ef769679073938f70edc8d1362653b",
+      "size": [
+        1200,
+        700
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/revision_20261210/case_036_after_mesh_detail.png",
+      "output_sha256": "e5fcf7eba010495b5b84670cd883cf57e9ef769679073938f70edc8d1362653b",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/revision_20261210/case_036_before_cad_detail.png",
+      "source_sha256": "37c58329440ab5d6505864887934556954ff8f04dded04023197896cefe9b6fa",
+      "size": [
+        1200,
+        700
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 31413
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/unified_20261210/revision_20261210/case_036_before_cad_detail.png",
+      "output_sha256": "7488773df637cc68bfee99792500ab16bda3b2f5b85139a11488a1d0d28c2968",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "d1da1445631d34784a5483ed47f7c628ddd9cb52b158c607a214d575a3b764ab"
+    },
+    {
+      "source": "figures/unified_20261210/revision_20261210/case_036_before_mesh_detail.png",
+      "source_sha256": "81fd86d6c13c2c604299ef6bfc1d53addbae8e934e5db251c48c11878240afb1",
+      "size": [
+        1200,
+        700
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/revision_20261210/case_036_before_mesh_detail.png",
+      "output_sha256": "81fd86d6c13c2c604299ef6bfc1d53addbae8e934e5db251c48c11878240afb1",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/revision_20261210/case_079_after_cad_detail.png",
+      "source_sha256": "fbba5f82e8fa81668cbdacb9e0256a7307c303b9e5927bc7156772a9ce1108c6",
+      "size": [
+        1200,
+        700
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/revision_20261210/case_079_after_cad_detail.png",
+      "output_sha256": "fbba5f82e8fa81668cbdacb9e0256a7307c303b9e5927bc7156772a9ce1108c6",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/revision_20261210/case_079_after_mesh_detail.png",
+      "source_sha256": "cbcbb25ddd3c04e96403bf6d1cccd504537852d73cb55ea6519d7cbc18eb84d4",
+      "size": [
+        1200,
+        700
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/revision_20261210/case_079_after_mesh_detail.png",
+      "output_sha256": "cbcbb25ddd3c04e96403bf6d1cccd504537852d73cb55ea6519d7cbc18eb84d4",
+      "changed": false
+    },
+    {
+      "source": "figures/unified_20261210/revision_20261210/case_079_before_cad_detail.png",
+      "source_sha256": "1dd4befd2c403e485dc67dd0cbbee54fd4f7b3942942cf693448d405f1220ba5",
+      "size": [
+        1200,
+        700
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 27723
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/muted_cad_20261211/unified_20261210/revision_20261210/case_079_before_cad_detail.png",
+      "output_sha256": "8cecadb99d4ca584400f9ec8fe382bcb8d670f97b9b6a97691d1f397ecd12663",
+      "changed": true,
+      "unselected_pixels_identical": true,
+      "white_background_mask_identical": true,
+      "selected_pixel_mask_sha256": "31ab97b091c6db0626d81952b96883134df3ee09394c105a636c99211229d64a"
+    },
+    {
+      "source": "figures/unified_20261210/revision_20261210/case_079_before_mesh_detail.png",
+      "source_sha256": "10ebffeec6a833c5727751f1b57659af7d4c129f4cfb37a270ab89f3246f76c0",
+      "size": [
+        1200,
+        700
+      ],
+      "annotation_pixels": {
+        "rivet": 0,
+        "cosmetic": 0
+      },
+      "geometry_pixels_and_camera_unchanged": true,
+      "output": "figures/unified_20261210/revision_20261210/case_079_before_mesh_detail.png",
+      "output_sha256": "10ebffeec6a833c5727751f1b57659af7d4c129f4cfb37a270ab89f3246f76c0",
+      "changed": false
+    }
+  ],
+  "mapping": {
+    "figures/fig5_e175_output.png": "figures/muted_cad_20261211/fig5_e175_output.png",
+    "figures/figure13_details_20261211/109_before_detail.png": "figures/muted_cad_20261211/figure13_details_20261211/109_before_detail.png",
+    "figures/layout_20261211/cad_109_before.png": "figures/muted_cad_20261211/layout_20261211/cad_109_before.png",
+    "figures/layout_20261211/cad_airplane_body_before.png": "figures/muted_cad_20261211/layout_20261211/cad_airplane_body_before.png",
+    "figures/layout_20261211/cad_cessna_before.png": "figures/muted_cad_20261211/layout_20261211/cad_cessna_before.png",
+    "figures/layout_20261211/cad_dc10_before.png": "figures/muted_cad_20261211/layout_20261211/cad_dc10_before.png",
+    "figures/layout_20261211/fig12_crisp/fig11_airbus_before_cad_cad_overview.png": "figures/muted_cad_20261211/layout_20261211/fig12_crisp/fig11_airbus_before_cad_cad_overview.png",
+    "figures/layout_20261211/fig12_crisp/fig11_airplane_body_before_cad_cad_overview.png": "figures/muted_cad_20261211/layout_20261211/fig12_crisp/fig11_airplane_body_before_cad_cad_overview.png",
+    "figures/layout_20261211/fig12_crisp/fig11_aulira_before_cad_cad_overview.png": "figures/muted_cad_20261211/layout_20261211/fig12_crisp/fig11_aulira_before_cad_cad_overview.png",
+    "figures/layout_20261211/fig12_crisp/fig11_dc10_before_cad_cad_overview.png": "figures/muted_cad_20261211/layout_20261211/fig12_crisp/fig11_dc10_before_cad_cad_overview.png",
+    "figures/layout_20261211/fig12_crisp/fig11_gulfstream_before_cad_cad_overview.png": "figures/muted_cad_20261211/layout_20261211/fig12_crisp/fig11_gulfstream_before_cad_cad_overview.png",
+    "figures/layout_20261211/fig_res_b787_pred.png": "figures/muted_cad_20261211/layout_20261211/fig_res_b787_pred.png",
+    "figures/layout_20261211/fig_res_dc10_pred.png": "figures/muted_cad_20261211/layout_20261211/fig_res_dc10_pred.png",
+    "figures/layout_20261211/fig_res_e175_pred.png": "figures/muted_cad_20261211/layout_20261211/fig_res_e175_pred.png",
+    "figures/layout_20261211/fig_res_fa18_pred.png": "figures/muted_cad_20261211/layout_20261211/fig_res_fa18_pred.png",
+    "figures/layout_20261211/revision_20261210/case_036_before_cad_overview.png": "figures/muted_cad_20261211/layout_20261211/revision_20261210/case_036_before_cad_overview.png",
+    "figures/layout_20261211/revision_20261210/case_079_before_cad_overview.png": "figures/muted_cad_20261211/layout_20261211/revision_20261210/case_079_before_cad_overview.png",
+    "figures/layout_20261211/revision_20261210/gallery_014.png": "figures/muted_cad_20261211/layout_20261211/revision_20261210/gallery_014.png",
+    "figures/layout_20261211/revision_20261210/gallery_027.png": "figures/muted_cad_20261211/layout_20261211/revision_20261210/gallery_027.png",
+    "figures/layout_20261211/revision_20261210/gallery_029.png": "figures/muted_cad_20261211/layout_20261211/revision_20261210/gallery_029.png",
+    "figures/layout_20261211/revision_20261210/gallery_030.png": "figures/muted_cad_20261211/layout_20261211/revision_20261210/gallery_030.png",
+    "figures/layout_20261211/revision_20261210/gallery_031.png": "figures/muted_cad_20261211/layout_20261211/revision_20261210/gallery_031.png",
+    "figures/layout_20261211/revision_20261210/gallery_036.png": "figures/muted_cad_20261211/layout_20261211/revision_20261210/gallery_036.png",
+    "figures/layout_20261211/revision_20261210/gallery_039.png": "figures/muted_cad_20261211/layout_20261211/revision_20261210/gallery_039.png",
+    "figures/layout_20261211/revision_20261210/gallery_046.png": "figures/muted_cad_20261211/layout_20261211/revision_20261210/gallery_046.png",
+    "figures/layout_20261211/revision_20261210/gallery_094.png": "figures/muted_cad_20261211/layout_20261211/revision_20261210/gallery_094.png",
+    "figures/layout_20261211/revision_20261210/gallery_095.png": "figures/muted_cad_20261211/layout_20261211/revision_20261210/gallery_095.png",
+    "figures/refinement_20261211/079_before_wide.png": "figures/muted_cad_20261211/refinement_20261211/079_before_wide.png",
+    "figures/refinement_20261211/gallery_059_cropped.png": "figures/muted_cad_20261211/refinement_20261211/gallery_059_cropped.png",
+    "figures/unified_20261210/fig12_crisp/fig11_airbus_before_cad_cad_detail.png": "figures/muted_cad_20261211/unified_20261210/fig12_crisp/fig11_airbus_before_cad_cad_detail.png",
+    "figures/unified_20261210/fig12_crisp/fig11_airplane_body_before_cad_cad_detail.png": "figures/muted_cad_20261211/unified_20261210/fig12_crisp/fig11_airplane_body_before_cad_cad_detail.png",
+    "figures/unified_20261210/fig12_crisp/fig11_aulira_before_cad_cad_detail.png": "figures/muted_cad_20261211/unified_20261210/fig12_crisp/fig11_aulira_before_cad_cad_detail.png",
+    "figures/unified_20261210/fig12_crisp/fig11_dc10_before_cad_cad_detail.png": "figures/muted_cad_20261211/unified_20261210/fig12_crisp/fig11_dc10_before_cad_cad_detail.png",
+    "figures/unified_20261210/fig12_crisp/fig11_gulfstream_before_cad_cad_detail.png": "figures/muted_cad_20261211/unified_20261210/fig12_crisp/fig11_gulfstream_before_cad_cad_detail.png",
+    "figures/unified_20261210/fig1_g280_decal_clean.png": "figures/muted_cad_20261211/unified_20261210/fig1_g280_decal_clean.png",
+    "figures/unified_20261210/fig1_g280_rivet_clean.png": "figures/muted_cad_20261211/unified_20261210/fig1_g280_rivet_clean.png",
+    "figures/unified_20261210/fig1_g280_teaser_iso.png": "figures/muted_cad_20261211/unified_20261210/fig1_g280_teaser_iso.png",
+    "figures/unified_20261210/fig1_g280_window_clean.png": "figures/muted_cad_20261211/unified_20261210/fig1_g280_window_clean.png",
+    "figures/unified_20261210/fig6_g280_horizontal_original_decal_fixed.png": "figures/muted_cad_20261211/unified_20261210/fig6_g280_horizontal_original_decal_fixed.png",
+    "figures/unified_20261210/fig6_g280_horizontal_original_detail_1_fixed.png": "figures/muted_cad_20261211/unified_20261210/fig6_g280_horizontal_original_detail_1_fixed.png",
+    "figures/unified_20261210/fig6_g280_horizontal_original_detail_2_fixed.png": "figures/muted_cad_20261211/unified_20261210/fig6_g280_horizontal_original_detail_2_fixed.png",
+    "figures/unified_20261210/fig6_g280_horizontal_original_detail_3_fixed.png": "figures/muted_cad_20261211/unified_20261210/fig6_g280_horizontal_original_detail_3_fixed.png",
+    "figures/unified_20261210/fig6_g280_horizontal_original_window_fixed.png": "figures/muted_cad_20261211/unified_20261210/fig6_g280_horizontal_original_window_fixed.png",
+    "figures/unified_20261210/fig6_g280_original_top_fixed.png": "figures/muted_cad_20261211/unified_20261210/fig6_g280_original_top_fixed.png",
+    "figures/unified_20261210/fig7_airbus_original_detail_1_fixed.png": "figures/muted_cad_20261211/unified_20261210/fig7_airbus_original_detail_1_fixed.png",
+    "figures/unified_20261210/fig7_airbus_original_detail_2_fixed.png": "figures/muted_cad_20261211/unified_20261210/fig7_airbus_original_detail_2_fixed.png",
+    "figures/unified_20261210/fig7_airbus_original_detail_3_fixed.png": "figures/muted_cad_20261211/unified_20261210/fig7_airbus_original_detail_3_fixed.png",
+    "figures/unified_20261210/fig7_airbus_original_overview_fixed.png": "figures/muted_cad_20261211/unified_20261210/fig7_airbus_original_overview_fixed.png",
+    "figures/unified_20261210/fig7_cessna_original_detail_1_fixed.png": "figures/muted_cad_20261211/unified_20261210/fig7_cessna_original_detail_1_fixed.png",
+    "figures/unified_20261210/fig7_cessna_original_detail_2_fixed.png": "figures/muted_cad_20261211/unified_20261210/fig7_cessna_original_detail_2_fixed.png",
+    "figures/unified_20261210/fig7_cessna_original_detail_3_fixed.png": "figures/muted_cad_20261211/unified_20261210/fig7_cessna_original_detail_3_fixed.png",
+    "figures/unified_20261210/fig7_cessna_original_overview_fixed.png": "figures/muted_cad_20261211/unified_20261210/fig7_cessna_original_overview_fixed.png",
+    "figures/unified_20261210/fig_res_b787_window_closeup.png": "figures/muted_cad_20261211/unified_20261210/fig_res_b787_window_closeup.png",
+    "figures/unified_20261210/revision_20261210/case_036_before_cad_detail.png": "figures/muted_cad_20261211/unified_20261210/revision_20261210/case_036_before_cad_detail.png",
+    "figures/unified_20261210/revision_20261210/case_079_before_cad_detail.png": "figures/muted_cad_20261211/unified_20261210/revision_20261210/case_079_before_cad_detail.png"
+  },
+  "changed_tex": [
+    "figures/fig_gulfstream_target_examples.tex",
+    "figures/fig_three_class_gnn_architecture.tex",
+    "figures/fig_g280_horizontal_processing.tex",
+    "figures/fig_test_recognition_results.tex",
+    "figures/fig_boundary_invariance.tex",
+    "figures/fig_test_recognition_gallery.tex",
+    "figures/fig_test_recognition_gallery_continued.tex",
+    "figures/fig7_airbus_rivet_example.tex",
+    "figures/fig7_cessna_rivet_example.tex",
+    "figures/fig9_dc10_window_comparison.tex",
+    "figures/fig10_cessna_window_comparison.tex",
+    "figures/fig11_109_decal_comparison.tex",
+    "figures/fig_cad_complex_retained.tex",
+    "figures/fig_mesh_five_models.tex",
+    "figures/fig_mesh_models_continued.tex"
+  ],
+  "figure5_process_module_colours_preserved": true,
+  "annotation_hsv_saturation_factor": 0.8,
+  "annotation_hsv_value_factor": 0.98,
+  "author_correction": "Only a small reduction from the original colour intensity; preserve the original bright appearance."
+}

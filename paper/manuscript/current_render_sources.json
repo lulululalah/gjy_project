@@ -67,23 +67,6 @@
       "labels": "results\\current_three_class_complete_20261020\\cad\\AULIRA_2\\surface_processed.display.labels.json"
     }
   ],
-  "idea": [
-    {
-      "name": "original",
-      "step": "data\\plane_model\\after_two\\Air Plane Idea A.STEP",
-      "labels": "data\\plane_model\\label\\Air Plane Idea A.labels.json"
-    },
-    {
-      "name": "rivet_removed",
-      "step": "results\\current_three_class_complete_20261020\\cad\\Air_Plane_Idea_A\\Air_Plane_Idea_A_rivet_removed.step",
-      "labels": "results\\current_three_class_complete_20261020\\cad\\Air_Plane_Idea_A\\rivet_removed.display.labels.json"
-    },
-    {
-      "name": "surface_processed",
-      "step": "results\\current_three_class_complete_20261020\\cad\\Air_Plane_Idea_A\\final.step",
-      "labels": "results\\current_three_class_complete_20261020\\cad\\Air_Plane_Idea_A\\surface_processed.display.labels.json"
-    }
-  ],
   "airbus": [
     {
       "name": "original",

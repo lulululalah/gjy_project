@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "revision": "all_shared_edges_b787_095_20261210",
+  "train_models": 75,
+  "test_models": 25,
+  "retired_095": "c295 1 v14q_wing_rivets.step",
+  "replacement_095": "aircraft_095_b787.step",
+  "other_99_assignments_unchanged": true,
+  "assignment": "splits/assignment.json",
+  "assignment_sha256": "4737a21986b32fcd99e28a9a9caa70072e1259e88793b78124214f8f17edbb92"
+}

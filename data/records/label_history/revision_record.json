@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "version": "whole_window_20261109",
+  "test_csv": "test_8_models.csv",
+  "scope": "Whole window groups including frames and recess sidewalls; exclude fuselage skin and doors. Decals retain class 2.",
+  "user_decisions": [
+    "whole_window_groups",
+    "doors_are_background"
+  ],
+  "aircraft": 8,
+  "faces": 6796,
+  "label_counts": {
+    "background": 5087,
+    "rivet": 346,
+    "surface_feature": 1363
+  },
+  "changed_faces": 732,
+  "change_counts": {
+    "Airbus_wing_rivets.step": 710,
+    "AULIRA 2_wing_rivets.step": 10,
+    "87- 747-400 stp_beoing 747-400 v6_wing_rivets.stp": 12
+  },
+  "source_csv": "model\\final_detection_model\\test_8_models_frozen_truth.csv",
+  "source_sha256": "f675d3c70e2fe73456ad3b1dbc0d4caf0846866c0d1893074e693d12ce9a6043",
+  "revised_csv_sha256": "091697dfe97e61546152fb4120fa767fc13353d7d3483e7181d8fe6bbe659937",
+  "changes_sha256": "637b3d19268486a4ea98a087a8e3ea9c8bc7582ece4b56673e93d02356bc5e79",
+  "semantic_json_sha256": {
+    "data\\plane_model\\label\\109-ww1-standart-e-1-aircraft CATIA STP_standart-e1_wing_rivets_decals.labels.json": "faf5859ec524fb86c90774bf50ee593519cf3a2890fab823aa3a93484768c8ac",
+    "data\\plane_model\\label\\27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.labels.json": "d4614cb1490608f27bef80e4c93c3f0f063f49c251a749ea6e3e9085e27250bc",
+    "data\\plane_model\\label\\87- 747-400 stp_beoing 747-400 v6_wing_rivets.labels.json": "3a318703b59a5f9b4a9510a34838d5617eac10c2b042cba3db7a0493aa7e37e7",
+    "data\\plane_model\\label\\AULIRA 2_wing_rivets.labels.json": "6afbe21e7133ec6155e5e76507b587af211d1acc2be1a283248d3c23d8ed9f03",
+    "data\\plane_model\\label\\Airbus_wing_rivets.labels.json": "7dd7249fb61f2cb673f87e5a490a8bf2279675db2d050a80d8b3ea55858776cc",
+    "data\\plane_model\\label\\Airplane body_wing_rivets.labels.json": "a9858d986ab4f68cc6797c9ba377792457bc273af4f74ee0ab87616be553549e",
+    "data\\plane_model\\label\\Cessna Citation 2_wing_rivets.labels.json": "f2f57eafc95ca328fb4d885e1447b6d67567843502f3c0020cbd46826c840ce4",
+    "data\\plane_model\\label\\Gulfstream G280 v17_wing_rivets.labels.json": "13dd9fd1080f740668ce0b35602eb518aa41bba1c27c1d79b5620c13b25ab447"
+  },
+  "previous_audit": "work\\label_consistency_audit_20261109",
+  "evaluation": "Existing raw GNN predictions, unchanged checkpoints; no postprocessing or retraining."
+}

@@ -1,44 +1,23 @@
-\begingroup
-\begin{tikzpicture}[x=1mm,y=1mm,
-  font=\sffamily\fontsize{7.5}{8.5}\selectfont,
-  image/.style={inner sep=0pt},
-  flow/.style={-{Latex[length=1.5mm]},draw=black!75,line width=.6pt},
-  frame/.style={draw=black!50,line width=.35pt},
-  region/.style={draw=orange!80!black,line width=.45pt},
-  label/.style={align=center,font=\sffamily\fontsize{8.5}{10}\selectfont},
-  modeltitle/.style={align=center,font=\sffamily\fontsize{9}{10.5}\selectfont}]
-\path[use as bounding box] (0,8) rectangle (160,-211);
-\node[label] at (16,6) {Original B-Rep};
-\node[label] at (54,6) {Processed B-Rep};
-\node[label] at (106,6) {Original mesh};
-\node[label] at (144,6) {Processed mesh};
-\foreach \key/\model/\triangles/\reduction/\row/\panel in {
-  aulira/{AULIRA 2}/{24,519 $\rightarrow$ 17,695}/{-27.83\%}/0/A,
-  dc10/{DC-10}/{41,914 $\rightarrow$ 35,208}/{-16.00\%}/42/B,
-  airbus/Airbus/{95,610 $\rightarrow$ 63,439}/{-33.65\%}/84/C,
-  gulfstream/{Gulfstream G280 v17}/{17,941 $\rightarrow$ 11,059}/{-38.36\%}/126/D,
-  airplane_body/{Airplane body}/{51,605 $\rightarrow$ 42,401}/{-17.84\%}/168/E
-} {
-  \pgfmathsetmacro{\overviewy}{-\row-8.5}
-  \pgfmathsetmacro{\detaily}{-\row-25.5}
-  \pgfmathsetmacro{\titley}{-\row-37}
-  \node[image] at (16,\overviewy) {\includegraphics[width=32mm]{figures/fig11_\key_before_cad_cad_overview.png}};
-  \node[image] (originalcad) at (16,\detaily) {\includegraphics[width=32mm]{figures/fig11_\key_before_cad_cad_detail.png}};
-  \draw[region] (originalcad.south west) rectangle (originalcad.north east);
-  \node[image] at (54,\overviewy) {\includegraphics[width=32mm]{figures/fig11_\key_after_cad_overview.png}};
-  \node[image] (processedcad) at (54,\detaily) {\includegraphics[width=32mm]{figures/fig11_\key_after_cad_detail.png}};
-  \draw[region] (processedcad.south west) rectangle (processedcad.north east);
-  \node[image] at (106,\overviewy) {\includegraphics[width=32mm]{figures/fig11_\key_before_mesh_overview.png}};
-  \node[image] (originalmesh) at (106,\detaily) {\includegraphics[width=32mm]{figures/fig11_\key_before_mesh_detail.png}};
-  \draw[region] (originalmesh.south west) rectangle (originalmesh.north east);
-  \node[image] at (144,\overviewy) {\includegraphics[width=32mm]{figures/fig11_\key_after_mesh_overview.png}};
-  \node[image] (processedmesh) at (144,\detaily) {\includegraphics[width=32mm]{figures/fig11_\key_after_mesh_detail.png}};
-  \draw[region] (processedmesh.south west) rectangle (processedmesh.north east);
-  \draw[flow] (33,\overviewy) -- (37,\overviewy);
-  \draw[flow] (123,\overviewy) -- (127,\overviewy);
-  \node[anchor=east,font=\sffamily\fontsize{8.5}{10}\selectfont] at (160,-\row-1.5)
-    {Triangles: \triangles\ (\reduction)};
-  \node[modeltitle] at (80,\titley) {(\panel)\ \model};
-}
-\end{tikzpicture}
-\endgroup
+\begingroup\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\fontsize{8}{10}\selectfont]
+\path[use as bounding box] (0,4) rectangle (160,-167);
+\node at (40,0) {Original B-Rep};
+\node[inner sep=0pt] at (40,-23) {\includegraphics[width=75mm,height=37mm,keepaspectratio]{figures/large_mesh_panels_20261212/095_before_cad_overview.png}};
+\node at (120,0) {Output B-Rep};
+\node[inner sep=0pt] at (120,-23) {\includegraphics[width=75mm,height=37mm,keepaspectratio]{figures/large_mesh_panels_20261212/095_after_cad_overview.png}};
+\node at (40,-46) {Original mesh};
+\node[inner sep=0pt] at (40,-69) {\includegraphics[width=75mm,height=37mm,keepaspectratio]{figures/large_mesh_panels_20261212/095_before_mesh_overview.png}};
+\node at (120,-46) {Output mesh};
+\node[inner sep=0pt] at (120,-69) {\includegraphics[width=75mm,height=37mm,keepaspectratio]{figures/large_mesh_panels_20261212/095_after_mesh_overview.png}};
+\node at (40,-92) {Original CAD detail};
+\node[inner sep=0pt] at (40,-107) {\includegraphics[width=75mm,height=25mm,keepaspectratio]{figures/gmsh_20261212/095_before_cad_detail.png}};
+\node at (120,-92) {Output CAD detail};
+\node[inner sep=0pt] at (120,-107) {\includegraphics[width=75mm,height=25mm,keepaspectratio]{figures/gmsh_20261212/095_after_cad_detail.png}};
+\node at (40,-124) {Original mesh detail};
+\node[inner sep=0pt] at (40,-139) {\includegraphics[width=75mm,height=25mm,keepaspectratio]{figures/mesh_edges_strong_20261212/095_before_mesh_detail.png}};
+\node at (120,-124) {Output mesh detail};
+\node[inner sep=0pt] at (120,-139) {\includegraphics[width=75mm,height=25mm,keepaspectratio]{figures/mesh_edges_strong_20261212/095_after_mesh_detail.png}};
+\node[font=\sffamily\bfseries\fontsize{8.5}{10}\selectfont] at (80,-157) {(A) Boeing 787};
+\node[font=\sffamily\fontsize{8}{9.5}\selectfont] at (80,-163) {$F: 341\rightarrow 247$\quad $N: 49,121\rightarrow 42,547$\quad $T: 95,023\rightarrow 83,726$};
+\end{tikzpicture}%
+}\endgroup

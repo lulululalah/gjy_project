@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "revision": "train75_test25_20261210",
+  "previous_revision": "079_background_decal_review_20261210",
+  "operation": "Merge all validation aircraft into training",
+  "moved_models": [
+    "004",
+    "008",
+    "009",
+    "012",
+    "016",
+    "018",
+    "026",
+    "061",
+    "062",
+    "067",
+    "068",
+    "089",
+    "090",
+    "096",
+    "097"
+  ],
+  "partitions": {
+    "train": {
+      "models": 75,
+      "faces": 53439,
+      "class_counts": {
+        "0": 42418,
+        "1": 3608,
+        "2": 7413
+      },
+      "origins": {
+        "added75": 56,
+        "legacy25": 18,
+        "replacement": 1
+      }
+    },
+    "test": {
+      "models": 25,
+      "faces": 29749,
+      "class_counts": {
+        "0": 26374,
+        "1": 1213,
+        "2": 2162
+      },
+      "origins": {
+        "added75": 19,
+        "legacy25": 6
+      }
+    }
+  },
+  "former_validation_csv_archive": "work\\merge_validation_train_20261210\\before\\splits\\validation.csv",
+  "test_csv_sha256": "82e839462a82a94a6d57d356710b0cc91d5bcdc9618ca3f55b6feee0c89148ed",
+  "test_csv_unchanged": true,
+  "geometry_labels_and_per_model_features_unchanged": true,
+  "model_weights_and_normalization_unchanged": true,
+  "training_rerun": false,
+  "new_inference_performed": false,
+  "retraining_required": true
+}

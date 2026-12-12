@@ -1,16 +1,13 @@
-# Model artifacts
+# 当前模型
 
-This directory contains the single current three-class model and its complete training and inference assets. Runtime geometry-processing intermediates remain under `work`.
+唯一默认模型为 [final_detection_model](final_detection_model/README.md)：训练75、测试25，随机初始化200轮。
 
-## Current formal model
+模型不使用原始几何直连：46维节点属性和6维边属性进入四层局部GNN，最终64维表示送入192维适配层和三分类输出，共291,143个参数。预测直接使用softmax argmax。
 
-`final_detection_model/` contains the retained checkpoint, paired normalization statistics, evaluation CSV, training/test snapshots, and the predictions generated from this model.
+- `model.pth`、`stats.npz`、`manifest.json`：正式权重、归一化和输入绑定。
+- `training_record/`：配置、协议、训练曲线、计时及初始权重。
+- `evaluation/`：逐面预测、逐机指标和测试汇总。
+- `acceptance/`：用户选用、运行复核和表示检查的适用范围。
+- `input_record/`、`source_snapshot/`：训练时输入和源码快照。
 
-## Current dependencies
-
-- `final_detection_model/training_assets/`: encoder initialization, train-only auxiliary logits, normalization and identity index required for retraining.
-- `final_detection_model/training_record/`: the selected model's actual training history, settings and provenance.
-- `final_detection_model/evaluation/`: the only formal predictions and metrics, paired with the retained model.
-- Project `python/` and `data/plane_model/after_two/`: executable runtime and required geometry, listed by hash in the formal manifest.
-
-The checkpoint and its statistics file must be used as a pair. The formal manifest is `final_detection_model/manifest.json`; commands are in its README. Obsolete candidate models and experiments were removed by explicit user request; see `work/current_three_class_cleanup_20261019/`. Original truth audits and compact manuscript evidence remain as historical records.
+默认训练关闭几何直连；只有显式使用`--geometry-skip`才启用该对照分支。单种子消融记录位于`work/geometry_skip_ablation_seed123_20261211/`（相对于项目根目录），其中with_skip_reference仅作为冻结对照记录，原始清单路径按当时运行位置保留。

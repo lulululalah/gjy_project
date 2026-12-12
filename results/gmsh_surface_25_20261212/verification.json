@@ -1,0 +1,65 @@
+{
+  "status": "PASS_SINGLE_GENERATION_SCOPE",
+  "date": "2026-12-12",
+  "requested_models": 25,
+  "unique_variant_attempts": 50,
+  "repeated_generation_jobs": 0,
+  "successful_native_meshes_reopened": 44,
+  "complete_pairs": 22,
+  "unsuccessful_pairs": [
+    {
+      "id": "019",
+      "name": "Convair F-102A",
+      "original": "TIMEOUT",
+      "simplified": "TIMEOUT",
+      "original_error": "See worker log and last saved phase",
+      "simplified_error": "See worker log and last saved phase"
+    },
+    {
+      "id": "079",
+      "name": "1",
+      "original": "TIMEOUT",
+      "simplified": "TIMEOUT",
+      "original_error": "See worker log and last saved phase",
+      "simplified_error": "See worker log and last saved phase"
+    },
+    {
+      "id": "082",
+      "name": "245-A-10 fairchild republic stp igs_A-10",
+      "original": "FAILED",
+      "simplified": "FAILED",
+      "original_error": "The 1D mesh seems not to be forming a closed loop",
+      "simplified_error": "The 1D mesh seems not to be forming a closed loop"
+    }
+  ],
+  "same_physical_controls_verified": true,
+  "source_geometry_hashes_unchanged": true,
+  "model_weights_unchanged": true,
+  "main_tex_unchanged": true,
+  "tests": {
+    "test_gmsh_surface.py": "4 passed",
+    "batch_index_viewer_AST": "passed",
+    "viewer_read_only_check": "014 original native mesh reopened and count matched; no GUI launched"
+  },
+  "code_files": [
+    {
+      "path": "python\\geometry\\gmsh_surface.py",
+      "sha256": "282fe795dba2da8581cf0ab1bc71d5ed3e38cd0b86311cbf8c5be29bd54f75b0"
+    },
+    {
+      "path": "work\\gmsh_surface_25_20261212\\run.py",
+      "sha256": "2cde759595054abb1e98858f4b0ab69aff19bfcf5a6e2527af79a1e3656e5528"
+    },
+    {
+      "path": "work\\gmsh_surface_25_20261212\\index_meshes.py",
+      "sha256": "8d2811eed175d8ed7d12ecbfd37debb612f03feff4003268080a1eaca1dda0af"
+    },
+    {
+      "path": "work\\gmsh_surface_25_20261212\\open_mesh.py",
+      "sha256": "8c6f261b01c08ad6ca33c7ae4ea7aa8e3b532bd95da7f6928576341a75a7bcec"
+    }
+  ],
+  "summary_sha256": "81fb6552b0febfec419624ab8e0a874022debff0b331579a36d9121a1761a832",
+  "protocol_sha256": "3d5d41f0c2a2f4d44edaa9c1f83ebda06c80a1000ef9ca14c35395a0419bb722",
+  "index_readme_sha256": "fbf44617194de22dae9e11663ac388c8f356f1c20e2f8a439ceca7ed56f8fb3b"
+}

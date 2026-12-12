@@ -4,16 +4,19 @@ import importlib
 import sys
 
 COMMANDS = {
+    'verify-data': ('dataset.validation', 'main', 'Verify active dataset hashes and partition isolation'),
     'train': ('recognition.train', 'main', 'Retrain the current three-class model'),
     'predict': ('recognition.predict', 'main', 'Predict or verify the frozen recognition bundle'),
     'cad': ('cad.pipeline', 'main', 'Run the staged CAD / paired-mesh experiment'),
     'complete-windows': ('cad.windows', 'main', 'Complete supported cosmetic window patches'),
+    'remove-surface-partitions': ('cad.surface_partitions', 'main', 'Rebuild skins across coincident cosmetic partitions'),
     'mesh': ('geometry.measure', 'mesh_main', 'Measure a STEP surface mesh'),
+    'mesh-gmsh': ('geometry.gmsh_surface', 'main', 'Generate a controlled Gmsh surface mesh'),
     'compare-geometry': ('geometry.measure', 'compare_main', 'Compare two STEP geometries'),
-    'labels-init': ('tools.labels', 'initialise_main', 'Initialise background labels for a STEP'),
-    'labels-apply': ('tools.labels', 'annotate_main', 'Apply confirmed native window / decal labels'),
-    'pick-face': ('tools.faces', 'pick_main', 'Click and inspect a CAD face identifier'),
-    'select-host': ('tools.faces', 'host_main', 'Select a Boolean-operation host face'),
+    'labels-init': ('annotation.labels', 'initialise_main', 'Initialise background labels for a STEP'),
+    'labels-apply': ('annotation.labels', 'annotate_main', 'Apply confirmed native window / decal labels'),
+    'pick-face': ('annotation.faces', 'pick_main', 'Click and inspect a CAD face identifier'),
+    'select-host': ('annotation.faces', 'host_main', 'Select a Boolean-operation host face'),
     'view-predictions': ('visualization.predictions', 'main', 'Inspect predictions and optional truth'),
     'view-cad': ('visualization.cad', 'main', 'Render native CAD / paper figures'),
     'view-edges': ('visualization.cad', 'wireframe_main', 'View a final STEP and its real edges'),

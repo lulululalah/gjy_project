@@ -7,7 +7,7 @@ from unittest.mock import patch
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from recognition.predict import compute_metrics, recovery_threshold, screen_predictions, validate_datasets, validate_predictions
+from recognition.predict import compute_metrics, validate_datasets, validate_predictions
 from recognition.predict import canonical_model as canonical_name
 
 
@@ -19,7 +19,7 @@ class RecognitionBundleContractTests(unittest.TestCase):
                                   "id": [1, 2, 3], "label": [0, 1, 2]})
         self.predictions = pd.DataFrame({"model_name": ["test.step"] * 3, "face_id": [3, 1, 2],
                                         "true_label": [2, 0, 1], "raw_label": [2, 0, 1],
-                                        "pred_label": [2, 0, 0]})
+                                        "pred_label": [2, 0, 1]})
 
     def test_prediction_alignment_uses_aircraft_and_face_identity_not_row_order(self):
         validate_datasets(self.train, self.test)
@@ -37,7 +37,7 @@ class RecognitionBundleContractTests(unittest.TestCase):
             validate_predictions(self.test, wrong_truth)
         wrong_target = self.predictions.copy()
         wrong_target.loc[0, "pred_label"] = 1
-        with self.assertRaisesRegex(ValueError, "another target"):
+        with self.assertRaisesRegex(ValueError, "raw GNN"):
             validate_predictions(self.test, wrong_target)
 
     def test_aircraft_overlap_is_rejected_even_with_a_decal_suffix(self):
@@ -67,57 +67,6 @@ class RecognitionBundleContractTests(unittest.TestCase):
         self.assertEqual(canonical_name("aircraft_decals.features.csv"), "aircraft")
         self.assertEqual(canonical_name("aircraft.pred.csv"), "aircraft")
         self.assertEqual(canonical_name("aircraft_decals.step.csv"), "aircraft")
-
-    def test_recovery_requires_background_origin_score_and_explicit_trace(self):
-        recovered = self.predictions.copy()
-        recovered.loc[1, "pred_label"] = 2
-        recovered["recovery_candidate"] = [False, True, False]
-        recovered["surface_recovered"] = [False, True, False]
-        recovered["recovery_score"] = [0., .97, 0.]
-        validate_predictions(self.test, recovered, recovery_threshold=.95)
-        with self.assertRaises(ValueError):
-            validate_predictions(self.test, recovered)
-        recovered.loc[1, "recovery_score"] = .94
-        with self.assertRaises(ValueError):
-            validate_predictions(self.test, recovered, recovery_threshold=.95)
-
-    def test_recovery_configuration_requires_matching_training_and_checkpoint(self):
-        with patch("pathlib.Path.read_text") as read_configuration:
-            bundle = Path("unused")
-            configuration = dict(enabled=True, train_sha256="training", checkpoint_sha256="weights", minimum_score=.95)
-            manifest = {"surface_recovery": {"enabled": True, "configuration": "recovery.json"},
-                        "train_csv": "train.csv", "checkpoint": "model.pth",
-                        "input_sha256": {"train.csv": "training", "model.pth": "weights"}}
-            read_configuration.return_value = json.dumps(configuration)
-            self.assertEqual(recovery_threshold(bundle, manifest), .95)
-            for key in ("train_sha256", "checkpoint_sha256"):
-                read_configuration.return_value = json.dumps({**configuration, key: "different"})
-                with self.assertRaises(ValueError):
-                    recovery_threshold(bundle, manifest)
-            read_configuration.return_value = json.dumps({**configuration, "enabled": False})
-            with self.assertRaisesRegex(ValueError, "failed calibration"):
-                recovery_threshold(bundle, manifest)
-
-    def test_later_guards_can_revoke_recovery_and_restore_background_confidence(self):
-        raw = pd.DataFrame({"face_id": [1], "pred_label": [0], "pred_name": ["background"],
-                            "pred_confidence": [.7], "prob_background": [.7], "prob_surface_feature": [.25]})
-        class Recovery:
-            def apply(self, raw, features):
-                return raw.assign(pred_label=2, pred_name="surface_feature", pred_confidence=.98,
-                                  recovery_candidate=True, recovery_score=.98)
-        with patch("recognition.postprocess.apply_base_guards", side_effect=lambda frame, _: (frame.copy(), 0)), \
-             patch("recognition.postprocess.suppress_planar_patch_rivet_predictions", side_effect=lambda frame, _: (frame, 0)), \
-             patch("recognition.postprocess.apply_exterior_visibility_surface_guard", return_value=([0], {})), \
-             patch("recognition.postprocess.suppress_low_confidence_dense_surface_predictions", side_effect=lambda labels, _: (labels, 0, {})):
-            result = screen_predictions(raw, pd.DataFrame(), Path("unused.step"), Path("unused"), Recovery())
-        self.assertEqual(result.pred_label.tolist(), [0])
-        self.assertEqual(result.pred_name.tolist(), ["background"])
-        self.assertEqual(result.pred_confidence.tolist(), [.7])
-        self.assertEqual(result.surface_recovered.tolist(), [False])
-
-
-
-
 
 class WorkflowCommandTests(unittest.TestCase):
     def test_dispatch_preserves_predict_options_and_exit_status(self):

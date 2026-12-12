@@ -1,0 +1,548 @@
+[
+  {
+    "id": "095",
+    "name": "Boeing 787",
+    "cameras": {
+      "overview": {
+        "center": [
+          0.0,
+          -90.66112759999993,
+          58.90451880570887
+        ],
+        "projection": [
+          -0.95,
+          0.45,
+          0.65
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": 949.4729943706016
+      },
+      "detail": {
+        "center": [
+          41.076259143659755,
+          7.051282051282001,
+          17.92714921823269
+        ],
+        "projection": [
+          0.9165151389912458,
+          -0.0,
+          0.39999999999982166
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": 52.70573216645243
+      }
+    },
+    "stages": [
+      {
+        "variant": "original",
+        "step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_095_b787.step",
+        "step_sha256": "55d0af29fc00fabc748e386829d8f823633ac712a91061ca41ce53f840b8681b",
+        "cad_faces": 341,
+        "nodes": 49121,
+        "triangles": 95023,
+        "npz_sha256": "b9e0b38032794b5aeddcddf87b736561c1bbabc5f2329bb8024e50bff7f2bfe3"
+      },
+      {
+        "variant": "simplified",
+        "step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_095_b787\\final.step",
+        "step_sha256": "b19b96678bb91c29520084ab29368210efc2451dace89a81e22cb8aaabf23b2f",
+        "cad_faces": 247,
+        "nodes": 42547,
+        "triangles": 83726,
+        "npz_sha256": "513ac9064847c497de66b203d79b2fb0ba3c5bd82fc8ae250a767cad801a5968"
+      }
+    ],
+    "mesh_render_style": {
+      "edge_rgb_linear": [
+        0.015,
+        0.02,
+        0.025
+      ],
+      "edge_width": 0.55,
+      "revision": "darker_mesh_edges_20261212",
+      "geometry_and_cameras_unchanged": true
+    },
+    "overview_crop": [
+      81,
+      44,
+      1719,
+      931
+    ]
+  },
+  {
+    "id": "036",
+    "name": "F/A-18 Hornet",
+    "cameras": {
+      "overview": {
+        "center": [
+          3964.132412432706,
+          0.0,
+          343.01229854635
+        ],
+        "projection": [
+          -1.0,
+          0.4,
+          0.65
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": 7063.785508344077
+      },
+      "detail": {
+        "center": [
+          6104.4158905085,
+          -524.07935363355,
+          518.6800433966081
+        ],
+        "projection": [
+          -0.09742284386131778,
+          -0.8167310295900324,
+          -0.11651618532728159
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": 1073.272811105314
+      }
+    },
+    "stages": [
+      {
+        "variant": "original",
+        "step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_036_windows.step",
+        "step_sha256": "ca42137d9cca28132048c0da401ac131486564096ea3c3ecd67bc876243516b7",
+        "cad_faces": 1044,
+        "nodes": 98043,
+        "triangles": 194604,
+        "npz_sha256": "fc2a1e6d6faeaeff382f2d755fb392322abb18f73becc2219894a4866e911a6b"
+      },
+      {
+        "variant": "simplified",
+        "step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_036_windows\\final.step",
+        "step_sha256": "708d5a480ae9000bbec3df8e34bb20acebce60e08cc8fab0d5e35a76c1f6426b",
+        "cad_faces": 1028,
+        "nodes": 96566,
+        "triangles": 191650,
+        "npz_sha256": "a406889b9255179cd185df9cb7d51ed32737b07df4e09cd3c5a3274f9963d597"
+      }
+    ],
+    "mesh_render_style": {
+      "edge_rgb_linear": [
+        0.015,
+        0.02,
+        0.025
+      ],
+      "edge_width": 0.55,
+      "revision": "darker_mesh_edges_20261212",
+      "geometry_and_cameras_unchanged": true
+    },
+    "overview_crop": [
+      81,
+      44,
+      1719,
+      931
+    ]
+  },
+  {
+    "id": "030",
+    "name": "Embraer E175",
+    "cameras": {
+      "overview": {
+        "center": [
+          4828.032000000002,
+          0.0,
+          844.4659649525001
+        ],
+        "projection": [
+          0.45,
+          -0.95,
+          0.65
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": 9083.79058187227
+      },
+      "detail": {
+        "center": [
+          4541.568767994,
+          -424.20524123015,
+          463.2655199999949
+        ],
+        "projection": [
+          0.0,
+          -0.9489615152367296,
+          0.3153918873395608
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": 1121.6356090832123
+      }
+    },
+    "stages": [
+      {
+        "variant": "original",
+        "step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_030_windows.step",
+        "step_sha256": "3f09b276166477a4aec160362651c0ba4950289030e3cd92b1ca252732cd5a33",
+        "cad_faces": 436,
+        "nodes": 40379,
+        "triangles": 80554,
+        "npz_sha256": "3d0eeb655128534861faad6339be07c1a8064493cb39175410d8b7402c6492c9"
+      },
+      {
+        "variant": "simplified",
+        "step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_030_windows\\final.step",
+        "step_sha256": "4ee5df7f8d2ca3ffaaae292e2ad153f337091fe23bd2ec97308e5b4fe3093100",
+        "cad_faces": 372,
+        "nodes": 37207,
+        "triangles": 74210,
+        "npz_sha256": "a8dd461d732d43f32f35af4dd9cabb94711157bb181add9a8e5a206984dd574a"
+      }
+    ],
+    "mesh_render_style": {
+      "edge_rgb_linear": [
+        0.015,
+        0.02,
+        0.025
+      ],
+      "edge_width": 0.55,
+      "revision": "darker_mesh_edges_20261212",
+      "geometry_and_cameras_unchanged": true
+    },
+    "overview_crop": [
+      81,
+      44,
+      1719,
+      931
+    ]
+  },
+  {
+    "id": "083",
+    "name": "DC-10",
+    "cameras": {
+      "overview": {
+        "center": [
+          2.638955720613012e-11,
+          38.807116861520235,
+          -222.21795229003413
+        ],
+        "projection": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "scale": 259.9951978258078
+      },
+      "detail": {
+        "center": [
+          23.944740496798794,
+          9.079473812414994,
+          -158.94904145869998
+        ],
+        "projection": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "scale": 22.221811779983568
+      }
+    },
+    "stages": [
+      {
+        "variant": "original",
+        "step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.step",
+        "step_sha256": "074d09a8d2ead427d0051020baf12a3150ab7db740cd618be4809b589ae11b23",
+        "cad_faces": 287,
+        "nodes": 67908,
+        "triangles": 135812,
+        "npz_sha256": "30df144fc966a40d768927fa1fe15238260361a83be8ef15ada1dcccb5a00802"
+      },
+      {
+        "variant": "simplified",
+        "step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\27-_DC-10_SolidWorks_stp_igs_DC_10\\final.step",
+        "step_sha256": "8a6ca631348db3bf66477694c2ac66dc8e99fa1a196be23fcfe8e9b65d3f9e40",
+        "cad_faces": 260,
+        "nodes": 67397,
+        "triangles": 134790,
+        "npz_sha256": "aba600704af46c7c431f88c64718a8ae1b2e755dde496e0cad3732cb9c8b090b"
+      }
+    ],
+    "mesh_render_style": {
+      "edge_rgb_linear": [
+        0.015,
+        0.02,
+        0.025
+      ],
+      "edge_width": 0.55,
+      "revision": "darker_mesh_edges_20261212",
+      "geometry_and_cameras_unchanged": true
+    },
+    "overview_crop": [
+      63,
+      44,
+      1737,
+      931
+    ]
+  },
+  {
+    "id": "029",
+    "name": "Embraer E195-E2",
+    "cameras": {
+      "overview": {
+        "center": [
+          6339.84,
+          0.0,
+          575.5762005924803
+        ],
+        "projection": [
+          0.45,
+          -0.95,
+          0.65
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": 11317.486009280665
+      },
+      "detail": {
+        "center": [
+          6109.6037052595,
+          -421.11689465919994,
+          173.583599999997
+        ],
+        "projection": [
+          0.0,
+          -0.9488009392742215,
+          0.3158746232801155
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": 1243.2885823583904
+      }
+    },
+    "stages": [
+      {
+        "variant": "original",
+        "step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_029_windows.step",
+        "step_sha256": "1faf538da86b5102b20b6af2d8469d157e68c3ccdbb49bfbf74d5621e78b1344",
+        "cad_faces": 510,
+        "nodes": 66693,
+        "triangles": 133298,
+        "npz_sha256": "5f4cf29a3cfd3445fd7da9b5d2d93dc5e44b4fed4d87d2d7afcc03780c67d43d"
+      },
+      {
+        "variant": "simplified",
+        "step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_029_windows\\final.step",
+        "step_sha256": "e5485f9694012878006d07717e41941e936c4e573a2126bd07a976b190e607a2",
+        "cad_faces": 432,
+        "nodes": 62696,
+        "triangles": 125304,
+        "npz_sha256": "133a23bd42f6f41b41ef78460420b1e00d8fdf6c24bb9888cde1a741766982f7"
+      }
+    ],
+    "mesh_render_style": {
+      "edge_rgb_linear": [
+        0.015,
+        0.02,
+        0.025
+      ],
+      "edge_width": 0.55,
+      "revision": "darker_mesh_edges_20261212",
+      "geometry_and_cameras_unchanged": true
+    },
+    "overview_crop": [
+      81,
+      44,
+      1719,
+      931
+    ]
+  },
+  {
+    "id": "094",
+    "name": "AULIRA 2",
+    "cameras": {
+      "overview": {
+        "center": [
+          0.0,
+          11.183185161,
+          -142.5
+        ],
+        "projection": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "scale": 213.52500011700005
+      },
+      "detail": {
+        "center": [
+          18.049200718369143,
+          4.5529310015,
+          -70.835625433
+        ],
+        "projection": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "scale": 26.766666681333337
+      }
+    },
+    "stages": [
+      {
+        "variant": "original",
+        "step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\AULIRA 2_wing_rivets.step",
+        "step_sha256": "14553b9c5def46798d3238a1826bb84fdc468ef4b399393add9ffe87364b1541",
+        "cad_faces": 370,
+        "nodes": 18385,
+        "triangles": 36710,
+        "npz_sha256": "22d3e2e8b83f6a520e0c55cd07e8a2640f964e18071dce807b30b0e6b64b6667"
+      },
+      {
+        "variant": "simplified",
+        "step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\AULIRA_2\\final.step",
+        "step_sha256": "05a78429e6ca0093248a6504b44d3a9a9c1fd248e8faab786d59cf9adb31016e",
+        "cad_faces": 136,
+        "nodes": 15613,
+        "triangles": 31094,
+        "npz_sha256": "62d7875d07d0fe882062db89126cf07df2d821f221a643f47f5a8b0e47d182df"
+      }
+    ],
+    "mesh_render_style": {
+      "edge_rgb_linear": [
+        0.015,
+        0.02,
+        0.025
+      ],
+      "edge_width": 0.55,
+      "revision": "darker_mesh_edges_20261212",
+      "geometry_and_cameras_unchanged": true
+    },
+    "overview_crop": [
+      63,
+      44,
+      1737,
+      931
+    ]
+  },
+  {
+    "id": "027",
+    "name": "Dornier 228",
+    "cameras": {
+      "overview": {
+        "center": [
+          4750.284044177,
+          0.0,
+          746.3717894762596
+        ],
+        "projection": [
+          0.45,
+          -0.95,
+          0.65
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": 8136.294751989123
+      },
+      "detail": {
+        "center": [
+          4005.9594560126243,
+          -552.8914772116989,
+          172.56518044036568
+        ],
+        "projection": [
+          -0.002119022476819347,
+          -0.9893591506029715,
+          -0.14547845497498657
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": 1626.329777323822
+      }
+    },
+    "stages": [
+      {
+        "variant": "original",
+        "step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_027_windows.step",
+        "step_sha256": "07383b1e503ccfce3c2a7ae210115cf7bebb7a0c480f29629fe3057663d1254e",
+        "cad_faces": 752,
+        "nodes": 41488,
+        "triangles": 82352,
+        "npz_sha256": "74cea7258b129632a651e4f1235190a09280e2860faebe14ecad77aff6f68368"
+      },
+      {
+        "variant": "simplified",
+        "step": "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_027_windows\\final.step",
+        "step_sha256": "06a08db0945a94b65d5d52061a9a55018b498dce5f37de2c068c7dd5fc7bf892",
+        "cad_faces": 732,
+        "nodes": 39910,
+        "triangles": 79196,
+        "npz_sha256": "fa45f7e60ee4c2bfcc7a6305d61b034864bf2f44ffef1fb185159b442eec0171"
+      }
+    ],
+    "mesh_render_style": {
+      "edge_rgb_linear": [
+        0.015,
+        0.02,
+        0.025
+      ],
+      "edge_width": 0.55,
+      "revision": "darker_mesh_edges_20261212",
+      "geometry_and_cameras_unchanged": true
+    },
+    "overview_crop": [
+      81,
+      44,
+      1719,
+      931
+    ]
+  }
+]

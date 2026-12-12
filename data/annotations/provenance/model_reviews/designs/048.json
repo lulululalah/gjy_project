@@ -1,0 +1,25 @@
+{
+  "patches": [],
+  "design_info": {
+    "requested_regions": 4,
+    "failures": [],
+    "host_face_ids": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "existing_canopy_glazing_face_ids": [
+      25,
+      28,
+      29,
+      32
+    ],
+    "method": "Existing upper canopy faces; exclude lower/base faces, no invented oval cutouts."
+  },
+  "model_index": 48
+}

@@ -1,0 +1,79 @@
+{
+  "model_name": "aircraft_036_windows.step",
+  "model_id": "gnn_local_no_geometry_skip_train75_test25_seed123_20261211",
+  "protocol_id": "raw-three-class-cad-v5",
+  "checkpoint_sha256": "a7f9cff8067646fc8ec603061b1af923fa6c2cee178c3ae374104957d3cabd08",
+  "original": {
+    "path": "data\\plane_model\\after_two\\aircraft_036_windows.step",
+    "sha256": "ca42137d9cca28132048c0da401ac131486564096ea3c3ecd67bc876243516b7",
+    "faces": 1044,
+    "edges": 3054
+  },
+  "original_predictions_sha256": "95209dfeca3ec202f1b8e165ed439b3780c7a4327b39d2a0a3e62b131634ef7d",
+  "rivet_candidates": 52,
+  "original_surface_candidates": 16,
+  "route": "generic",
+  "reconstruction_profile": "generic",
+  "prediction_policy": "softmax argmax only",
+  "detector_sha256": "97b5cf439400ff17a48e6cb4651e40aacd04fa1b5f38fce1c6e9b1cb68e938b3",
+  "operations": [
+    {
+      "returncode": 1,
+      "seconds": 357.42163489999984,
+      "command": [
+        "D:\\projects\\gjy_byproject\\build\\Release\\Detector.exe",
+        "--remove-predicted-rivets",
+        "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_036_windows.step",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_036_windows\\original.pred.csv",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_036_windows\\aircraft_036_windows_rivet_removed.step"
+      ],
+      "log": "results\\current_model\\cad\\aircraft_036_windows\\rivet.log"
+    },
+    {
+      "returncode": 0,
+      "seconds": 27.510302000000593,
+      "command": [
+        "D:\\projects\\gjy_byproject\\build\\Release\\Detector.exe",
+        "--predict",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_036_windows\\aircraft_036_windows_rivet_removed.step",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_036_windows\\intermediate_features.csv"
+      ],
+      "log": "results\\current_model\\cad\\aircraft_036_windows\\export.log"
+    },
+    {
+      "returncode": 0,
+      "seconds": 91.65118070000062,
+      "command": [
+        "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+        "D:\\projects\\gjy_byproject\\python\\main.py",
+        "remove-surface-partitions",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_036_windows\\aircraft_036_windows_rivet_removed.step",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_036_windows\\surface_candidates.csv",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_036_windows\\surface_candidate.step",
+        "--record",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\aircraft_036_windows\\partition_removal.json"
+      ],
+      "log": "results\\current_model\\cad\\aircraft_036_windows\\surface_partition.log"
+    }
+  ],
+  "rivet_failure": true,
+  "rivet_endpoint": {
+    "path": "results\\current_model\\cad\\aircraft_036_windows\\aircraft_036_windows_rivet_removed.step",
+    "sha256": "ca42137d9cca28132048c0da401ac131486564096ea3c3ecd67bc876243516b7",
+    "faces": 1044,
+    "edges": 3054
+  },
+  "intermediate_predictions_sha256": "4af2c4c42364223375a6fedc15852b9ef845e3696b67813f46bbc44a3a6ecf6f",
+  "intermediate_features_sha256": "149c5130e27e7825ec21c49df48406ab12cae3b8ae6429468a6fdf98d360a840",
+  "surface_candidates": 16,
+  "operator_candidates": 16,
+  "operator_predictions_sha256": "4af2c4c42364223375a6fedc15852b9ef845e3696b67813f46bbc44a3a6ecf6f",
+  "surface_operation_succeeded": true,
+  "final": {
+    "path": "results\\current_model\\cad\\aircraft_036_windows\\final.step",
+    "sha256": "708d5a480ae9000bbec3df8e34bb20acebce60e08cc8fab0d5e35a76c1f6426b",
+    "faces": 1028,
+    "edges": 2416
+  },
+  "complete": true
+}

@@ -1,0 +1,413 @@
+{
+  "candidate": {
+    "faces": 205,
+    "normalized_spans": [
+      0.22918545137254076,
+      0.6173768817462779,
+      0.7525422345386384
+    ],
+    "normalized_area": 0.42936662249052815,
+    "fingerprint": "ede367c06ca6202096c09c0d3f0f0a72aa3fdc2fdf7771b24b6385299c22d86d"
+  },
+  "sources_checked": 99,
+  "fingerprint_matches": [],
+  "area_span_candidates": [],
+  "sources": [
+    {
+      "dataset_id": "001",
+      "faces": 3664
+    },
+    {
+      "dataset_id": "002",
+      "faces": 1258
+    },
+    {
+      "dataset_id": "003",
+      "faces": 78
+    },
+    {
+      "dataset_id": "004",
+      "faces": 90
+    },
+    {
+      "dataset_id": "005",
+      "faces": 138
+    },
+    {
+      "dataset_id": "006",
+      "faces": 104
+    },
+    {
+      "dataset_id": "007",
+      "faces": 332
+    },
+    {
+      "dataset_id": "008",
+      "faces": 360
+    },
+    {
+      "dataset_id": "009",
+      "faces": 550
+    },
+    {
+      "dataset_id": "010",
+      "faces": 156
+    },
+    {
+      "dataset_id": "011",
+      "faces": 138
+    },
+    {
+      "dataset_id": "012",
+      "faces": 68
+    },
+    {
+      "dataset_id": "013",
+      "faces": 156
+    },
+    {
+      "dataset_id": "014",
+      "faces": 66
+    },
+    {
+      "dataset_id": "015",
+      "faces": 198
+    },
+    {
+      "dataset_id": "016",
+      "faces": 216
+    },
+    {
+      "dataset_id": "017",
+      "faces": 204
+    },
+    {
+      "dataset_id": "018",
+      "faces": 222
+    },
+    {
+      "dataset_id": "019",
+      "faces": 258
+    },
+    {
+      "dataset_id": "020",
+      "faces": 90
+    },
+    {
+      "dataset_id": "021",
+      "faces": 122
+    },
+    {
+      "dataset_id": "022",
+      "faces": 200
+    },
+    {
+      "dataset_id": "023",
+      "faces": 132
+    },
+    {
+      "dataset_id": "024",
+      "faces": 34
+    },
+    {
+      "dataset_id": "025",
+      "faces": 270
+    },
+    {
+      "dataset_id": "026",
+      "faces": 338
+    },
+    {
+      "dataset_id": "027",
+      "faces": 680
+    },
+    {
+      "dataset_id": "028",
+      "faces": 120
+    },
+    {
+      "dataset_id": "029",
+      "faces": 378
+    },
+    {
+      "dataset_id": "030",
+      "faces": 320
+    },
+    {
+      "dataset_id": "031",
+      "faces": 158
+    },
+    {
+      "dataset_id": "032",
+      "faces": 112
+    },
+    {
+      "dataset_id": "033",
+      "faces": 212
+    },
+    {
+      "dataset_id": "034",
+      "faces": 212
+    },
+    {
+      "dataset_id": "035",
+      "faces": 2316
+    },
+    {
+      "dataset_id": "036",
+      "faces": 976
+    },
+    {
+      "dataset_id": "037",
+      "faces": 84
+    },
+    {
+      "dataset_id": "038",
+      "faces": 122
+    },
+    {
+      "dataset_id": "039",
+      "faces": 278
+    },
+    {
+      "dataset_id": "040",
+      "faces": 98
+    },
+    {
+      "dataset_id": "041",
+      "faces": 216
+    },
+    {
+      "dataset_id": "042",
+      "faces": 120
+    },
+    {
+      "dataset_id": "043",
+      "faces": 210
+    },
+    {
+      "dataset_id": "044",
+      "faces": 64
+    },
+    {
+      "dataset_id": "045",
+      "faces": 184
+    },
+    {
+      "dataset_id": "046",
+      "faces": 162
+    },
+    {
+      "dataset_id": "047",
+      "faces": 56
+    },
+    {
+      "dataset_id": "048",
+      "faces": 96
+    },
+    {
+      "dataset_id": "049",
+      "faces": 898
+    },
+    {
+      "dataset_id": "050",
+      "faces": 152
+    },
+    {
+      "dataset_id": "051",
+      "faces": 1166
+    },
+    {
+      "dataset_id": "052",
+      "faces": 190
+    },
+    {
+      "dataset_id": "053",
+      "faces": 126
+    },
+    {
+      "dataset_id": "054",
+      "faces": 62
+    },
+    {
+      "dataset_id": "055",
+      "faces": 60
+    },
+    {
+      "dataset_id": "056",
+      "faces": 108
+    },
+    {
+      "dataset_id": "057",
+      "faces": 140
+    },
+    {
+      "dataset_id": "058",
+      "faces": 164
+    },
+    {
+      "dataset_id": "059",
+      "faces": 118
+    },
+    {
+      "dataset_id": "060",
+      "faces": 1142
+    },
+    {
+      "dataset_id": "061",
+      "faces": 82
+    },
+    {
+      "dataset_id": "062",
+      "faces": 110
+    },
+    {
+      "dataset_id": "063",
+      "faces": 104
+    },
+    {
+      "dataset_id": "064",
+      "faces": 124
+    },
+    {
+      "dataset_id": "065",
+      "faces": 96
+    },
+    {
+      "dataset_id": "066",
+      "faces": 74
+    },
+    {
+      "dataset_id": "067",
+      "faces": 112
+    },
+    {
+      "dataset_id": "068",
+      "faces": 328
+    },
+    {
+      "dataset_id": "069",
+      "faces": 450
+    },
+    {
+      "dataset_id": "070",
+      "faces": 102
+    },
+    {
+      "dataset_id": "071",
+      "faces": 52
+    },
+    {
+      "dataset_id": "072",
+      "faces": 70
+    },
+    {
+      "dataset_id": "073",
+      "faces": 232
+    },
+    {
+      "dataset_id": "074",
+      "faces": 79
+    },
+    {
+      "dataset_id": "075",
+      "faces": 372
+    },
+    {
+      "dataset_id": "076",
+      "faces": 1217
+    },
+    {
+      "dataset_id": "077",
+      "faces": 789
+    },
+    {
+      "dataset_id": "079",
+      "faces": 9192
+    },
+    {
+      "dataset_id": "080",
+      "faces": 3913
+    },
+    {
+      "dataset_id": "081",
+      "faces": 940
+    },
+    {
+      "dataset_id": "082",
+      "faces": 8448
+    },
+    {
+      "dataset_id": "083",
+      "faces": 261
+    },
+    {
+      "dataset_id": "084",
+      "faces": 309
+    },
+    {
+      "dataset_id": "085",
+      "faces": 4656
+    },
+    {
+      "dataset_id": "086",
+      "faces": 1061
+    },
+    {
+      "dataset_id": "087",
+      "faces": 808
+    },
+    {
+      "dataset_id": "088",
+      "faces": 1381
+    },
+    {
+      "dataset_id": "089",
+      "faces": 1538
+    },
+    {
+      "dataset_id": "090",
+      "faces": 3552
+    },
+    {
+      "dataset_id": "091",
+      "faces": 2583
+    },
+    {
+      "dataset_id": "092",
+      "faces": 1723
+    },
+    {
+      "dataset_id": "093",
+      "faces": 650
+    },
+    {
+      "dataset_id": "094",
+      "faces": 318
+    },
+    {
+      "dataset_id": "095",
+      "faces": 3626
+    },
+    {
+      "dataset_id": "096",
+      "faces": 260
+    },
+    {
+      "dataset_id": "097",
+      "faces": 947
+    },
+    {
+      "dataset_id": "098",
+      "faces": 608
+    },
+    {
+      "dataset_id": "099",
+      "faces": 1266
+    },
+    {
+      "dataset_id": "100",
+      "faces": 2950
+    }
+  ]
+}

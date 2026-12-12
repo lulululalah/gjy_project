@@ -21899,57 +21899,57 @@
     },
     {
       "face_id": 3650,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 4649,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 3651,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 4649,
+      "operation": "native_window"
     },
     {
       "face_id": 3652,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 4649,
+      "operation": "native_window"
     },
     {
       "face_id": 3653,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 4649,
+      "operation": "native_window"
     },
     {
       "face_id": 3654,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 4649,
+      "operation": "native_window"
     },
     {
       "face_id": 3655,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 4649,
+      "operation": "native_window"
     },
     {
       "face_id": 3656,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 4649,
+      "operation": "native_window"
     },
     {
       "face_id": 3657,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 4649,
+      "operation": "native_window"
     },
     {
       "face_id": 3658,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 4649,
+      "operation": "native_window"
     },
     {
       "face_id": 3659,
@@ -23249,63 +23249,63 @@
     },
     {
       "face_id": 3875,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 4650,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 3876,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 4650,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 3877,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 4650,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 3878,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 4650,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 3879,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 4650,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 3880,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 4650,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 3881,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 4650,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 3882,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 4650,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 3883,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 4650,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 3884,
-      "semantic": "background",
-      "instance_id": -1,
-      "operation": "keep"
+      "semantic": "window",
+      "instance_id": 4650,
+      "operation": "manual_external_feature_review"
     },
     {
       "face_id": 3885,

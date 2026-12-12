@@ -9,7 +9,7 @@ class RoutingTests(unittest.TestCase):
     def test_geometry_families(self):
         for name,route in [('Airbus','embedded'),('Airplane_body','embedded'),
             ('AULIRA_2','embedded'),('Gulfstream_G280_v17','embedded'),
-            ('Air_Plane_Idea_A','invalid-host'),('27-_DC-10','split'),('87-747-400','generic')]:
+            ('27-_DC-10','split'),('87-747-400','generic')]:
             with self.subTest(name=name):
                 self.assertEqual(verified_route(name),route)
 

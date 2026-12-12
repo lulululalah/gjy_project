@@ -1,0 +1,94 @@
+{
+  "method": "same-support skin partition reconstruction",
+  "selected_face_ids": [
+    4697,
+    4715,
+    5087,
+    5089,
+    5143,
+    5145
+  ],
+  "removed_face_ids": [
+    4697,
+    4715,
+    5087,
+    5088,
+    5089,
+    5143,
+    5144,
+    5145
+  ],
+  "additional_coincident_partitions": [
+    5088,
+    5144
+  ],
+  "hosts": [
+    {
+      "host_face_id": 4696,
+      "merged_patch_ids": [
+        4697
+      ],
+      "maximum_support_distance": 6.128411787673932e-13,
+      "area_before": 4916.569447935103,
+      "area_after": 4916.621556522443
+    },
+    {
+      "host_face_id": 4714,
+      "merged_patch_ids": [
+        4715
+      ],
+      "maximum_support_distance": 5.027591980768891e-13,
+      "area_before": 4916.571819805873,
+      "area_after": 4916.623928396927
+    },
+    {
+      "host_face_id": 4985,
+      "merged_patch_ids": [
+        5087,
+        5088,
+        5089
+      ],
+      "maximum_support_distance": 6.134817546566744e-10,
+      "area_before": 9981.15886257116,
+      "area_after": 9981.158865383033
+    },
+    {
+      "host_face_id": 5077,
+      "merged_patch_ids": [
+        5143,
+        5144,
+        5145
+      ],
+      "maximum_support_distance": 6.134746721005782e-10,
+      "area_before": 9981.158862556393,
+      "area_after": 9981.158865362637
+    }
+  ],
+  "support_tolerance": 1.2566378019734086e-05,
+  "faces_before": 9220,
+  "faces_after": 9212,
+  "relative_integral_tolerance": 2e-05,
+  "ordinary_brep_valid": true,
+  "untouched_native_faces_preserved": 9208,
+  "solid_count_preserved": 45,
+  "closed_solid_volumes": [
+    {
+      "solid_id": 26,
+      "before": 47059.70352325771,
+      "after": 47059.83717963824
+    },
+    {
+      "solid_id": 27,
+      "before": 3380360.07869565,
+      "after": 3380360.342335796
+    }
+  ],
+  "bounding_box_preserved": true,
+  "recognition_labels_modified": false,
+  "input_step": "data\\plane_model\\after_two\\1_wing_rivets_decals.step",
+  "output_step": "work\\decal_removal_20261210\\079_clean.step",
+  "input_sha256": "825bf8e6ed5bb82a3de5c71265ea7cf78df151e0dbffee663fc067909b196fba",
+  "predictions_sha256": "30136bc1ff6b6b16451fe58456f06d0ace9c64bc05bb598998a4dc9ac65bbc8e",
+  "output_sha256": "9d633b968575b1875c9c4b1ca450b296e91c57e225600e45033e3e40372e5997",
+  "exported_step_readback_valid": true
+}

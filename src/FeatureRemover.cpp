@@ -1747,7 +1747,7 @@ int RunPredictedRivetRemoval(
         const PredictionSelection predictions = ReadPredictedFaceIds(predictionsFile);
         if (predictions.rivetFaceIds.empty())
         {
-            std::cerr << "No post-processed rivet predictions (pred_label=1) were found." << std::endl;
+            std::cerr << "No rivet predictions (pred_label=1) were found." << std::endl;
             return 1;
         }
 
@@ -1944,7 +1944,7 @@ int RunPredictedSurfaceFeatureRemoval(
         const PredictionSelection predictions = ReadPredictedFaceIds(predictionsFile);
         if (predictions.surfaceFeatureFaceIds.empty())
         {
-            std::cerr << "No post-processed surface-feature predictions (pred_label=2) were found."
+            std::cerr << "No surface-feature predictions (pred_label=2) were found."
                       << std::endl;
             return 1;
         }

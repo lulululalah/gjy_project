@@ -1,0 +1,91 @@
+{
+  "model_name": "245-A-10 fairchild republic stp igs_A-10_wing_rivets_decals.step",
+  "model_id": "gnn_local_no_geometry_skip_train75_test25_seed123_20261211",
+  "protocol_id": "raw-three-class-cad-v5",
+  "checkpoint_sha256": "a7f9cff8067646fc8ec603061b1af923fa6c2cee178c3ae374104957d3cabd08",
+  "original": {
+    "path": "data\\plane_model\\after_two\\245-A-10 fairchild republic stp igs_A-10_wing_rivets_decals.step",
+    "sha256": "e67510b78931600d53b1fa23c777449d7ed6a364311b177be3eb2deb61d4611d",
+    "faces": 8502,
+    "edges": 21136
+  },
+  "original_predictions_sha256": "07c93a570ab78d49916e7b93cc73539a5af9e8bdf0c8a694daf30ccd11dcfb44",
+  "rivet_candidates": 56,
+  "original_surface_candidates": 40,
+  "route": "generic",
+  "reconstruction_profile": "generic",
+  "prediction_policy": "softmax argmax only",
+  "detector_sha256": "97b5cf439400ff17a48e6cb4651e40aacd04fa1b5f38fce1c6e9b1cb68e938b3",
+  "operations": [
+    {
+      "returncode": 1,
+      "seconds": 371.8128003999991,
+      "command": [
+        "D:\\projects\\gjy_byproject\\build\\Release\\Detector.exe",
+        "--remove-predicted-rivets",
+        "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\245-A-10 fairchild republic stp igs_A-10_wing_rivets_decals.step",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\original.pred.csv",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\245-A-10_fairchild_republic_stp_igs_A-10_rivet_removed.step"
+      ],
+      "log": "results\\current_model\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\rivet.log"
+    },
+    {
+      "returncode": 0,
+      "seconds": 51.53722839999864,
+      "command": [
+        "D:\\projects\\gjy_byproject\\build\\Release\\Detector.exe",
+        "--predict",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\245-A-10_fairchild_republic_stp_igs_A-10_rivet_removed.step",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\intermediate_features.csv"
+      ],
+      "log": "results\\current_model\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\export.log"
+    },
+    {
+      "returncode": 1,
+      "seconds": 28.512584800000695,
+      "command": [
+        "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+        "D:\\projects\\gjy_byproject\\python\\main.py",
+        "remove-surface-partitions",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\245-A-10_fairchild_republic_stp_igs_A-10_rivet_removed.step",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\surface_candidates.csv",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\surface_candidate.step",
+        "--record",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\partition_removal.json"
+      ],
+      "log": "results\\current_model\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\surface_partition.log"
+    },
+    {
+      "returncode": 4294967295,
+      "seconds": 3420.1833805999995,
+      "command": [
+        "D:\\projects\\gjy_byproject\\build\\Release\\Detector.exe",
+        "--remove-predicted-surface-features",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\245-A-10_fairchild_republic_stp_igs_A-10_rivet_removed.step",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\surface_candidates.csv",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\surface_candidate.step"
+      ],
+      "log": "results\\current_model\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\surface.log"
+    }
+  ],
+  "rivet_failure": true,
+  "rivet_endpoint": {
+    "path": "results\\current_model\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\245-A-10_fairchild_republic_stp_igs_A-10_rivet_removed.step",
+    "sha256": "e67510b78931600d53b1fa23c777449d7ed6a364311b177be3eb2deb61d4611d",
+    "faces": 8502,
+    "edges": 21136
+  },
+  "intermediate_predictions_sha256": "f7872aa2eda2a0869c130d3e1fdb457276638e6914613af71566d20dabaeccdc",
+  "intermediate_features_sha256": "4b414f7a3163add9777c2a34dd6f40fbf4bd158e3f7c136f28fbb8719ed060c8",
+  "surface_candidates": 40,
+  "operator_candidates": 40,
+  "operator_predictions_sha256": "f7872aa2eda2a0869c130d3e1fdb457276638e6914613af71566d20dabaeccdc",
+  "surface_operation_succeeded": false,
+  "final": {
+    "path": "results\\current_model\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\final.step",
+    "sha256": "e67510b78931600d53b1fa23c777449d7ed6a364311b177be3eb2deb61d4611d",
+    "faces": 8502,
+    "edges": 21136
+  },
+  "complete": true
+}

@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-06",
+  "revision": "full_small_feature_review_20261206",
+  "class_name": "小特征",
+  "class_id": 2,
+  "changed_faces": 2106,
+  "additions": 2106,
+  "removals": 0,
+  "training_changes": 1970,
+  "test_changes": 136,
+  "changes_by_aircraft": {
+    "116-TBF stp_TBM-1 Avenger v1_wing_rivets.step": 99,
+    "144-P-80A Shooting Star STP STL_P-80A Shooting Star v1_wing_rivets_decals.step": 130,
+    "237-an-124 STP STL_Antonov An-124 Rusian v2_wing_rivets_decals.step": 16,
+    "245-A-10 fairchild republic stp igs_A-10_wing_rivets_decals.step": 91,
+    "4-20 xi-an y20 STP STL_Xian Y-20 v3_wing_rivets.step": 131,
+    "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step": 158,
+    "68- KC46 pegasus STP STL_Boeing KC-46 Peguses v4_wing_rivets.step": 471,
+    "91- 737-800 stp 3dm_737_wing_rivets.step": 30,
+    "A220 v14_wing_rivets.step": 32,
+    "CRJ-900_wing_rivets.step": 309,
+    "MD-11F_wing_rivets.step": 397,
+    "c295 1 v14q_wing_rivets.step": 96,
+    "87- 747-400 stp_beoing 747-400 v6_wing_rivets.stp": 24,
+    "Airplane body_wing_rivets.step": 112,
+    "221-cessna-model-grand-caravan STP_cessn CARAVAN v13_wing_rivets_decals.step": 10
+  },
+  "completed_mixed_groups": 268,
+  "entirely_background_groups_completed": 7,
+  "remaining_groups": 31,
+  "old_train_sha256": "f4acc8d4fffe20057899bfe402efddd2447188c148011766ef1508e53da3aaf0",
+  "old_test_sha256": "fca32c23c9092cf3b23798c5253b01f47516d081cb65a716643bcf9637e5c5e0",
+  "checkpoint_train_sha256": "0fb2a339c5a363388c0ec3141bc6f5327ca840304b64aa84283f0503f4c9fd5c",
+  "checkpoint_retrained": false,
+  "fixed_predictions_rescored_against_revised_truth": true,
+  "old_metrics": {
+    "accuracy": 0.9467333725721012,
+    "surface_feature_f1": 0.8735207100591716,
+    "confusion": [
+      [
+        4907,
+        20,
+        80
+      ],
+      [
+        0,
+        346,
+        0
+      ],
+      [
+        262,
+        0,
+        1181
+      ]
+    ]
+  },
+  "new_metrics": {
+    "faces": 6796,
+    "confusion": [
+      [
+        4771,
+        20,
+        80
+      ],
+      [
+        0,
+        346,
+        0
+      ],
+      [
+        398,
+        0,
+        1181
+      ]
+    ],
+    "accuracy": 0.9267216009417304,
+    "rivet_f1": 0.9719101123595506,
+    "surface_feature_f1": 0.8316901408450704,
+    "foreground_macro_f1": 0.9018001266023106,
+    "background_fp": 100
+  },
+  "semantic_completeness_certified": false,
+  "instance_scope": "Existing instance IDs preserved; new completion IDs added where source instances are ambiguous. This is a semantic-class review, not a global instance-segmentation audit."
+}

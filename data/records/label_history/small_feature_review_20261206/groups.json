@@ -1,0 +1,2507 @@
+[
+  {
+    "model_name": "221-cessna-model-grand-caravan STP_cessn CARAVAN v13_wing_rivets_decals.step",
+    "seed_face": 3649,
+    "backing_face": 3650,
+    "component": [
+      3649,
+      3650,
+      3651,
+      3652,
+      3653,
+      3654,
+      3655,
+      3656,
+      3657,
+      3658
+    ],
+    "shared_neighbors": [
+      3651,
+      3652,
+      3653,
+      3654,
+      3655,
+      3656,
+      3657,
+      3658
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 176,
+    "backing_face": 178,
+    "component": [
+      176,
+      177,
+      178,
+      179
+    ],
+    "shared_neighbors": [
+      177,
+      179
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 180,
+    "backing_face": 182,
+    "component": [
+      180,
+      181,
+      182,
+      183
+    ],
+    "shared_neighbors": [
+      181,
+      183
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 184,
+    "backing_face": 186,
+    "component": [
+      184,
+      185,
+      186,
+      187
+    ],
+    "shared_neighbors": [
+      185,
+      187
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 188,
+    "backing_face": 190,
+    "component": [
+      188,
+      189,
+      190,
+      191
+    ],
+    "shared_neighbors": [
+      189,
+      191
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 192,
+    "backing_face": 194,
+    "component": [
+      192,
+      193,
+      194,
+      195
+    ],
+    "shared_neighbors": [
+      193,
+      195
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 196,
+    "backing_face": 198,
+    "component": [
+      196,
+      197,
+      198,
+      199
+    ],
+    "shared_neighbors": [
+      197,
+      199
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 200,
+    "backing_face": 202,
+    "component": [
+      200,
+      201,
+      202,
+      203
+    ],
+    "shared_neighbors": [
+      201,
+      203
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 204,
+    "backing_face": 206,
+    "component": [
+      204,
+      205,
+      206,
+      207
+    ],
+    "shared_neighbors": [
+      205,
+      207
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 208,
+    "backing_face": 210,
+    "component": [
+      208,
+      209,
+      210,
+      211
+    ],
+    "shared_neighbors": [
+      209,
+      211
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 212,
+    "backing_face": 214,
+    "component": [
+      212,
+      213,
+      214,
+      215
+    ],
+    "shared_neighbors": [
+      213,
+      215
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 216,
+    "backing_face": 218,
+    "component": [
+      216,
+      217,
+      218,
+      219
+    ],
+    "shared_neighbors": [
+      217,
+      219
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 220,
+    "backing_face": 222,
+    "component": [
+      220,
+      221,
+      222,
+      223
+    ],
+    "shared_neighbors": [
+      221,
+      223
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 224,
+    "backing_face": 226,
+    "component": [
+      224,
+      225,
+      226,
+      227
+    ],
+    "shared_neighbors": [
+      225,
+      227
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 228,
+    "backing_face": 230,
+    "component": [
+      228,
+      229,
+      230,
+      231
+    ],
+    "shared_neighbors": [
+      229,
+      231
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 232,
+    "backing_face": 234,
+    "component": [
+      232,
+      233,
+      234,
+      235
+    ],
+    "shared_neighbors": [
+      233,
+      235
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 236,
+    "backing_face": 238,
+    "component": [
+      236,
+      237,
+      238,
+      239
+    ],
+    "shared_neighbors": [
+      237,
+      239
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 240,
+    "backing_face": 242,
+    "component": [
+      240,
+      241,
+      242,
+      243
+    ],
+    "shared_neighbors": [
+      241,
+      243
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 244,
+    "backing_face": 246,
+    "component": [
+      244,
+      245,
+      246,
+      247
+    ],
+    "shared_neighbors": [
+      245,
+      247
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 248,
+    "backing_face": 250,
+    "component": [
+      248,
+      249,
+      250,
+      251
+    ],
+    "shared_neighbors": [
+      249,
+      251
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 252,
+    "backing_face": 254,
+    "component": [
+      252,
+      253,
+      254,
+      255
+    ],
+    "shared_neighbors": [
+      253,
+      255
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 256,
+    "backing_face": 258,
+    "component": [
+      256,
+      257,
+      258,
+      259
+    ],
+    "shared_neighbors": [
+      257,
+      259
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 260,
+    "backing_face": 262,
+    "component": [
+      260,
+      261,
+      262,
+      263
+    ],
+    "shared_neighbors": [
+      261,
+      263
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 264,
+    "backing_face": 266,
+    "component": [
+      264,
+      265,
+      266,
+      267
+    ],
+    "shared_neighbors": [
+      265,
+      267
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 268,
+    "backing_face": 270,
+    "component": [
+      268,
+      269,
+      270,
+      271
+    ],
+    "shared_neighbors": [
+      269,
+      271
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 272,
+    "backing_face": 274,
+    "component": [
+      272,
+      273,
+      274,
+      275
+    ],
+    "shared_neighbors": [
+      273,
+      275
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 276,
+    "backing_face": 278,
+    "component": [
+      276,
+      277,
+      278,
+      279
+    ],
+    "shared_neighbors": [
+      277,
+      279
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 280,
+    "backing_face": 282,
+    "component": [
+      280,
+      281,
+      282,
+      283
+    ],
+    "shared_neighbors": [
+      281,
+      283
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 284,
+    "backing_face": 286,
+    "component": [
+      284,
+      285,
+      286,
+      287
+    ],
+    "shared_neighbors": [
+      285,
+      287
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 288,
+    "backing_face": 290,
+    "component": [
+      288,
+      289,
+      290,
+      291
+    ],
+    "shared_neighbors": [
+      289,
+      291
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 292,
+    "backing_face": 294,
+    "component": [
+      292,
+      293,
+      294,
+      295
+    ],
+    "shared_neighbors": [
+      293,
+      295
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 296,
+    "backing_face": 298,
+    "component": [
+      296,
+      297,
+      298,
+      299
+    ],
+    "shared_neighbors": [
+      297,
+      299
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 300,
+    "backing_face": 302,
+    "component": [
+      300,
+      301,
+      302,
+      303
+    ],
+    "shared_neighbors": [
+      301,
+      303
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 304,
+    "backing_face": 306,
+    "component": [
+      304,
+      305,
+      306,
+      307
+    ],
+    "shared_neighbors": [
+      305,
+      307
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 308,
+    "backing_face": 310,
+    "component": [
+      308,
+      309,
+      310,
+      311
+    ],
+    "shared_neighbors": [
+      309,
+      311
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 312,
+    "backing_face": 314,
+    "component": [
+      312,
+      313,
+      314,
+      315
+    ],
+    "shared_neighbors": [
+      313,
+      315
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 316,
+    "backing_face": 318,
+    "component": [
+      316,
+      317,
+      318,
+      319
+    ],
+    "shared_neighbors": [
+      317,
+      319
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 320,
+    "backing_face": 322,
+    "component": [
+      320,
+      321,
+      322,
+      323
+    ],
+    "shared_neighbors": [
+      321,
+      323
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 324,
+    "backing_face": 326,
+    "component": [
+      324,
+      325,
+      326,
+      327
+    ],
+    "shared_neighbors": [
+      325,
+      327
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 328,
+    "backing_face": 330,
+    "component": [
+      328,
+      329,
+      330,
+      331
+    ],
+    "shared_neighbors": [
+      329,
+      331
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 332,
+    "backing_face": 334,
+    "component": [
+      332,
+      333,
+      334,
+      335
+    ],
+    "shared_neighbors": [
+      333,
+      335
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 336,
+    "backing_face": 338,
+    "component": [
+      336,
+      337,
+      338,
+      339
+    ],
+    "shared_neighbors": [
+      337,
+      339
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 340,
+    "backing_face": 342,
+    "component": [
+      340,
+      341,
+      342,
+      343
+    ],
+    "shared_neighbors": [
+      341,
+      343
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 344,
+    "backing_face": 346,
+    "component": [
+      344,
+      345,
+      346,
+      347
+    ],
+    "shared_neighbors": [
+      345,
+      347
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 348,
+    "backing_face": 350,
+    "component": [
+      348,
+      349,
+      350,
+      351
+    ],
+    "shared_neighbors": [
+      349,
+      351
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 352,
+    "backing_face": 354,
+    "component": [
+      352,
+      353,
+      354,
+      355
+    ],
+    "shared_neighbors": [
+      353,
+      355
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 356,
+    "backing_face": 358,
+    "component": [
+      356,
+      357,
+      358,
+      359
+    ],
+    "shared_neighbors": [
+      357,
+      359
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 360,
+    "backing_face": 362,
+    "component": [
+      360,
+      361,
+      362,
+      363
+    ],
+    "shared_neighbors": [
+      361,
+      363
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 364,
+    "backing_face": 366,
+    "component": [
+      364,
+      365,
+      366,
+      367
+    ],
+    "shared_neighbors": [
+      365,
+      367
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 368,
+    "backing_face": 370,
+    "component": [
+      368,
+      369,
+      370,
+      371
+    ],
+    "shared_neighbors": [
+      369,
+      371
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 372,
+    "backing_face": 374,
+    "component": [
+      372,
+      373,
+      374,
+      375
+    ],
+    "shared_neighbors": [
+      373,
+      375
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 376,
+    "backing_face": 378,
+    "component": [
+      376,
+      377,
+      378,
+      379
+    ],
+    "shared_neighbors": [
+      377,
+      379
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 380,
+    "backing_face": 382,
+    "component": [
+      380,
+      381,
+      382,
+      383
+    ],
+    "shared_neighbors": [
+      381,
+      383
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 384,
+    "backing_face": 386,
+    "component": [
+      384,
+      385,
+      386,
+      387
+    ],
+    "shared_neighbors": [
+      385,
+      387
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 388,
+    "backing_face": 390,
+    "component": [
+      388,
+      389,
+      390,
+      391
+    ],
+    "shared_neighbors": [
+      389,
+      391
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 392,
+    "backing_face": 394,
+    "component": [
+      392,
+      393,
+      394,
+      395
+    ],
+    "shared_neighbors": [
+      393,
+      395
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 396,
+    "backing_face": 398,
+    "component": [
+      396,
+      397,
+      398,
+      399
+    ],
+    "shared_neighbors": [
+      397,
+      399
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 400,
+    "backing_face": 402,
+    "component": [
+      400,
+      401,
+      402,
+      403
+    ],
+    "shared_neighbors": [
+      401,
+      403
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 404,
+    "backing_face": 406,
+    "component": [
+      404,
+      405,
+      406,
+      407
+    ],
+    "shared_neighbors": [
+      405,
+      407
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 408,
+    "backing_face": 410,
+    "component": [
+      408,
+      409,
+      410,
+      411
+    ],
+    "shared_neighbors": [
+      409,
+      411
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 412,
+    "backing_face": 414,
+    "component": [
+      412,
+      413,
+      414,
+      415
+    ],
+    "shared_neighbors": [
+      413,
+      415
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 416,
+    "backing_face": 418,
+    "component": [
+      416,
+      417,
+      418,
+      419
+    ],
+    "shared_neighbors": [
+      417,
+      419
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 420,
+    "backing_face": 422,
+    "component": [
+      420,
+      421,
+      422,
+      423
+    ],
+    "shared_neighbors": [
+      421,
+      423
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 424,
+    "backing_face": 426,
+    "component": [
+      424,
+      425,
+      426,
+      427
+    ],
+    "shared_neighbors": [
+      425,
+      427
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 428,
+    "backing_face": 430,
+    "component": [
+      428,
+      429,
+      430,
+      431
+    ],
+    "shared_neighbors": [
+      429,
+      431
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 432,
+    "backing_face": 434,
+    "component": [
+      432,
+      433,
+      434,
+      435
+    ],
+    "shared_neighbors": [
+      433,
+      435
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 436,
+    "backing_face": 438,
+    "component": [
+      436,
+      437,
+      438,
+      439
+    ],
+    "shared_neighbors": [
+      437,
+      439
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 440,
+    "backing_face": 442,
+    "component": [
+      440,
+      441,
+      442,
+      443
+    ],
+    "shared_neighbors": [
+      441,
+      443
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 444,
+    "backing_face": 446,
+    "component": [
+      444,
+      445,
+      446,
+      447
+    ],
+    "shared_neighbors": [
+      445,
+      447
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 448,
+    "backing_face": 450,
+    "component": [
+      448,
+      449,
+      450,
+      451
+    ],
+    "shared_neighbors": [
+      449,
+      451
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 452,
+    "backing_face": 454,
+    "component": [
+      452,
+      453,
+      454,
+      455
+    ],
+    "shared_neighbors": [
+      453,
+      455
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 456,
+    "backing_face": 458,
+    "component": [
+      456,
+      457,
+      458,
+      459
+    ],
+    "shared_neighbors": [
+      457,
+      459
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 460,
+    "backing_face": 462,
+    "component": [
+      460,
+      461,
+      462,
+      463
+    ],
+    "shared_neighbors": [
+      461,
+      463
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 464,
+    "backing_face": 466,
+    "component": [
+      464,
+      465,
+      466,
+      467
+    ],
+    "shared_neighbors": [
+      465,
+      467
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 468,
+    "backing_face": 470,
+    "component": [
+      468,
+      469,
+      470,
+      471
+    ],
+    "shared_neighbors": [
+      469,
+      471
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 472,
+    "backing_face": 474,
+    "component": [
+      472,
+      473,
+      474,
+      475
+    ],
+    "shared_neighbors": [
+      473,
+      475
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 476,
+    "backing_face": 478,
+    "component": [
+      476,
+      477,
+      478,
+      479
+    ],
+    "shared_neighbors": [
+      477,
+      479
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 480,
+    "backing_face": 482,
+    "component": [
+      480,
+      481,
+      482,
+      483
+    ],
+    "shared_neighbors": [
+      481,
+      483
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 484,
+    "backing_face": 486,
+    "component": [
+      484,
+      485,
+      486,
+      487
+    ],
+    "shared_neighbors": [
+      485,
+      487
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 488,
+    "backing_face": 490,
+    "component": [
+      488,
+      489,
+      490,
+      491
+    ],
+    "shared_neighbors": [
+      489,
+      491
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 492,
+    "backing_face": 494,
+    "component": [
+      492,
+      493,
+      494,
+      495
+    ],
+    "shared_neighbors": [
+      493,
+      495
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 496,
+    "backing_face": 498,
+    "component": [
+      496,
+      497,
+      498,
+      499
+    ],
+    "shared_neighbors": [
+      497,
+      499
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 500,
+    "backing_face": 502,
+    "component": [
+      500,
+      501,
+      502,
+      503
+    ],
+    "shared_neighbors": [
+      501,
+      503
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 504,
+    "backing_face": 506,
+    "component": [
+      504,
+      505,
+      506,
+      507
+    ],
+    "shared_neighbors": [
+      505,
+      507
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 508,
+    "backing_face": 510,
+    "component": [
+      508,
+      509,
+      510,
+      511
+    ],
+    "shared_neighbors": [
+      509,
+      511
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 512,
+    "backing_face": 514,
+    "component": [
+      512,
+      513,
+      514,
+      515
+    ],
+    "shared_neighbors": [
+      513,
+      515
+    ]
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "seed_face": 516,
+    "backing_face": 518,
+    "component": [
+      516,
+      517,
+      518,
+      519
+    ],
+    "shared_neighbors": [
+      517,
+      519
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 158,
+    "backing_face": 159,
+    "component": [
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159
+    ],
+    "shared_neighbors": [
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 168,
+    "backing_face": 169,
+    "component": [
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169
+    ],
+    "shared_neighbors": [
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 178,
+    "backing_face": 179,
+    "component": [
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179
+    ],
+    "shared_neighbors": [
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 188,
+    "backing_face": 189,
+    "component": [
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189
+    ],
+    "shared_neighbors": [
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 208,
+    "backing_face": 209,
+    "component": [
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209
+    ],
+    "shared_neighbors": [
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 218,
+    "backing_face": 219,
+    "component": [
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219
+    ],
+    "shared_neighbors": [
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 238,
+    "backing_face": 239,
+    "component": [
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239
+    ],
+    "shared_neighbors": [
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 248,
+    "backing_face": 249,
+    "component": [
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249
+    ],
+    "shared_neighbors": [
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 258,
+    "backing_face": 259,
+    "component": [
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259
+    ],
+    "shared_neighbors": [
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 268,
+    "backing_face": 269,
+    "component": [
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269
+    ],
+    "shared_neighbors": [
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 278,
+    "backing_face": 279,
+    "component": [
+      270,
+      271,
+      272,
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279
+    ],
+    "shared_neighbors": [
+      270,
+      271,
+      272,
+      273,
+      274,
+      275,
+      276,
+      277
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 288,
+    "backing_face": 289,
+    "component": [
+      280,
+      281,
+      282,
+      283,
+      284,
+      285,
+      286,
+      287,
+      288,
+      289
+    ],
+    "shared_neighbors": [
+      280,
+      281,
+      282,
+      283,
+      284,
+      285,
+      286,
+      287
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 298,
+    "backing_face": 299,
+    "component": [
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      296,
+      297,
+      298,
+      299
+    ],
+    "shared_neighbors": [
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      296,
+      297
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 368,
+    "backing_face": 369,
+    "component": [
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369
+    ],
+    "shared_neighbors": [
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 378,
+    "backing_face": 379,
+    "component": [
+      370,
+      371,
+      372,
+      373,
+      374,
+      375,
+      376,
+      377,
+      378,
+      379
+    ],
+    "shared_neighbors": [
+      370,
+      371,
+      372,
+      373,
+      374,
+      375,
+      376,
+      377
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 388,
+    "backing_face": 389,
+    "component": [
+      380,
+      381,
+      382,
+      383,
+      384,
+      385,
+      386,
+      387,
+      388,
+      389
+    ],
+    "shared_neighbors": [
+      380,
+      381,
+      382,
+      383,
+      384,
+      385,
+      386,
+      387
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 398,
+    "backing_face": 399,
+    "component": [
+      390,
+      391,
+      392,
+      393,
+      394,
+      395,
+      396,
+      397,
+      398,
+      399
+    ],
+    "shared_neighbors": [
+      390,
+      391,
+      392,
+      393,
+      394,
+      395,
+      396,
+      397
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 408,
+    "backing_face": 409,
+    "component": [
+      400,
+      401,
+      402,
+      403,
+      404,
+      405,
+      406,
+      407,
+      408,
+      409
+    ],
+    "shared_neighbors": [
+      400,
+      401,
+      402,
+      403,
+      404,
+      405,
+      406,
+      407
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 418,
+    "backing_face": 419,
+    "component": [
+      410,
+      411,
+      412,
+      413,
+      414,
+      415,
+      416,
+      417,
+      418,
+      419
+    ],
+    "shared_neighbors": [
+      410,
+      411,
+      412,
+      413,
+      414,
+      415,
+      416,
+      417
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 428,
+    "backing_face": 429,
+    "component": [
+      420,
+      421,
+      422,
+      423,
+      424,
+      425,
+      426,
+      427,
+      428,
+      429
+    ],
+    "shared_neighbors": [
+      420,
+      421,
+      422,
+      423,
+      424,
+      425,
+      426,
+      427
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 438,
+    "backing_face": 439,
+    "component": [
+      430,
+      431,
+      432,
+      433,
+      434,
+      435,
+      436,
+      437,
+      438,
+      439
+    ],
+    "shared_neighbors": [
+      430,
+      431,
+      432,
+      433,
+      434,
+      435,
+      436,
+      437
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 448,
+    "backing_face": 449,
+    "component": [
+      440,
+      441,
+      442,
+      443,
+      444,
+      445,
+      446,
+      447,
+      448,
+      449
+    ],
+    "shared_neighbors": [
+      440,
+      441,
+      442,
+      443,
+      444,
+      445,
+      446,
+      447
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 458,
+    "backing_face": 459,
+    "component": [
+      450,
+      451,
+      452,
+      453,
+      454,
+      455,
+      456,
+      457,
+      458,
+      459
+    ],
+    "shared_neighbors": [
+      450,
+      451,
+      452,
+      453,
+      454,
+      455,
+      456,
+      457
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 468,
+    "backing_face": 469,
+    "component": [
+      460,
+      461,
+      462,
+      463,
+      464,
+      465,
+      466,
+      467,
+      468,
+      469
+    ],
+    "shared_neighbors": [
+      460,
+      461,
+      462,
+      463,
+      464,
+      465,
+      466,
+      467
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 478,
+    "backing_face": 479,
+    "component": [
+      470,
+      471,
+      472,
+      473,
+      474,
+      475,
+      476,
+      477,
+      478,
+      479
+    ],
+    "shared_neighbors": [
+      470,
+      471,
+      472,
+      473,
+      474,
+      475,
+      476,
+      477
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 488,
+    "backing_face": 489,
+    "component": [
+      480,
+      481,
+      482,
+      483,
+      484,
+      485,
+      486,
+      487,
+      488,
+      489
+    ],
+    "shared_neighbors": [
+      480,
+      481,
+      482,
+      483,
+      484,
+      485,
+      486,
+      487
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 498,
+    "backing_face": 499,
+    "component": [
+      490,
+      491,
+      492,
+      493,
+      494,
+      495,
+      496,
+      497,
+      498,
+      499
+    ],
+    "shared_neighbors": [
+      490,
+      491,
+      492,
+      493,
+      494,
+      495,
+      496,
+      497
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 508,
+    "backing_face": 509,
+    "component": [
+      500,
+      501,
+      502,
+      503,
+      504,
+      505,
+      506,
+      507,
+      508,
+      509
+    ],
+    "shared_neighbors": [
+      500,
+      501,
+      502,
+      503,
+      504,
+      505,
+      506,
+      507
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 518,
+    "backing_face": 519,
+    "component": [
+      510,
+      511,
+      512,
+      513,
+      514,
+      515,
+      516,
+      517,
+      518,
+      519
+    ],
+    "shared_neighbors": [
+      510,
+      511,
+      512,
+      513,
+      514,
+      515,
+      516,
+      517
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 528,
+    "backing_face": 529,
+    "component": [
+      520,
+      521,
+      522,
+      523,
+      524,
+      525,
+      526,
+      527,
+      528,
+      529
+    ],
+    "shared_neighbors": [
+      520,
+      521,
+      522,
+      523,
+      524,
+      525,
+      526,
+      527
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 538,
+    "backing_face": 539,
+    "component": [
+      530,
+      531,
+      532,
+      533,
+      534,
+      535,
+      536,
+      537,
+      538,
+      539
+    ],
+    "shared_neighbors": [
+      530,
+      531,
+      532,
+      533,
+      534,
+      535,
+      536,
+      537
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 548,
+    "backing_face": 549,
+    "component": [
+      540,
+      541,
+      542,
+      543,
+      544,
+      545,
+      546,
+      547,
+      548,
+      549
+    ],
+    "shared_neighbors": [
+      540,
+      541,
+      542,
+      543,
+      544,
+      545,
+      546,
+      547
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 558,
+    "backing_face": 559,
+    "component": [
+      550,
+      551,
+      552,
+      553,
+      554,
+      555,
+      556,
+      557,
+      558,
+      559
+    ],
+    "shared_neighbors": [
+      550,
+      551,
+      552,
+      553,
+      554,
+      555,
+      556,
+      557
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 568,
+    "backing_face": 569,
+    "component": [
+      560,
+      561,
+      562,
+      563,
+      564,
+      565,
+      566,
+      567,
+      568,
+      569
+    ],
+    "shared_neighbors": [
+      560,
+      561,
+      562,
+      563,
+      564,
+      565,
+      566,
+      567
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 578,
+    "backing_face": 579,
+    "component": [
+      570,
+      571,
+      572,
+      573,
+      574,
+      575,
+      576,
+      577,
+      578,
+      579
+    ],
+    "shared_neighbors": [
+      570,
+      571,
+      572,
+      573,
+      574,
+      575,
+      576,
+      577
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 608,
+    "backing_face": 609,
+    "component": [
+      600,
+      601,
+      602,
+      603,
+      604,
+      605,
+      606,
+      607,
+      608,
+      609
+    ],
+    "shared_neighbors": [
+      600,
+      601,
+      602,
+      603,
+      604,
+      605,
+      606,
+      607
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 618,
+    "backing_face": 619,
+    "component": [
+      610,
+      611,
+      612,
+      613,
+      614,
+      615,
+      616,
+      617,
+      618,
+      619
+    ],
+    "shared_neighbors": [
+      610,
+      611,
+      612,
+      613,
+      614,
+      615,
+      616,
+      617
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 628,
+    "backing_face": 629,
+    "component": [
+      620,
+      621,
+      622,
+      623,
+      624,
+      625,
+      626,
+      627,
+      628,
+      629
+    ],
+    "shared_neighbors": [
+      620,
+      621,
+      622,
+      623,
+      624,
+      625,
+      626,
+      627
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 638,
+    "backing_face": 639,
+    "component": [
+      630,
+      631,
+      632,
+      633,
+      634,
+      635,
+      636,
+      637,
+      638,
+      639
+    ],
+    "shared_neighbors": [
+      630,
+      631,
+      632,
+      633,
+      634,
+      635,
+      636,
+      637
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 648,
+    "backing_face": 649,
+    "component": [
+      640,
+      641,
+      642,
+      643,
+      644,
+      645,
+      646,
+      647,
+      648,
+      649
+    ],
+    "shared_neighbors": [
+      640,
+      641,
+      642,
+      643,
+      644,
+      645,
+      646,
+      647
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 658,
+    "backing_face": 659,
+    "component": [
+      650,
+      651,
+      652,
+      653,
+      654,
+      655,
+      656,
+      657,
+      658,
+      659
+    ],
+    "shared_neighbors": [
+      650,
+      651,
+      652,
+      653,
+      654,
+      655,
+      656,
+      657
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 668,
+    "backing_face": 669,
+    "component": [
+      660,
+      661,
+      662,
+      663,
+      664,
+      665,
+      666,
+      667,
+      668,
+      669
+    ],
+    "shared_neighbors": [
+      660,
+      661,
+      662,
+      663,
+      664,
+      665,
+      666,
+      667
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 678,
+    "backing_face": 679,
+    "component": [
+      670,
+      671,
+      672,
+      673,
+      674,
+      675,
+      676,
+      677,
+      678,
+      679
+    ],
+    "shared_neighbors": [
+      670,
+      671,
+      672,
+      673,
+      674,
+      675,
+      676,
+      677
+    ]
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "seed_face": 688,
+    "backing_face": 689,
+    "component": [
+      680,
+      681,
+      682,
+      683,
+      684,
+      685,
+      686,
+      687,
+      688,
+      689
+    ],
+    "shared_neighbors": [
+      680,
+      681,
+      682,
+      683,
+      684,
+      685,
+      686,
+      687
+    ]
+  }
+]

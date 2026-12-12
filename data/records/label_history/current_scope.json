@@ -1,0 +1,17 @@
+{
+  "definition": "类别2统一为小特征，不区分原窗户或贴花子类。独立附属细节的组成面完整标注；主体结构、机身蒙皮和舱门为背景。",
+  "test_csv": "../test_8_models.csv",
+  "changes": "changes.csv",
+  "revised_faces": 812,
+  "additions": 800,
+  "removals": 12,
+  "revision_record": "revision_record.json records historical input hashes; obsolete input copies removed.",
+  "latest_completion": "full_small_feature_review_20261206/revision.json",
+  "aulira_window_faces": 100,
+  "semantic_json": "data\\plane_model\\label\\AULIRA 2_wing_rivets.labels.json",
+  "semantic_json_sha256": "cda357a66cd0f36cc04e6bf8e472f3bf4e559b57ed34bb63493f132d81eeb03d",
+  "unified_class_name": "小特征",
+  "pending_backing_faces": 0,
+  "pending_backing_faces_resolution": "small_feature_completion_20261206.json",
+  "remaining_full_review_groups": 31
+}

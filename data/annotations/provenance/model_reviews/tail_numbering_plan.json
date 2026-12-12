@@ -1,0 +1,1055 @@
+{
+  "models": [
+    {
+      "original_index": 21,
+      "number": "F-102A",
+      "name": "Convair F-102A",
+      "baseline_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\tail_number_injection_20261209\\inputs\\021_windows.step",
+      "baseline_sha256": "187d8500dc9cff9321a7bb47afbdb448bc7d07bcdf93efbd1ab181614ee58451",
+      "canonical_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\whole_aircraft_library\\step\\Convair F-102A__2MGn09NTUOmjyM1ScJFK.step",
+      "canonical_sha256": "187d8500dc9cff9321a7bb47afbdb448bc7d07bcdf93efbd1ab181614ee58451",
+      "coordinate_frame": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "tail_components": [
+        {
+          "component_id": 29,
+          "native_face_ids": [
+            29,
+            30,
+            31,
+            32,
+            33,
+            34
+          ],
+          "face_count": 6,
+          "bounds": [
+            2319.130434682608,
+            -30.53656116932224,
+            -1e-07,
+            2993.9799290045403,
+            30.53656116932224,
+            723.9002667999999
+          ],
+          "spans": [
+            674.8494943219321,
+            61.07312233864448,
+            723.9002668999999
+          ],
+          "relative_max_span": 0.1812884857863451,
+          "thinness": 0.08436676311804864,
+          "small_component_probe": false,
+          "semantic_label": "UNREVIEWED"
+        }
+      ],
+      "text_basis": "Model designation taken from source model name, not the list index.",
+      "model_index": 19
+    },
+    {
+      "original_index": 35,
+      "number": "F-16",
+      "name": "F-16",
+      "baseline_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\tail_number_injection_20261209\\inputs\\035_windows.step",
+      "baseline_sha256": "f11bacdf24e4aa37fbdeec5ee4db9fb1ba9feba23265e93e27f67989c7162c40",
+      "canonical_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\whole_aircraft_library\\step\\F-16__akKHHh2so4A6WCQd2TO0.step",
+      "canonical_sha256": "f11bacdf24e4aa37fbdeec5ee4db9fb1ba9feba23265e93e27f67989c7162c40",
+      "coordinate_frame": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "tail_components": [
+        {
+          "component_id": 125,
+          "native_face_ids": [
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132
+          ],
+          "face_count": 8,
+          "bounds": [
+            2981.7391303347817,
+            -18.346267897948348,
+            259.07999989999996,
+            5179.307714814994,
+            18.346267897948348,
+            1215.152435884375
+          ],
+          "spans": [
+            2197.5685844802124,
+            36.692535795896696,
+            956.0724359843751
+          ],
+          "relative_max_span": 0.4242977450734997,
+          "thinness": 0.016696878566170224,
+          "small_component_probe": false,
+          "semantic_label": "UNREVIEWED"
+        }
+      ],
+      "text_basis": "Model designation taken from source model name, not the list index.",
+      "model_index": 33
+    },
+    {
+      "original_index": 36,
+      "number": "F-16",
+      "name": "F-16 \"Fighting Falcon\"",
+      "baseline_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\tail_number_injection_20261209\\inputs\\036_windows.step",
+      "baseline_sha256": "92277fbc1cdc14045a18796720e293468fe44bf0c6cdcf336dc8898aa5afc6d9",
+      "canonical_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\whole_aircraft_library\\step\\F-16 _Fighting Falcon___3wDTJNh0D00fl54yqT9F.step",
+      "canonical_sha256": "92277fbc1cdc14045a18796720e293468fe44bf0c6cdcf336dc8898aa5afc6d9",
+      "coordinate_frame": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "tail_components": [
+        {
+          "component_id": 125,
+          "native_face_ids": [
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132
+          ],
+          "face_count": 8,
+          "bounds": [
+            2981.7391303347817,
+            -18.346267897948348,
+            259.07999989999996,
+            5179.307714814994,
+            18.346267897948348,
+            1215.152435884375
+          ],
+          "spans": [
+            2197.5685844802124,
+            36.692535795896696,
+            956.0724359843751
+          ],
+          "relative_max_span": 0.4242977450734997,
+          "thinness": 0.016696878566170224,
+          "small_component_probe": false,
+          "semantic_label": "UNREVIEWED"
+        }
+      ],
+      "text_basis": "Model designation taken from source model name, not the list index.",
+      "model_index": 34
+    },
+    {
+      "original_index": 37,
+      "number": "F-16C",
+      "name": "F-16C Viper Block 50",
+      "baseline_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\tail_number_injection_20261209\\inputs\\037_windows.step",
+      "baseline_sha256": "2bdf5b2a53d79a72a376cb091dcd7e6e5ca67320f455a3b441c37d863faad3bd",
+      "canonical_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\whole_aircraft_library\\step\\F-16C Viper Block 50__q73DU2g4YF1mtwe6yDmR.step",
+      "canonical_sha256": "2bdf5b2a53d79a72a376cb091dcd7e6e5ca67320f455a3b441c37d863faad3bd",
+      "coordinate_frame": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "tail_components": [
+        {
+          "component_id": 1309,
+          "native_face_ids": [
+            1309,
+            1310,
+            1311,
+            1312,
+            1313,
+            1314,
+            1315,
+            1316,
+            1317,
+            1318,
+            1319,
+            1320,
+            1321,
+            1322,
+            1323,
+            1324,
+            1325,
+            1326,
+            1327,
+            1328,
+            1329,
+            1330
+          ],
+          "face_count": 22,
+          "bounds": [
+            6545.704917932796,
+            -106.07040009999999,
+            761.9999999,
+            11841.407676229685,
+            106.07040009999999,
+            3561.4428572607458
+          ],
+          "spans": [
+            5295.7027582968885,
+            212.14080019999997,
+            2799.4428573607456
+          ],
+          "relative_max_span": 0.32964570498960516,
+          "thinness": 0.040059045962810985,
+          "small_component_probe": false,
+          "semantic_label": "UNREVIEWED"
+        }
+      ],
+      "text_basis": "Model designation taken from source model name, not the list index.",
+      "model_index": 35
+    },
+    {
+      "original_index": 38,
+      "number": "F/A-18",
+      "name": "F/A-18 Hornet",
+      "baseline_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\tail_number_injection_20261209\\inputs\\038_windows.step",
+      "baseline_sha256": "4ee0180e2c3a9fe2fd1f50f9eeb4ca81dc50932f1960babc06e1b52fbce45e93",
+      "canonical_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\whole_aircraft_library\\step\\F_A-18 Hornet__mSiNo29GYzpEZ6fyBUOb.step",
+      "canonical_sha256": "4ee0180e2c3a9fe2fd1f50f9eeb4ca81dc50932f1960babc06e1b52fbce45e93",
+      "coordinate_frame": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "tail_components": [
+        {
+          "component_id": 459,
+          "native_face_ids": [
+            459,
+            460,
+            461,
+            462,
+            463,
+            464
+          ],
+          "face_count": 6,
+          "bounds": [
+            5395.190317522951,
+            399.7377048180341,
+            54.92558540257729,
+            6985.725759121997,
+            773.5498346252408,
+            1343.2473357969413
+          ],
+          "spans": [
+            1590.535441599046,
+            373.8121298072067,
+            1288.321750394364
+          ],
+          "relative_max_span": 0.20059090470010107,
+          "thinness": 0.23502282315155104,
+          "small_component_probe": false,
+          "semantic_label": "UNREVIEWED"
+        },
+        {
+          "component_id": 465,
+          "native_face_ids": [
+            465,
+            466,
+            467,
+            468,
+            469,
+            470
+          ],
+          "face_count": 6,
+          "bounds": [
+            5395.190317522951,
+            -773.5498346252408,
+            54.92558540257729,
+            6985.725759121997,
+            -399.7377048180341,
+            1343.2473357969413
+          ],
+          "spans": [
+            1590.535441599046,
+            373.8121298072067,
+            1288.321750394364
+          ],
+          "relative_max_span": 0.20059090470010107,
+          "thinness": 0.23502282315155104,
+          "small_component_probe": false,
+          "semantic_label": "UNREVIEWED"
+        }
+      ],
+      "text_basis": "Model designation taken from source model name, not the list index.",
+      "model_index": 36
+    },
+    {
+      "original_index": 39,
+      "number": "F-35",
+      "name": "F35",
+      "baseline_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\tail_number_injection_20261209\\inputs\\039_windows.step",
+      "baseline_sha256": "7f4e0c04f6ec0a46c13abd294562f1dcf4e8422260055aa2f7a297279d628703",
+      "canonical_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\whole_aircraft_library\\step\\F35__y0swYol3SHZlzdFtc8td.step",
+      "canonical_sha256": "7f4e0c04f6ec0a46c13abd294562f1dcf4e8422260055aa2f7a297279d628703",
+      "coordinate_frame": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "tail_components": [
+        {
+          "component_id": 29,
+          "native_face_ids": [
+            29,
+            30,
+            31,
+            32,
+            33,
+            34
+          ],
+          "face_count": 6,
+          "bounds": [
+            3518.9298321227093,
+            445.0149462752451,
+            37.426069156147854,
+            4746.4863980406435,
+            713.688885646475,
+            818.1709520215545
+          ],
+          "spans": [
+            1227.5565659179342,
+            268.6739393712299,
+            780.7448828654067
+          ],
+          "relative_max_span": 0.25599984848912066,
+          "thinness": 0.21886888704824992,
+          "small_component_probe": false,
+          "semantic_label": "UNREVIEWED"
+        },
+        {
+          "component_id": 35,
+          "native_face_ids": [
+            35,
+            36,
+            37,
+            38,
+            39,
+            40
+          ],
+          "face_count": 6,
+          "bounds": [
+            3518.9298321227093,
+            -713.688885646475,
+            37.426069156147854,
+            4746.4863980406435,
+            -445.0149462752451,
+            818.1709520215545
+          ],
+          "spans": [
+            1227.5565659179342,
+            268.6739393712299,
+            780.7448828654067
+          ],
+          "relative_max_span": 0.25599984848912066,
+          "thinness": 0.21886888704824992,
+          "small_component_probe": false,
+          "semantic_label": "UNREVIEWED"
+        }
+      ],
+      "text_basis": "Model designation taken from source model name, not the list index.",
+      "model_index": 37
+    },
+    {
+      "original_index": 46,
+      "number": "J-20",
+      "name": "J20",
+      "baseline_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\tail_number_injection_20261209\\inputs\\046_windows.step",
+      "baseline_sha256": "7d9595d2109b8d64c9ecb672e6471c946dc075d182f15ec409623555392e7d6c",
+      "canonical_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\whole_aircraft_library\\step\\J20__uyytK5daP1mUfK36eU4w.step",
+      "canonical_sha256": "7d9595d2109b8d64c9ecb672e6471c946dc075d182f15ec409623555392e7d6c",
+      "coordinate_frame": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "tail_components": [
+        {
+          "component_id": 21,
+          "native_face_ids": [
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "face_count": 6,
+          "bounds": [
+            5321.247334133287,
+            640.1595711633454,
+            80.05866551225,
+            6587.921354574978,
+            1045.9296341138154,
+            790.0499967859193
+          ],
+          "spans": [
+            1266.674020441691,
+            405.77006295047,
+            709.9913312736694
+          ],
+          "relative_max_span": 0.18674748772837624,
+          "thinness": 0.32034292675314946,
+          "small_component_probe": false,
+          "semantic_label": "UNREVIEWED"
+        },
+        {
+          "component_id": 27,
+          "native_face_ids": [
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "face_count": 6,
+          "bounds": [
+            5321.247334133287,
+            -1045.9296341138154,
+            80.05866551225,
+            6587.921354574978,
+            -640.1595711633454,
+            790.0499967859193
+          ],
+          "spans": [
+            1266.674020441691,
+            405.77006295047,
+            709.9913312736694
+          ],
+          "relative_max_span": 0.18674748772837624,
+          "thinness": 0.32034292675314946,
+          "small_component_probe": false,
+          "semantic_label": "UNREVIEWED"
+        }
+      ],
+      "text_basis": "Model designation taken from source model name, not the list index.",
+      "model_index": 44
+    },
+    {
+      "original_index": 49,
+      "number": "F-16",
+      "name": "Lockheed Martin F-16 Fighting Falcon",
+      "baseline_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\tail_number_injection_20261209\\inputs\\049_windows.step",
+      "baseline_sha256": "fdcb5e128820b194d01e716c847c2c1a064cf55a6a8d7c29bfea0b27fc3749bb",
+      "canonical_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\whole_aircraft_library\\step\\Lockheed Martin F-16 Fighting Falcon__2Kva4CFu2YXpSR5Uu43J.step",
+      "canonical_sha256": "fdcb5e128820b194d01e716c847c2c1a064cf55a6a8d7c29bfea0b27fc3749bb",
+      "coordinate_frame": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "tail_components": [
+        {
+          "component_id": 13,
+          "native_face_ids": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "face_count": 8,
+          "bounds": [
+            -1e-07,
+            -94.26400805856908,
+            788.6433565433575,
+            4985.799974218326,
+            94.26400805856908,
+            3340.5966943590356
+          ],
+          "spans": [
+            4985.799974318325,
+            188.52801611713815,
+            2551.953337815678
+          ],
+          "relative_max_span": 0.39551634838533434,
+          "thinness": 0.037812992315824766,
+          "small_component_probe": false,
+          "semantic_label": "UNREVIEWED"
+        }
+      ],
+      "text_basis": "Model designation taken from source model name, not the list index.",
+      "model_index": 47
+    },
+    {
+      "original_index": 52,
+      "number": "F-5EM",
+      "name": "Northrop FAB F-5EM Tiger II",
+      "baseline_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\tail_number_injection_20261209\\inputs\\052_windows.step",
+      "baseline_sha256": "6d480113d8945b5751cac8ab5e95031e0406f0ead7ca1c6f21bd5165a28c0bf8",
+      "canonical_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\whole_aircraft_library\\step\\Northrop FAB F-5EM Tiger II__phKMVCcArz8RXsTv5JF0.step",
+      "canonical_sha256": "6d480113d8945b5751cac8ab5e95031e0406f0ead7ca1c6f21bd5165a28c0bf8",
+      "coordinate_frame": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "tail_components": [
+        {
+          "component_id": 267,
+          "native_face_ids": [
+            267,
+            268,
+            269,
+            270,
+            271,
+            272
+          ],
+          "face_count": 6,
+          "bounds": [
+            3307.0799999,
+            -19.841265223470412,
+            167.63999990000002,
+            4297.6800001,
+            19.841265223470412,
+            822.9600001
+          ],
+          "spans": [
+            990.6000002000001,
+            39.682530446940824,
+            655.3200002
+          ],
+          "relative_max_span": 0.22648083627230375,
+          "thinness": 0.04005908584588028,
+          "small_component_probe": false,
+          "semantic_label": "UNREVIEWED"
+        }
+      ],
+      "text_basis": "Model designation taken from source model name, not the list index.",
+      "model_index": 49
+    },
+    {
+      "original_index": 54,
+      "number": "J-7G",
+      "name": "PLAAF Chengdu J-7G 'Fishbed' / MiG-21 Derivative",
+      "baseline_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\tail_number_injection_20261209\\inputs\\054_windows.step",
+      "baseline_sha256": "347e8b0619464aadfacdff469ebaa020fbb02d42f9a155711906895fcc7e464b",
+      "canonical_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\whole_aircraft_library\\step\\PLAAF Chengdu J-7G 'Fishbed' _ MiG-21 Derivative__MIIXlrCcccuLI3SN3xV6.step",
+      "canonical_sha256": "3e04ad3249e2531b7626514ea8a8ff9bf4687935d05f1c99ca627936d223035c",
+      "coordinate_frame": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "tail_components": [
+        {
+          "component_id": 301,
+          "native_face_ids": [
+            301,
+            302,
+            303,
+            304,
+            305,
+            306
+          ],
+          "face_count": 6,
+          "bounds": [
+            2986.8003129716944,
+            -51.992530453769575,
+            152.3999999,
+            4593.310701826492,
+            13.085306834327485,
+            899.1600001
+          ],
+          "spans": [
+            1606.5103888547974,
+            65.07783728809706,
+            746.7600002
+          ],
+          "relative_max_span": 0.3363580914402782,
+          "thinness": 0.040508818205955,
+          "small_component_probe": false,
+          "semantic_label": "UNREVIEWED"
+        }
+      ],
+      "text_basis": "Model designation taken from source model name, not the list index.",
+      "model_index": 51
+    },
+    {
+      "original_index": 66,
+      "number": "J35D",
+      "name": "SAAB J35D 'Draken'",
+      "baseline_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\tail_number_injection_20261209\\inputs\\066_windows.step",
+      "baseline_sha256": "d710a7c693e29b1df968b38b6bf1f17041b0d0e365be9aa1755c4f4ead8401d0",
+      "canonical_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\whole_aircraft_library\\step\\SAAB J35D 'Draken'__KCofPK4kNU7Y3Vs1wS50.step",
+      "canonical_sha256": "3166863865b274eeb04d6130c6c976146f5056ab4ba50221778fe840a977a27f",
+      "coordinate_frame": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "tail_components": [
+        {
+          "component_id": 277,
+          "native_face_ids": [
+            277,
+            278,
+            279,
+            280,
+            281,
+            282
+          ],
+          "face_count": 6,
+          "bounds": [
+            3185.1599999,
+            -26.25152010951473,
+            182.8799999,
+            4761.043610596732,
+            26.25152010951473,
+            1051.5600001000003
+          ],
+          "spans": [
+            1575.883610696732,
+            52.50304021902946,
+            868.6800002000002
+          ],
+          "relative_max_span": 0.3077512987898352,
+          "thinness": 0.033316572278974804,
+          "small_component_probe": false,
+          "semantic_label": "UNREVIEWED"
+        }
+      ],
+      "text_basis": "Model designation taken from source model name, not the list index.",
+      "model_index": 60
+    },
+    {
+      "original_index": 69,
+      "number": "SU-57",
+      "name": "SU 57",
+      "baseline_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\tail_number_injection_20261209\\inputs\\069_windows.step",
+      "baseline_sha256": "82baac7a4694e506e78c3a32cfcaebc648a09b2c825ec4cf04df2497f0d3dc89",
+      "canonical_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\whole_aircraft_library\\step\\SU 57__pynx4Sblkducnn1y4dg6.step",
+      "canonical_sha256": "82baac7a4694e506e78c3a32cfcaebc648a09b2c825ec4cf04df2497f0d3dc89",
+      "coordinate_frame": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "tail_components": [
+        {
+          "component_id": 49,
+          "native_face_ids": [
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56
+          ],
+          "face_count": 8,
+          "bounds": [
+            4720.820585154755,
+            570.7007172968728,
+            35.669826093106536,
+            6089.285768869764,
+            648.4992827031273,
+            1291.9216013103253
+          ],
+          "spans": [
+            1368.4651837150095,
+            77.79856540625451,
+            1256.2517752172187
+          ],
+          "relative_max_span": 0.19316446223371045,
+          "thinness": 0.05685096437386345,
+          "small_component_probe": false,
+          "semantic_label": "UNREVIEWED"
+        },
+        {
+          "component_id": 57,
+          "native_face_ids": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64
+          ],
+          "face_count": 8,
+          "bounds": [
+            4720.820585154755,
+            -648.4992827031273,
+            35.669826093106536,
+            6089.285768869764,
+            -570.7007172968728,
+            1291.9216013103253
+          ],
+          "spans": [
+            1368.4651837150095,
+            77.79856540625451,
+            1256.2517752172187
+          ],
+          "relative_max_span": 0.19316446223371045,
+          "thinness": 0.05685096437386345,
+          "small_component_probe": false,
+          "semantic_label": "UNREVIEWED"
+        }
+      ],
+      "text_basis": "Model designation taken from source model name, not the list index.",
+      "model_index": 63
+    },
+    {
+      "original_index": 70,
+      "number": "SU-27",
+      "name": "Su-27 Flanker",
+      "baseline_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\tail_number_injection_20261209\\inputs\\070_windows.step",
+      "baseline_sha256": "b6e8a2df0c4b240931ee9480b3eb6dcede2cd15b7a3d220191164d756d082094",
+      "canonical_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\whole_aircraft_library\\step\\Su-27 Flanker__dyZsIJJru5W3OtyEV6eJ.step",
+      "canonical_sha256": "b6e8a2df0c4b240931ee9480b3eb6dcede2cd15b7a3d220191164d756d082094",
+      "coordinate_frame": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "tail_components": [
+        {
+          "component_id": 53,
+          "native_face_ids": [
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60
+          ],
+          "face_count": 8,
+          "bounds": [
+            4554.263208105573,
+            570.7007172968728,
+            35.669826093106536,
+            5922.728391820582,
+            648.4992827031273,
+            1291.9216013103253
+          ],
+          "spans": [
+            1368.4651837150095,
+            77.79856540625451,
+            1256.2517752172187
+          ],
+          "relative_max_span": 0.19316446223371045,
+          "thinness": 0.05685096437386345,
+          "small_component_probe": false,
+          "semantic_label": "UNREVIEWED"
+        },
+        {
+          "component_id": 61,
+          "native_face_ids": [
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68
+          ],
+          "face_count": 8,
+          "bounds": [
+            4554.263208105573,
+            -648.4992827031273,
+            35.669826093106536,
+            5922.728391820582,
+            -570.7007172968728,
+            1291.9216013103253
+          ],
+          "spans": [
+            1368.4651837150095,
+            77.79856540625451,
+            1256.2517752172187
+          ],
+          "relative_max_span": 0.19316446223371045,
+          "thinness": 0.05685096437386345,
+          "small_component_probe": false,
+          "semantic_label": "UNREVIEWED"
+        }
+      ],
+      "text_basis": "Model designation taken from source model name, not the list index.",
+      "model_index": 64
+    },
+    {
+      "original_index": 71,
+      "number": "SUK31",
+      "name": "Sukboi Suk 31 SFB",
+      "baseline_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\tail_number_injection_20261209\\inputs\\071_windows.step",
+      "baseline_sha256": "799d13ddd047aa79bf9f9aa5facbdaa50657795a23a835064654d882badf29a3",
+      "canonical_step": "D:\\projects\\gjy_byproject\\work\\aircraft_source_screening\\whole_aircraft_library\\step\\Sukboi Suk 31 SFB__4KLFnSeR9pexE9obzA0Q.step",
+      "canonical_sha256": "799d13ddd047aa79bf9f9aa5facbdaa50657795a23a835064654d882badf29a3",
+      "coordinate_frame": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "tail_components": [
+        {
+          "component_id": 81,
+          "native_face_ids": [
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88
+          ],
+          "face_count": 8,
+          "bounds": [
+            7567.220779120772,
+            586.9832514410774,
+            145.1428570428571,
+            9163.522089919548,
+            696.0927135350166,
+            1424.8922872699966
+          ],
+          "spans": [
+            1596.3013107987763,
+            109.10946209393921,
+            1279.7494302271396
+          ],
+          "relative_max_span": 0.154448523520427,
+          "thinness": 0.06835142047170388,
+          "small_component_probe": false,
+          "semantic_label": "UNREVIEWED"
+        },
+        {
+          "component_id": 89,
+          "native_face_ids": [
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96
+          ],
+          "face_count": 8,
+          "bounds": [
+            7567.220779120772,
+            -696.0927135350166,
+            145.1428570428571,
+            9163.522089919548,
+            -586.9832514410774,
+            1424.8922872699966
+          ],
+          "spans": [
+            1596.3013107987763,
+            109.10946209393921,
+            1279.7494302271396
+          ],
+          "relative_max_span": 0.154448523520427,
+          "thinness": 0.06835142047170388,
+          "small_component_probe": false,
+          "semantic_label": "UNREVIEWED"
+        }
+      ],
+      "text_basis": "Model designation taken from source model name, not the list index.",
+      "designation_note": "SUK31 follows the author-defined source name Sukboi Suk 31 SFB; this is not a certified real-aircraft designation.",
+      "model_index": 65
+    }
+  ],
+  "font_path": "C:\\Windows\\Fonts\\arialbd.ttf",
+  "font_sha256": "e8f4e3baf6cc35fed6fcce3a540e8b39e8f6cda1d22a28f2ec8f526fef7a43f5",
+  "number_policy": "Aircraft designation from the source model name; no list-index serials.",
+  "class_map": {
+    "background": 0,
+    "surface_feature": 2
+  },
+  "single_tail": "Both sides",
+  "twin_tails": "Outboard side of each fin",
+  "scope": "17 fighter-shaped aircraft, including historical propeller fighters; source 71 identified by actual jet geometry.",
+  "unmarked_model_indices": [
+    20,
+    48,
+    61
+  ],
+  "user_choice": "Corsair, Zero and Spitfire: leave unmarked because source names do not provide designation digits."
+}

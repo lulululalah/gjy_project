@@ -1,0 +1,1395 @@
+{
+  "status": "PASS",
+  "retired_model": {
+    "dataset_id": "095",
+    "origin": "legacy25",
+    "name": "c295 1 v14q",
+    "model_name": "c295 1 v14q_wing_rivets.step",
+    "step": "plane_model/after_two/c295 1 v14q_wing_rivets.step",
+    "labels": "plane_model/label/c295 1 v14q_wing_rivets.labels.json",
+    "source_step": "plane_model/source/c295 1 v14q.step",
+    "step_sha256": "517d2eed82abe713b43c4ebf2a51afefb0a98e0dd3ab2d7d7d41877792a8adc1",
+    "source_sha256": "d78728c901f2a55f67cda16c4abebb17d0d2ba60bd88aa2519f6e42febc7a231",
+    "labels_sha256": "d70aaabbe3d2d5b3a04d59bde5fc958d6df736c21a28fe1faa9ae2ceeb39cf1f",
+    "face_count": 3670,
+    "class_counts": {
+      "0": 3533,
+      "1": 43,
+      "2": 94
+    },
+    "source_reference": "Legacy project CAD; source link inventory retained under paper.",
+    "original_labels_sha256": "0c7b836e7cf9223e355685c62b879570b4eb1c96fda120e1af805bedd22f2a18",
+    "features": "features/095.csv",
+    "features_sha256": "1a8ee7623a7d23a1dbd27a01d31f76fcbce6c33f22858927424c3b368333938d",
+    "faces": 3670,
+    "label_binding_verified": true,
+    "extractor_sha256": "6bdcc3a819fdb25a86d28354e3a7d6bb9dcaa5d76c11629a593a64f00cdbb471",
+    "geometry_fingerprint": "531a51ce63152ed1fafe46d67a6b6a3a33ebf9788007ac7a00a40f3345a8db0d",
+    "split": "test",
+    "group_id": "airframe_095",
+    "label_review_record": "annotations/label_reviews/c295_20261210.json",
+    "exterior_scope_review_record": "annotations/label_reviews/c295_exterior_scope_20261210.json"
+  },
+  "reason": "User requested replacing C295 after its internal-window label review.",
+  "replacement": {
+    "dataset_id": "095",
+    "origin": "replacement",
+    "name": "Boeing 787 Dreamliner - M. Mushaf Khan",
+    "model_name": "aircraft_095_b787.step",
+    "step": "plane_model/after_two/aircraft_095_b787.step",
+    "labels": "plane_model/label/aircraft_095_b787.labels.json",
+    "source_step": "plane_model/source/aircraft_095_b787_source.step",
+    "source_url": "https://github.com/Mushaf-Khan072/aircraft-cad-portfolio",
+    "source_author": "M. Mushaf Khan",
+    "source_commit": "1eb7f8ccb10c38e686d5ee380afb4483785c90bd",
+    "source_license": "NOT_CONFIRMED; repository has no explicit license; no redistribution license claimed.",
+    "source_sha256": "768bd59f5e1b39c5d818fa8063eaeca20fd33c10ee134915fc2b278891d68f3e",
+    "step_sha256": "55d0af29fc00fabc748e386829d8f823633ac712a91061ca41ce53f840b8681b",
+    "labels_sha256": "1fe1f05ceea485fa5b8046557d866dffd9c38da69c0c3f2753e3c403c57d8e0f",
+    "default_brep_valid": true,
+    "exact_mode_run": false,
+    "geometry_kind": "surface_shells",
+    "solid_count": 0,
+    "shell_count": 76,
+    "face_count": 341,
+    "faces": 341,
+    "class_counts": {
+      "0": 261,
+      "2": 80
+    },
+    "group_id": "airframe_095",
+    "split": "test",
+    "annotation_record": "annotations/replacements/095.json",
+    "window_scope": "80 exterior-only cabin window skin patches; one closed edge per window.",
+    "representation": "single_closed_edge",
+    "features": "features/095.csv",
+    "features_sha256": "af3fd5a584deef4a82f5a4fb913ca4c69db7944dec85a4b296ad087a47ce668a",
+    "geometry_fingerprint": "4bfa920c61194e8c36e33ab35629aeeeab785956f849ff1c90c41bd523f3f403",
+    "label_binding_verified": true,
+    "extractor_sha256": "97b5cf439400ff17a48e6cb4651e40aacd04fa1b5f38fce1c6e9b1cb68e938b3"
+  },
+  "source_record": {
+    "repository": "Mushaf-Khan072/aircraft-cad-portfolio",
+    "commit": "1eb7f8ccb10c38e686d5ee380afb4483785c90bd",
+    "source_url": "https://github.com/Mushaf-Khan072/aircraft-cad-portfolio",
+    "author": "M. Mushaf Khan",
+    "license": "No explicit license found in repository; no redistribution or CC license claimed.",
+    "files": [
+      {
+        "repository_path": "Boeing 787 Dreamliner/Boeing 787 Dreamliner.stp",
+        "local_file": "candidate_787.stp",
+        "url": "https://raw.githubusercontent.com/Mushaf-Khan072/aircraft-cad-portfolio/1eb7f8ccb10c38e686d5ee380afb4483785c90bd/Boeing%20787%20Dreamliner/Boeing%20787%20Dreamliner.stp",
+        "bytes": 4903535,
+        "sha256": "768bd59f5e1b39c5d818fa8063eaeca20fd33c10ee134915fc2b278891d68f3e"
+      },
+      {
+        "repository_path": "Boeing 787 Dreamliner/Boeing 787 Dreamliner - Isometric.png",
+        "local_file": "source_787.png",
+        "url": "https://raw.githubusercontent.com/Mushaf-Khan072/aircraft-cad-portfolio/1eb7f8ccb10c38e686d5ee380afb4483785c90bd/Boeing%20787%20Dreamliner/Boeing%20787%20Dreamliner%20-%20Isometric.png",
+        "bytes": 528878,
+        "sha256": "c620d086ec6c8a7dbd8ee5783d2a0d2b2998809519b65bad6ae8ef01ecc0ae78"
+      },
+      {
+        "repository_path": "README.md",
+        "local_file": "source_README.md",
+        "url": "https://raw.githubusercontent.com/Mushaf-Khan072/aircraft-cad-portfolio/1eb7f8ccb10c38e686d5ee380afb4483785c90bd/README.md",
+        "bytes": 1500,
+        "sha256": "8db98d10353de8221ef68fcecf840383122d2af914ad6241ad2d1b75bf7aee96"
+      }
+    ]
+  },
+  "source_duplicate_check": {
+    "status": "PASS",
+    "candidate": {
+      "faces": 261,
+      "normalized_spans": [
+        0.16568372342996954,
+        0.6932759713774329,
+        0.7013681852643863
+      ],
+      "normalized_area": 0.3128290577615048
+    },
+    "source_sha256": "768bd59f5e1b39c5d818fa8063eaeca20fd33c10ee134915fc2b278891d68f3e",
+    "sources_checked": 99,
+    "matches": [],
+    "near_geometry_candidates": [],
+    "sources": [
+      {
+        "dataset_id": "001",
+        "name": "110 Passenger Jet Transport",
+        "source_sha256": "4945b6179f5635031525b2a77a91f9768a61480893ebf87730bd9e47cbf0f764",
+        "faces": 3664,
+        "normalized_spans": [
+          0.21993530671496853,
+          0.6331671724036003,
+          0.7421103641983599
+        ],
+        "normalized_area": 0.48646514265956864
+      },
+      {
+        "dataset_id": "002",
+        "name": "16-Passenger Business Jet Concept",
+        "source_sha256": "0dcd670e2863d26b6afe482d42940b7456026b21c00dc5bb4d54a53d06a0bf3a",
+        "faces": 1258,
+        "normalized_spans": [
+          0.17769299465264474,
+          0.6666966950759015,
+          0.7238374931061846
+        ],
+        "normalized_area": 0.3932405256722743
+      },
+      {
+        "dataset_id": "003",
+        "name": "A380 800",
+        "source_sha256": "210f51c0cb7dcdcadae3ae69f50b2ded12be18476e632d677dd02713676cb357",
+        "faces": 78,
+        "normalized_spans": [
+          0.19957042936722236,
+          0.662209325161785,
+          0.7222537320020964
+        ],
+        "normalized_area": 0.3597447137924593
+      },
+      {
+        "dataset_id": "004",
+        "name": "Airbus Beluga XL",
+        "source_sha256": "5bfd78fb209fb7d286c304843dd772786624f9a2962aa1d183878ee9f445c4be",
+        "faces": 90,
+        "normalized_spans": [
+          0.19158414826974154,
+          0.6850414282605366,
+          0.7028611212028459
+        ],
+        "normalized_area": 0.38931187182465227
+      },
+      {
+        "dataset_id": "005",
+        "name": "Aquila A210/ Aquila AT01",
+        "source_sha256": "ac765741372f5f722798266bd3a940e8b2fde2c27545af44b1243049da5b63c4",
+        "faces": 138,
+        "normalized_spans": [
+          0.18539651032361254,
+          0.5669947349969378,
+          0.8025865090104487
+        ],
+        "normalized_area": 0.2844604420872533
+      },
+      {
+        "dataset_id": "006",
+        "name": "BAe Hawk",
+        "source_sha256": "86ab1efacd9c4e0d1ee43f2df5ed62674d9455ebc53d3e127201e8555754827f",
+        "faces": 104,
+        "normalized_spans": [
+          0.21997866443964992,
+          0.632782135304741,
+          0.7424258592145887
+        ],
+        "normalized_area": 0.6183675855683676
+      },
+      {
+        "dataset_id": "007",
+        "name": "BD-6",
+        "source_sha256": "f6500269a9ff7fe50d065f31efbdd6b25ada8047e72add1bc72a06fa2e076e17",
+        "faces": 332,
+        "normalized_spans": [
+          0.2354325281908111,
+          0.5768710768208739,
+          0.7821708799215222
+        ],
+        "normalized_area": 0.3863981248999091
+      },
+      {
+        "dataset_id": "008",
+        "name": "Boeing 737-800",
+        "source_sha256": "111cfacc63d2df7ee5a0eff3f917c96ba65e5c9e95367f8ee0910bc04cdf0e59",
+        "faces": 360,
+        "normalized_spans": [
+          0.2292972618677168,
+          0.6496894299955218,
+          0.724794046782989
+        ],
+        "normalized_area": 0.3161265393060394
+      },
+      {
+        "dataset_id": "009",
+        "name": "Boeing 737-800 with winglets",
+        "source_sha256": "03086ff094b0953c22f2ff69cc490ee4f4e2d6ed62a7104fc0fd6c5521dd5bdb",
+        "faces": 550,
+        "normalized_spans": [
+          0.22322017106544023,
+          0.6464089966035581,
+          0.7296082266117184
+        ],
+        "normalized_area": 0.32827975770211637
+      },
+      {
+        "dataset_id": "010",
+        "name": "Boeing 777-200",
+        "source_sha256": "118824a7e075da784dda2a34c163931c277bdd58a2f466a16c88f5fd665c4e0c",
+        "faces": 156,
+        "normalized_spans": [
+          0.22133870248426116,
+          0.6515028761901953,
+          0.725639842551721
+        ],
+        "normalized_area": 0.38226852837067704
+      },
+      {
+        "dataset_id": "011",
+        "name": "Boeing 777-200ER",
+        "source_sha256": "95fedbc8f59b359c91f163fcb8aca3a718793cdcc8b71e67d4bcc600bc40ceb8",
+        "faces": 138,
+        "normalized_spans": [
+          0.20161472105352665,
+          0.6681928473787222,
+          0.7161493021475509
+        ],
+        "normalized_area": 0.36147679813203315
+      },
+      {
+        "dataset_id": "012",
+        "name": "Boeing B 737-400",
+        "source_sha256": "66e1873bf6992399f5ba0d13f04c8c95c7393a7bf7521f61fb06f8e6e5327e89",
+        "faces": 68,
+        "normalized_spans": [
+          0.22922679468450693,
+          0.6048257490527569,
+          0.762653846696808
+        ],
+        "normalized_area": 0.3547173345381447
+      },
+      {
+        "dataset_id": "013",
+        "name": "C-2 Greyhound",
+        "source_sha256": "e07adf1d85ea86974fdb76dd1bb1c7dbc42c6e7da0037d30b44615b61f22fd85",
+        "faces": 156,
+        "normalized_spans": [
+          0.15770193705560326,
+          0.5722979736128758,
+          0.8047391679591014
+        ],
+        "normalized_area": 0.5018030159070398
+      },
+      {
+        "dataset_id": "014",
+        "name": "C-300  Avion de Transporte",
+        "source_sha256": "1fde631e01ad9d6da99f8fe66e0f2e9e1cdcdd7ec83340a441dc0117b9d8d114",
+        "faces": 66,
+        "normalized_spans": [
+          0.22673754139183885,
+          0.6583747995509106,
+          0.7177274626485198
+        ],
+        "normalized_area": 0.49363823185997124
+      },
+      {
+        "dataset_id": "015",
+        "name": "Cessna 172",
+        "source_sha256": "119a951dea11e3483d6837eaeee48b6f148fd558c81a6a0b7dd8057a3360f3b7",
+        "faces": 198,
+        "normalized_spans": [
+          0.23171548498067135,
+          0.6236146899518706,
+          0.7466007316473808
+        ],
+        "normalized_area": 0.4207330451911493
+      },
+      {
+        "dataset_id": "016",
+        "name": "Cessna 210 Centurion",
+        "source_sha256": "9b94de96dffbd8d4c74a23796d4087d80f3569b322ed96b7b30e572b71351c96",
+        "faces": 216,
+        "normalized_spans": [
+          0.22103941028883095,
+          0.6209212243076981,
+          0.7520627715180396
+        ],
+        "normalized_area": 0.31895306603872325
+      },
+      {
+        "dataset_id": "017",
+        "name": "Citation Latitude",
+        "source_sha256": "18e6c4710713d0125ed3c4f6c6cd0fa81d9148058bdb3b53f0a741b61c1097f0",
+        "faces": 204,
+        "normalized_spans": [
+          0.21614749742767417,
+          0.6336083731738115,
+          0.7428463426576115
+        ],
+        "normalized_area": 0.3774019364527992
+      },
+      {
+        "dataset_id": "018",
+        "name": "CL415 firefighter",
+        "source_sha256": "31b245e49759c0f4536a19459f6dae407c3f21079d10350607e15f6ecbc1178b",
+        "faces": 222,
+        "normalized_spans": [
+          0.24162368663542946,
+          0.5534255067736031,
+          0.7970810514051155
+        ],
+        "normalized_area": 0.5151358427665274
+      },
+      {
+        "dataset_id": "019",
+        "name": "Convair F-102A",
+        "source_sha256": "187d8500dc9cff9321a7bb47afbdb448bc7d07bcdf93efbd1ab181614ee58451",
+        "faces": 258,
+        "normalized_spans": [
+          0.24652985118661708,
+          0.48998787732871635,
+          0.8361428780685771
+        ],
+        "normalized_area": 0.6743433801471201
+      },
+      {
+        "dataset_id": "020",
+        "name": "Corsair",
+        "source_sha256": "c5def736c0872809bd02c8a2fce1e4557a38928780241d2a364c2881f7a71703",
+        "faces": 90,
+        "normalized_spans": [
+          0.25577984486781746,
+          0.6166878379284905,
+          0.7444949842077373
+        ],
+        "normalized_area": 0.5171506172561197
+      },
+      {
+        "dataset_id": "021",
+        "name": "Cuban 800",
+        "source_sha256": "a14df7260498acc8aa086155f7f76ec39988332e077f9bf1dbed576757391985",
+        "faces": 122,
+        "normalized_spans": [
+          0.22626135057390898,
+          0.6021526276184168,
+          0.7656487538608723
+        ],
+        "normalized_area": 0.49479836941159056
+      },
+      {
+        "dataset_id": "022",
+        "name": "D328 eco",
+        "source_sha256": "1779f2ed7f601460d3871f90cfb869fa13fda71d3ecb7676655bfa244ad9e116",
+        "faces": 200,
+        "normalized_spans": [
+          0.21304846184429913,
+          0.6481411071586679,
+          0.7311111120184909
+        ],
+        "normalized_area": 0.4340875918582523
+      },
+      {
+        "dataset_id": "023",
+        "name": "Delanne Style Light Transport Airplane",
+        "source_sha256": "b728c6abd3f7d62db469ebdde409b738f045a7231958d65cf9c794abb1191a64",
+        "faces": 132,
+        "normalized_spans": [
+          0.11978382537623061,
+          0.6061522244937988,
+          0.7862768697599186
+        ],
+        "normalized_area": 0.5773341838636311
+      },
+      {
+        "dataset_id": "024",
+        "name": "DG-101G",
+        "source_sha256": "77f464be33aef2ec9f1f6798a1cc1e04d473abc960e49509c8c5d97a75edc155",
+        "faces": 34,
+        "normalized_spans": [
+          0.10015754110137441,
+          0.4200597811797164,
+          0.9019524639335353
+        ],
+        "normalized_area": 0.1268714579405511
+      },
+      {
+        "dataset_id": "025",
+        "name": "DHC-6 Twin Otter",
+        "source_sha256": "bc94826a919ba996862804d63d6f846d0defb2e6b2f6d8f664066cf1e84f6f70",
+        "faces": 270,
+        "normalized_spans": [
+          0.1921576116203178,
+          0.628967685738184,
+          0.753309433495644
+        ],
+        "normalized_area": 0.3109507640285189
+      },
+      {
+        "dataset_id": "026",
+        "name": "Diamond DA-42",
+        "source_sha256": "6fd947911b198da0d78afd7ae2f7b206fa0584aab6f96e1fdade20121cd000e0",
+        "faces": 338,
+        "normalized_spans": [
+          0.14440618359527466,
+          0.5375801122750958,
+          0.8307553653306992
+        ],
+        "normalized_area": 0.47083157389162916
+      },
+      {
+        "dataset_id": "027",
+        "name": "Dornier 228",
+        "source_sha256": "96eaf4b8539eac9f06195881f2108f02f796ffac55fabbb8a8a66c148c26cdbd",
+        "faces": 680,
+        "normalized_spans": [
+          0.20047560310728085,
+          0.5824042133788888,
+          0.787791130184448
+        ],
+        "normalized_area": 0.3403355235451951
+      },
+      {
+        "dataset_id": "028",
+        "name": "Dornier Do 228",
+        "source_sha256": "50ada219b7186761f83f555f185ff102df3dbc6c59f12fb42bf64e4abcc390ad",
+        "faces": 120,
+        "normalized_spans": [
+          0.1780376879589907,
+          0.6872501704145606,
+          0.7042654222176284
+        ],
+        "normalized_area": 0.36397974562991003
+      },
+      {
+        "dataset_id": "029",
+        "name": "E195-E2",
+        "source_sha256": "10b91f7f11baa86ca5144a5455940f21d0071c22f10fdf94eb4a2f37003fe1be",
+        "faces": 378,
+        "normalized_spans": [
+          0.17654908046588455,
+          0.6352570382780233,
+          0.7518503291911794
+        ],
+        "normalized_area": 0.3361654438289108
+      },
+      {
+        "dataset_id": "030",
+        "name": "Embraer E175",
+        "source_sha256": "61cd940349a54bebf539688442d9e3c8ef77887c1e3c4911424b70d8141aaea9",
+        "faces": 320,
+        "normalized_spans": [
+          0.2527570082649451,
+          0.589890525623463,
+          0.766904858866228
+        ],
+        "normalized_area": 0.3987254139782257
+      },
+      {
+        "dataset_id": "031",
+        "name": "Embraer EMB-710C Carioca",
+        "source_sha256": "d15266c9a326501de12ee67147bb1bf2dc4eabbb7e1e37029514e99c91af225c",
+        "faces": 158,
+        "normalized_spans": [
+          0.22487888176680354,
+          0.5932578373107252,
+          0.7729648290864941
+        ],
+        "normalized_area": 0.4216651467730471
+      },
+      {
+        "dataset_id": "032",
+        "name": "EXTRA EA-500",
+        "source_sha256": "25989d59269200ba94c5e09f35c0faa1fa675969bd213ef205adc38550385143",
+        "faces": 112,
+        "normalized_spans": [
+          0.18496172151023915,
+          0.6853398866538368,
+          0.7043425312568274
+        ],
+        "normalized_area": 0.3415314898123462
+      },
+      {
+        "dataset_id": "033",
+        "name": "F-16",
+        "source_sha256": "f11bacdf24e4aa37fbdeec5ee4db9fb1ba9feba23265e93e27f67989c7162c40",
+        "faces": 212,
+        "normalized_spans": [
+          0.22346439386034436,
+          0.49779115977706795,
+          0.8380140964950592
+        ],
+        "normalized_area": 0.6718157954287705
+      },
+      {
+        "dataset_id": "034",
+        "name": "F-16 \"Fighting Falcon\"",
+        "source_sha256": "92277fbc1cdc14045a18796720e293468fe44bf0c6cdcf336dc8898aa5afc6d9",
+        "faces": 212,
+        "normalized_spans": [
+          0.22346439386034436,
+          0.49779115977706795,
+          0.8380140964950592
+        ],
+        "normalized_area": 0.6718157954287705
+      },
+      {
+        "dataset_id": "035",
+        "name": "F-16C Viper Block 50",
+        "source_sha256": "2bdf5b2a53d79a72a376cb091dcd7e6e5ca67320f455a3b441c37d863faad3bd",
+        "faces": 2316,
+        "normalized_spans": [
+          0.27472153225359636,
+          0.531614532013746,
+          0.8011954000542203
+        ],
+        "normalized_area": 0.7974160634235589
+      },
+      {
+        "dataset_id": "036",
+        "name": "F/A-18 Hornet",
+        "source_sha256": "4ee0180e2c3a9fe2fd1f50f9eeb4ca81dc50932f1960babc06e1b52fbce45e93",
+        "faces": 976,
+        "normalized_spans": [
+          0.20486958635706015,
+          0.546610441113985,
+          0.8119393316320265
+        ],
+        "normalized_area": 0.8047246226533927
+      },
+      {
+        "dataset_id": "037",
+        "name": "F35",
+        "source_sha256": "7f4e0c04f6ec0a46c13abd294562f1dcf4e8422260055aa2f7a297279d628703",
+        "faces": 84,
+        "normalized_spans": [
+          0.1793327041687282,
+          0.5661794942661904,
+          0.8045374829602486
+        ],
+        "normalized_area": 0.7162199134519562
+      },
+      {
+        "dataset_id": "038",
+        "name": "Falco F.8L",
+        "source_sha256": "9a194a4319bd8a4612c116311acf8542bc91df2abb43443f8690247aae046494",
+        "faces": 122,
+        "normalized_spans": [
+          0.16712893275229948,
+          0.6206011994625191,
+          0.7661083938077953
+        ],
+        "normalized_area": 0.4743742403960937
+      },
+      {
+        "dataset_id": "039",
+        "name": "Fokker 50",
+        "source_sha256": "9cca80ddfd61d3cac63cec5a5619882291e714ba627249f2cb633da3ab575cbc",
+        "faces": 278,
+        "normalized_spans": [
+          0.20508990178187206,
+          0.6372689543625537,
+          0.7428501948527438
+        ],
+        "normalized_area": 0.3470796554367139
+      },
+      {
+        "dataset_id": "040",
+        "name": "Generic Transport",
+        "source_sha256": "310bb949e18fb2228640d0de854e0ea462481dbdc45a888d3b5adc794d7016e2",
+        "faces": 98,
+        "normalized_spans": [
+          0.20114812966301385,
+          0.6229754271055922,
+          0.7559371978912511
+        ],
+        "normalized_area": 0.3296911901960729
+      },
+      {
+        "dataset_id": "041",
+        "name": "Gulfstream G650",
+        "source_sha256": "a767cc2419e65b4027951cbda1ebc2b226deb26fa881795f8307408495c73c9f",
+        "faces": 216,
+        "normalized_spans": [
+          0.1668362356378927,
+          0.6826285016293596,
+          0.7114660914206895
+        ],
+        "normalized_area": 0.33566174717666825
+      },
+      {
+        "dataset_id": "042",
+        "name": "Honda HA-420 Hondajet",
+        "source_sha256": "a7ddb4f5545e16faceaa85e6ca0e9f84a3e82b24c1c5b6d14a4f7239bd7ac9af",
+        "faces": 120,
+        "normalized_spans": [
+          0.2161086774436633,
+          0.6421234136581244,
+          0.7355097288041729
+        ],
+        "normalized_area": 0.35657142318639
+      },
+      {
+        "dataset_id": "043",
+        "name": "IAR-93B",
+        "source_sha256": "fc63090d3e571c103209e76eebc8f02b132ebf6838073db85e398e65f0952296",
+        "faces": 210,
+        "normalized_spans": [
+          0.2040514362895489,
+          0.536477611494951,
+          0.8188740951531223
+        ],
+        "normalized_area": 0.6173042451500511
+      },
+      {
+        "dataset_id": "044",
+        "name": "J20",
+        "source_sha256": "7d9595d2109b8d64c9ecb672e6471c946dc075d182f15ec409623555392e7d6c",
+        "faces": 64,
+        "normalized_spans": [
+          0.13327326982693016,
+          0.5206759891940188,
+          0.8432880586291189
+        ],
+        "normalized_area": 0.7086331565564893
+      },
+      {
+        "dataset_id": "045",
+        "name": "Light Sport Aircraft",
+        "source_sha256": "2295e9b57f55f93f9d28438546a8c5b5ba7caee27846ac7902cecee352392a33",
+        "faces": 184,
+        "normalized_spans": [
+          0.1915261864346756,
+          0.5405521814631157,
+          0.8192197867637576
+        ],
+        "normalized_area": 0.37494973759957556
+      },
+      {
+        "dataset_id": "046",
+        "name": "Lockheed L-1011 baseline for 30mm edf",
+        "source_sha256": "9fb0c11e9cd53432e289c86a965363c6fe074340135d01b4da990cc46ace9e58",
+        "faces": 162,
+        "normalized_spans": [
+          0.22463908662138074,
+          0.6427577157838518,
+          0.732393200106498
+        ],
+        "normalized_area": 0.5641100397716785
+      },
+      {
+        "dataset_id": "047",
+        "name": "Lockheed Martin F-16 Fighting Falcon",
+        "source_sha256": "fdcb5e128820b194d01e716c847c2c1a064cf55a6a8d7c29bfea0b27fc3749bb",
+        "faces": 56,
+        "normalized_spans": [
+          0.2528356616545701,
+          0.5366356134801241,
+          0.8050443134017571
+        ],
+        "normalized_area": 0.6098956985362717
+      },
+      {
+        "dataset_id": "048",
+        "name": "Mitsubishi_Zero",
+        "source_sha256": "945ddb63b598c19a30e02161a08112f028c67b983f71af68d5717c9b219127d2",
+        "faces": 96,
+        "normalized_spans": [
+          0.20653398771608014,
+          0.6233900611994321,
+          0.7541409308052855
+        ],
+        "normalized_area": 0.5483038217427494
+      },
+      {
+        "dataset_id": "049",
+        "name": "Northrop FAB F-5EM Tiger II",
+        "source_sha256": "6d480113d8945b5751cac8ab5e95031e0406f0ead7ca1c6f21bd5165a28c0bf8",
+        "faces": 898,
+        "normalized_spans": [
+          0.23635812311863283,
+          0.5409319310707674,
+          0.8071725240516352
+        ],
+        "normalized_area": 0.7150346348742778
+      },
+      {
+        "dataset_id": "050",
+        "name": "Piaggio Avanti P180",
+        "source_sha256": "8fa8878f18bd854ef87c85694899c7bfeff00bb581f7472dee9f706d479eef2b",
+        "faces": 152,
+        "normalized_spans": [
+          0.17790106451990373,
+          0.6881634168981288,
+          0.703407650573817
+        ],
+        "normalized_area": 0.3837615828279998
+      },
+      {
+        "dataset_id": "051",
+        "name": "PLAAF Chengdu J-7G 'Fishbed' / MiG-21 Derivative",
+        "source_sha256": "3e04ad3249e2531b7626514ea8a8ff9bf4687935d05f1c99ca627936d223035c",
+        "faces": 1166,
+        "normalized_spans": [
+          0.2511594827695062,
+          0.4439018912520469,
+          0.8601569770441964
+        ],
+        "normalized_area": 0.6691480909433736
+      },
+      {
+        "dataset_id": "052",
+        "name": "PW-5 Smyk",
+        "source_sha256": "0716aad9b165a4cbfed95bad2b82544b8fd68ec5f1600eade3eddee1927ad71f",
+        "faces": 190,
+        "normalized_spans": [
+          0.11723597148289487,
+          0.4159601163770221,
+          0.9017942717571875
+        ],
+        "normalized_area": 0.14902250617806612
+      },
+      {
+        "dataset_id": "053",
+        "name": "QueSST",
+        "source_sha256": "67b849c1472a266af166fa1a72e916e212c3bc833e12c958732dd33d248edd43",
+        "faces": 126,
+        "normalized_spans": [
+          0.11229791531120091,
+          0.296457286869155,
+          0.9484209272674964
+        ],
+        "normalized_area": 0.30713522653844216
+      },
+      {
+        "dataset_id": "054",
+        "name": "RAM1: Small Transport Jet",
+        "source_sha256": "f072d55bf65eb9b5960d41c55b4d06329ea48c77649d753147c894cdf460c65d",
+        "faces": 62,
+        "normalized_spans": [
+          0.19322254390455362,
+          0.6433417268664373,
+          0.7407944863452774
+        ],
+        "normalized_area": 0.30248876240401884
+      },
+      {
+        "dataset_id": "055",
+        "name": "RAM2: Large Transport Jet",
+        "source_sha256": "2610d7a687a724c627a9a40ca4882773b21fd402edcb71a1fd758352440393ea",
+        "faces": 60,
+        "normalized_spans": [
+          0.18296140325507584,
+          0.6798309222825308,
+          0.7101795843499145
+        ],
+        "normalized_area": 0.3123422230410282
+      },
+      {
+        "dataset_id": "056",
+        "name": "RAM3: Transport Prop",
+        "source_sha256": "c1b58b6309f3ef9a3936f2d44306484763ebbec61cb81d20f1f5491f0ca75d1b",
+        "faces": 108,
+        "normalized_spans": [
+          0.18149421796622606,
+          0.6638383996307297,
+          0.7255194194647995
+        ],
+        "normalized_area": 0.3337343960846971
+      },
+      {
+        "dataset_id": "057",
+        "name": "RV-12",
+        "source_sha256": "d16d82ffc70ea6df6d5cd020221bfea43bae0c6689836f5d0c1584d3013391e4",
+        "faces": 140,
+        "normalized_spans": [
+          0.24383068553648637,
+          0.5883677579745012,
+          0.770953940366651
+        ],
+        "normalized_area": 0.43538370722730196
+      },
+      {
+        "dataset_id": "058",
+        "name": "RV-7",
+        "source_sha256": "91a0c7bf6b328448094bcad84ae9be45455ed53d4fe93cc7beb2cd6401e54fdc",
+        "faces": 164,
+        "normalized_spans": [
+          0.20454145294376758,
+          0.6698109186099528,
+          0.7138039838348788
+        ],
+        "normalized_area": 0.5799211790283814
+      },
+      {
+        "dataset_id": "059",
+        "name": "S-3A Viking",
+        "source_sha256": "887e12960cdf339750fc0338dad9b9687b76d85cb9ef6356e8520213a01bd639",
+        "faces": 118,
+        "normalized_spans": [
+          0.23333291634836517,
+          0.600730574007199,
+          0.7646427450786074
+        ],
+        "normalized_area": 0.5384219803418061
+      },
+      {
+        "dataset_id": "060",
+        "name": "SAAB J35D 'Draken'",
+        "source_sha256": "3166863865b274eeb04d6130c6c976146f5056ab4ba50221778fe840a977a27f",
+        "faces": 1142,
+        "normalized_spans": [
+          0.2529812120578737,
+          0.49557609866289565,
+          0.8309060336643325
+        ],
+        "normalized_area": 0.8472245295918222
+      },
+      {
+        "dataset_id": "061",
+        "name": "Spitfire",
+        "source_sha256": "6b028f1ba77e39755922bbff7c5293e0489a234b6bc816855ec471b42b8b5b70",
+        "faces": 82,
+        "normalized_spans": [
+          0.17492539463249457,
+          0.6380123281944636,
+          0.7498942427999736
+        ],
+        "normalized_area": 0.40996970578169734
+      },
+      {
+        "dataset_id": "062",
+        "name": "SSBJ-Capstone",
+        "source_sha256": "fcb662e6a5c85c45739d0477a9fe290cd2cb8ddeb73b8c7e702941cf67d41ac6",
+        "faces": 110,
+        "normalized_spans": [
+          0.1263088733348323,
+          0.39104669719590834,
+          0.911662519317898
+        ],
+        "normalized_area": 0.31998963642332917
+      },
+      {
+        "dataset_id": "063",
+        "name": "SU 57",
+        "source_sha256": "82baac7a4694e506e78c3a32cfcaebc648a09b2c825ec4cf04df2497f0d3dc89",
+        "faces": 104,
+        "normalized_spans": [
+          0.1771944549329755,
+          0.5385880146581149,
+          0.8237263353855065
+        ],
+        "normalized_area": 0.6921802873516527
+      },
+      {
+        "dataset_id": "064",
+        "name": "Su-27 Flanker",
+        "source_sha256": "b6e8a2df0c4b240931ee9480b3eb6dcede2cd15b7a3d220191164d756d082094",
+        "faces": 124,
+        "normalized_spans": [
+          0.17893415753099354,
+          0.5393214539436808,
+          0.8228699390455018
+        ],
+        "normalized_area": 0.690974583234889
+      },
+      {
+        "dataset_id": "065",
+        "name": "Sukboi Suk 31 SFB",
+        "source_sha256": "799d13ddd047aa79bf9f9aa5facbdaa50657795a23a835064654d882badf29a3",
+        "faces": 96,
+        "normalized_spans": [
+          0.14771654166976272,
+          0.5969953999658757,
+          0.7885279422675582
+        ],
+        "normalized_area": 0.7099236954136421
+      },
+      {
+        "dataset_id": "066",
+        "name": "T-38_PMP",
+        "source_sha256": "152728e226cc90e1ec190878853001b544113363887befb4ebf88325b6318032",
+        "faces": 74,
+        "normalized_spans": [
+          0.18720067242066807,
+          0.4988840777973621,
+          0.8462095397509561
+        ],
+        "normalized_area": 0.6254442366507762
+      },
+      {
+        "dataset_id": "067",
+        "name": "T-7A (low fidelity)",
+        "source_sha256": "97ec28d5d15be429e16f0c8ddf5064635b34c8e3bba0381dba87007f2d3ecb0c",
+        "faces": 112,
+        "normalized_spans": [
+          0.18701840463315647,
+          0.5488360954717868,
+          0.8147410979174629
+        ],
+        "normalized_area": 0.70014743097449
+      },
+      {
+        "dataset_id": "068",
+        "name": "Truss-Braced Wing Airliner",
+        "source_sha256": "00bd17a8757e17b6d536dcd3654bce2ab96206f38016b6464c47ee84a213faba",
+        "faces": 328,
+        "normalized_spans": [
+          0.19403308779875955,
+          0.6785039953414778,
+          0.708507931603402
+        ],
+        "normalized_area": 0.34339131651342447
+      },
+      {
+        "dataset_id": "069",
+        "name": "Tu-22M3",
+        "source_sha256": "7ba84d892d23885900d3bcfd5c57327b71c7dd7fc322d23b4493a0472cb48037",
+        "faces": 450,
+        "normalized_spans": [
+          0.177479443274397,
+          0.6173669353562415,
+          0.76639357665879
+        ],
+        "normalized_area": 0.47779627042578754
+      },
+      {
+        "dataset_id": "070",
+        "name": "Vans RV-7",
+        "source_sha256": "47b634982cb27a3def114b075021a8ec053b679b7034588390deeb3f17c1d95e",
+        "faces": 102,
+        "normalized_spans": [
+          0.26015605660787927,
+          0.6124260638342176,
+          0.7464938998724404
+        ],
+        "normalized_area": 0.45405789380842654
+      },
+      {
+        "dataset_id": "071",
+        "name": "Vision Jet",
+        "source_sha256": "38cb8a78276737e30ff49efb4b33d5f449a2c1748f416ca88c914a39da111318",
+        "faces": 52,
+        "normalized_spans": [
+          0.18177314759956445,
+          0.6288794835690323,
+          0.7559557645508725
+        ],
+        "normalized_area": 0.4126693441021499
+      },
+      {
+        "dataset_id": "072",
+        "name": "VL3 Evolution",
+        "source_sha256": "721585c596f64504cf9be5145c6ca0673e384e40030f893cbb42129b4fc4769d",
+        "faces": 70,
+        "normalized_spans": [
+          0.17543397507387165,
+          0.5967012592374297,
+          0.7830520593257169
+        ],
+        "normalized_area": 0.35216392093797305
+      },
+      {
+        "dataset_id": "073",
+        "name": "XB-17 Flying Fortress 2",
+        "source_sha256": "4fd0c1452b8260e41c8941c643c0f23d0cfa65179363e368623715db4a790274",
+        "faces": 232,
+        "normalized_spans": [
+          0.14194264129204603,
+          0.6378862182147174,
+          0.7569368924783384
+        ],
+        "normalized_area": 0.4279502792408128
+      },
+      {
+        "dataset_id": "074",
+        "name": "RC-Airplane.STEP",
+        "source_sha256": "2c498ea4664f478cceb55b866121fe5d37af7edac769b55b47a3229ae6582b42",
+        "faces": 79,
+        "normalized_spans": [
+          0.1882846831610461,
+          0.5715238407411102,
+          0.7986922921572955
+        ],
+        "normalized_area": 0.36960955916498217
+      },
+      {
+        "dataset_id": "075",
+        "name": "Avion leger.step",
+        "source_sha256": "3b616ccc759a5292fb37377682593905f0c78572b41ce8b29f46cf681fd4742b",
+        "faces": 372,
+        "normalized_spans": [
+          0.260038355526208,
+          0.6720280275459671,
+          0.6933674234112114
+        ],
+        "normalized_area": 0.5081637036234683
+      },
+      {
+        "dataset_id": "076",
+        "name": "109-ww1-standart-e-1-aircraft CATIA STP_standart-e1",
+        "source_sha256": "ab25e5f552cae29d26be2de5e4f52a5b6b5ac30abb1669e4e6e6203b35db5544",
+        "faces": 1217,
+        "normalized_spans": [
+          0.263180401822796,
+          0.6100060053993487,
+          0.7474147105008848
+        ],
+        "normalized_area": 0.8718036582640563
+      },
+      {
+        "dataset_id": "077",
+        "name": "116-TBF stp_TBM-1 Avenger v1",
+        "source_sha256": "4e66b23d361a9938a84f7c2a24ee0033660e70e8fbd70c3c5118d7a73381ae7f",
+        "faces": 789,
+        "normalized_spans": [
+          0.23939195468801971,
+          0.5863692267600625,
+          0.7738621465994157
+        ],
+        "normalized_area": 0.57103502138016
+      },
+      {
+        "dataset_id": "078",
+        "name": "Airplane - harshaltk (generic twin-engine transport)",
+        "source_sha256": "13f962431759064551008f4a0b6afdcfd251a04bde5040323cfc19037ffa78ba",
+        "faces": 205,
+        "normalized_spans": [
+          0.22918545137254076,
+          0.6173768817462779,
+          0.7525422345386384
+        ],
+        "normalized_area": 0.42936662249052815
+      },
+      {
+        "dataset_id": "079",
+        "name": "1",
+        "source_sha256": "637cb233639f1107ff7ad2f7f2d340d59ce9ff878b354d7ecd1f1305c2e05f6b",
+        "faces": 9192,
+        "normalized_spans": [
+          0.26065501747196945,
+          0.6060075590059615,
+          0.7515409505105649
+        ],
+        "normalized_area": 0.6324048389678528
+      },
+      {
+        "dataset_id": "080",
+        "name": "221-cessna-model-grand-caravan STP_cessn CARAVAN v13",
+        "source_sha256": "2758bbdb652f0c4bb8422c489c9dc8108e09066ead6658ba57648cfeb124067e",
+        "faces": 3913,
+        "normalized_spans": [
+          0.20767034512177474,
+          0.5619716549357398,
+          0.8006627797055316
+        ],
+        "normalized_area": 0.6083204010012193
+      },
+      {
+        "dataset_id": "081",
+        "name": "237-an-124 STP STL_Antonov An-124 Rusian v2",
+        "source_sha256": "8216aa7d226c01890a746841e03e1fa49ee63f11d6df6b2dc9b7781d4658a2d1",
+        "faces": 940,
+        "normalized_spans": [
+          0.22047655580748127,
+          0.6851386548612525,
+          0.6942442739801201
+        ],
+        "normalized_area": 0.45773866847240546
+      },
+      {
+        "dataset_id": "082",
+        "name": "245-A-10 fairchild republic stp igs_A-10",
+        "source_sha256": "bfa2dc67b067ad8a3daadca9fa3b7a60dd38de4834c1477deccd1f24145960d1",
+        "faces": 8448,
+        "normalized_spans": [
+          0.18843026435578158,
+          0.6659614334138433,
+          0.7217959577887572
+        ],
+        "normalized_area": 0.8236217273877969
+      },
+      {
+        "dataset_id": "083",
+        "name": "27- DC-10 SolidWorks stp igs_DC 10",
+        "source_sha256": "8c93800d99ae247a306b2a539d227b7f37fbcc383aecd5918d6ddf88b8e05d05",
+        "faces": 261,
+        "normalized_spans": [
+          0.22922265242856327,
+          0.62978620587797,
+          0.7421767380479163
+        ],
+        "normalized_area": 0.3776743296075171
+      },
+      {
+        "dataset_id": "084",
+        "name": "4-20 xi-an y20 STP STL_Xian Y-20 v3",
+        "source_sha256": "4e382f8aa42c737fa6135515f346468124319cb3970ac339a640e1a9db1d1e2f",
+        "faces": 309,
+        "normalized_spans": [
+          0.19680352659106812,
+          0.6602279954414608,
+          0.7248222995718807
+        ],
+        "normalized_area": 0.4024710338556201
+      },
+      {
+        "dataset_id": "085",
+        "name": "6--78 il-78 stp_IL-78 Fusion v19",
+        "source_sha256": "44fea115afaf14e19c093399df76f9c3cad4b9492c4aeb128f4e0ad236048866",
+        "faces": 4656,
+        "normalized_spans": [
+          0.21630717286072956,
+          0.6793686054203598,
+          0.7011914894935576
+        ],
+        "normalized_area": 1.0488103899593682
+      },
+      {
+        "dataset_id": "086",
+        "name": "68- KC46 pegasus STP STL_Boeing KC-46 Peguses v4",
+        "source_sha256": "5d26d1b00f602f72b740dcc5726e83aa29d0ae395da481d0d7cf0ca4882cff20",
+        "faces": 1061,
+        "normalized_spans": [
+          0.2388476271649297,
+          0.6740882939116338,
+          0.6989683705354524
+        ],
+        "normalized_area": 0.38928533980964475
+      },
+      {
+        "dataset_id": "087",
+        "name": "80- 777-300 SolidWorks stp igs_B777",
+        "source_sha256": "8a6c525efea92cbe5856d5591b01cb3d66651413b1d2534d07c70b842c0e16f1",
+        "faces": 808,
+        "normalized_spans": [
+          0.17675580860052428,
+          0.6504410754728325,
+          0.7387041298542467
+        ],
+        "normalized_area": 0.26390582869242496
+      },
+      {
+        "dataset_id": "088",
+        "name": "87- 747-400 stp_beoing 747-400 v6",
+        "source_sha256": "df7ec043777c7e25ee729061731a57ced741b1338c15d772f64f7cddfc4fe2ff",
+        "faces": 1381,
+        "normalized_spans": [
+          0.17328390501436797,
+          0.6482185605571953,
+          0.7414751418706692
+        ],
+        "normalized_area": 0.38123529404275214
+      },
+      {
+        "dataset_id": "089",
+        "name": "91- 737-800 stp 3dm_737",
+        "source_sha256": "46a37697c5931b51c5b6a0ecc7b6a5fae61822a790fe35683a7c17699a097de2",
+        "faces": 1538,
+        "normalized_spans": [
+          0.21935040438128894,
+          0.6470282457055433,
+          0.7302327364320036
+        ],
+        "normalized_area": 0.4123706947691299
+      },
+      {
+        "dataset_id": "090",
+        "name": "95- 737-800-4 CREO STP_boeing_737_cj",
+        "source_sha256": "e46ee9cc933603fd4434ef1312803b2823c6718e3d82873b7bc332866ba52051",
+        "faces": 3552,
+        "normalized_spans": [
+          0.21596554150687883,
+          0.6560444958660233,
+          0.723162847722099
+        ],
+        "normalized_area": 0.3404812345481021
+      },
+      {
+        "dataset_id": "091",
+        "name": "A220 v14",
+        "source_sha256": "3274c8aabe7471579ee14c794e2e86c64fcd8dc540b44c590c617128dce831c5",
+        "faces": 2583,
+        "normalized_spans": [
+          0.21204923231429054,
+          0.6734975282926158,
+          0.7081216014630941
+        ],
+        "normalized_area": 0.48285848370778817
+      },
+      {
+        "dataset_id": "092",
+        "name": "Airbus",
+        "source_sha256": "80480ce1264dfcb0077522f5a879ca496d4525f2b8eb7fa2499a190beddb5898",
+        "faces": 1723,
+        "normalized_spans": [
+          0.22418723169832494,
+          0.6746505540723584,
+          0.7032685938055967
+        ],
+        "normalized_area": 0.4189928109425695
+      },
+      {
+        "dataset_id": "093",
+        "name": "Airplane body",
+        "source_sha256": "47ef400cfa329a1e4dae2d2e9f40622887aaff5332402b0658aba8aed172cad7",
+        "faces": 650,
+        "normalized_spans": [
+          0.20554786544311354,
+          0.6518643412539463,
+          0.7299472279646922
+        ],
+        "normalized_area": 0.47768386924404116
+      },
+      {
+        "dataset_id": "094",
+        "name": "AULIRA 2",
+        "source_sha256": "92aea6927231b17dc629038eeba6413f47b4651abb0563437b239999137a2f6e",
+        "faces": 318,
+        "normalized_spans": [
+          0.09634638499918652,
+          0.6807437987058452,
+          0.7261578716925983
+        ],
+        "normalized_area": 0.4435969218417392
+      },
+      {
+        "dataset_id": "096",
+        "name": "Cessna Citation 2",
+        "source_sha256": "6015584310c0c2930b32d20fdd2fb30f0ff3a8c959650741a091dae5980127a6",
+        "faces": 260,
+        "normalized_spans": [
+          0.18725990361293204,
+          0.6737914203192986,
+          0.7147998673775603
+        ],
+        "normalized_area": 0.3521634988543187
+      },
+      {
+        "dataset_id": "097",
+        "name": "CRJ-900",
+        "source_sha256": "206d3a8ec66c37baddd870f3c138cc65df16f828e11de9866af731f0f8b25720",
+        "faces": 947,
+        "normalized_spans": [
+          0.12997634211828366,
+          0.5198603149457908,
+          0.8443052785776091
+        ],
+        "normalized_area": 0.354570250184585
+      },
+      {
+        "dataset_id": "098",
+        "name": "Gulfstream G280 v17",
+        "source_sha256": "9de768445e47a7cb9f1d2bcab493027e0e515dbe2e6fa5b2c63cbe0af1ef441b",
+        "faces": 608,
+        "normalized_spans": [
+          0.19396403305884233,
+          0.6582955006920619,
+          0.7273410394362027
+        ],
+        "normalized_area": 0.6102043133761472
+      },
+      {
+        "dataset_id": "099",
+        "name": "MD-11F",
+        "source_sha256": "1ca47f36894c971e4d326693dd194343dcf6c9e914f1f6766280a8bdd71cd349",
+        "faces": 1266,
+        "normalized_spans": [
+          0.21302795240529618,
+          0.6019421784457389,
+          0.769600354276169
+        ],
+        "normalized_area": 0.3572730794545156
+      },
+      {
+        "dataset_id": "100",
+        "name": "Tu-134",
+        "source_sha256": "7563fc8f5f640b9183cafb9bbb57b733fa4baaf44a4e1a7e68ca67bdcca8dfb0",
+        "faces": 2950,
+        "normalized_spans": [
+          0.1670344685364075,
+          0.6159446671544253,
+          0.7698776872495943
+        ],
+        "normalized_area": 0.36173644034615576
+      }
+    ]
+  },
+  "ordinary_brep_valid": true,
+  "exact_mode_run": false,
+  "window_faces": [
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279,
+    280,
+    281,
+    282,
+    283,
+    284,
+    285,
+    286,
+    287,
+    288,
+    289,
+    290,
+    291,
+    292,
+    293,
+    294,
+    295,
+    296,
+    297,
+    298,
+    300
+  ],
+  "final_window_boundary": "Single closed edge; the model feature pipeline handles arc subdivision.",
+  "other_99_geometry_and_labels_unchanged": true,
+  "new_training": true,
+  "postprocessing": "none"
+}

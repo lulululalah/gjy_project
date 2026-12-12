@@ -1,32 +1,38 @@
-\begingroup
-\centering
-\begin{tikzpicture}[
-  scale=.48,
-  image/.style={inner sep=0pt},
-  detail/.style={inner sep=0pt},
-  title/.style={font=\sffamily\fontsize{7}{8}\selectfont\mdseries, anchor=south},
-  callout/.style={-{Latex[length=1.2mm]}, draw=black, line width=.4pt}
-]
-  \foreach \stage/\column/\heading in {original/0/{Before rivet removal},rivet_removed/160/{After rivet removal}} {
-    \begin{scope}[shift={(\column mm,0)}]
-    \node[title] at (-32mm,42mm) {\heading};
-    \node[title] at (54mm,42mm) {Local views};
-    \node[image] at (-32mm,0) {\includegraphics[width=44.16mm]{figures/fig7_cessna_\stage_overview_fixed.png}};
-    % Source markers project the three world coordinates in the camera manifest.
-    \foreach \detailnum/\offset/\markerx/\markery in {
-      1/28/-67.4266/-8.0082,
-      2/0/-65.2455/-7.5565,
-      3/-28/-64.1980/-5.9378
-    } {
-      \node[detail] (inset) at (54mm,\offset mm) {\includegraphics[width=12.48mm]{figures/fig7_cessna_\stage_detail_\detailnum_fixed.png}};
-      \draw[black,line width=.5pt] (inset.south west) rectangle (inset.north east);
-      \node[font=\sffamily\tiny,anchor=north west,fill=white,inner sep=.5pt] at (inset.north west) {\detailnum};
-      \coordinate (source) at (\markerx mm,\markery mm);
-      \draw[black,line width=.35pt] ($(source)+(-.6mm,-.6mm)$) rectangle ($(source)+(.6mm,.6mm)$);
-      \draw[callout] ($(source)+(.6mm,0)$) -- (inset.west);
-    }
-    \end{scope}
-  }
+\begingroup\setstretch{1}
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box] (0,10) rectangle (160,-92);
+\node[align=center,text width=70mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (35,7) {Overview};
+\node[align=center,text width=28mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (86,7) {Local region 1};
+\node[align=center,text width=28mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (116,7) {Local region 2};
+\node[align=center,text width=28mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (146,7) {Local region 3};
+\node[inner sep=0pt] at (35,-15) {\includegraphics[width=70mm,height=38mm,keepaspectratio]{figures/figure10_overview_20261211/cessna_before.png}};
+\node[align=center,text width=70mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (35,-38) {Before rivet removal};
+\node[inner sep=0pt] at (86,-15) {\includegraphics[width=28mm,height=18mm,keepaspectratio]{figures/muted_cad_20261211/unified_20261210/fig7_cessna_original_detail_1_fixed.png}};
+\node[inner sep=0pt] at (116,-15) {\includegraphics[width=28mm,height=18mm,keepaspectratio]{figures/muted_cad_20261211/unified_20261210/fig7_cessna_original_detail_2_fixed.png}};
+\node[inner sep=0pt] at (146,-15) {\includegraphics[width=28mm,height=18mm,keepaspectratio]{figures/muted_cad_20261211/unified_20261210/fig7_cessna_original_detail_3_fixed.png}};
+\draw[line width=.3pt] (5.810690,-21.916824) rectangle (6.634219,-21.093294);
+\draw[line width=.25pt] (7.000000,-25.294118) -- (5.707749,-21.505059);
+\node[anchor=east,fill=white,inner sep=.1pt,font=\sffamily\fontsize{6}{7}\selectfont] at (6.176471,-25.294118) {1};
+\draw[line width=.3pt] (7.582215,-21.550044) rectangle (8.405744,-20.726515);
+\draw[line width=.25pt] (7.000000,-19.117647) -- (7.479274,-21.138279);
+\node[anchor=east,fill=white,inner sep=.1pt,font=\sffamily\fontsize{6}{7}\selectfont] at (6.176471,-19.117647) {2};
+\draw[line width=.3pt] (8.433250,-20.234971) rectangle (9.256779,-19.411441);
+\draw[line width=.25pt] (7.000000,-12.941176) -- (8.330309,-19.823206);
+\node[anchor=east,fill=white,inner sep=.1pt,font=\sffamily\fontsize{6}{7}\selectfont] at (6.176471,-12.941176) {3};
+\node[inner sep=0pt] at (35,-60) {\includegraphics[width=70mm,height=38mm,keepaspectratio]{figures/figure10_overview_20261211/cessna_after.png}};
+\node[align=center,text width=70mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (35,-83) {After rivet removal};
+\node[inner sep=0pt] at (86,-60) {\includegraphics[width=28mm,height=18mm,keepaspectratio]{figures/unified_20261210/fig7_cessna_rivet_removed_detail_1_fixed.png}};
+\node[inner sep=0pt] at (116,-60) {\includegraphics[width=28mm,height=18mm,keepaspectratio]{figures/unified_20261210/fig7_cessna_rivet_removed_detail_2_fixed.png}};
+\node[inner sep=0pt] at (146,-60) {\includegraphics[width=28mm,height=18mm,keepaspectratio]{figures/unified_20261210/fig7_cessna_rivet_removed_detail_3_fixed.png}};
+\draw[line width=.3pt] (5.810690,-66.916824) rectangle (6.634219,-66.093294);
+\draw[line width=.25pt] (7.000000,-70.294118) -- (5.707749,-66.505059);
+\node[anchor=east,fill=white,inner sep=.1pt,font=\sffamily\fontsize{6}{7}\selectfont] at (6.176471,-70.294118) {1};
+\draw[line width=.3pt] (7.582215,-66.550044) rectangle (8.405744,-65.726515);
+\draw[line width=.25pt] (7.000000,-64.117647) -- (7.479274,-66.138279);
+\node[anchor=east,fill=white,inner sep=.1pt,font=\sffamily\fontsize{6}{7}\selectfont] at (6.176471,-64.117647) {2};
+\draw[line width=.3pt] (8.433250,-65.234971) rectangle (9.256779,-64.411441);
+\draw[line width=.25pt] (7.000000,-57.941176) -- (8.330309,-64.823206);
+\node[anchor=east,fill=white,inner sep=.1pt,font=\sffamily\fontsize{6}{7}\selectfont] at (6.176471,-57.941176) {3};
+\node[align=center,text width=155mm,font=\sffamily\bfseries\fontsize{8.5}{10}\selectfont] at (80,-89) {(B) Cessna Citation 2};
 \end{tikzpicture}
-\par\vspace{1mm}{\sffamily\small (B) Cessna Citation 2}
 \endgroup

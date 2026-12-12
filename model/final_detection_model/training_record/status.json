@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETE",
+  "epochs": 200,
+  "timing": {
+    "status": "PASS",
+    "training_total_seconds": 1159.9987276000002,
+    "attribute_and_graph_preparation_seconds": 24.071234999999888,
+    "optimization_seconds": 1134.6763382000004,
+    "other_loading_initialization_export_and_audit_seconds": 1.2511543999999049,
+    "timer_scope": "Wall-clock with CUDA synchronisation. Training total starts before CSV loading and ends after normalization, graph preparation, random initialization, optimization and model export. Python imports, CAD-to-CSV extraction, annotation and subsequent evaluation are excluded.",
+    "evaluation_seconds": 8.587347200000295
+  }
+}

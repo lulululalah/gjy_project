@@ -1,0 +1,5 @@
+{
+  "current_runtime": "work/gmsh_runtime_4_15_2",
+  "previous_runtime": "work/gmsh_surface_pilot_20261212/runtime",
+  "reason": "Retain the runtime while deleting superseded pilot meshes and images; original execution command records remain unchanged."
+}

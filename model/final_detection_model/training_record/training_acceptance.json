@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "epochs": 200,
+  "optimizer_updates": 10800,
+  "parameters": 291143,
+  "history_loss_finite": true,
+  "normalization_equal_to_comparison_reference": true,
+  "initial_shared_encoder_bit_identical_to_reference": true,
+  "checkpoint_strict_reload": "PASS"
+}

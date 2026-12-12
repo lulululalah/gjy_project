@@ -1,0 +1,450 @@
+[
+  {
+    "image": "095_before_mesh_detail.png",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.8,
+    "crop": null,
+    "camera": {
+      "center": [
+        41.076259143659755,
+        7.051282051282001,
+        17.92714921823269
+      ],
+      "projection": [
+        0.9165151389912458,
+        -0.0,
+        0.39999999999982166
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 52.70573216645243
+    },
+    "nodes": 49121,
+    "triangles": 95023,
+    "npz_sha256": "b9e0b38032794b5aeddcddf87b736561c1bbabc5f2329bb8024e50bff7f2bfe3",
+    "image_sha256": "a1244d8af6ce686501061657ac5259a97e6ec6fb53b5e1cb57069f318688bb2b"
+  },
+  {
+    "image": "095_after_mesh_detail.png",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.8,
+    "crop": null,
+    "camera": {
+      "center": [
+        41.076259143659755,
+        7.051282051282001,
+        17.92714921823269
+      ],
+      "projection": [
+        0.9165151389912458,
+        -0.0,
+        0.39999999999982166
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 52.70573216645243
+    },
+    "nodes": 42547,
+    "triangles": 83726,
+    "npz_sha256": "513ac9064847c497de66b203d79b2fb0ba3c5bd82fc8ae250a767cad801a5968",
+    "image_sha256": "74a0ecbcdcddbeeabf5ee5505eef32a79dfed5f900b4f7bed6df0d666009234a"
+  },
+  {
+    "image": "036_before_mesh_detail.png",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.8,
+    "crop": null,
+    "camera": {
+      "center": [
+        6104.4158905085,
+        -524.07935363355,
+        518.6800433966081
+      ],
+      "projection": [
+        -0.09742284386131778,
+        -0.8167310295900324,
+        -0.11651618532728159
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 1073.272811105314
+    },
+    "nodes": 98043,
+    "triangles": 194604,
+    "npz_sha256": "fc2a1e6d6faeaeff382f2d755fb392322abb18f73becc2219894a4866e911a6b",
+    "image_sha256": "0c49dac62bc43c2b56d27cf350c85cb1e0aafb1a071338abe282d7d0b8db55b5"
+  },
+  {
+    "image": "036_after_mesh_detail.png",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.8,
+    "crop": null,
+    "camera": {
+      "center": [
+        6104.4158905085,
+        -524.07935363355,
+        518.6800433966081
+      ],
+      "projection": [
+        -0.09742284386131778,
+        -0.8167310295900324,
+        -0.11651618532728159
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 1073.272811105314
+    },
+    "nodes": 96566,
+    "triangles": 191650,
+    "npz_sha256": "a406889b9255179cd185df9cb7d51ed32737b07df4e09cd3c5a3274f9963d597",
+    "image_sha256": "fe215402d20b7d1437233fb30b7a926476540236d40098f082cc4afddafe6a90"
+  },
+  {
+    "image": "030_before_mesh_detail.png",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.8,
+    "crop": null,
+    "camera": {
+      "center": [
+        4541.568767994,
+        -424.20524123015,
+        463.2655199999949
+      ],
+      "projection": [
+        0.0,
+        -0.9489615152367296,
+        0.3153918873395608
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 1121.6356090832123
+    },
+    "nodes": 40379,
+    "triangles": 80554,
+    "npz_sha256": "3d0eeb655128534861faad6339be07c1a8064493cb39175410d8b7402c6492c9",
+    "image_sha256": "991e6108e25f08b2336a9bb0eb373e8e77ca33442e2063fe98e239c8100b01f7"
+  },
+  {
+    "image": "030_after_mesh_detail.png",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.8,
+    "crop": null,
+    "camera": {
+      "center": [
+        4541.568767994,
+        -424.20524123015,
+        463.2655199999949
+      ],
+      "projection": [
+        0.0,
+        -0.9489615152367296,
+        0.3153918873395608
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 1121.6356090832123
+    },
+    "nodes": 37207,
+    "triangles": 74210,
+    "npz_sha256": "a8dd461d732d43f32f35af4dd9cabb94711157bb181add9a8e5a206984dd574a",
+    "image_sha256": "ac7d192a7779cf79bc3f73007e92d4f39c873f038c959a125982db1ae979427a"
+  },
+  {
+    "image": "083_before_mesh_detail.png",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.8,
+    "crop": null,
+    "camera": {
+      "center": [
+        23.944740496798794,
+        9.079473812414994,
+        -158.94904145869998
+      ],
+      "projection": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "scale": 22.221811779983568
+    },
+    "nodes": 67908,
+    "triangles": 135812,
+    "npz_sha256": "30df144fc966a40d768927fa1fe15238260361a83be8ef15ada1dcccb5a00802",
+    "image_sha256": "d9aa97a52b4fdee6fb39c6908e128767d49b9d3aca0d38aceff99bc9cee0e219"
+  },
+  {
+    "image": "083_after_mesh_detail.png",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.8,
+    "crop": null,
+    "camera": {
+      "center": [
+        23.944740496798794,
+        9.079473812414994,
+        -158.94904145869998
+      ],
+      "projection": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "scale": 22.221811779983568
+    },
+    "nodes": 67397,
+    "triangles": 134790,
+    "npz_sha256": "aba600704af46c7c431f88c64718a8ae1b2e755dde496e0cad3732cb9c8b090b",
+    "image_sha256": "16432b0176e5de61227e691067f9dafaf10e3afc9e4d67f74dd85da4f075f46b"
+  },
+  {
+    "image": "029_before_mesh_detail.png",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.8,
+    "crop": null,
+    "camera": {
+      "center": [
+        6109.6037052595,
+        -421.11689465919994,
+        173.583599999997
+      ],
+      "projection": [
+        0.0,
+        -0.9488009392742215,
+        0.3158746232801155
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 1243.2885823583904
+    },
+    "nodes": 66693,
+    "triangles": 133298,
+    "npz_sha256": "5f4cf29a3cfd3445fd7da9b5d2d93dc5e44b4fed4d87d2d7afcc03780c67d43d",
+    "image_sha256": "6e15123a4af42f7abd55ef8d4f70830caebf2874d12d290cf63e62d18af38c42"
+  },
+  {
+    "image": "029_after_mesh_detail.png",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.8,
+    "crop": null,
+    "camera": {
+      "center": [
+        6109.6037052595,
+        -421.11689465919994,
+        173.583599999997
+      ],
+      "projection": [
+        0.0,
+        -0.9488009392742215,
+        0.3158746232801155
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 1243.2885823583904
+    },
+    "nodes": 62696,
+    "triangles": 125304,
+    "npz_sha256": "133a23bd42f6f41b41ef78460420b1e00d8fdf6c24bb9888cde1a741766982f7",
+    "image_sha256": "b56ef6db5e9ea5312a7aad8ea249086ae86c880352efdb0971ed14d21adb8710"
+  },
+  {
+    "image": "094_before_mesh_detail.png",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.8,
+    "crop": null,
+    "camera": {
+      "center": [
+        18.049200718369143,
+        4.5529310015,
+        -70.835625433
+      ],
+      "projection": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "scale": 26.766666681333337
+    },
+    "nodes": 18385,
+    "triangles": 36710,
+    "npz_sha256": "22d3e2e8b83f6a520e0c55cd07e8a2640f964e18071dce807b30b0e6b64b6667",
+    "image_sha256": "20f5b17f9edc0ac53e6b9234cde6cec8a4677e04c87c42a42d567d565bdd9b7a"
+  },
+  {
+    "image": "094_after_mesh_detail.png",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.8,
+    "crop": null,
+    "camera": {
+      "center": [
+        18.049200718369143,
+        4.5529310015,
+        -70.835625433
+      ],
+      "projection": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "scale": 26.766666681333337
+    },
+    "nodes": 15613,
+    "triangles": 31094,
+    "npz_sha256": "62d7875d07d0fe882062db89126cf07df2d821f221a643f47f5a8b0e47d182df",
+    "image_sha256": "470090cf5042da5164a8c82c700e7010b1c31c4781795f6607da1d9cde74c436"
+  },
+  {
+    "image": "027_before_mesh_detail.png",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.8,
+    "crop": null,
+    "camera": {
+      "center": [
+        4005.9594560126243,
+        -552.8914772116989,
+        172.56518044036568
+      ],
+      "projection": [
+        -0.002119022476819347,
+        -0.9893591506029715,
+        -0.14547845497498657
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 1626.329777323822
+    },
+    "nodes": 41488,
+    "triangles": 82352,
+    "npz_sha256": "74cea7258b129632a651e4f1235190a09280e2860faebe14ecad77aff6f68368",
+    "image_sha256": "9b0eebfc2f4801492011993a247123ad76075ba08f8b3cde371ba7ac066e2181"
+  },
+  {
+    "image": "027_after_mesh_detail.png",
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "edge_width": 1.8,
+    "crop": null,
+    "camera": {
+      "center": [
+        4005.9594560126243,
+        -552.8914772116989,
+        172.56518044036568
+      ],
+      "projection": [
+        -0.002119022476819347,
+        -0.9893591506029715,
+        -0.14547845497498657
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 1626.329777323822
+    },
+    "nodes": 39910,
+    "triangles": 79196,
+    "npz_sha256": "fa45f7e60ee4c2bfcc7a6305d61b034864bf2f44ffef1fb185159b442eec0171",
+    "image_sha256": "71e6f0613ef6eb2154244d0360a9f7914015505a6a0fab6e57e4b13a37bc627f"
+  }
+]

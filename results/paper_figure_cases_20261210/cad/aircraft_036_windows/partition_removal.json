@@ -1,0 +1,100 @@
+{
+  "method": "same-support skin partition reconstruction",
+  "selected_face_ids": [
+    513,
+    514,
+    515,
+    516,
+    517,
+    518,
+    519,
+    521,
+    527,
+    528,
+    529,
+    530,
+    531,
+    532,
+    533,
+    535
+  ],
+  "removed_face_ids": [
+    513,
+    514,
+    515,
+    516,
+    517,
+    518,
+    519,
+    521,
+    527,
+    528,
+    529,
+    530,
+    531,
+    532,
+    533,
+    535
+  ],
+  "additional_coincident_partitions": [],
+  "hosts": [
+    {
+      "host_face_id": 520,
+      "merged_patch_ids": [
+        513,
+        514,
+        515,
+        516,
+        517,
+        518,
+        519,
+        521
+      ],
+      "maximum_support_distance": 3.655699217873354e-12,
+      "area_before": 1268780.4807599112,
+      "area_after": 1268780.4807598777
+    },
+    {
+      "host_face_id": 534,
+      "merged_patch_ids": [
+        527,
+        528,
+        529,
+        530,
+        531,
+        532,
+        533,
+        535
+      ],
+      "maximum_support_distance": 4.273475981156594e-12,
+      "area_before": 1268780.4807593843,
+      "area_after": 1268780.480759875
+    }
+  ],
+  "support_tolerance": 9.764602496998663e-05,
+  "faces_before": 1044,
+  "faces_after": 1028,
+  "ordinary_brep_valid": true,
+  "untouched_native_faces_preserved": 1026,
+  "solid_count_preserved": 67,
+  "closed_solid_volumes": [
+    {
+      "solid_id": 16,
+      "before": 60445064.92237313,
+      "after": 60445064.92235793
+    },
+    {
+      "solid_id": 17,
+      "before": 60445064.92235387,
+      "after": 60445064.92235632
+    }
+  ],
+  "bounding_box_preserved": true,
+  "recognition_labels_modified": false,
+  "input_step": "data\\plane_model\\after_two\\aircraft_036_windows.step",
+  "output_step": "work\\decal_removal_20261210\\036_clean.step",
+  "input_sha256": "ca42137d9cca28132048c0da401ac131486564096ea3c3ecd67bc876243516b7",
+  "predictions_sha256": "14c2f47a55ba35cf7812293e46ad13ae3d54ad94b34772ce8c5a334c1feddfef",
+  "output_sha256": "9abcdad6fc77999a94264e43791e20319670ab25c2e18ecd4f6fa836b5262b12",
+  "exported_step_readback_valid": true
+}

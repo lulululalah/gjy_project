@@ -126,6 +126,8 @@ RADIUS_COL = "radius"
 
 SURFACE_TYPE_COL = "surfaceType"
 
+REPRESENTATION_DEPENDENT_FEATURE_COLS = frozenset({"numEdges", "uniqueNeighborToEdgeRatio"})
+
 HAS_RADIUS_COL = "has_radius"
 
 def split_tokens(value):
@@ -162,7 +164,9 @@ def infer_feature_columns(df):
     if {"centerX", "centerY", "centerZ"}.issubset(df.columns):
         feature_cols.extend(MODEL_RELATIVE_POSITION_FEATURE_COLS)
     feature_cols.extend(f"{SURFACE_TYPE_COL}_{surface_type}" for surface_type in surface_types)
-    return feature_cols
+    # Equivalent CAD boundaries can have one closed edge or several arc segments.
+    # Keep explicit legacy checkpoint columns readable, but exclude them from new models.
+    return [column for column in feature_cols if column not in REPRESENTATION_DEPENDENT_FEATURE_COLS]
 
 def compute_attached_surface_feature_frame(df):
     """Derive local attachment and smooth-component geometry features.
@@ -320,6 +324,13 @@ def build_feature_frame(df, feature_cols=None):
         for col in requested_attached_features:
             feature_df[col] = attached_features[col]
 
+    from recognition.window_features import STRUCTURE_FEATURE_COLS, compute_window_structure_features
+    requested_structure = set(STRUCTURE_FEATURE_COLS).intersection(feature_cols)
+    if requested_structure:
+        structure = compute_window_structure_features(df)
+        for col in requested_structure:
+            feature_df[col] = structure[col]
+
     for col in LEGACY_BASE_FEATURE_COLS:
         if col not in feature_cols and not (col == RADIUS_COL and HAS_RADIUS_COL in feature_cols):
             continue
@@ -412,7 +423,18 @@ def build_feature_frame(df, feature_cols=None):
 
     return feature_df[feature_cols].astype(float), feature_cols
 
-def build_graph(group_df, feature_mean, feature_std, edge_mean=None, edge_std=None, feature_cols=None):
+def edge_direction_from_stats(stats):
+    value = stats['edge_direction'] if 'edge_direction' in stats else 'legacy'
+    direction = str(value.item() if hasattr(value, 'item') else value)
+    if direction not in ['legacy', 'neighbor_to_face']:
+        raise ValueError('Unsupported edge_direction: ' + direction)
+    return direction
+
+
+def build_graph(group_df, feature_mean, feature_std, edge_mean=None, edge_std=None, feature_cols=None,
+                edge_direction='legacy'):
+    if edge_direction not in ['legacy', 'neighbor_to_face']:
+        raise ValueError('Unsupported edge_direction: ' + str(edge_direction))
     local_df = group_df.reset_index(drop=True).copy()
     feature_frame, feature_cols = build_feature_frame(local_df, feature_cols)
     node_features = feature_frame.to_numpy()
@@ -435,7 +457,9 @@ def build_graph(group_df, feature_mean, feature_std, edge_mean=None, edge_std=No
             if neighbor_id not in id_to_index:
                 continue
 
-            edge_index.append([node_idx, id_to_index[neighbor_id]])
+            # In neighbor_to_face mode, the CSV row receives its neighbor's message.
+            pair = [id_to_index[neighbor_id], node_idx]
+            edge_index.append(pair if edge_direction == 'neighbor_to_face' else pair[::-1])
             values = []
             for col in EDGE_ATTR_COLS:
                 value = float(token_at(edge_attr_tokens[col], edge_pos))
@@ -543,7 +567,10 @@ def load_cad_data(csv_path, stats_path):
 
     first_graph_id = df["graph_id"].iloc[0]
     group = df[df["graph_id"] == first_graph_id]
-    return build_graph(group, feature_mean, feature_std, edge_mean, edge_std, feature_cols)
+    with np.load(stats_path, allow_pickle=True) as stats:
+        direction = edge_direction_from_stats(stats)
+    return build_graph(group, feature_mean, feature_std, edge_mean, edge_std, feature_cols,
+                       edge_direction=direction)
 
 class FaceGraphEncoder(torch.nn.Module):
     def __init__(
@@ -554,13 +581,24 @@ class FaceGraphEncoder(torch.nn.Module):
         num_classes=3,
         num_layers=4,
         dropout=0.0,
+        use_global_context=True,
+        aggregation='add',
+        neighbor_gate=False,
     ):
         super().__init__()
         if num_layers < 3:
             raise ValueError("num_layers must be at least 3")
         if not 0.0 <= dropout < 1.0:
             raise ValueError("dropout must be in [0.0, 1.0)")
+        if aggregation not in ['add', 'mean']:
+            raise ValueError('aggregation must be add or mean')
         self.num_layers = num_layers
+        if not isinstance(neighbor_gate, bool):
+            raise ValueError('neighbor_gate must be a boolean')
+        if neighbor_gate:
+            raise ValueError('Neighbor-gated models have been retired')
+        convolution = NNConv
+        self.use_global_context = use_global_context
         self.dropout = torch.nn.Dropout(dropout)
         # AAGNet-style separate encoders for face and adjacency attributes.
         # Keeping the output widths unchanged preserves the NNConv interface.
@@ -583,11 +621,11 @@ class FaceGraphEncoder(torch.nn.Module):
             )
 
         if num_layers == 3:
-            self.conv1 = NNConv(node_features, hidden_dim, create_nn(node_features, hidden_dim))
+            self.conv1 = convolution(node_features, hidden_dim, create_nn(node_features, hidden_dim), aggr=aggregation)
             self.bn1 = torch.nn.LayerNorm(hidden_dim)
-            self.conv2 = NNConv(hidden_dim, hidden_dim, create_nn(hidden_dim, hidden_dim))
+            self.conv2 = convolution(hidden_dim, hidden_dim, create_nn(hidden_dim, hidden_dim), aggr=aggregation)
             self.bn2 = torch.nn.LayerNorm(hidden_dim)
-            self.conv3 = NNConv(hidden_dim, hidden_dim, create_nn(hidden_dim, hidden_dim))
+            self.conv3 = convolution(hidden_dim, hidden_dim, create_nn(hidden_dim, hidden_dim), aggr=aggregation)
             self.bn3 = torch.nn.LayerNorm(hidden_dim)
             self.classifier = torch.nn.Linear(hidden_dim, num_classes)
             return
@@ -595,9 +633,9 @@ class FaceGraphEncoder(torch.nn.Module):
         self.batch_norms = torch.nn.ModuleList()
         for layer_index in range(num_layers):
             in_features = node_features if layer_index == 0 else hidden_dim
-            self.convs.append(NNConv(in_features, hidden_dim, create_nn(in_features, hidden_dim)))
+            self.convs.append(convolution(in_features, hidden_dim, create_nn(in_features, hidden_dim), aggr=aggregation))
             self.batch_norms.append(torch.nn.LayerNorm(hidden_dim))
-        self.classifier = torch.nn.Linear(hidden_dim * 3, num_classes)
+        self.classifier = torch.nn.Linear(hidden_dim * (3 if use_global_context else 1), num_classes)
 
     def encode(self, data):
         x, edge_index, edge_attr = data.x, data.edge_index, data.edge_attr
@@ -618,6 +656,8 @@ class FaceGraphEncoder(torch.nn.Module):
             updated = F.relu(batch_norm(conv(x, edge_index, edge_attr)))
             updated = self.dropout(updated)
             x = updated if layer_index == 0 else updated + x
+        if not self.use_global_context:
+            return x
         batch = getattr(data, "batch", None)
         if batch is None:
             batch = torch.zeros(x.size(0), dtype=torch.long, device=x.device)

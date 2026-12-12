@@ -1,0 +1,79 @@
+{
+  "model_name": "1_wing_rivets_decals.step",
+  "model_id": "gnn_local_no_geometry_skip_train75_test25_seed123_20261211",
+  "protocol_id": "raw-three-class-cad-v5",
+  "checkpoint_sha256": "a7f9cff8067646fc8ec603061b1af923fa6c2cee178c3ae374104957d3cabd08",
+  "original": {
+    "path": "data\\plane_model\\after_two\\1_wing_rivets_decals.step",
+    "sha256": "825bf8e6ed5bb82a3de5c71265ea7cf78df151e0dbffee663fc067909b196fba",
+    "faces": 9220,
+    "edges": 22382
+  },
+  "original_predictions_sha256": "1e431b8ea4b67210ace93c8c227f5bd02652039d91d17223679a305ec212141e",
+  "rivet_candidates": 26,
+  "original_surface_candidates": 6,
+  "route": "generic",
+  "reconstruction_profile": "generic",
+  "prediction_policy": "softmax argmax only",
+  "detector_sha256": "97b5cf439400ff17a48e6cb4651e40aacd04fa1b5f38fce1c6e9b1cb68e938b3",
+  "operations": [
+    {
+      "returncode": 1,
+      "seconds": 308.62608589999945,
+      "command": [
+        "D:\\projects\\gjy_byproject\\build\\Release\\Detector.exe",
+        "--remove-predicted-rivets",
+        "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\1_wing_rivets_decals.step",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\1\\original.pred.csv",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\1\\1_rivet_removed.step"
+      ],
+      "log": "results\\current_model\\cad\\1\\rivet.log"
+    },
+    {
+      "returncode": 0,
+      "seconds": 62.88265030000002,
+      "command": [
+        "D:\\projects\\gjy_byproject\\build\\Release\\Detector.exe",
+        "--predict",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\1\\1_rivet_removed.step",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\1\\intermediate_features.csv"
+      ],
+      "log": "results\\current_model\\cad\\1\\export.log"
+    },
+    {
+      "returncode": 0,
+      "seconds": 174.82310730000063,
+      "command": [
+        "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+        "D:\\projects\\gjy_byproject\\python\\main.py",
+        "remove-surface-partitions",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\1\\1_rivet_removed.step",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\1\\surface_candidates.csv",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\1\\surface_candidate.step",
+        "--record",
+        "D:\\projects\\gjy_byproject\\results\\current_model\\cad\\1\\partition_removal.json"
+      ],
+      "log": "results\\current_model\\cad\\1\\surface_partition.log"
+    }
+  ],
+  "rivet_failure": true,
+  "rivet_endpoint": {
+    "path": "results\\current_model\\cad\\1\\1_rivet_removed.step",
+    "sha256": "825bf8e6ed5bb82a3de5c71265ea7cf78df151e0dbffee663fc067909b196fba",
+    "faces": 9220,
+    "edges": 22382
+  },
+  "intermediate_predictions_sha256": "f8e993b80ac1fcef63e4368be036b20e17647afb948f964ec9b4845240b248e1",
+  "intermediate_features_sha256": "fa36f01504cb990a53404d4e76f0a997647ef2dd15e602170b3f3c7630c78932",
+  "surface_candidates": 6,
+  "operator_candidates": 6,
+  "operator_predictions_sha256": "f8e993b80ac1fcef63e4368be036b20e17647afb948f964ec9b4845240b248e1",
+  "surface_operation_succeeded": true,
+  "final": {
+    "path": "results\\current_model\\cad\\1\\final.step",
+    "sha256": "9facb19fac365d85387a14fd0ddb4e2a32cc15e90306815500e2e0348b292823",
+    "faces": 9212,
+    "edges": 22329
+  },
+  "complete": true
+}

@@ -33,6 +33,7 @@
 #include <iomanip>
 #include <limits>
 #include <map>
+#include <set>
 #include <sstream>
 
 namespace {
@@ -398,13 +399,17 @@ void FeatureExtractor::ComputeGeometricAttributes(const TopTools_IndexedMapOfSha
         feat.numEdges = edgeCount;
 
         // 鎷撴墤鐗瑰緛鎻愬彇锛氬鎵鹃偦灞?ID
+        TopTools_IndexedMapOfShape visitedEdges;
         TopExp_Explorer edgeExp(face, TopAbs_EDGE);
         for (; edgeExp.More(); edgeExp.Next())
         {
             const TopoDS_Shape &edge = edgeExp.Current();
+            if (visitedEdges.Contains(edge)) continue;
+            visitedEdges.Add(edge);
             if (myEdgeFaceMap.Contains(edge))
             {
                 const TopTools_ListOfShape &neighborFaces = myEdgeFaceMap.FindFromKey(edge);
+                std::set<int> visitedNeighborsOnEdge;
                 TopTools_ListIteratorOfListOfShape it(neighborFaces);
                 for (; it.More(); it.Next())
                 {
@@ -413,6 +418,7 @@ void FeatureExtractor::ComputeGeometricAttributes(const TopTools_IndexedMapOfSha
                     if (!neighborShape.IsSame(face))
                     {
                         int neighborId = faceMap.FindIndex(neighborShape);
+                        if (neighborId <= 0 || !visitedNeighborsOnEdge.insert(neighborId).second) continue;
                         TopoDS_Face neighborFace = TopoDS::Face(neighborShape);
                         TopoDS_Edge sharedEdge = TopoDS::Edge(edge);
 
@@ -425,6 +431,12 @@ void FeatureExtractor::ComputeGeometricAttributes(const TopTools_IndexedMapOfSha
                         else mlEdgeType = 0;
 
                         auto it_nb = std::find(feat.neighborIds.begin(), feat.neighborIds.end(), neighborId);
+                        GProp_GProps sharedEdgeProps;
+                        BRepGProp::LinearProperties(sharedEdge, sharedEdgeProps);
+                        const double edgeLength = std::abs(sharedEdgeProps.Mass());
+                        double dihedralMean = 0.0;
+                        double dihedralStd = 0.0;
+                        ComputeSampledDihedralStats(face, neighborFace, sharedEdge, dihedralMean, dihedralStd);
                         if (it_nb == feat.neighborIds.end())
                         {
                             GProp_GProps neighborAreaProps;
@@ -433,39 +445,42 @@ void FeatureExtractor::ComputeGeometricAttributes(const TopTools_IndexedMapOfSha
 
                             BRepAdaptor_Surface neighborSurface(neighborFace);
 
-                            GProp_GProps sharedEdgeProps;
-                            BRepGProp::LinearProperties(sharedEdge, sharedEdgeProps);
-
-                            double dihedralMean = 0.0;
-                            double dihedralStd = 0.0;
-                            ComputeSampledDihedralStats(
-                                face,
-                                neighborFace,
-                                sharedEdge,
-                                dihedralMean,
-                                dihedralStd
-                            );
-
                             feat.neighborIds.push_back(neighborId);
                             feat.neighborEdgeTypes.push_back(mlEdgeType);
                             feat.neighborAreaRatios.push_back(
                                 neighborArea > 1.0e-12 ? feat.area / neighborArea : 0.0
                             );
                             feat.neighborSurfaceTypes.push_back(neighborSurface.GetType());
-                            feat.sharedEdgeLengths.push_back(sharedEdgeProps.Mass());
+                            feat.sharedEdgeLengths.push_back(edgeLength);
                             feat.neighborDihedralMeans.push_back(dihedralMean);
                             feat.neighborDihedralStds.push_back(dihedralStd);
-                            if (mlEdgeType > 0) {
-                                feat.convexEdgeCount++;
-                            } else if (mlEdgeType < 0) {
-                                feat.concaveEdgeCount++;
-                            } else {
-                                feat.smoothEdgeCount++;
+                        }
+                        else
+                        {
+                            const size_t index = static_cast<size_t>(it_nb - feat.neighborIds.begin());
+                            const double previousLength = feat.sharedEdgeLengths[index];
+                            const double totalLength = previousLength + edgeLength;
+                            if (totalLength > Precision::Confusion()) {
+                                const double previousMean = feat.neighborDihedralMeans[index];
+                                const double previousStd = feat.neighborDihedralStds[index];
+                                const double mean = (previousLength * previousMean + edgeLength * dihedralMean) / totalLength;
+                                // Pool moments by physical arc length, independent of edge subdivision.
+                                const double variance = (previousLength * (previousStd * previousStd + (previousMean - mean) * (previousMean - mean))
+                                    + edgeLength * (dihedralStd * dihedralStd + (dihedralMean - mean) * (dihedralMean - mean))) / totalLength;
+                                feat.neighborDihedralMeans[index] = mean;
+                                feat.neighborDihedralStds[index] = std::sqrt(std::max(0.0, variance));
                             }
+                            feat.sharedEdgeLengths[index] = totalLength;
+                            if (feat.neighborEdgeTypes[index] != mlEdgeType) feat.neighborEdgeTypes[index] = 0;
                         }
                     }
                 }
             }
+        }
+        for (int edgeType : feat.neighborEdgeTypes) {
+            if (edgeType > 0) feat.convexEdgeCount++;
+            else if (edgeType < 0) feat.concaveEdgeCount++;
+            else feat.smoothEdgeCount++;
         }
         myResults.push_back(feat);
     }
@@ -567,17 +582,21 @@ void FeatureExtractor::ComputeGeometricAttributes(const TopTools_IndexedMapOfSha
 
 int FeatureExtractor::IdentifyEdgeType(const TopoDS_Face& f1, const TopoDS_Face& f2, const TopoDS_Edge& e)
 {
+    if (BRep_Tool::Degenerated(e)) return OTHER;
     // 鑾峰彇杈逛笂鐨勪腑闂村弬鏁?
     Standard_Real first, last;
     BRepAdaptor_Curve cAtor(e);
     first = cAtor.FirstParameter();
     last = cAtor.LastParameter();
+    if (!std::isfinite(first) || !std::isfinite(last) ||
+        std::abs(last - first) <= Precision::Confusion()) return OTHER;
     Standard_Real mid = (first + last) / 2.0;
 
     // 鑾峰彇璇ョ偣鍧愭爣
     gp_Pnt pMid;
     gp_Vec vTangent;
     cAtor.D1(mid, pMid, vTangent);
+    if (vTangent.SquareMagnitude() <= Precision::SquareConfusion()) return OTHER;
 
     // 鑾峰彇涓や釜闈㈢殑娉曞悜閲?
     auto getNormalAndRefVec = [&](const TopoDS_Face& f, const TopoDS_Edge& edge, double param, gp_Dir& normal, gp_Vec& binormal) -> bool {
@@ -618,6 +637,7 @@ int FeatureExtractor::IdentifyEdgeType(const TopoDS_Face& f1, const TopoDS_Face&
         if (edgeOri == TopAbs_REVERSED) tVec.Reverse();
         
         binormal = normal.XYZ() ^ tVec.XYZ();
+        if (binormal.SquareMagnitude() <= Precision::SquareConfusion()) return false;
         binormal.Normalize();
         return true;
     };
@@ -662,6 +682,7 @@ bool FeatureExtractor::ComputeSampledDihedralStats(
 {
     meanAngle = 0.0;
     stdAngle = 0.0;
+    if (BRep_Tool::Degenerated(e)) return false;
 
     Standard_Real first = 0.0;
     Standard_Real last = 0.0;

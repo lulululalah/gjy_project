@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-06",
+  "python": "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+  "checks": [
+    {
+      "command": "python -B work/small_feature_review/verify_review.py",
+      "status": "PASS",
+      "corrected_faces": 131,
+      "dataset_aircraft": 25,
+      "dataset_faces": 54891,
+      "csv_json_mismatches": 0
+    },
+    {
+      "command": "python -B python/main.py predict --verify-only",
+      "status": "PASS",
+      "test_faces": 6796,
+      "predictions_and_metrics_unchanged": true
+    },
+    {
+      "command": "python -B -m unittest discover -s python/tests -p test_replay_data.py",
+      "status": "PASS",
+      "tests": 7
+    },
+    {
+      "command": "python -B -m unittest discover -s python/tests -p test_reproduce_runner.py",
+      "status": "PASS",
+      "tests": 5
+    }
+  ],
+  "training_executed": false,
+  "full_dataset_semantic_completeness_certified": false
+}

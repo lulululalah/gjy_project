@@ -1,0 +1,115 @@
+{
+  "status": "PASS",
+  "retired_model": {
+    "dataset_id": "078",
+    "origin": "legacy25",
+    "name": "144-P-80A Shooting Star STP STL_P-80A Shooting Star v1",
+    "model_name": "144-P-80A Shooting Star STP STL_P-80A Shooting Star v1_wing_rivets_decals.step",
+    "step": "plane_model/after_two/144-P-80A Shooting Star STP STL_P-80A Shooting Star v1_wing_rivets_decals.step",
+    "labels": "plane_model/label/144-P-80A Shooting Star STP STL_P-80A Shooting Star v1_wing_rivets_decals.labels.json",
+    "source_step": "plane_model/source/144-P-80A Shooting Star STP STL_P-80A Shooting Star v1.step",
+    "step_sha256": "156ef700918335d987670e20f0d5199f649c457711ad5337d9fc4d7376baa56c",
+    "source_sha256": "47194311500ed5062a84871ff67f781d20292a66fff650e34b3971b39d8e9d05",
+    "labels_sha256": "5a6972b8c177734657f5bd79c5cd62a70921c0f98767b779d13d7b28d38ede74",
+    "face_count": 932,
+    "class_counts": {
+      "0": 712,
+      "2": 142,
+      "1": 78
+    },
+    "source_reference": "Legacy project CAD; source link inventory retained under paper.",
+    "original_labels_sha256": "5a6972b8c177734657f5bd79c5cd62a70921c0f98767b779d13d7b28d38ede74",
+    "features": "features/078.csv",
+    "features_sha256": "80552b19c59a358b9735ea124185110e923ce3deae776139818660159e3eaa46",
+    "faces": 932,
+    "label_binding_verified": true,
+    "extractor_sha256": "6bdcc3a819fdb25a86d28354e3a7d6bb9dcaa5d76c11629a593a64f00cdbb471",
+    "geometry_fingerprint": "ac28b47d0379a6f33b45c9ba5e6eba1404b04be69d2a387070dd23e8e822a0fe",
+    "split": "train",
+    "group_id": "airframe_078"
+  },
+  "reason": "P-80 whole aircraft failed ordinary B-Rep; user requested removal.",
+  "deleted_files": [
+    "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\144-P-80A Shooting Star STP STL_P-80A Shooting Star v1_wing_rivets_decals.step",
+    "D:\\projects\\gjy_byproject\\data\\plane_model\\source\\144-P-80A Shooting Star STP STL_P-80A Shooting Star v1.step",
+    "D:\\projects\\gjy_byproject\\data\\plane_model\\label\\144-P-80A Shooting Star STP STL_P-80A Shooting Star v1_wing_rivets_decals.labels.json"
+  ],
+  "replacement": {
+    "dataset_id": "078",
+    "origin": "replacement",
+    "name": "Airplane - harshaltk (generic twin-engine transport)",
+    "model_name": "aircraft_078_transport.step",
+    "step": "plane_model/after_two/aircraft_078_transport.step",
+    "labels": "plane_model/label/aircraft_078_transport.labels.json",
+    "source_step": "plane_model/source/aircraft_078_transport_source.step",
+    "step_sha256": "13f962431759064551008f4a0b6afdcfd251a04bde5040323cfc19037ffa78ba",
+    "source_sha256": "13f962431759064551008f4a0b6afdcfd251a04bde5040323cfc19037ffa78ba",
+    "labels_sha256": "631c88b6b660e01a821b2ff5bbd13f5251b23b3e7cb85e62454cbf15ed135c9b",
+    "source_id": "harshaltk-airplane-100260",
+    "source_url": "https://3dexport.com/3d-model-airplane-100260",
+    "download_page": "https://downloadfree3d.com/3d-models/aircraft/airplane/airplane/",
+    "source_author": "harshaltk",
+    "source_license": "Download page explicitly permits CAD library use; no CC license claimed. Preserve author credit; no public redistribution permission inferred.",
+    "default_brep_valid": true,
+    "exact_mode_run": false,
+    "geometry_kind": "surface_shells",
+    "solid_count": 0,
+    "shell_count": 54,
+    "face_count": 205,
+    "faces": 205,
+    "class_counts": {
+      "0": 195,
+      "2": 10
+    },
+    "features": "features/078.csv",
+    "features_sha256": "92994f9818428b716d97ba136d624a9fad5c5740ad4d6ae361ce4e5c6bd71a43",
+    "label_binding_verified": true,
+    "extractor_sha256": "6bdcc3a819fdb25a86d28354e3a7d6bb9dcaa5d76c11629a593a64f00cdbb471",
+    "geometry_fingerprint": "c4c3c3c7ae3a1019b1f74a991c03a6869508a38981df8c547b452deca54ef434",
+    "group_id": "airframe_078",
+    "split": "train",
+    "annotation_record": "annotations/replacements/078.json"
+  },
+  "default_brep_valid": true,
+  "exact_mode_run": false,
+  "geometry_modified": false,
+  "native_window_groups": {
+    "cockpit_left": [
+      2,
+      3,
+      4
+    ],
+    "cockpit_front": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "cockpit_right": [
+      14,
+      15,
+      16
+    ]
+  },
+  "window_faces": [
+    2,
+    3,
+    4,
+    7,
+    8,
+    9,
+    10,
+    14,
+    15,
+    16
+  ],
+  "cpp_face_binding_verified": 205,
+  "duplicate_sources_checked": 99,
+  "duplicate_geometry_found": false,
+  "source_geometry_check": "../work/replacement_078_20261209/source_duplicate_check.json",
+  "source_usage_evidence": "DownloadFree3D author credit and CAD library permission; original 3DExport listing identifies STEP.",
+  "split_policy": "Seed 123; whole-aircraft/source/geometry/family groups intact. 60/15/25 total and 14/4/6 retained legacy aircraft. No prior prediction scores used for assignment.",
+  "new_training_performed": false,
+  "protected_assets": 476,
+  "retained_99_assets_unchanged": true
+}

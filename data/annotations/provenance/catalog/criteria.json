@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-08",
+  "basis": "User-selected primary exterior completeness",
+  "user_answer": "主要外形完整：机身、机翼、尾翼及对应动力外形齐全，飞翼和滑翔机按自身构型判断；不要求内部机构",
+  "major_airframe_required": true,
+  "corresponding_propulsion_exterior_required": true,
+  "flying_wing_and_glider_judged_by_own_configuration": true,
+  "internal_mechanisms_required": false,
+  "detailed_small_features_required": false,
+  "exact_brep_required": false,
+  "scope": "Fixed-wing whole-aircraft exteriors, including model-scale and conceptual configurations",
+  "view_filter": "Zero-thickness circular components hidden only in explicitly marked auxiliary views; STEP files unchanged",
+  "limitations": [
+    "Visual part-presence screening is not dimensional or manufacturing-accuracy certification.",
+    "Completeness does not establish absence of interferences or suitability for CFD.",
+    "Model configurations are not necessarily independent aircraft types.",
+    "No feature labels or new train/test assignments are written."
+  ]
+}

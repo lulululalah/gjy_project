@@ -12,7 +12,7 @@
     "lifecycle_stage": "evidence_and_method_revision",
     "review_maturity": "full_manuscript_author_review",
     "target_venue": "Journal of Computational Design and Engineering (provisional)",
-    "active_release": "figure1-high-resolution-20261028",
+    "active_release": "conclusion-contributions-20261212",
     "style_reference": "TOG argument structure; existing manuscript format retained"
   },
   "artifacts": [
@@ -196,7 +196,7 @@
     {
       "id": "current-test-csv",
       "kind": "processed_data",
-      "path_or_reference": "model/final_detection_model/test_9_models_frozen_truth.csv",
+      "path_or_reference": "model/final_detection_model/test_8_models_frozen_truth.csv",
       "scope": [
         "fixed_evaluation_dataset"
       ],
@@ -293,6 +293,39 @@
       ],
       "status": "VERIFIED",
       "last_verified": "2026-10-20"
+    },
+    {
+      "id": "training-duration-20261109",
+      "kind": "verified_primary_evidence",
+      "path_or_reference": "model/final_detection_model/training_record/training_complete.json; training_history.csv; python/recognition/train.py:112-141",
+      "scope": [
+        "99.18018209992442-second original 200-epoch run; timer scope"
+      ],
+      "status": "VERIFIED",
+      "last_verified": "2026-11-09",
+      "note": "Training record model.pth SHA-256 matches active weights; timer includes checkpoint/history export and excludes preprocessing/teacher training."
+    },
+    {
+      "id": "jcde-peer-review-20261109",
+      "kind": "official_journal_instructions",
+      "path_or_reference": "https://apc.jcde.org/pages/open-access-charge#peer-review; https://academic.oup.com/jcde/pages/general-instructions",
+      "scope": [
+        "Single-blind peer review; author anonymisation not required"
+      ],
+      "status": "VERIFIED",
+      "last_verified": "2026-11-09"
+    },
+    {
+      "id": "gmsh-surface-20261212",
+      "kind": "verified_primary_evidence",
+      "path_or_reference": "../../results/gmsh_surface_25_20261212/protocol.json; ../../results/gmsh_surface_25_20261212/verification.json; ../../work/paper_gmsh_revision_20261212/metrics.json",
+      "scope": [
+        "single-pass surface-mesh statistics",
+        "original-derived paired physical controls",
+        "mesh figure counts"
+      ],
+      "status": "VERIFIED",
+      "last_verified": "2026-12-12"
     }
   ],
   "contract": {
@@ -429,7 +462,10 @@
       "universally applicable",
       "lossless simplification",
       "fully automatic validation",
-      "significantly improves"
+      "significantly improves",
+      "intermediate and final",
+      "the same trained model",
+      "endpoint"
     ],
     "preferred_open_compounds": [],
     "allowed_repetitions": [
@@ -461,11 +497,11 @@
     },
     {
       "id": "evaluation-current",
-      "value": "9 aircraft and 34162 faces; known development set",
+      "value": "8 aircraft and 6796 faces",
       "source_id": "current-test-csv",
       "expected_strings": [
-        "nine",
-        "34,162"
+        "eight",
+        "6,796"
       ],
       "scope_roles": [
         "main_manuscript"
@@ -487,7 +523,7 @@
     },
     {
       "id": "training-current",
-      "value": "seed123; 200 epochs; frozen40; encoder base lr2e-5, head1e-3; dropout0.1; batch8/micro1; cached training-only auxiliary logits T2",
+      "value": "seed123; 200 epochs; frozen40; encoder base lr2e-5, head1e-3; dropout0.1; batch8/micro1; cached training-only auxiliary logits T2; only final student stage timed at 99.18018209992442 seconds; total from random initialisation unavailable",
       "source_id": "current-training-assets",
       "expected_strings": [
         "123",
@@ -497,15 +533,19 @@
       ],
       "scope_roles": [
         "main_manuscript"
+      ],
+      "source_ids": [
+        "current-training-assets",
+        "training-duration-20261109"
       ]
     },
     {
       "id": "recognition-current",
-      "value": "Final selections: rivet F1 .9297; cosmetic F1 .8476; 35 and56 missed; background FP203; 34162 original faces",
+      "value": "Final selections on eight aircraft: rivet F1 .9297; cosmetic F1 .8576; 35 and 56 missed; background FP155; 6796 original faces",
       "source_id": "current-eval",
       "expected_strings": [
         "0.9297",
-        "0.8476"
+        "0.8576"
       ],
       "scope_roles": [
         "main_manuscript"
@@ -683,112 +723,38 @@
       "evidence_status": "UNVERIFIED",
       "description": "Source-model provenance, permissions, related-design overlap and teacher historical training scope are not fully established.",
       "required_action": "Complete per-file GrabCAD provenance/version records and confirm original teacher training history; cache itself checked for exactly17 train aircraft."
+    },
+    {
+      "id": "I-training-total-time-20261109",
+      "severity": "S3",
+      "status": "OPEN",
+      "evidence_status": "CONFIRMED",
+      "description": "Requested total training time from random initialisation is unavailable. The 99.18-second record covers final student training only.",
+      "required_action": "Recover or measure upstream teacher/encoder training and auxiliary-target generation, then combine non-overlapping stage durations."
     }
   ],
   "release": {
     "status": "FOR_AUTHOR_REVIEW",
-    "date": "2026-10-21",
-    "scope": "Figure5 layout balance only: same-width aligned stages, horizontal input diagram, regular spacing. Model, scientific content, manuscript prose and caption unchanged.",
+    "date": "2026-12-12",
+    "scope": "Current wide Figure 14/15 layout preserved; obsolete images, manuscript backups and mesh trial data removed.",
     "clean_pdf": "main.pdf",
-    "annotated_pdf": "main_annotated_three_class_20261019.pdf",
-    "change_ledger": "../../work/tog_manuscript_reconstruction_20261020/revision_ledger.json",
-    "review_report": "../../work/figure5_balance_20261021/修改记录.md",
-    "citation_audit": "../../work/abstract_figure5_related_work_20261021/文献核验.md",
+    "change_ledger": "../../work/paper_cleanup_20261212/verification.json",
     "pending_checks": [],
-    "remaining_work": [
-      "Author-supplied metadata and annotations/provenance confirmation",
-      "Independent aircraft and controlled experiments for broader scientific claims"
-    ],
-    "author_instructions_20261020": [
-      "All edits in main.tex",
-      "Marks only in the existing dedicated annotated PDF",
-      "Figure7 frozen; Figures8--10 overview-only",
-      "No B-Rep legality checks or discussion",
-      "No change to current model or experimental values",
-      "Remove Table6 Cosmetic-feature stage / Completed column",
-      "Beautify Figure5 using its native scientific diagram source"
+    "scientific_limits": [
+      "Meshing is auxiliary validation; no industrial, volume-mesh or physics-equivalence acceptance claim.",
+      "Single-run timing subject to execution variability.",
+      "Existing broader study issues remain outside this scoped revision."
     ],
     "completed_checks": [
-      "Main manuscript source and caption unchanged; model dimensions and operations retained in Figure5.",
-      "21-page clean/annotated text identical;43 logical notes/45 highlights and original links preserved.",
-      "Figure5 is on page10; no undefined references or overfull boxes.",
-      "Published clean Figure5 and annotated pages10/11 visually inspected."
-    ],
-    "source_inventory": "../../work/tog_manuscript_reconstruction_20261020/04_模型来源核查.md",
-    "change_entries": 67,
-    "pages": 21,
-    "figures": 11,
-    "tables": 4,
-    "verification": "../../work/figure5_balance_20261021/verification.json",
-    "annotation_manifest": "../../work/figure5_balance_20261021/annotation_manifest.json",
-    "source_sha256": "b60ec1c10b1020edb7ca4bbf6703bbca5f28c5cbca0aabc45bf91ba3a25c4625",
-    "clean_sha256": "e6529b7d70d1eb4b6b2687013f4ca2bd39233c70ee04087f4ff9da2663eaa8c8",
-    "annotated_sha256": "936cf9789a27afa46bc435e47e4fa48ca46e5ec9cbe5baf26fa3664b1dcefda4",
-    "annotated_pdf_status": "CURRENT_COMPARISON_TO_MAIN11",
-    "annotation_manifest_scope": "Current manuscript versus main(11).pdf;43 logical notes/45 highlights. QEM removal explained beside the retained paired-mesh discussion.",
-    "figure_table_locations": {
-      "fig:gulfstream_target_examples": {
-        "number": "1",
-        "page": 2
-      },
-      "fig:brep_preliminary": {
-        "number": "2",
-        "page": 6
-      },
-      "fig:face_graph_preliminary": {
-        "number": "3",
-        "page": 6
-      },
-      "fig:face_graph_attributes": {
-        "number": "4",
-        "page": 8
-      },
-      "tab:node_attribute_groups": {
-        "number": "1",
-        "page": 9
-      },
-      "fig:three_class_gnn": {
-        "number": "5",
-        "page": 10
-      },
-      "fig:geometry_protocol": {
-        "number": "6",
-        "page": 13
-      },
-      "tab:data_composition": {
-        "number": "2",
-        "page": 14
-      },
-      "tab:e1_class_metrics": {
-        "number": "3",
-        "page": 15
-      },
-      "fig:e2_rivet_examples": {
-        "number": "7",
-        "page": 16
-      },
-      "fig:e2_window_examples": {
-        "number": "8",
-        "page": 16
-      },
-      "fig:e2_window_cessna": {
-        "number": "9",
-        "page": 16
-      },
-      "fig:e2_decal_109": {
-        "number": "10",
-        "page": 17
-      },
-      "fig:e3_mesh_schematic": {
-        "number": "11",
-        "page": 18
-      },
-      "tab:e3_mesh": {
-        "number": "4",
-        "page": 19
-      }
-    },
-    "previous_verification": "../../work/discussion_sentence_removal_20261021/verification.json"
+      "Native mesh triangle arrays unchanged; stroke only rendering verified.",
+      "All seven aircraft and all 56 image panels retained; paired crops remove white pixels only.",
+      "Scientific paragraphs, equations, table data and figure labels preserved; captions describe the revised layout.",
+      "Compiled and visually inspected pages 26--31; 33-page PDF; pages 27 and 29 filled.",
+      "Published PDF matches inspected build and current dependency hashes.",
+      "Current 139 images and 18 TeX sources retain their pre-cleanup hashes.",
+      "Paper rebuild passed after deleting obsolete assets; native Gmsh viewer reopened a retained mesh.",
+      "Source STEP and current training/model data excluded from deletion; current raw Gmsh results preserved."
+    ]
   },
   "decisions": [
     {
@@ -808,6 +774,22 @@
       "authority": "Explicit numbered comments and asynchronous confirmation of five node groups plus one edge group",
       "decision": "Move combined input overview to4.3; remove appendices and candidate-count table; omit raw-score comparison; retain final metrics scope once and model-selection scope once in Discussion; regenerate comparison annotations.",
       "supersedes": "Old appendix/candidate-table presentation and previous no-annotation instruction"
+    },
+    {
+      "id": "D-author-comments-20261109",
+      "authority": "Author instructions in this chat on 2026-11-09",
+      "decision": "Add Introduction roadmap; clarify paired original/simplified B-Reps; report measured training duration; distinguish Figure 6 panels from stages; bound Figure 5 width; compress Discussion into Results and Conclusions. Remove standalone Section 7; original Section 8 becomes Section 7."
+    },
+    {
+      "id": "D-training-time-scope-20261109",
+      "authority": "Explicit author correction in this chat",
+      "decision": "Report total training time from zero, including required upstream stages; do not substitute final fine-tuning duration or estimate missing stages."
+    },
+    {
+      "id": "D-remove-idea-a-restore-baseline-20261109",
+      "authority": "Explicit author request, including confirmation to delete source CAD.",
+      "decision": "Restore initial GNN and remove later precision experiments. Remove Air Plane Idea A from the current cohort and CAD assets; retain unchanged model weights and eight other cases. Recompute aggregates from retained predictions and measurements.",
+      "supersedes": "The previous nine-aircraft cohort and precision-modification experiments."
     }
   ],
   "post_release_cleanup_20261020": {
@@ -1474,5 +1456,940 @@
     ],
     "verification": "../../work/orcid_update_20261029/corresponding_only_verification.json",
     "submission_ready": false
+  },
+  "author_revision_20261109": {
+    "status": "COMPLETED_FOR_AUTHOR_REVIEW",
+    "training_seconds": 99.18018209992442,
+    "training_epochs": 200,
+    "figure5_width": "0.97\\linewidth with explicit full bounding box",
+    "figure6_notation": "(A)--(C): panels; I--III: processing stages",
+    "section_mapping": "Old Discussion compressed into Section 6 and old Section 8; Conclusions renumbered 7.",
+    "peer_review": "single-blind; author details retained",
+    "evidence_and_metrics_unchanged": true,
+    "remaining_issues": "Existing open study/submission issues retained; this is an author revision, not submission certification.",
+    "verification": "../../work/paper_revision_20261109/verification.json",
+    "training_time_scope": "Student-stage duration only; superseded as the requested timing metric by full-training-time-accounting-20261109."
+  },
+  "training_time_accounting_20261109": {
+    "authority": "Author explicitly requests total time from random initialisation, including upstream training and teacher-output generation.",
+    "status": "INCOMPLETE_UPSTREAM_TIMINGS_UNAVAILABLE",
+    "total_training_seconds": null,
+    "measured_student_stage_seconds": 99.18018209992442,
+    "missing_stages": [
+      "Training needed to produce teacher and initial encoder",
+      "Generation of cached auxiliary targets"
+    ],
+    "accounting": "Count shared upstream training once; exclude discarded experiments from the time for a single reproducible training chain.",
+    "sources": [
+      "model/final_detection_model/training_record/training_complete.json",
+      "model/final_detection_model/training_assets/manifest.json",
+      "work/current_three_class_cleanup_20261019/deletion_manifest.json",
+      "model/final_detection_model/CHANGELOG_20261019.md"
+    ],
+    "manuscript_action": "Remove stage-only 99.18-second value; disclose unavailable full training time.",
+    "new_training_performed": false,
+    "required_action": "Recover verified upstream timings or rerun the complete original training chain with timing; cache-based retraining is insufficient."
+  },
+  "model_exclusion_20261109": {
+    "test_aircraft": 8,
+    "test_faces": 6796,
+    "model_weights_unchanged": true,
+    "final_cosmetic_f1": 0.8575518969219756,
+    "mean_triangle_reduction": 22.995063872894786,
+    "mean_meshing_time_reduction": 40.686723593426635
+  },
+  "figure_revision_20261210": {
+    "authority": "Direct author request: remove original Figure 7; separate Figure 8(E); expand complex cases in Figures 9/13/14; omit Figure 9 score labels.",
+    "status": "COMPLETED_FOR_AUTHOR_REVIEW",
+    "numbered_figures": {
+      "recognition": 7,
+      "boundary_invariance": 8,
+      "complex_gallery": 9,
+      "expanded_cad": 13,
+      "expanded_mesh": 14
+    },
+    "current_recognition_bundle": "../../model/final_detection_model/manifest.json",
+    "current_model_id": "gnn_boundary_invariant_train75_test25_seed123_20261210",
+    "gallery_cases": 12,
+    "cad_comparison_cases": 6,
+    "mesh_comparison_cases": 7,
+    "quantitative_scope": "Existing pooled recognition metrics and retained eight-case mesh/timing aggregate unchanged. Two supplementary current-model CAD cases are excluded from the retained timing aggregate.",
+    "figure_sources": "../../work/paper_figure_revision_20261210/expanded_mesh_records.json",
+    "preserved": "Model weights, data, labels, bibliography, author metadata, and submission files.",
+    "historical_state_note": "The older model facts, locks and release notes below describe the 2026-11-09 release; current recognition facts are defined by the current bundle and this scoped revision.",
+    "manuscript_sha256": "26b60742e005ba79ac60dccc7d8a2e5a67b857c356628c785e70089e2b080ec9",
+    "submission_ready": false,
+    "verification": "../../work/paper_figure_revision_20261210/verification.json",
+    "pdf_sha256": "fe6a09921e8eaf336fdd9c732fd18a5f2bb26d626786a8169b4076435b290779",
+    "pdf_pages": 33,
+    "supplementary_case_outcomes_superseded_by": "cosmetic_partition_removal_20261210"
+  },
+  "historical_release_20261109": {
+    "status": "FOR_AUTHOR_REVIEW",
+    "date": "2026-11-09",
+    "scope": "Author revision: Introduction roadmap, original/simplified B-Rep terminology, training duration, Figure 5 width, Figure 6 labels, Discussion redistribution. Corrected training-time scope: full time from zero is unavailable; stage-only duration removed. Restored baseline GNN and retired one aircraft; eight-case aggregates synchronised.",
+    "clean_pdf": "main.pdf",
+    "annotated_pdf": null,
+    "change_ledger": "../../work/restore_baseline_remove_idea_a_20261109/verification.json",
+    "review_report": "../submission_notes/修改说明.txt",
+    "citation_audit": "../../work/abstract_figure5_related_work_20261021/文献核验.md",
+    "pending_checks": [
+      "Recover or measure complete training time from random initialisation."
+    ],
+    "remaining_work": [
+      "Author-supplied metadata and annotations/provenance confirmation",
+      "Independent aircraft and controlled experiments for broader scientific claims"
+    ],
+    "author_instructions_20261020": [
+      "All edits in main.tex",
+      "Marks only in the existing dedicated annotated PDF",
+      "Figure7 frozen; Figures8--10 overview-only",
+      "No B-Rep legality checks or discussion",
+      "No change to current model or experimental values",
+      "Remove Table6 Cosmetic-feature stage / Completed column",
+      "Beautify Figure5 using its native scientific diagram source"
+    ],
+    "completed_checks": [
+      "Recompiled with latexmk; no overfull boxes or undefined references/citations.",
+      "Exact changed paragraphs audited against active terminology/style profile; no findings.",
+      "Tables, equations, citation keys, bibliography and author metadata unchanged.",
+      "Figure 5 width and Figure 6 labels visually checked; conclusion no longer interrupted by Figure 11.",
+      "Original 200-epoch training record hash matches active model weights.",
+      "Removed 99.18-second student-stage timing from main text; explicit full-time evidence gap retained.",
+      "Eight-aircraft subset and final-selection summaries independently recalculated; weights unchanged.",
+      "Baseline GNN restored byte-for-byte from the first scratch-run snapshot; 17 related tests passed.",
+      "Manuscript recompiled; changed pages and native Word submission documents visually inspected."
+    ],
+    "source_inventory": "../../work/tog_manuscript_reconstruction_20261020/04_模型来源核查.md",
+    "change_entries": 67,
+    "pages": 23,
+    "figures": 11,
+    "tables": 4,
+    "verification": "../../work/full_training_time_20261109/verification.json",
+    "annotation_manifest": null,
+    "source_sha256": "63ee1a21f5d2ef7a35c5328dce08df38f448e7a5b48c6bc9dd628d0c59243c53",
+    "clean_sha256": "cf847e9617e796054372b2ab506e1793cf49beb04573b4d66d0c0b96a7e30c79",
+    "annotated_sha256": null,
+    "annotated_pdf_status": "HISTORICAL_NOT_UPDATED_FOR_THIS_REVISION",
+    "annotation_manifest_scope": "Historical annotation records remain in prior revision entries.",
+    "figure_table_locations": {
+      "fig:gulfstream_target_examples": {
+        "number": "1",
+        "page": 3
+      },
+      "fig:brep_preliminary": {
+        "number": "2",
+        "page": 7
+      },
+      "fig:face_graph_preliminary": {
+        "number": "3",
+        "page": 7
+      },
+      "fig:face_graph_attributes": {
+        "number": "4",
+        "page": 9
+      },
+      "tab:node_attribute_groups": {
+        "number": "1",
+        "page": 9
+      },
+      "fig:three_class_gnn": {
+        "number": "5",
+        "page": 10
+      },
+      "fig:geometry_protocol": {
+        "number": "6",
+        "page": 14
+      },
+      "tab:data_composition": {
+        "number": "2",
+        "page": 14
+      },
+      "tab:e1_class_metrics": {
+        "number": "3",
+        "page": 16
+      },
+      "fig:e2_rivet_examples": {
+        "number": "7",
+        "page": 17
+      },
+      "fig:e2_window_examples": {
+        "number": "8",
+        "page": 17
+      },
+      "fig:e2_window_cessna": {
+        "number": "9",
+        "page": 17
+      },
+      "fig:e2_decal_109": {
+        "number": "10",
+        "page": 18
+      },
+      "fig:e3_mesh_schematic": {
+        "number": "11",
+        "page": 20
+      },
+      "tab:e3_mesh": {
+        "number": "4",
+        "page": 19
+      }
+    },
+    "previous_verification": "../../work/paper_revision_20261109/verification.json"
+  },
+  "uniform_style_20261210": {
+    "authority": "Direct author request: all images retain consistent aircraft form and colouring.",
+    "status": "COMPLETED_FOR_AUTHOR_REVIEW",
+    "style_manifest": "figures/unified_20261210/style_manifest.json",
+    "verification": "../../work/paper_style_20261210/verification.json",
+    "manuscript_sha256": "b597280c534f288bc61c300f81b8cd3cd9f636e9bcd79d1d9f021a80a4652ae2",
+    "pdf_sha256": "825ae90f2056ff783aa526e80a7d70bab0778e375f8b7f8f3a1eb265a665fac6",
+    "pdf_pages": 33,
+    "aircraft_images": 118,
+    "body_opacity": 1,
+    "palette": {
+      "body": "grey",
+      "rivet": "blue",
+      "cosmetic": "orange",
+      "missed_target": "magenta",
+      "background_false_positive": "purple"
+    },
+    "camera_policy": "Same aircraft uses consistent orientation; processing pairs retain matched cameras and scale. Unchanged rejected outputs use exactly identical colouring.",
+    "scope": "Native B-Reps and meshes re-rendered where recorded geometry is available. Remaining preserved snapshots use footprint-preserving colour mapping. Abstract graph/topology diagrams retain face-identity colours.",
+    "current_author_request_supersedes_earlier_transparent_background_preference": true,
+    "data_labels_weights_and_experimental_values_modified": false,
+    "submission_ready": false,
+    "superseded_by": "cosmetic_partition_removal_20261210"
+  },
+  "cosmetic_partition_removal_20261210": {
+    "authority": "Direct author instruction to remove the illustrated features rather than retain failed edits.",
+    "status": "COMPLETED_FOR_AUTHOR_REVIEW",
+    "verification": "../../work/decal_removal_20261210/verification.json",
+    "cases": {
+      "036": {
+        "step": "results\\paper_figure_cases_20261210\\cad\\aircraft_036_windows\\final.step",
+        "input_sha256": "ca42137d9cca28132048c0da401ac131486564096ea3c3ecd67bc876243516b7",
+        "output_sha256": "9abcdad6fc77999a94264e43791e20319670ab25c2e18ecd4f6fa836b5262b12",
+        "removed_cosmetic_faces": 16,
+        "before": {
+          "faces": 1044,
+          "nodes": 60692,
+          "triangles": 97218,
+          "linear_deflection": 4.882701287039209,
+          "mesh_decimated": false
+        },
+        "after": {
+          "faces": 1028,
+          "nodes": 59364,
+          "triangles": 95866,
+          "linear_deflection": 4.882701287039209,
+          "mesh_decimated": false
+        },
+        "ordinary_brep_valid": true,
+        "exported_step_readback_valid": true,
+        "untouched_native_faces_preserved": 1026,
+        "maximum_relative_closed_solid_volume_change": 2.5145451390025364e-13,
+        "maximum_support_distance": 4.273475981156594e-12,
+        "rivet_geometry_retained": true
+      },
+      "079": {
+        "step": "results\\paper_figure_cases_20261210\\cad\\1\\final.step",
+        "input_sha256": "825bf8e6ed5bb82a3de5c71265ea7cf78df151e0dbffee663fc067909b196fba",
+        "output_sha256": "9d633b968575b1875c9c4b1ca450b296e91c57e225600e45033e3e40372e5997",
+        "removed_cosmetic_faces": 8,
+        "before": {
+          "faces": 9220,
+          "nodes": 173380,
+          "triangles": 195034,
+          "linear_deflection": 0.6283586098032437,
+          "mesh_decimated": false
+        },
+        "after": {
+          "faces": 9212,
+          "nodes": 173220,
+          "triangles": 194887,
+          "linear_deflection": 0.6283586098032437,
+          "mesh_decimated": false
+        },
+        "ordinary_brep_valid": true,
+        "exported_step_readback_valid": true,
+        "untouched_native_faces_preserved": 9208,
+        "maximum_relative_closed_solid_volume_change": 2.8401449759385446e-06,
+        "maximum_support_distance": 6.134817546566744e-10,
+        "rivet_geometry_retained": true
+      }
+    },
+    "manuscript_sha256": "c916c3150e8b706347e1190b340156a013f6b57d65873d3d1bc9935591f07247",
+    "pdf_sha256": "425839489732b69e1af81fe43bc1d2d7ea2366f3f7789022eb6e5906a4d52e57",
+    "pdf_pages": 35,
+    "preserved": "Current recognition model, predictions, data, labels, other CAD endpoints, prior eight-case aggregate, and concurrent manuscript corrections.",
+    "limitation": "Rivet removal remains unsuccessful for these two cases; outputs remove cosmetic partitions only.",
+    "submission_ready": false,
+    "presentation_release_superseded_by": "gallery_abc_replacement_20261210"
+  },
+  "gallery_abc_replacement_20261210": {
+    "authority": "Author requested replacing Figure 9 panels A-C with cases without prominent misses.",
+    "status": "COMPLETED_FOR_AUTHOR_REVIEW",
+    "panels": {
+      "A": {
+        "dataset_id": "019",
+        "name": "Convair F-102A",
+        "faces": 326,
+        "missed": 0,
+        "false_positive": 0,
+        "step_sha256": "a69b9a5d31136f745e357bf5e077ba976cf5483ac7a042f946ac540f8fddbac4"
+      },
+      "B": {
+        "dataset_id": "046",
+        "name": "Lockheed L-1011 baseline for 30mm edf",
+        "faces": 294,
+        "missed": 0,
+        "false_positive": 0,
+        "step_sha256": "60cae5323fa686a8f1e0371c4bc94a0fe86bdd9f84b7f56afed4b01674563fa8"
+      },
+      "C": {
+        "dataset_id": "031",
+        "name": "Embraer EMB-710C Carioca",
+        "faces": 218,
+        "missed": 0,
+        "false_positive": 0,
+        "step_sha256": "b8db39a9003fea30db989cd26e32b7ff1e58702be8b672a8f9daf8911e080cf1"
+      }
+    },
+    "verification": "../../work/gallery_replacement_20261210/verification.json",
+    "manuscript_sha256": "61b1b072342ee5b3b1dbb1f259f20e3a4c32e4fad680663b54771aab37e32889",
+    "pdf_sha256": "e584513e77e7c46c2b2c536da85b09466866804637ac86f238989f4898ace14b",
+    "pdf_pages": 35,
+    "remaining_nine_panels_preserved": true,
+    "metrics_and_geometry_modified": false,
+    "submission_ready": false,
+    "panel_A_superseded_by": "gallery_nonfighter_A_20261210"
+  },
+  "gallery_nonfighter_A_20261210": {
+    "authority": "Author requested replacing the fighter in panel A with another aircraft.",
+    "status": "COMPLETED_FOR_AUTHOR_REVIEW",
+    "selection": {
+      "dataset_id": "014",
+      "display_name": "C-300 Transport",
+      "source_name": "C-300  Avion de Transporte",
+      "faces": 124,
+      "missed": 0,
+      "false_positive": 0,
+      "gallery_ids": [
+        "014",
+        "046",
+        "031",
+        "036",
+        "027",
+        "029",
+        "069",
+        "030",
+        "075",
+        "094",
+        "039",
+        "095"
+      ],
+      "panels_B_to_L_preserved": true,
+      "predictions_sha256": "4bc9374feb1888e9b8533017033a88d57db4163dc6498e491b3ad103031ea513"
+    },
+    "verification": "../../work/gallery_nonfighter_20261210/verification.json",
+    "manuscript_sha256": "eba7bc00cb5a603fe87c9f5dcee099735e8cde45c3c0cb20e5b1a361a70c6805",
+    "pdf_sha256": "3a23d34b8f6680cdb43eca07ac638a417344bf7f625556637e0f500c215de4a2",
+    "pdf_pages": 35,
+    "submission_ready": false
+  },
+  "paper_layout_20261211": {
+    "authority": "Author requested improving the current manuscript figure layout while preserving established aircraft shape and colouring.",
+    "status": "COMPLETED_FOR_AUTHOR_REVIEW",
+    "supersedes_presentation_release": "gallery-nonfighter-A-20261210",
+    "scope": "Figure sizing, pure-white-margin cropping, panel alignment, caption spacing and pagination only.",
+    "verification": "../../work/paper_layout_20261211/verification.json",
+    "crop_manifest": "figures/layout_manifest.json",
+    "manuscript_sha256": "e17f8e6bf0efbb902410b5fa9014f59b9be044ab87cdfb3cf42aa7119db38880",
+    "pdf_sha256": "4df198b05673c10370c60a1b0dd0a4f8f343f87e264d331319c8325c60f17c4a",
+    "baseline_pages": 35,
+    "pdf_pages": 33,
+    "lossless_overview_crops": 52,
+    "figure_13_rows_per_page": [
+      3,
+      3
+    ],
+    "figure_14_rows_per_page": [
+      3,
+      4
+    ],
+    "scientific_content_geometry_predictions_and_model_unchanged": true,
+    "prior_scientific_limitations_and_submission_items_remain_applicable": true,
+    "submission_ready": false
+  },
+  "figure9_prune_two_panels_20261211": {
+    "authority": "Author requested removing the pictured Tu-22M3 and Avion Leger examples from Figure 9.",
+    "status": "COMPLETED_FOR_AUTHOR_REVIEW",
+    "supersedes_presentation_release": "paper-layout-20261211",
+    "removed_gallery_ids": [
+      "069",
+      "075"
+    ],
+    "retained_gallery_ids": [
+      "014",
+      "046",
+      "031",
+      "036",
+      "027",
+      "029",
+      "030",
+      "094",
+      "039",
+      "095"
+    ],
+    "gallery_panels": 10,
+    "dataset_and_predictions_modified": false,
+    "verification": "../../work/figure9_prune_20261211/verification.json",
+    "manuscript_sha256": "a171debb8aaf77e55d02a374aa41d67159938438c7a71508bd5e1b7a7517995d",
+    "pdf_sha256": "b541509c0eeb741d7c6077e25c848ee469e3a85fbeffb20db43e7a252c241640",
+    "pdf_pages": 33,
+    "prior_scientific_limitations_and_submission_items_remain_applicable": true,
+    "submission_ready": false
+  },
+  "uniform_figure14_panel_size_20261211": {
+    "authority": "Author requested consistent image sizes using Figure 14 as the size reference and shrinking earlier oversized figures.",
+    "status": "COMPLETED_FOR_AUTHOR_REVIEW",
+    "supersedes_presentation_release": "figure9-prune-two-panels-20261211",
+    "aircraft_viewport_mm": [
+      37,
+      20
+    ],
+    "aspect_ratios_preserved": true,
+    "figure_14_sources_unchanged": true,
+    "conceptual_diagrams_max_width_fraction": 0.8,
+    "body_text_scientific_numbers_native_rasters_and_colours_unchanged": true,
+    "figure_10_caption_updated_for_upper_original_and_lower_processed_rows": true,
+    "figure_9_gallery_ids": [
+      "014",
+      "046",
+      "031",
+      "036",
+      "027",
+      "029",
+      "030",
+      "094",
+      "039",
+      "095"
+    ],
+    "verification": "../../work/uniform_panel_size_20261211/verification.json",
+    "manuscript_sha256": "bb93fe8a4feb8bf0ef0b50c620f8a9986d641eab1a7605c46d444461ec2f43f6",
+    "pdf_sha256": "0c188f261395f2788514cc53ca05e3254b0c18accea1dc537cbb4ed24c574e94",
+    "pdf_pages": 31,
+    "prior_scientific_limitations_and_submission_items_remain_applicable": true,
+    "submission_ready": false
+  },
+  "figure13_complete_cells_20261211": {
+    "authority": "Author requested no empty cells in the two Figure 13 comparison panels.",
+    "status": "COMPLETED_FOR_AUTHOR_REVIEW",
+    "supersedes_presentation_release": "uniform-figure14-panel-size-20261211",
+    "completed_models": [
+      "Airplane body",
+      "109 Standard E-1"
+    ],
+    "cells_per_row": 4,
+    "empty_cells": 0,
+    "image_viewport_mm": [
+      37,
+      20
+    ],
+    "geometry_model_predictions_and_dataset_modified": false,
+    "verification": "../../work/figure13_complete_cells_20261211/verification.json",
+    "render_manifest": "figures/figure13_details_20261211/detail_manifest.json",
+    "manuscript_sha256": "fd2192f99ab43ac54918f686981deff3510cd1d2dea49e2e9a824e7ce9451aa8",
+    "pdf_sha256": "3dac7ec9d13f423c2faa130afaa63fdc782e35290bf29cee368552e8536dc9bb",
+    "pdf_pages": 31,
+    "prior_scientific_limitations_remain_applicable": true,
+    "submission_ready": false
+  },
+  "four_figure_refinement_20261211": {
+    "authority": "Author requested polishing Figure 5, enlarging Figure 10 left overviews, adding two Figure 9 examples to complete four-image rows, and widening Figure 13E third detail.",
+    "status": "COMPLETED_FOR_AUTHOR_REVIEW",
+    "supersedes_presentation_release": "figure13-complete-cells-20261211",
+    "figure5_architecture_unchanged": true,
+    "figure10_overview_viewport_mm": [
+      43,
+      29
+    ],
+    "figure9_gallery_ids": [
+      "014",
+      "046",
+      "031",
+      "036",
+      "027",
+      "029",
+      "030",
+      "094",
+      "039",
+      "095",
+      "059",
+      "083"
+    ],
+    "figure9_rows": [
+      4,
+      4,
+      4
+    ],
+    "figure13E_matched_camera_scale_factor": 1.65,
+    "verification": "../../work/figure_refinement_20261211/verification.json",
+    "render_manifest": "figures/refinement_20261211/refinement_manifest.json",
+    "geometry_model_predictions_and_dataset_modified": false,
+    "manuscript_sha256": "d6f9d8eaa903d94e9c96250233da8e85de5aef272d79076d471ae3b113f5fada",
+    "pdf_sha256": "971129f65d70e54c8bd9ab67e42c7ef89d18951ae2089c066560fab16c13fffb",
+    "pdf_pages": 31,
+    "prior_scientific_limitations_remain_applicable": true,
+    "submission_ready": false
+  },
+  "figure5_remove_connector_20261211": {
+    "authority": "Author marked the long Figure 5 connector and requested removing it.",
+    "status": "COMPLETED_FOR_AUTHOR_REVIEW",
+    "supersedes_presentation_release": "four-figure-refinement-20261211",
+    "verification": "../../work/figure5_remove_connector_20261211/verification.json",
+    "figure5_sha256": "04daf609f850614ad21aa1b2e0fcc6edd6e6e758cedfe84c104e1d415e38647a",
+    "manuscript_sha256": "d6f9d8eaa903d94e9c96250233da8e85de5aef272d79076d471ae3b113f5fada",
+    "pdf_sha256": "8c63b6eba2769e46f2a1faaed87f79ad7d6b06a8b0b4f366597c42d4c62879cf",
+    "pdf_pages": 31,
+    "remaining_figure_content_unchanged": true,
+    "submission_ready": false
+  },
+  "figure5_reference_redraw_bright_20261211": {
+    "authority": "Author requested redrawing Figure 5 with less decorative AI-like styling, bright colours, and the supplied branch-and-feature-stack reference layout.",
+    "status": "COMPLETED_FOR_AUTHOR_REVIEW",
+    "supersedes_presentation_release": "figure5-remove-connector-20261211",
+    "verification": "../../work/figure5_redraw_bright_20261211/verification.json",
+    "figure5_sha256": "df47ce99a7579f5a4074c75dbe3e752ad7e793ffe5fc58a02c0714b33d4eed76",
+    "manuscript_sha256": "c74278e195a85799eb15f57efc3484a8dcfa4e2c1eae3234750168657e9d072e",
+    "pdf_sha256": "f2bf97fcbfa31b8e53747e164023d5256da29241b6f0c23793936783b5ee3904",
+    "pdf_pages": 31,
+    "main_text_and_native_aircraft_images_unchanged": true,
+    "network_architecture_and_model_data_unchanged": true,
+    "submission_ready": false
+  },
+  "cad_light_palette_20261211": {
+    "authority": "Author requested CAD highlights only slightly less vivid than the originals, preserving brightness rather than using a dark muted palette.",
+    "status": "COMPLETED_FOR_AUTHOR_REVIEW",
+    "supersedes_presentation_release": "figure5-reference-redraw-bright-20261211",
+    "annotation_saturation_factor": 0.8,
+    "annotation_value_factor": 0.98,
+    "palette": {
+      "rivet": "#3C76E6",
+      "cosmetic": "#F0A042"
+    },
+    "changed_annotation_assets": 55,
+    "original_assets_retained": 68,
+    "all_original_rasters_preserved": true,
+    "all_non_annotation_pixels_unchanged": true,
+    "figure5_process_module_colours_unchanged": true,
+    "geometry_models_labels_and_data_unchanged": true,
+    "verification": "../../work/cad_muted_palette_20261211/verification.json",
+    "palette_manifest": "figures/muted_cad_20261211/palette_manifest.json",
+    "manuscript_sha256": "c74278e195a85799eb15f57efc3484a8dcfa4e2c1eae3234750168657e9d072e",
+    "pdf_sha256": "f80f69f299b153d38ea580f00413424bbac80e2b20bf34243187226df0bad8bb",
+    "pdf_pages": 31,
+    "prior_scientific_limitations_remain_applicable": true,
+    "submission_ready": false
+  },
+  "figure10_overview_dominant_20261211": {
+    "authority": "Author requested larger proportional space for the Figure 10 left overview and smaller remaining images.",
+    "status": "COMPLETED_FOR_AUTHOR_REVIEW",
+    "supersedes_presentation_release": "cad-light-palette-20261211",
+    "overview_column_mm": 70,
+    "overview_viewport_mm": [
+      68,
+      36
+    ],
+    "detail_viewport_mm": [
+      27,
+      16
+    ],
+    "approved_light_palette_preserved": true,
+    "geometry_models_labels_and_data_modified": false,
+    "verification": "../../work/figure10_overview_dominant_20261211/verification.json",
+    "crop_manifest": "figures/figure10_overview_20261211/crop_manifest.json",
+    "manuscript_sha256": "c74278e195a85799eb15f57efc3484a8dcfa4e2c1eae3234750168657e9d072e",
+    "pdf_sha256": "fb72d1cc3d497358c7803f1b4ad2b7a13899934f53c6f0fc0d0a6d876425ace7",
+    "pdf_pages": 31,
+    "submission_ready": false
+  },
+  "paper_cleanup_20261211": {
+    "authority": "Author requested deleting old pictures and unused material.",
+    "status": "COMPLETED",
+    "cleanup_record": "../../work/paper_cleanup_20261211.json",
+    "recycled_files": 1367,
+    "removed_workspace_bytes": 448981740,
+    "current_figure_assets_retained": 124,
+    "active_release_unchanged": "figure10-overview-dominant-20261211",
+    "manuscript_and_pdf_unchanged": true,
+    "geometry_models_labels_and_experiment_records_preserved": true,
+    "provenance_retention_note": "Raster paths in historical manifests may refer to recycled intermediate or superseded images. Current manuscript-linked assets and native STEP, camera and experiment records are retained.",
+    "build_verified": true
+  },
+  "figure5_skill_redraw_20261211": {
+    "authority": "Author requested finding a drawing skill and redrawing Figure5.",
+    "status": "COMPLETED_FOR_AUTHOR_REVIEW",
+    "supersedes_presentation_release": "figure10-overview-dominant-20261211",
+    "skill": "https://github.com/plbbl/academic-diagram-skill",
+    "editable_source": "figures/fig_three_class_gnn_architecture.tex",
+    "vector_pdf": "figures/fig5_network_overview.pdf",
+    "preview": "figures/fig5_network_overview.png",
+    "pdf_page": 13,
+    "pdf_pages": 31,
+    "verification": "../../work/figure5_redraw_20261211/verification.json",
+    "main_tex_caption_model_data_and_other_figure_assets_unchanged": true,
+    "broader_manuscript_release_not_certified": true,
+    "legacy_manuscript_audit_blockers": 7,
+    "legacy_state_note": "The state audit contains historical25-model facts and unresolved global issues. This surface-only visual edit uses current code, model metadata and Methods as architecture authority and does not resolve or certify those global issues.",
+    "vector_diagram_preserved": true,
+    "embedded_native_raster_count": 2,
+    "edge_bus_label": "Encoded edge attributes: each NNConv has its own learned filter MLP."
+  },
+  "figure5_reference_colours_20261211": {
+    "authority": "Author said the previous colours were too dark and requested imitating the supplied reference.",
+    "status": "COMPLETED_FOR_AUTHOR_REVIEW",
+    "supersedes_presentation_release": "figure5-academic-diagram-redraw-20261211",
+    "source": "figures/fig_three_class_gnn_architecture.tex",
+    "preview": "figures/fig5_network_overview.png",
+    "vector_pdf": "figures/fig5_network_overview.pdf",
+    "palette": {
+      "blue": "#BDE2F4",
+      "peach": "#F7C5B7",
+      "yellow": "#FFF0AA",
+      "violet": "#DAC9EF",
+      "green": "#CDEDD2",
+      "branch": "#EEE8F7"
+    },
+    "feature_slab_glyphs": "Visual feature-stack treatment; no added network layers.",
+    "pdf_page": 13,
+    "pdf_pages": 31,
+    "main_tex_caption_data_model_and_native_cad_colours_unchanged": true,
+    "visual_checks": [
+      "Inspected full standalone preview and embedded page13.",
+      "Headers, front slabs, residual additions, edge inputs, raw skip and classifier have no clipping or obscured labels.",
+      "Published figure pixels match the independently compiled manuscript page."
+    ],
+    "verification": "../../work/figure5_redraw_20261211/verification.json",
+    "submission_ready": false
+  },
+  "figure5_arrow_alignment_20261211": {
+    "authority": "Author asked what the green branch contains and flagged skewed classifier arrows.",
+    "status": "COMPLETED_FOR_AUTHOR_REVIEW",
+    "supersedes_presentation_release": "figure5-reference-colours-20261211",
+    "editable_source": "figures/fig_three_class_gnn_architecture.tex",
+    "preview": "figures/fig5_network_overview.png",
+    "vector_pdf": "figures/fig5_network_overview.pdf",
+    "classifier_axis_x_mm": 182,
+    "changes": [
+      "Clarified raw geometry skip46D: standardised input sent directly to concat.",
+      "Removed the1mm lateral jog between concat and MLP.",
+      "Aligned concat, MLP, Softmax and native output image.",
+      "Replaced the two-elbow Linear-to-Softmax route with one orthogonal connection to the east port."
+    ],
+    "pdf_page": 13,
+    "pdf_pages": 31,
+    "main_text_caption_architecture_reference_palette_and_native_CAD_images_unchanged": true,
+    "verification": "../../work/figure5_redraw_20261211/verification.json",
+    "submission_ready": false
+  },
+  "no_geometry_skip_selection_20261211": {
+    "authority": "Explicit author request to use the model without the raw geometry skip.",
+    "model_id": "gnn_local_no_geometry_skip_train75_test25_seed123_20261211",
+    "parameters": 291143,
+    "head_input_dim": 64,
+    "geometry_skip": false,
+    "evidence": "../../work/geometry_skip_ablation_seed123_20261211/comparison.json",
+    "candidate_audit": {
+      "status": "MANUALLY_RESOLVED_IN_SCOPE",
+      "candidate_sha256": "429abaf88066c4c5e38aaaadfe9b3b7e6a27e6f17dd096aa3afb260fa3aaa180",
+      "resolutions": {
+        "PROSE005": "Repeated mathbf tokens are LaTeX math macros, not prose stock phrases.",
+        "PROSE010": "Flagged three-class, cosmetic-feature, B-Rep and width-preserving are established technical descriptors; no stock transition added."
+      }
+    },
+    "main_tex_sha256": "ae0d341813a696e7813f13ac8a7ac9687b20d97bcefa54310386ad9bd3b180d5",
+    "pdf_sha256": "6380092b01337c9c077a4a0e35bba8e304324af9a28338005874cb75694e204a"
+  },
+  "content_logic_review_20261211": {
+    "record": "../../work/paper_content_logic_review_20261211/review.json",
+    "status": "OPEN_FINDINGS",
+    "main_tex_sha256": "ae0d341813a696e7813f13ac8a7ac9687b20d97bcefa54310386ad9bd3b180d5",
+    "prose_modified": false,
+    "current_findings": [
+      "logic-raw-skip-remnant",
+      "logic-operator-routing-scope",
+      "logic-volume-acceptance-scope",
+      "evidence-eight-case-raw-records",
+      "delivery-submission-stale"
+    ],
+    "historical_registry_requires_refresh": true
+  },
+  "figure6_overview_enlarged_20261211": {
+    "record": "../../work/g280_overview_enlarge_20261211/verification.json",
+    "scope": "Visual-only; panelA overview aircraft height20mm to30mm with matched callout locations. PanelsB/C and native imagery unchanged.",
+    "pdf_page": 17,
+    "pdf_sha256": "bddf986d472e7d019d7923e1b70a1e9695435986e592baf17bc032226d2e5471"
+  },
+  "abstract_general_context_20261211": {
+    "record": "../../work/abstract_background_20261211/verification.json",
+    "scope": "Abstract begins with general CAD meshing context before aircraft. Remainder unchanged.",
+    "main_tex_sha256": "fec22b0f1532cc25099c4a7ea276604c1f5426fa0bf6c2feb37dc2762c96ab43",
+    "pdf_sha256": "2ac23ffb947e0675251c361e4f90f426a7dec5d26660691fb44419c0756f77b0"
+  },
+  "abstract_explicit_gap_20261211": {
+    "authority": "User approved explicit prior-work / gap / contribution structure.",
+    "record": "../../work/abstract_gap_scope_20261211/verification.json",
+    "scope": "Only abstract gap and own-work transition revised.",
+    "main_tex_sha256": "aa5de3e629fb6d49ee12e573609184b4f4b8c66250e66fed9a6da26bcea954c4",
+    "pdf_sha256": "c3f4a0c35d69df7c8696b364945f51b485904336afacc9fb9c35f7fe2358d0cc"
+  },
+  "abstract_cad_evaluation_ending_20261211": {
+    "record": "../../work/abstract_cad_evaluation_sentence_20261211/verification.json",
+    "scope": "Final abstract sentence describes25-test-aircraft CAD processing and paired mesh evaluation; original reduction percentages remain in Results and Conclusions.",
+    "main_tex_sha256": "920faacdc6e39e0e23c9571d9e90af2192c85227c0448071b7db2d84f610c414",
+    "pdf_sha256": "395f1f4bbe4804f23c77b2f599c2e53f6c04ee29797d2ee36328c517e3c5fb52"
+  },
+  "abstract_flow_conclusion_20261212": {
+    "record": "../../work/abstract_flow_conclusion_20261212/verification.json",
+    "scope": "Restructure framework/classification/CAD-use sentences and add bounded qualitative meshing comparison result.",
+    "main_tex_sha256": "fe262c32aa5ff20dca6dd851d880c60176890a20c28a1ced36e3bd0948528b12",
+    "pdf_sha256": "835c3ade546cf3617389f71cf1d57444976b20d9ec9208db52bb0c2092914e94"
+  },
+  "abstract_clause_removed_20261212": {
+    "record": "../../work/abstract_remove_defensive_clause_20261212/verification.json",
+    "scope": "Only the named clause removed; remainder byte-identical.",
+    "main_tex_sha256": "281f682ef6d46bd0f84546dc0a7753d019193dc60f230a9cc913f9376da18c73",
+    "pdf_sha256": "cbf21aa315d6ec24a9fceadff808a8dc40bcf3979fb66c07c257d6583ab31eea"
+  },
+  "figure1_caption_clarity_20261212": {
+    "record": "../../work/figure1_caption_clarity_20261212/verification.json",
+    "scope": "Only Figure1 panelA caption; image, panelsB-E, main prose and all experimental values unchanged.",
+    "main_tex_sha256": "6f97e93360a90c40fa23d567133b5980d8dc79c23e84f856af0b1b01cf500ae7",
+    "pdf_sha256": "bf0f9a74b2e63cc5c13a396733e48e3561f3dd71668b3080ba39ec00dc923acb"
+  },
+  "introduction_flow_contributions_20261212": {
+    "record": "../../work/introduction_flow_contributions_20261212/verification.json",
+    "scope": "Only design rationale paragraph and contribution list; adjacent class-definition paragraph, Abstract, Methods, Results, Conclusions, citations and all values unchanged.",
+    "main_tex_sha256": "63a4e2c7a1697d7d3aea582e22afe33da4662e8bd67681396b686406c8a27034",
+    "pdf_sha256": "61e072317ca821db36c3f4f6e845480b10e345cc59437cf0333d0504d9d56c53",
+    "contribution_focus": [
+      "Boundary subdivision-aware aircraft face representation",
+      "CAD recognition updates after topology changes",
+      "Face-annotated corpus and joint full-partition recognition/editing/meshing evaluation"
+    ]
+  },
+  "introduction_individual_studies_20261212": {
+    "record": "../../work/introduction_individual_studies_20261212/verification.json",
+    "scope": "Only Introduction overview of the four representative B-Rep studies. Each method has its own description and citation; existing context, research question, Related Work and numerical results unchanged.",
+    "main_tex_sha256": "05b0572aefdd843694b619238c61c345d9d62939e2077e61ce5f6b3458aa7b8e",
+    "pdf_sha256": "90cfdbfc773403eac9b676d726b45a6a4fb10ce96a1fd5d07da7e4ed2317e9d9"
+  },
+  "introduction_clause_removed_20261212": {
+    "record": "../../work/introduction_remove_defensive_clause_20261212/verification.json",
+    "main_tex_sha256": "c83766158c1593e0f3f011622421aed9eb2cad0f7d41b1f29205fb8c5ebd6c27",
+    "pdf_sha256": "f8ced35b6c31024b6f5e2382587b969cf29e3c68c7db5499070d69ef4469ff8c"
+  },
+  "related_work_positioning_20261212": {
+    "record": "../../work/related_work_positioning_20261212/verification.json",
+    "main_tex_sha256": "c868b4794cc5a9ea0234ce3c7cbaefc6d5c1c403910b45cd71717674fe9c1de1",
+    "pdf_sha256": "72d3dbcf3059fc574d72d99eaa0d8a0239ce74004ae2cf3855c1d945c8cad441"
+  },
+  "related_work_restore_20261212": {
+    "record": "../../work/related_work_restore_20261212/verification.json",
+    "main_tex_sha256": "c83766158c1593e0f3f011622421aed9eb2cad0f7d41b1f29205fb8c5ebd6c27",
+    "pdf_sha256": "0bdac9a4086c1e0f3df77b905398aab3764db90a1f215cc292b20e9e56102335"
+  },
+  "preliminaries_face_graph_expansion_20261212": {
+    "record": "../../work/preliminaries_face_graph_expansion_20261212/verification.json",
+    "main_tex_sha256": "3e911a86cdf1cd9a17bfb5e53b95414de71d8bba84abed460e6f3d76edcd6ea8",
+    "pdf_sha256": "b27a0fc8081d8d2f45fba9d687c55cdda4d2f8c42308f04a85d55fb0a0855109"
+  },
+  "preliminaries_message_passing_expansion_20261212": {
+    "record": "../../work/preliminaries_message_passing_expansion_20261212/verification.json",
+    "main_tex_sha256": "acd49e0611fc9ff433e2473fdc20de9b85ca6820fe34e1245ff30727164a91c3",
+    "pdf_sha256": "72a838b4b0aa350e27c1115a4db6f9558a37cfaeeb65cd98bef0b064d431978c"
+  },
+  "preliminaries_face_graph_compression_20261212": {
+    "record": "../../work/preliminaries_face_graph_compress_20261212/verification.json",
+    "main_tex_sha256": "2e77083440c1caf763c62e885511fe5e48f7bd6510147c61832fa1a3f33f2857",
+    "pdf_sha256": "a246161619dc9b263ac8845b8f110e1a4c87d25efd39b43c77b5f4ad811a8d3a"
+  },
+  "dataset_protocol_wording_20261212": {
+    "record": "../../work/dataset_protocol_wording_20261212/verification.json",
+    "main_tex_sha256": "076b4bb2cc8ff465809a1e727c2f09b1b10d2e115c4452c3f717ac5ed25839e3",
+    "pdf_sha256": "3a1c9ef0147bc2fb69dc98b6ae253cbf4e97634113970b943a221a02be14ac66"
+  },
+  "recognition_summary_prune_20261212": {
+    "record": "../../work/recognition_summary_prune_20261212/verification.json",
+    "main_tex_sha256": "d8dc4040baea626ac00d2534319b757d9d357dfc4d7d777dcb048702d03a7dd9",
+    "pdf_sha256": "f03404482890a204e54eb5815a80f14c41c7508992cf2a2933d8e0f0e2c60cc4"
+  },
+  "current_architecture_only_20261212": {
+    "record": "../../work/current_architecture_only_20261212/verification.json",
+    "main_tex_sha256": "59da80fab3348ba6454bd7ab98afbb59ea43271562f769093551ade5cf1d4929",
+    "figure_tex_sha256": "7b144f3be939964301dfc74decc3620ba4e563fced8ed71aef95f5d4b55fb184",
+    "pdf_sha256": "4e0b67b38a4ac7b423c2a565cf157c394bf99308d1ef76379ef78e7d9e809075",
+    "public_comparison_removed": true,
+    "boundary_check_scope": "Input attributes only; no probability subdivision result is reported for the active checkpoint."
+  },
+  "processing_section_split_20261212": {
+    "record": "../../work/processing_section_split_20261212/verification.json",
+    "main_tex_sha256": "ae02184fe2234345d119c25a00f370b8ee9686e952fecbd995a1950e0e4898c8",
+    "pdf_sha256": "469bf77ce884481ef13dee02de76a1a6595fafb8ed24a6874bf99a447482cac5"
+  },
+  "brep_validity_prose_20261212": {
+    "record": "../../work/brep_validity_prose_20261212/verification.json",
+    "main_tex_sha256": "cbc0f3c1d465af81be6b3c5f4e673f6e5958c436e5a95d2a6dd532ccf1c13012",
+    "pdf_sha256": "45c9c2bf7d838c1953940d3b5293fa99a33d3592355fd98e6c2d5dfd3b2873ab"
+  },
+  "test_development_sentence_removed_20261212": {
+    "record": "../../work/test_development_sentence_remove_20261212/verification.json",
+    "main_tex_sha256": "ea7f00904a1c1c749b8f73f331c63a730683efd0aab5a22569713fe05d953d2a",
+    "pdf_sha256": "d753982c17f81dd9b8066d270c35d043d319d4a6acd49e2ec7f1200de62a3ffb"
+  },
+  "recognition_targets_only_20261212": {
+    "record": "../../work/recognition_targets_only_20261212/verification.json",
+    "main_tex_sha256": "8a1e3c21da6d1b22085d8e2138cce818c09d0fb18685aa251baef2b99aa6a311",
+    "pdf_sha256": "16ededa346173515d6322f955de4ad747a2ca3165215039d5d1294886527ee48",
+    "visualisation_filter_only": true,
+    "prediction_data_modified": false
+  },
+  "boundary_method_relocation_20261212": {
+    "record": "../../work/boundary_method_relocation_20261212/verification.json",
+    "main_tex_sha256": "f2fda001a597cdfe881f3ae98435c8f92902a51346af6b7a5cbd22c633c82abb",
+    "figure_tex_sha256": "a38832f3a4a6176ded0ba8afc3a7f2554a9af960e272100e8f19e385d499d17c",
+    "pdf_sha256": "af569198066c200cf15c7b0897e19a51d89fb9750bd5d1d8c3c3ee9cc7dec487",
+    "method_figure": 5,
+    "method_section": "4.2",
+    "result_section": "6.1.1",
+    "numbers_unchanged": true
+  },
+  "figure14_pagination_20261212": {
+    "record": "../../work/figure14_pagination_20261212/verification.json",
+    "main_tex_sha256": "1dcf003fa7f68ac2d84365361f27d7a704977221f59182b7bd571e82abfef1fa",
+    "figure_tex_sha256": "70f2516e32f5e2264ca13950e425bc56190bad5ca2b63ed9b151cb18e13541e3",
+    "pdf_sha256": "37dbd1fcb50edd55aa239e95ef4442b7bcddc1fe0189e81a06fc0709234c230b",
+    "mesh_figure_numbers": [
+      14,
+      15
+    ],
+    "page26_gap_resolved": true
+  },
+  "conclusion_contributions_20261212": {
+    "record": "../../work/conclusion_contributions_20261212/verification.json",
+    "main_tex_sha256": "eb1602798edcf9e5381633ddc233dbec941138ec112db78f6527a8632043f065",
+    "pdf_sha256": "dbd1880539599a49bb87fc0ac8a658eda244647a1db1c3cbd045f5669edc4aba",
+    "focus": [
+      "framework contribution",
+      "recognition-to-CAD link",
+      "recognition and mesh findings",
+      "brief future work"
+    ]
+  },
+  "gmsh_surface_revision_20261212": {
+    "scope": "Replace OCC surface-mesh experiment and mesh illustrations only; retain recognition/CAD method and manuscript structure.",
+    "evidence": "../../results/gmsh_surface_25_20261212",
+    "metrics": "../../work/paper_gmsh_revision_20261212/metrics.json",
+    "aggregation": "22 successful paired comparisons, including four unchanged CAD pairs; requested full 25-model protocol retained in raw records.",
+    "display_scope": "All test models considered; article labels aggregate scope successful paired comparisons and does not enumerate failures.",
+    "mean_triangle_reduction_percent": 3.144012953502887,
+    "mean_meshing_time_reduction_percent": 5.6272798285248475,
+    "timing": "One generation per variant; mesh.generate(2) duration only.",
+    "figures": [
+      "1E",
+      "14",
+      "15"
+    ],
+    "unrelated_prose_preserved": true,
+    "candidate_tex_sha256": "8089c37c40cca4c8ba495b4c33a784c7cac8ff5fc7c10f00283953514b5b3f74",
+    "inspected_build_pdf_sha256": "0cc766554d195341c7041260e695e9d621eeb2a06a5435493cbb63c879e5e157"
+  },
+  "mesh_edge_style_revision_20261212": {
+    "scope": "Darken existing Gmsh triangle edges only; preserve geometry, materials, cameras and line width.",
+    "edge_rgb_linear": [
+      0.015,
+      0.02,
+      0.025
+    ],
+    "edge_width": 0.55,
+    "replaced_mesh_images": 28,
+    "superseded_by": "wide_mesh_figures_20261212",
+    "retired_evidence_path": "../../work/paper_mesh_edges_20261212/image_checks.json",
+    "evidence_retired_by_author_cleanup": true
+  },
+  "figure_scale_revision_20261212": {
+    "scope": "Enlarge diagram and aircraft viewports and remove white margins only.",
+    "common_viewport_mm": [
+      39,
+      22
+    ],
+    "figure_files": [
+      "paper/manuscript/figures/fig_gulfstream_target_examples.tex",
+      "paper/manuscript/figures/fig_g280_horizontal_processing.tex",
+      "paper/manuscript/figures/fig7_airbus_rivet_example.tex",
+      "paper/manuscript/figures/fig7_cessna_rivet_example.tex",
+      "paper/manuscript/figures/fig9_dc10_window_comparison.tex",
+      "paper/manuscript/figures/fig10_cessna_window_comparison.tex",
+      "paper/manuscript/figures/fig_mesh_five_models.tex",
+      "paper/manuscript/figures/fig_mesh_models_continued.tex"
+    ],
+    "source_cad_pixels_preserved": true,
+    "paired_white_border_crops": 28,
+    "scientific_body_and_results_unchanged": true,
+    "pdf_pages": 31,
+    "superseded_by": "wide_mesh_figures_20261212",
+    "retired_evidence_path": "../../work/paper_figure_scale_20261212/verification.json",
+    "evidence_retired_by_author_cleanup": true
+  },
+  "wide_mesh_figures_20261212": {
+    "scope": "Larger aircraft overviews and blacker/thicker mesh edges in Figures 14 and 15; local details retained.",
+    "overview_mm": [
+      75,
+      29
+    ],
+    "first_model_overview_mm": [
+      75,
+      37
+    ],
+    "edge_rgb": [
+      0,
+      0,
+      0
+    ],
+    "overview_edge_width": 1.0,
+    "detail_edge_width": 1.8,
+    "figure_pages": [
+      27,
+      28,
+      29,
+      30
+    ],
+    "table_4_page": 27,
+    "pdf_pages": 33,
+    "continuations_explicit": true,
+    "scientific_results_unchanged": true,
+    "evidence": "../../work/paper_mesh_wide_panels_20261212/verification.json"
+  },
+  "obsolete_artifact_cleanup_20261212": {
+    "author_request": "Delete old pictures and data after the current manuscript figure revisions.",
+    "deleted_files": 1525,
+    "deleted_bytes": 1310221384,
+    "active_images_retained": 139,
+    "active_tex_sources_retained": 18,
+    "native_gmsh_meshes_retained": 44,
+    "protected_data_unchanged": true,
+    "current_runtime": "../../work/gmsh_runtime_4_15_2",
+    "manifest": "../../work/paper_cleanup_20261212/deletion_result.json",
+    "verification": "../../work/paper_cleanup_20261212/verification.json",
+    "historical_paths_note": "Superseded trial and backup paths elsewhere in this history have been intentionally retired. The current release, current_assets.json and current Gmsh results are authoritative."
+  },
+  "followup_cleanup_20261212": {
+    "author_request": "Delete the explicitly reviewed remaining duplicates, outdated submission files and caches.",
+    "deleted_files": 49,
+    "deleted_bytes": 353751130,
+    "verification": "../../work/paper_cleanup_followup_20261212/verification.json",
+    "manuscript_and_current_assets_unchanged": true,
+    "no_rebuild_performed_to_avoid_recreating_caches": true
   }
 }

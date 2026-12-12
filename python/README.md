@@ -1,61 +1,57 @@
-# 当前 Python 脚本
+# Python 目录与使用说明
 
-项目根目录下统一运行：
+业务命令统一从项目根目录的 `python/main.py` 进入。环境为 `D:\Anaconda\envs\cad_graph_env\python.exe`，需要 PyTorch、PyG、pythonOCC；论文渲染还需要 Pillow。
 
-```powershell
-D:\Anaconda\envs\cad_graph_env\python.exe python/main.py --help
-D:\Anaconda\envs\cad_graph_env\python.exe python/main.py predict --verify-only
-```
+| 目录 | 用途 | 主要文件 |
+|---|---|---|
+| `recognition/` | 图构建、GNN、训练与推理 | `graph.py`、`local.py`、`model.py`、`train*.py`、`predict.py` |
+| `dataset/` | 数据校验、整机划分和交换、CSV 保真读写 | `validation.py`、`splits.py`、`swap.py`、`csv_io.py` |
+| `annotation/` | 标签初始化、逐面标注与面选择 | `labels.py`、`faces.py` |
+| `cad/` | 候选面、铆钉、窗区和 CAD 实验 | `pipeline.py`、`candidates.py`、`rivets.py`、`windows.py`、`surface_partitions.py` |
+| `geometry/` | 网格测量和几何比较 | `measure.py`、`gmsh_surface.py` |
+| `visualization/` | 交互查看 CAD 与识别结果 | `cad.py`、`predictions.py` |
+| `visualization/paper/` | 论文用原生 CAD 渲染 | `render_paper_figures.py`、`render_test_gallery.py`、`render_fig5_brep_pair.py` |
+| `tests/` | 数据、识别、CAD 和入口回归测试 | 按功能命名的 `test_*.py` |
 
-每个命令的选项用 `python/main.py <命令> --help` 查看。模块文件用于导入，日常操作统一走 `main.py`。
-
-## 目录职责
-
-| 目录/文件 | 职责 |
-|---|---|
-| `main.py` | 唯一命令入口；按需加载相应功能 |
-| `recognition/graph.py` | 面/边属性、归一化、图构建与编码器 |
-| `recognition/model.py` | 三分类网络、监督损失与模型评估 |
-| `recognition/train.py` | 当前训练缓存、蒸馏目标和重训流程 |
-| `recognition/predict.py` | 正式包预测、指标和数据/结果核验 |
-| `recognition/postprocess.py` | 尺寸、拓扑、可见性和候选密度筛选 |
-| `recognition/recovery.py` | 正式配置中的几何窗口补全 |
-| `cad/pipeline.py` | 当前 CAD 顺序处理与成对网格实验 |
-| `cad/candidates.py` | 操作配置、几何对应和饰面候选 |
-| `cad/windows.py` | 有几何支持的窗片与接缝处理 |
-| `geometry/measure.py` | 共用 STEP 读取、几何差异和表面网格测量 |
-| `tools/labels.py` | 标签初始化、人工确认的原生特征分组 |
-| `tools/faces.py` | 交互选面与布尔宿主面选择 |
-| `visualization/cad.py` | CAD/网格论文图及最终边界线框查看 |
-| `visualization/predictions.py` | 三分类预测与真值对比查看 |
-| `tests/` | 模型、训练、候选、几何路由和出图的回归测试 |
+`dataset/` 的划分和交换函数只有显式调用才会执行；校验命令只读。已完成的数据组装批处理、早期 17/8 对照实验和停用的图片修饰脚本已移除。
 
 ## 常用命令
 
 ```powershell
-# 核验当前模型包与保存结果
-python python/main.py predict --verify-only
+# 核对 100 份数据、哈希及集合隔离
+D:\Anaconda\envs\cad_graph_env\python.exe -B python/main.py verify-data
 
-# 在新目录重新推理；不覆盖正式模型或保存结果
-python python/main.py predict --output-dir work/new_recognition
+# 核对正式模型及保存的测试结果
+D:\Anaconda\envs\cad_graph_env\python.exe -B python/main.py predict --verify-only
 
-# 完整重训，输出到新的目录
-python python/main.py train --output-dir work/new_training
+# 新建推理结果；输出目录必须不存在
+D:\Anaconda\envs\cad_graph_env\python.exe -B python/main.py predict --output-dir work/predict_latest
 
-# 当前九机 CAD 处理及成对表面网格测量
-python python/main.py cad --stage cad
-python python/main.py cad --stage mesh
+# 从随机初始化训练；输出目录必须不存在
+D:\Anaconda\envs\cad_graph_env\python.exe -B python/main.py train --from-scratch --local --local-core-size 20 --data-bundle data --output-dir model/training_next
 
-# 论文图出图示例
-python python/main.py view-cad --export-figure11 paper/manuscript/figures
+# 默认无几何直连，以下显式参数也可复现该设置
+D:\Anaconda\envs\cad_graph_env\python.exe -B python/main.py train --from-scratch --local --local-core-size 20 --data-bundle data --no-geometry-skip --output-dir work/geometry_skip_ablation_next
+
+# 对照实验显式启用几何直连（110D分类器输入）
+D:\Anaconda\envs\cad_graph_env\python.exe -B python/main.py train --from-scratch --local --local-core-size 20 --data-bundle data --geometry-skip --output-dir work/with_geometry_skip_next
+
+# 查看命令和参数
+D:\Anaconda\envs\cad_graph_env\python.exe -B python/main.py --help
+D:\Anaconda\envs\cad_graph_env\python.exe -B python/main.py view-predictions --help
+
+# 运行回归测试
+D:\Anaconda\envs\cad_graph_env\python.exe -B -m unittest discover -s python/tests -q
 ```
 
-以上 `python` 应指向已安装 PyTorch、PyG 和 pythonOCC 的 `cad_graph_env`；也可直接使用开头的完整解释器路径。`train --smoke`只运行两轮训练检查，不进行测试集评估。
+标注入口为 `labels-init`、`labels-apply`、`pick-face`、`select-host`；CAD 入口为 `cad`、`complete-windows`、`remove-surface-partitions`、`mesh`、`compare-geometry`；查看入口为 `view-predictions`、`view-cad`、`view-edges`。先使用 `<命令> --help` 查看选项。
 
-其他入口：`mesh`（单个 STEP 网格测量）、`compare-geometry`、`complete-windows`、`labels-init`、`labels-apply`、`pick-face`、`select-host`、`view-predictions`和`view-edges`。
+论文辅助脚本可按新位置直接执行，例如 `python/visualization/paper/render_test_gallery.py --help`。这些脚本会在显式渲染时写入论文图片目录。
 
-## 保留约定
+Gmsh 表面网格命令为 `python/main.py mesh-gmsh`。使用 `--gmsh-module-dir` 指向独立 Gmsh 安装目录，`--controls` 指向从原模型固定下来的尺寸配置；原始和简化模型必须共用同一份配置。命令保存原生 `.msh`、三角形坐标 `.npz` 和逐次测量 `.json`，不覆盖已有结果。使用 `--inspect` 可只读取 STEP 包围盒和面数。
 
-当前唯一部署模型仍为 `model/final_detection_model/`。输入特征、网络维度、类别、损失、冻结训练流程和候选处理顺序沿用当前正式配置。旧双头网络、窗口采样训练、旧架构比较入口和未采用的便携恢复分类器已移除。
+## 当前模型
 
-新运行目录必须与既有证据分开；当前完整 CAD/网格结果仍在 `results/current_three_class_complete_20261020/`。原始训练记录保持原貌，新模块路径及哈希见正式包的 `manifest.json`。本轮整理记录在 `work/python_refactor_20261021/整理报告.md`。
+唯一默认模型位于 `model/final_detection_model/`。当前数据为训练 75、测试 25，无验证集。正式训练为随机初始化、种子 123、固定 200 轮、四层局部 GNN、约 20 个核心面、共享三分类头；分类器仅接收64维GNN表示，默认不启用原始几何直连。归一化仅拟合训练集。预测直接使用 softmax argmax，无后处理。
+
+数据和来源见 `data/manifest.json`，状态见 `data/records/training_status.json`；训练过程见 `model/final_detection_model/training_record/training_history.csv`，测试结果见 `model/final_detection_model/evaluation/`。095 参与过表示敏感性诊断，其个体成绩不作为独立泛化验证。`source_snapshot/` 是正式训练时的源码证据，按原样保留。

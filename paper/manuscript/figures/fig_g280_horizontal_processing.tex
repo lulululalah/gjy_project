@@ -1,69 +1,50 @@
-\begingroup
-\centering
-\begin{tikzpicture}[x=1mm,y=1mm,
-  label/.style={font=\rmfamily\fontsize{8}{9.5}\selectfont,align=center},
-  heading/.style={font=\rmfamily\fontsize{8.5}{10}\selectfont,align=center},
-  smalllabel/.style={label,font=\rmfamily\fontsize{7.5}{9}\selectfont},
-  stage/.style={label,text width=46mm},
-  image/.style={inner sep=0pt},
-  transition/.style={-{Latex[length=1.8mm]},draw=black!75,line width=.65pt},
-  frame/.style={draw=black!45,line width=.4pt},
-  callout/.style={draw=black!55,line width=.35pt}]
-  \path[use as bounding box] (0,1) rectangle (160,-123);
-  \foreach \state/\x/\title in {
-    original/25/{A: Original model},
-    rivet_removed/80/{B: After rivet removal},
-    surface_processed/135/{C: After cosmetic-feature processing}
-  } {
-    \node[stage] at (\x,-7) {\title};
-    \node[image] (aircraft) at (\x,-30)
-      {\includegraphics[width=42mm]{figures/fig6_g280_\state_top_fixed.png}};
-    \draw[frame] (aircraft.south west) rectangle (aircraft.north east);
-  }
-  \draw[transition] (47,-30) -- (58,-30);
-  \draw[transition] (102,-30) -- (113,-30);
-  \node[smalllabel,fill=blue!4,text width=71mm,minimum height=10mm,
-        inner sep=1mm] at (39,-56)
-    {A $\rightarrow$ B: rivet recognition,\\screening and removal};
-  \node[smalllabel,fill=orange!7,text width=77mm,minimum height=10mm,
-        inner sep=1mm] at (120,-56)
-    {B $\rightarrow$ C: re-extract faces/graph,\\recognise and process cosmetic features};
-  \node[heading] at (80,-65) {(A) Staged B-Rep workflow};
-  \draw[black!20,line width=.4pt] (79,-66) -- (79,-114);
-  \foreach \number/\x in {1/26,2/46,3/66} {
-    \node[smalllabel] at (\x,-75) {Region \number};
-  }
-  \foreach \state/\y/\row in {original/-86/A,rivet_removed/-106/B} {
-    \node[label] at (7,\y) {\row};
-    \foreach \file/\x in {2/26,1/46,3/66} {
-      \node[image] (rivet) at (\x,\y)
-        {\includegraphics[width=18mm]{figures/fig6_g280_horizontal_\state_detail_\file_fixed.png}};
-      \draw[frame] (rivet.south west) rectangle (rivet.north east);
-    }
-  }
-  \foreach \state/\x/\column in {original/106/A,rivet_removed/127/B,surface_processed/148/C} {
-    \node[smalllabel] at (\x,-75) {\column};
-    \foreach \feature/\y in {window/-86,decal/-106} {
-      \node[image] (surface) at (\x,\y)
-        {\includegraphics[width=18mm]{figures/fig6_g280_horizontal_\state_\feature_fixed.png}};
-      \draw[frame] (surface.south west) rectangle (surface.north east);
-    }
-  }
-  \node[smalllabel] at (89,-86) {Region 1};
-  \node[smalllabel] at (89,-106) {Region 2};
-  \node[heading] at (39,-120) {(B) Rivet regions: A versus B};
-  \node[heading] at (121,-120) {(C) Cosmetic-feature regions across A--C};
-  \foreach \state/\x in {original/25,rivet_removed/80} {
-    \foreach \number/\sourcex/\sourcey in {
-      1/-2.3246/-4.7430,
-      2/1.5752/11.4256,
-      3/1.5492/-11.3811
-    } {
-      \coordinate (source) at (\x+\sourcex,-30+\sourcey);
-      \draw[callout] ($(source)+(-.6,-.6)$) rectangle ($(source)+(.6,.6)$);
-      \node[font=\rmfamily\fontsize{6.5}{7.5}\selectfont,anchor=east,
-            fill=white,inner sep=.2pt] at ($(source)+(-.8,0)$) {\number};
-    }
-  }
+\begingroup\setstretch{1}
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box] (0,27) rectangle (160,-181);
+\node[align=center,text width=150mm,font=\sffamily\bfseries\fontsize{8.5}{10}\selectfont] at (80,24) {(A) Staged B-Rep workflow};
+\node[inner sep=0pt] at (39,3) {\includegraphics[width=39mm,height=32mm,keepaspectratio]{figures/muted_cad_20261211/unified_20261210/fig6_g280_original_top_fixed.png}};
+\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (39,-17) {I: Original B-Rep};
+\draw[line width=.3pt] (36.724550,-1.226584) rectangle (37.524550,-0.426584);
+\node[anchor=east,fill=white,inner sep=.1pt,font=\sffamily\fontsize{6}{7}\selectfont] at (36.359520,-1.081690) {1};
+\draw[line width=.3pt] (39.870800,11.818010) rectangle (40.670800,12.618010);
+\node[anchor=east,fill=white,inner sep=.1pt,font=\sffamily\fontsize{6}{7}\selectfont] at (39.715520,12.832544) {2};
+\draw[line width=.3pt] (39.849800,-6.582100) rectangle (40.649800,-5.782100);
+\node[anchor=east,fill=white,inner sep=.1pt,font=\sffamily\fontsize{6}{7}\selectfont] at (39.693120,-6.794240) {3};
+\node[inner sep=0pt] at (80,3) {\includegraphics[width=39mm,height=32mm,keepaspectratio]{figures/unified_20261210/fig6_g280_rivet_removed_top_fixed.png}};
+\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (80,-17) {II: Rivet stage};
+\draw[line width=.3pt] (77.702350,-1.271836) rectangle (78.502350,-0.471836);
+\node[anchor=east,fill=white,inner sep=.1pt,font=\sffamily\fontsize{6}{7}\selectfont] at (77.335840,-1.129958) {1};
+\draw[line width=.3pt] (80.885950,11.927015) rectangle (81.685950,12.727015);
+\node[anchor=east,fill=white,inner sep=.1pt,font=\sffamily\fontsize{6}{7}\selectfont] at (80.731680,12.948816) {2};
+\draw[line width=.3pt] (80.864650,-6.690700) rectangle (81.664650,-5.890700);
+\node[anchor=east,fill=white,inner sep=.1pt,font=\sffamily\fontsize{6}{7}\selectfont] at (80.708960,-6.910080) {3};
+\node[inner sep=0pt] at (121,3) {\includegraphics[width=39mm,height=32mm,keepaspectratio]{figures/unified_20261210/fig6_g280_surface_processed_top_fixed.png}};
+\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (121,-17) {III: Cosmetic stage};
+\node[align=center,text width=76mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (40,-29) {I $\rightarrow$ II: recognise and remove rivets};
+\node[align=center,text width=76mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (120,-29) {II $\rightarrow$ III: re-extract graph, recognise and process cosmetic features};
+\node[align=center,text width=150mm,font=\sffamily\bfseries\fontsize{8.5}{10}\selectfont] at (80,-46) {(B) Rivet regions: stages I and II};
+\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (39,-57) {Region 1};
+\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (80,-57) {Region 2};
+\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (121,-57) {Region 3};
+\node[align=center,text width=12mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (12,-71) {I};
+\node[inner sep=0pt] at (39,-71) {\aircraftpanel{figures/muted_cad_20261211/unified_20261210/fig6_g280_horizontal_original_detail_2_fixed.png}};
+\node[inner sep=0pt] at (80,-71) {\aircraftpanel{figures/muted_cad_20261211/unified_20261210/fig6_g280_horizontal_original_detail_1_fixed.png}};
+\node[inner sep=0pt] at (121,-71) {\aircraftpanel{figures/muted_cad_20261211/unified_20261210/fig6_g280_horizontal_original_detail_3_fixed.png}};
+\node[align=center,text width=12mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (12,-97) {II};
+\node[inner sep=0pt] at (39,-97) {\aircraftpanel{figures/unified_20261210/fig6_g280_horizontal_rivet_removed_detail_2_fixed.png}};
+\node[inner sep=0pt] at (80,-97) {\aircraftpanel{figures/unified_20261210/fig6_g280_horizontal_rivet_removed_detail_1_fixed.png}};
+\node[inner sep=0pt] at (121,-97) {\aircraftpanel{figures/unified_20261210/fig6_g280_horizontal_rivet_removed_detail_3_fixed.png}};
+\node[align=center,text width=150mm,font=\sffamily\bfseries\fontsize{8.5}{10}\selectfont] at (80,-116) {(C) Cosmetic-feature regions across stages I--III};
+\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (39,-127) {I};
+\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (80,-127) {II};
+\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (121,-127) {III};
+\node[align=center,text width=17mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (12,-141) {Window};
+\node[inner sep=0pt] at (39,-141) {\aircraftpanel{figures/muted_cad_20261211/unified_20261210/fig6_g280_horizontal_original_window_fixed.png}};
+\node[inner sep=0pt] at (80,-141) {\aircraftpanel{figures/unified_20261210/fig6_g280_horizontal_rivet_removed_window_fixed.png}};
+\node[inner sep=0pt] at (121,-141) {\aircraftpanel{figures/unified_20261210/fig6_g280_horizontal_surface_processed_window_fixed.png}};
+\node[align=center,text width=17mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (12,-167) {Tail};
+\node[inner sep=0pt] at (39,-167) {\aircraftpanel{figures/muted_cad_20261211/unified_20261210/fig6_g280_horizontal_original_decal_fixed.png}};
+\node[inner sep=0pt] at (80,-167) {\aircraftpanel{figures/unified_20261210/fig6_g280_horizontal_rivet_removed_decal_fixed.png}};
+\node[inner sep=0pt] at (121,-167) {\aircraftpanel{figures/unified_20261210/fig6_g280_horizontal_surface_processed_decal_fixed.png}};
 \end{tikzpicture}
 \endgroup

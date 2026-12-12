@@ -1,0 +1,509 @@
+[
+  {
+    "group_id": 21,
+    "model_name": "1_wing_rivets_decals.step",
+    "component_bbox": [
+      -6.846873571508073,
+      55.25589530099997,
+      -658.5495915148495,
+      6.846873571508073,
+      179.449064089,
+      -569.0688127406239
+    ],
+    "image": "images\\context_G021.png"
+  },
+  {
+    "group_id": 25,
+    "model_name": "237-an-124 STP STL_Antonov An-124 Rusian v2_wing_rivets_decals.step",
+    "component_bbox": [
+      -2.0662800593545914,
+      -4.9471801795006645,
+      -0.329717944005,
+      8.716321992549,
+      -3.4723114238940194,
+      0.9891536320136667
+    ],
+    "image": "images\\context_G025.png"
+  },
+  {
+    "group_id": 39,
+    "model_name": "245-A-10 fairchild republic stp igs_A-10_wing_rivets_decals.step",
+    "component_bbox": [
+      -89.21774913015,
+      17.42578768891779,
+      -13.5397791983,
+      -78.1749815885,
+      22.989283781681067,
+      -7.57249688639
+    ],
+    "image": "images\\context_G039.png"
+  },
+  {
+    "group_id": 55,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -489.7117784859,
+      -6003.262787591598,
+      -797.2000908010999,
+      489.71177848597,
+      -5894.416701806,
+      -627.8928300786
+    ],
+    "image": "images\\context_G055.png"
+  },
+  {
+    "group_id": 56,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -465.40942033150003,
+      -6522.268619693999,
+      -1413.426356829,
+      465.40942033152004,
+      -6371.5492367,
+      -1257.121423672
+    ],
+    "image": "images\\context_G056.png"
+  },
+  {
+    "group_id": 57,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -331.5864649215909,
+      -6059.986220636665,
+      -615.4902133058999,
+      331.5864670706627,
+      -5961.990713087579,
+      -555.5558821922
+    ],
+    "image": "images\\context_G057.png"
+  },
+  {
+    "group_id": 58,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -283.44251566680765,
+      -6157.442234572367,
+      -615.4902133058999,
+      283.4425179167113,
+      -6055.7065256538235,
+      -555.5558821922
+    ],
+    "image": "images\\context_G058.png"
+  },
+  {
+    "group_id": 59,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -204.67473914287186,
+      -6264.524498974679,
+      -615.4902133058999,
+      204.674739602146,
+      -6148.711329329389,
+      -555.5558821922
+    ],
+    "image": "images\\context_G059.png"
+  },
+  {
+    "group_id": 60,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -451.1184743619102,
+      -6145.345740615151,
+      -797.2000908010999,
+      451.11847474155155,
+      -5983.228713512375,
+      -627.8928300786
+    ],
+    "image": "images\\context_G060.png"
+  },
+  {
+    "group_id": 61,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -390.61907902647965,
+      -6334.407305441022,
+      -797.2000908010999,
+      390.61907781636825,
+      -6089.687332816328,
+      -627.8928300786
+    ],
+    "image": "images\\context_G061.png"
+  },
+  {
+    "group_id": 62,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -263.91123617962364,
+      -6484.609884413,
+      -797.2000908011,
+      263.91123411144764,
+      -6211.002608620545,
+      -627.8928300786
+    ],
+    "image": "images\\context_G062.png"
+  },
+  {
+    "group_id": 63,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -77.15957546041223,
+      -6294.031808119413,
+      -608.9482893979001,
+      76.21182995718999,
+      -5859.315748881,
+      -555.346548477499
+    ],
+    "image": "images\\context_G063.png"
+  },
+  {
+    "group_id": 64,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      8.422453549856,
+      -6540.127627221323,
+      -804.3074819505001,
+      99.20237234442591,
+      -5856.954408874,
+      -627.3784017029
+    ],
+    "image": "images\\context_G064.png"
+  },
+  {
+    "group_id": 65,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -107.54997655858821,
+      -6540.127301680075,
+      -804.3074819505001,
+      -8.42693717797,
+      -5856.954408874,
+      -627.3784017029001
+    ],
+    "image": "images\\context_G065.png"
+  },
+  {
+    "group_id": 66,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -270.3559439904,
+      -6914.730808527,
+      -1434.0180278120001,
+      270.35594399042003,
+      -6810.781037672,
+      -1369.758169388
+    ],
+    "image": "images\\context_G066.png"
+  },
+  {
+    "group_id": 67,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -412.416456713,
+      -6669.965837586,
+      -1382.3114959020002,
+      412.41645671303,
+      -6537.818965019,
+      -1257.121423672
+    ],
+    "image": "images\\context_G067.png"
+  },
+  {
+    "group_id": 68,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -354.75050519684487,
+      -6800.320145885999,
+      -1355.2120216800001,
+      354.7505051969637,
+      -6682.631510606,
+      -1257.121423672
+    ],
+    "image": "images\\context_G068.png"
+  },
+  {
+    "group_id": 69,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -335.6677618956,
+      -6800.320145885999,
+      -1438.577671045,
+      335.66776189564,
+      -6682.631510606,
+      -1345.101220225
+    ],
+    "image": "images\\context_G069.png"
+  },
+  {
+    "group_id": 70,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -386.73342736800004,
+      -6669.696658646,
+      -1482.3968768280001,
+      386.73342736804,
+      -6537.818965019,
+      -1372.677289754
+    ],
+    "image": "images\\context_G070.png"
+  },
+  {
+    "group_id": 71,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -297.23199534170004,
+      -6800.320145885999,
+      -1513.2377354530001,
+      297.23199534178,
+      -6682.631510606,
+      -1410.294687008
+    ],
+    "image": "images\\context_G071.png"
+  },
+  {
+    "group_id": 72,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -337.86796878760003,
+      -6669.503903031,
+      -1602.758218179,
+      337.86796878761004,
+      -6537.818965019,
+      -1455.425375422
+    ],
+    "image": "images\\context_G072.png"
+  },
+  {
+    "group_id": 73,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -238.2651733639,
+      -6800.320145885999,
+      -1632.305851439,
+      238.26517336397998,
+      -6682.631510606,
+      -1452.3335295269997
+    ],
+    "image": "images\\context_G073.png"
+  },
+  {
+    "group_id": 74,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -244.01564899630003,
+      -6669.32246738,
+      -1734.606250026,
+      242.65835686991386,
+      -6537.818965018998,
+      -1533.3139126039998
+    ],
+    "image": "images\\context_G074.png"
+  },
+  {
+    "group_id": 75,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -471.0484177805,
+      -6805.886295198,
+      -1760.199010474,
+      471.04841778056004,
+      -6353.840614463,
+      -1241.8770933449998
+    ],
+    "image": "images\\context_G075.png"
+  },
+  {
+    "group_id": 76,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -217.5020005873,
+      -7010.649064433,
+      -1532.427623368,
+      217.50200058739,
+      -6815.18771854,
+      -1371.0047992329999
+    ],
+    "image": "images\\context_G076.png"
+  },
+  {
+    "group_id": 77,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -83.67057434918058,
+      4778.84795175,
+      691.9959861504583,
+      83.66095323356768,
+      4892.055373045518,
+      805.2034062375844
+    ],
+    "image": "images\\context_G077.png"
+  },
+  {
+    "group_id": 78,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -593.8109247166,
+      -5679.656060521,
+      -961.9993242124,
+      593.81092471665,
+      -5666.849162622,
+      -861.918602213
+    ],
+    "image": "images\\context_G078.png"
+  },
+  {
+    "group_id": 79,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -87.23099887727136,
+      4701.0178497570005,
+      614.1658836073983,
+      87.22124481163462,
+      4969.88545428817,
+      883.0334825176922
+    ],
+    "image": "images\\context_G079.png"
+  },
+  {
+    "group_id": 80,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -90.11344308152385,
+      4636.267616305,
+      549.415651880908,
+      90.10413225403391,
+      5034.635708554462,
+      947.7837420937318
+    ],
+    "image": "images\\context_G080.png"
+  },
+  {
+    "group_id": 81,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -605.3200194471999,
+      -5643.033143251,
+      -962.2138829473,
+      605.3200194472299,
+      -5579.309198793,
+      -861.918602213
+    ],
+    "image": "images\\context_G081.png"
+  },
+  {
+    "group_id": 82,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -602.2528326485,
+      -5572.014202007,
+      -931.53198386,
+      602.25283264858,
+      -5535.110099408,
+      -919.5166945069001
+    ],
+    "image": "images\\context_G082.png"
+  },
+  {
+    "group_id": 83,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -615.9586772294999,
+      -5522.777263528,
+      -961.8078605797,
+      615.9586772295099,
+      -5457.605047609,
+      -864.4416128515
+    ],
+    "image": "images\\context_G083.png"
+  },
+  {
+    "group_id": 84,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -627.6018735801892,
+      -5448.13474495594,
+      -964.1566253983194,
+      627.6016867512507,
+      -5379.233626981594,
+      -860.1635862600848
+    ],
+    "image": "images\\context_G084.png"
+  },
+  {
+    "group_id": 85,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -658.1872769733,
+      -5113.812766911,
+      -962.1127464983,
+      658.18727697333,
+      -5099.277809377,
+      -860.7236190880001
+    ],
+    "image": "images\\context_G085.png"
+  },
+  {
+    "group_id": 86,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -655.8381329667,
+      -5209.053210268,
+      -961.7382103476,
+      655.83813296678,
+      -5124.845178421,
+      -859.2567220252
+    ],
+    "image": "images\\context_G086.png"
+  },
+  {
+    "group_id": 87,
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "component_bbox": [
+      -645.8302954400999,
+      -5325.185893852,
+      -961.8470940377,
+      645.83029544019,
+      -5230.045282867,
+      -860.3616731547
+    ],
+    "image": "images\\context_G087.png"
+  },
+  {
+    "group_id": 278,
+    "model_name": "87- 747-400 stp_beoing 747-400 v6_wing_rivets.stp",
+    "component_bbox": [
+      -10.759552678760642,
+      -0.6053918977899999,
+      -14.73867309816,
+      10.759551475688138,
+      3.403138238089,
+      -12.07995406313
+    ],
+    "image": "images\\context_G278.png"
+  },
+  {
+    "group_id": 279,
+    "model_name": "87- 747-400 stp_beoing 747-400 v6_wing_rivets.stp",
+    "component_bbox": [
+      -9.192094966675024,
+      -0.6053918982946138,
+      -10.73867309816,
+      9.192066812962928,
+      3.403138515463569,
+      -8.079954063139
+    ],
+    "image": "images\\context_G279.png"
+  },
+  {
+    "group_id": 280,
+    "model_name": "87- 747-400 stp_beoing 747-400 v6_wing_rivets.stp",
+    "component_bbox": [
+      -12.072539780169999,
+      -0.6053918977916987,
+      -18.289954293530002,
+      12.072539780173999,
+      3.4031382391081,
+      -16.07995406313
+    ],
+    "image": "images\\context_G280.png"
+  }
+]

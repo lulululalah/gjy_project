@@ -1,0 +1,16 @@
+{
+  "candidate_faces": 131,
+  "aircraft": 3,
+  "component_sizes": {
+    "10": 45,
+    "4": 86
+  },
+  "identity_failures": 0,
+  "component_background_counts": {
+    "1": 131
+  },
+  "closed_manifold_groups": 131,
+  "valid_solid_groups": 131,
+  "same_component_groups": 131,
+  "csv_json_mismatches": 0
+}

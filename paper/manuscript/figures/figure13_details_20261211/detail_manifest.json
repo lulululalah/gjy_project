@@ -1,0 +1,206 @@
+{
+  "endpoint_render": {
+    "dataset_id": "076",
+    "matched_cameras": true,
+    "endpoint_reference": "paper/manuscript/figures/comparison_109_manifest.json",
+    "camera_reference": "paper/manuscript/figures/revision_20261210/gallery_076_capture.json",
+    "stages": [
+      {
+        "stage": "before",
+        "step": "data\\plane_model\\after_two\\109-ww1-standart-e-1-aircraft CATIA STP_standart-e1_wing_rivets_decals.step",
+        "step_sha256": "5c6dcc1665e3a676091897cebab18b50a238d4f1365c6ebca49563fe549dd970",
+        "labels_sha256": "faf5859ec524fb86c90774bf50ee593519cf3a2890fab823aa3a93484768c8ac",
+        "faces": 1244,
+        "image": "109_before_detail_native.png",
+        "image_sha256": "350002a552be02bde9f81c31c1fd01730e0c2d452cd17f4d5a7f4cc22411bfa1",
+        "camera_input": {
+          "center": [
+            -1303.317273864016,
+            2251.383106051217,
+            1236.518871495857
+          ],
+          "projection": [
+            -0.0795024461007972,
+            -0.733597832452619,
+            0.6749174625721347
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 217.7565893679513
+        },
+        "camera": {
+          "center": [
+            -1303.317273864016,
+            2251.3831060512175,
+            1236.5188714958567
+          ],
+          "direction": [
+            0.0795024461007972,
+            0.733597832452619,
+            -0.6749174625721347
+          ],
+          "up": [
+            0.07271728078971594,
+            0.6709886573999284,
+            0.737893229888438
+          ],
+          "scale": 217.7565893679513,
+          "aspect": 3.0
+        },
+        "body_opacity": 1,
+        "geometry_modified": false,
+        "material": "plaster",
+        "palette": {
+          "0": [
+            0.8,
+            0.82,
+            0.85
+          ],
+          "1": [
+            0.07058823529411765,
+            0.3607843137254902,
+            0.9215686274509803
+          ],
+          "2": [
+            0.9607843137254902,
+            0.5607843137254902,
+            0.09019607843137255
+          ],
+          "3": [
+            0.8588235294117647,
+            0.10980392156862745,
+            0.4196078431372549
+          ],
+          "4": [
+            0.47843137254901963,
+            0.18823529411764706,
+            0.8
+          ]
+        },
+        "edge": [
+          0.12,
+          0.14,
+          0.18
+        ]
+      },
+      {
+        "stage": "after",
+        "step": "work\\paper_style_20261210\\recovered\\109_after.step",
+        "step_sha256": "6d4876ca773826ea181b49fd35f1b9a792483f26637a131dc0187df2f7ab954c",
+        "labels_sha256": null,
+        "faces": 967,
+        "image": "109_after_detail_native.png",
+        "image_sha256": "d3face349e4c8b147b681923eaf61629aa8de72d7517c2ecab8c8302af7c4afb",
+        "camera_input": {
+          "center": [
+            -1303.317273864016,
+            2251.383106051217,
+            1236.518871495857
+          ],
+          "projection": [
+            -0.0795024461007972,
+            -0.733597832452619,
+            0.6749174625721347
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 217.7565893679513
+        },
+        "camera": {
+          "center": [
+            -1303.317273864016,
+            2251.3831060512175,
+            1236.5188714958567
+          ],
+          "direction": [
+            0.0795024461007972,
+            0.733597832452619,
+            -0.6749174625721347
+          ],
+          "up": [
+            0.07271728078971594,
+            0.6709886573999284,
+            0.737893229888438
+          ],
+          "scale": 217.7565893679513,
+          "aspect": 3.0
+        },
+        "body_opacity": 1,
+        "geometry_modified": false,
+        "material": "plaster",
+        "palette": {
+          "0": [
+            0.8,
+            0.82,
+            0.85
+          ],
+          "1": [
+            0.07058823529411765,
+            0.3607843137254902,
+            0.9215686274509803
+          ],
+          "2": [
+            0.9607843137254902,
+            0.5607843137254902,
+            0.09019607843137255
+          ],
+          "3": [
+            0.8588235294117647,
+            0.10980392156862745,
+            0.4196078431372549
+          ],
+          "4": [
+            0.47843137254901963,
+            0.18823529411764706,
+            0.8
+          ]
+        },
+        "edge": [
+          0.12,
+          0.14,
+          0.18
+        ]
+      }
+    ]
+  },
+  "colour_transfer": [
+    {
+      "source": "work\\figure13_complete_cells_20261211\\109_before_detail_native.png",
+      "source_sha256": "350002a552be02bde9f81c31c1fd01730e0c2d452cd17f4d5a7f4cc22411bfa1",
+      "output": "figures/figure13_details_20261211/109_before_detail.png",
+      "output_sha256": "86f6ca5e15fedd6b0d474085eb07ff89b87d8a1cd3b4df589df204f96fc98b98",
+      "size": [
+        2400,
+        800
+      ],
+      "pixel_coordinates_unchanged": true,
+      "foreground_mask_unchanged": true,
+      "semantic_colours": true,
+      "foreground_mask_sha256": "124617c1f65e92d3bc895fbd869e4bb16a30754b198f59e6e973949b9aaa1b01"
+    },
+    {
+      "source": "work\\figure13_complete_cells_20261211\\109_after_detail_native.png",
+      "source_sha256": "d3face349e4c8b147b681923eaf61629aa8de72d7517c2ecab8c8302af7c4afb",
+      "output": "figures/figure13_details_20261211/109_after_detail.png",
+      "output_sha256": "7b6d6bef6252924f3126ae0b223907c77fd8815d931aa693f4db022ef2ddfc67",
+      "size": [
+        2400,
+        800
+      ],
+      "pixel_coordinates_unchanged": true,
+      "foreground_mask_unchanged": true,
+      "semantic_colours": true,
+      "foreground_mask_sha256": "124617c1f65e92d3bc895fbd869e4bb16a30754b198f59e6e973949b9aaa1b01"
+    }
+  ],
+  "reused_detail_assets": [
+    "figures/unified_20261210/fig12_crisp/fig11_airplane_body_before_cad_cad_detail.png",
+    "figures/unified_20261210/fig12_crisp/fig11_airplane_body_after_cad_detail.png"
+  ]
+}

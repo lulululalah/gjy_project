@@ -1,0 +1,26 @@
+{
+  "status": "PASS_SCOPED_INPUT_FEATURE_CHECK",
+  "input_schema_and_normalization_unchanged": true,
+  "feature_revision_record": "data/annotations/feature_revisions/boundary_invariant_20261210.json",
+  "selected_model_normal_window_true_positives": 80,
+  "selected_model_probability_subdivision_checked": false,
+  "reference_probability_diagnostic": {
+    "checkpoint": "work/geometry_skip_ablation_seed123_20261211/with_skip_reference/model.pth",
+    "record": {
+      "status": "PASS",
+      "model_input_columns": 46,
+      "node_max_standardized_difference": 7.331371307373047e-06,
+      "edge_max_standardized_difference": 4.470348358154297e-08,
+      "window_faces": 80,
+      "physical_geometry_unchanged": true,
+      "raw_edge_counts_excluded": true,
+      "summed_shared_boundary_length_verified": true,
+      "extractor_sha256": "97b5cf439400ff17a48e6cb4651e40aacd04fa1b5f38fce1c6e9b1cb68e938b3",
+      "trained_model_probability_max_difference": 8.36735125631094e-11,
+      "window_decisions_identical": true,
+      "one_edge_window_true_positives": 80,
+      "four_arc_window_true_positives": 80
+    }
+  },
+  "scope": "The existing80-window subdivision probability diagnostic belongs to the skip-equipped reference. The selected model inherits the verified input schema and normalization; its subdivision probability drift is not claimed."
+}
