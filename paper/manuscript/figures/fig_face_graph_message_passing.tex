@@ -1,0 +1,43 @@
+\begingroup
+\setstretch{1}
+\begin{tikzpicture}[x=1mm,y=1mm,
+  font=\sffamily\fontsize{8.5}{10}\selectfont,
+  heading/.style={font=\sffamily\bfseries\fontsize{9.5}{11}\selectfont,
+    text=blue!62!black,align=center},
+  flow/.style={-{Latex[length=2.2mm]},draw=blue!70,line width=1.2pt},
+  message/.style={-{Latex[length=1.6mm]},draw=blue!75,line width=.95pt,
+    shorten <=4.5pt,shorten >=5.5pt}]
+\path[use as bounding box] (0,-1) rectangle (163,55);
+\node[heading] at (24,51) {(A) Face-adjacency graph};
+\node[heading] at (82,51) {(B) Input attributes};
+\node[heading] at (137,51) {(C) Neighbour aggregation};
+
+\begin{scope}[shift={(24,28)},x=11mm,y=11mm]
+  \drawfaceadjacencygraph{input}{0}
+\end{scope}
+\node[font=\sffamily\fontsize{7}{8}\selectfont] at (24,7) {Node = B-Rep face};
+\node[font=\sffamily\fontsize{7}{8}\selectfont] at (24,2.5) {Edge = shared boundary};
+\draw[flow] (46,28)--(55,28);
+
+\path[fill=cyan!5,draw=cyan!70!black,line width=.65pt,rounded corners=1mm]
+  (59,29) rectangle (105,44);
+\node[font=\sffamily\bfseries,text=cyan!55!black] at (82,40.5) {Node attributes};
+\node at (82,35.8) {$\mathbf{x}_i\in\mathbb{R}^{46}$};
+\node[font=\sffamily\fontsize{7.5}{9}\selectfont] at (82,31.5) {Face geometry and topology};
+\path[fill=orange!5,draw=orange!85!black,line width=.65pt,rounded corners=1mm]
+  (59,8) rectangle (105,23);
+\node[font=\sffamily\bfseries,text=orange!85!black] at (82,19.5) {Edge attributes};
+\node at (82,14.8) {$\mathbf{e}_{j\to i}\in\mathbb{R}^{6}$};
+\node[font=\sffamily\fontsize{7.5}{9}\selectfont] at (82,10.5) {Shared-boundary relations};
+\draw[flow] (109,28)--(118,28);
+
+\begin{scope}[shift={(137,28)},x=11mm,y=11mm]
+  \fill[blue!12] (.60,-1.10) circle (7.5pt);
+  \drawfaceadjacencygraph{aggregate}{0}
+  \foreach \sender in {j,l,m}
+    {\draw[message] (aggregate-\sender)--(aggregate-i);}
+\end{scope}
+\node[align=center,text=blue!62!black,font=\sffamily\fontsize{7.5}{9}\selectfont]
+  at (137,4.5) {Aggregate adjacent messages\\Update the highlighted face};
+\end{tikzpicture}
+\endgroup

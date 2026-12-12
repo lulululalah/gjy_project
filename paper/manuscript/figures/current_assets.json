@@ -1,13 +1,9 @@
 {
-  "main_tex_sha256": "41e44d6cadb73ef6299e95058aee2a8b8ecf5af8036911c1a20e75c726ec9d3d",
+  "main_tex_sha256": "bfff87bea634d2fbf5b8dd516234aab2c49706dc4260edd54c69dee14a8cd8b6",
   "assets": [
     {
       "path": "figures/fig5_e175_input.png",
       "sha256": "3b514cab53e1d93d11453d9ce19dae8ae581bf3a80e818f8767962cb2d851fcd"
-    },
-    {
-      "path": "figures/fig_face_graph_message_passing_imagegen.png",
-      "sha256": "bc6a5dae071f7d4a4a1fcb49ba0b38615abdf666f4eb7f6c29ed134da26cab21"
     },
     {
       "path": "figures/figure10_overview_20261211/airbus_after.png",
@@ -559,6 +555,7 @@
     }
   ],
   "tex_sources": [
+    "figures/face_graph_shared.tex",
     "figures/fig10_cessna_window_comparison.tex",
     "figures/fig11_109_decal_comparison.tex",
     "figures/fig7_airbus_rivet_example.tex",
@@ -566,6 +563,7 @@
     "figures/fig9_dc10_window_comparison.tex",
     "figures/fig_boundary_invariance.tex",
     "figures/fig_cad_complex_retained.tex",
+    "figures/fig_face_graph_message_passing.tex",
     "figures/fig_g280_horizontal_processing.tex",
     "figures/fig_gulfstream_target_examples.tex",
     "figures/fig_mesh_five_models.tex",

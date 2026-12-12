@@ -31,6 +31,7 @@
 \usepackage{graphicx}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,positioning,calc}
+\input{figures/face_graph_shared.tex}
 \usepackage[colorlinks=true, allcolors=blue]{hyperref}
 \usepackage{hyperref}
 %\usepackage{orcidlink}
@@ -386,11 +387,6 @@ A stored face identifier links each node to its CAD entity, allowing predicted l
 
 \begin{figure}[!ht]
 \centering
-\definecolor{faceGraphK}{HTML}{27BDE2}
-\definecolor{faceGraphJ}{HTML}{F5A623}
-\definecolor{faceGraphL}{HTML}{AF62C6}
-\definecolor{faceGraphI}{HTML}{397BE0}
-\definecolor{faceGraphM}{HTML}{62C84B}
 \begin{compactdiagram}
 \begin{tikzpicture}[x=1.45cm,y=1.15cm,
   font=\sffamily\footnotesize,
@@ -410,25 +406,10 @@ A stored face identifier links each node to its CAD entity, allowing predicted l
 
   \draw[flow] (4.02,-.08) -- (4.73,-.08);
 
-  \node[font=\sffamily\bfseries\small, text=blue!62!black] at (5.90,1.62) {Face-level graph};
-  \coordinate (v1) at (4.92,.32);
-  \coordinate (v2) at (5.95,.90);
-  \coordinate (v3) at (7.15,.35);
-  \coordinate (v4) at (6.65,-1.10);
-  \coordinate (v5) at (5.30,-.85);
-  \draw[graph] (v1) -- node[graphlabel, above, sloped] {$e_{jk}$} (v2);
-  \draw[graph] (v2) -- node[graphlabel, above, sloped] {$e_{jl}$} (v3);
-  \draw[graph] (v3) -- node[graphlabel, above, sloped] {$e_{il}$} (v4);
-  \draw[graph] (v4) -- node[graphlabel, below, sloped] {$e_{im}$} (v5);
-  \draw[graph] (v5) -- node[graphlabel, below, sloped] {$e_{km}$} (v1);
-  \draw[graph] (v2) -- node[graphlabel, above, sloped] {$e_{ij}$} (v4);
-  \foreach \x/\y/\c in {4.92/.32/faceGraphK,5.95/.90/faceGraphJ,7.15/.35/faceGraphL,6.65/-1.10/faceGraphI,5.30/-.85/faceGraphM}
-    {\filldraw[fill=\c, draw=black!60, line width=.45pt] (\x,\y) circle (3.8pt);}
-  \node[graphlabel, left=4.5pt] at (v1) {$v_k$};
-  \node[graphlabel, above=4.5pt] at (v2) {$v_j$};
-  \node[graphlabel, right=4.5pt] at (v3) {$v_l$};
-  \node[graphlabel, below=4.5pt] at (v4) {$v_i$};
-  \node[graphlabel, below left=4.5pt] at (v5) {$v_m$};
+  \node[font=\sffamily\bfseries\small, text=blue!62!black] at (5.90,1.62) {Face-adjacency graph};
+  \begin{scope}[shift={(5.95,0)},yshift=-2mm,x=1.25cm,y=1.25cm]
+    \drawfaceadjacencygraph{construction}{1}
+  \end{scope}
   \node[note] at (6.10,-1.93) {$v_i$: face \quad $e_{ij}$: shared boundary};
 \end{tikzpicture}
 \end{compactdiagram}
@@ -468,8 +449,8 @@ Each aircraft B-Rep induces an attributed graph $G=(V,E)$ with one node $v_i\in 
 
 \begin{figure}[!ht]
 \centering
-\includegraphics[width=.9\linewidth]{figures/fig_face_graph_message_passing_imagegen.png}
-\caption{Attributed face graph and local neighbour aggregation. (A) Each graph node represents a B-Rep face, and each graph edge represents a shared boundary. (B) Node attributes describe individual faces; edge attributes describe their shared-boundary relations. (C) Messages from faces adjacent to the highlighted node are aggregated to update its representation within one GNN layer. Colours identify faces rather than prediction classes.}\label{fig:face_graph_attributes}
+\resizebox{.9\linewidth}{!}{\input{figures/fig_face_graph_message_passing.tex}}
+\caption{Attributed face graph and local neighbour aggregation. (A) Each graph node represents a B-Rep face, and each graph edge represents a shared boundary. Node identities, colours and adjacencies match Figure~\ref{fig:face_graph_preliminary}. (B) Node attributes describe individual faces; edge attributes describe their shared-boundary relations. (C) Messages from faces adjacent to the highlighted node are aggregated to update its representation within one GNN layer. Colours identify faces rather than prediction classes.}\label{fig:face_graph_attributes}
 \end{figure}
 
 In industrial STEP exports, geometrically identical boundaries often carry different topological subdivisions---for instance, a circular window boundary may appear as a single closed edge or as four concatenated circular arcs. Features that count raw boundary edges or per-edge neighbour incidences vary under such neutral boundary splits. To reduce sensitivity to boundary subdivision, our extractor pools all unique topological edges $\mathcal{E}_{ij}$ shared between faces $f_i$ and $f_j$ into a single adjacency relation, and excludes representation-dependent edge counts (\texttt{numEdges} and unique-neighbour-to-edge ratio), yielding 46 node attributes and 6 edge attributes (Table~\ref{tab:node_attribute_groups}).

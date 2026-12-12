@@ -12,7 +12,7 @@
     "lifecycle_stage": "evidence_and_method_revision",
     "review_maturity": "full_manuscript_author_review",
     "target_venue": "Journal of Computational Design and Engineering (provisional)",
-    "active_release": "conclusion-contributions-20261212",
+    "active_release": "face-graph-consistency-20261212",
     "style_reference": "TOG argument structure; existing manuscript format retained"
   },
   "artifacts": [
@@ -2391,5 +2391,29 @@
     "verification": "../../work/paper_cleanup_followup_20261212/verification.json",
     "manuscript_and_current_assets_unchanged": true,
     "no_rebuild_performed_to_avoid_recreating_caches": true
+  },
+  "face_graph_consistency_20261212": {
+    "author_request": "Make the face-adjacency graphs in Figures 3 and 4 consistent.",
+    "shared_source": "figures/face_graph_shared.tex",
+    "message_passing_source": "figures/fig_face_graph_message_passing.tex",
+    "figure_pages": [
+      8,
+      9
+    ],
+    "visual_reviewed_pages": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "pdf_pages": 33,
+    "input_dimension_display_corrected": "48D to 46D; the implemented schema is unchanged.",
+    "verification": "../../work/paper_graph_consistency_20261212/verification.json",
+    "main_tex_sha256": "bfff87bea634d2fbf5b8dd516234aab2c49706dc4260edd54c69dee14a8cd8b6",
+    "main_pdf_sha256": "7221c9ae258e0d4a63a170780204959209ecb58f91f5e6eeada4f4766e37b6e3",
+    "obsolete_bitmap_deleted": "paper/manuscript/figures/fig_face_graph_message_passing_imagegen.png",
+    "obsolete_bitmap_sha256": "bc6a5dae071f7d4a4a1fcb49ba0b38615abdf666f4eb7f6c29ed134da26cab21",
+    "deletion_authority": "Author requested deleting the old graph and uploading the revision to Git.",
+    "active_assets_verified_after_deletion": true
   }
 }

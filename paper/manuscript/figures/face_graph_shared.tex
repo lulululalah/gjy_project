@@ -1,0 +1,36 @@
+\definecolor{faceGraphK}{HTML}{27BDE2}
+\definecolor{faceGraphJ}{HTML}{F5A623}
+\definecolor{faceGraphL}{HTML}{AF62C6}
+\definecolor{faceGraphI}{HTML}{397BE0}
+\definecolor{faceGraphM}{HTML}{62C84B}
+
+% Shared node identities and topology for the construction and message diagrams.
+% The second argument enables boundary labels in the construction diagram.
+\newcommand{\drawfaceadjacencygraph}[2]{%
+  \begin{scope}[
+    fgline/.style={line width=.75pt,draw=black!58},
+    fglabel/.style={font=\scriptsize,inner sep=1pt}]
+    \coordinate (#1-k) at (-1.10,.30);
+    \coordinate (#1-j) at (0,1.10);
+    \coordinate (#1-l) at (1.10,.30);
+    \coordinate (#1-i) at (.60,-1.10);
+    \coordinate (#1-m) at (-.80,-1.10);
+    \draw[fgline] (#1-k)--(#1-j)--(#1-l)--(#1-i)--(#1-m)--cycle;
+    \draw[fgline] (#1-j)--(#1-i);
+    \ifnum#2=1\relax
+      \path (#1-k)--node[fglabel,above,sloped] {$e_{jk}$} (#1-j);
+      \path (#1-j)--node[fglabel,above,sloped] {$e_{jl}$} (#1-l);
+      \path (#1-l)--node[fglabel,above,sloped] {$e_{il}$} (#1-i);
+      \path (#1-i)--node[fglabel,below,sloped] {$e_{im}$} (#1-m);
+      \path (#1-m)--node[fglabel,below,sloped] {$e_{km}$} (#1-k);
+      \path (#1-j)--node[fglabel,above,sloped] {$e_{ij}$} (#1-i);
+    \fi
+    \foreach \id/\colour in {k/faceGraphK,j/faceGraphJ,l/faceGraphL,i/faceGraphI,m/faceGraphM}
+      {\filldraw[fill=\colour,draw=black!60,line width=.45pt] (#1-\id) circle (3.8pt);}
+    \node[fglabel,left=4.5pt] at (#1-k) {$v_k$};
+    \node[fglabel,above=4.5pt] at (#1-j) {$v_j$};
+    \node[fglabel,right=4.5pt] at (#1-l) {$v_l$};
+    \node[fglabel,below=4.5pt] at (#1-i) {$v_i$};
+    \node[fglabel,below left=4.5pt] at (#1-m) {$v_m$};
+  \end{scope}%
+}
