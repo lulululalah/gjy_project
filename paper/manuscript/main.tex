@@ -215,9 +215,9 @@ We address this problem by linking face-level graph learning to staged CAD simpl
 
 This work makes three contributions.
 \begin{enumerate}[label=(\arabic*)]
-  \item We represent each pair of adjacent faces by a single boundary relation. We sum the physical arc lengths of the shared edges and use those lengths to weight dihedral angle statistics. This reduces sensitivity to boundary subdivision without using raw edge counts.
-  \item We combine 46 attributes per face and six per directed edge in an edge-conditioned graph network (\texttt{NNConv}) for joint rivet and cosmetic feature recognition. We train on local neighbourhoods with a class-weighted loss that penalises false rivet predictions on background faces and false cosmetic predictions on large background faces.
-  \item We develop a two-stage OpenCASCADE workflow for rivet removal and local surface reconstruction. After the rivet stage, we rebuild the face graph and run the classifier again to locate window and decal regions on the updated geometry. The workflow tracks face correspondence through successive edits and rolls back operations that fail geometric checks.
+  \item Arc-length pooling combines the edges shared by two faces into a single adjacency relation. It sums the edge lengths and uses them to weight the dihedral angle statistics. This representation reduces sensitivity to boundary subdivision without relying on raw edge counts.
+  \item An edge-conditioned graph neural network (\texttt{NNConv}) uses 46 attributes per face and six per directed edge to recognise rivets and cosmetic features jointly. During training on local neighbourhoods, a class-weighted loss penalises false rivet predictions on background faces and false cosmetic predictions on large background faces.
+  \item A two-stage OpenCASCADE workflow links face predictions to rivet removal and local surface reconstruction. After rivet removal, the classifier runs on the rebuilt face graph to locate windows and decals on the updated geometry. The workflow tracks face correspondence across edits and rolls back operations that fail geometric checks.
 \end{enumerate}
 
 For training and evaluation, we partition 100 aircraft models by airframe group so that variants of the same aircraft stay together. Paired surface meshes of the original and simplified models provide a further measure of how the edits affect mesh size and generation time.

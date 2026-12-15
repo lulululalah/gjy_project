@@ -12,7 +12,7 @@
     "lifecycle_stage": "evidence_and_method_revision",
     "review_maturity": "full_manuscript_author_review",
     "target_venue": "Journal of Computational Design and Engineering (provisional)",
-    "active_release": "logic-7-11-20261215",
+    "active_release": "contributions-20261215",
     "style_reference": "TOG argument structure; existing manuscript format retained"
   },
   "artifacts": [
@@ -3147,6 +3147,18 @@
       "results/gmsh_cosmetic_safe_20261214/geometry_screen.json": "11d2a98a59d2f3e5c203a455e0b77f0b485a24f4fc634ae0be715fe8abbfb776"
     },
     "review": "The source at entry differed from the preceding release only in line endings. Candidate audit passed. Inspected pages 1, 3, 12, 13, 18 to 22, 24, 28, 29 and 34. All 49 labels retained. Figure 8 moved to page 21. Checked reordered table rows, paired mesh warnings and counts. All 36 page streams and texts matched the isolated build.",
+    "submission_ready": false,
+    "pdf_replaced_by": "contributions_20261215"
+  },
+  "contributions_20261215": {
+    "authority": "Author requested varied openings for the three contributions in the Introduction.",
+    "main_tex_sha256": "ee7988c6a2fdc6609e0123b5568d90f512ea0c3373cc787c83d7b48e6ded4e58",
+    "pdf_sha256": "eb0498d647b88a2bdc9e9d4b10f5cb2aad74a6849242139f64720d1670abbec0",
+    "pdf_pages": 36,
+    "references_bib_sha256": "edf1209a0496c6c722dd26c00ea102cce487f2719566aca2c7a6d34d0bb5369a",
+    "candidate_sha256": "c9927e6bacea6b90900d2e2fe1310ddab35450ff7e05c3d44b7b26cf761ae099",
+    "scope": "Only the three list items on page 3. Each begins with the method it describes. Technical content and order retained.",
+    "review": "Candidate text passed. Inspected page 3 and compared the other 35 pages in extracted text. All 49 labels retained their numbers and pages. All 36 page streams and texts matched the isolated build.",
     "submission_ready": false
   }
 }
