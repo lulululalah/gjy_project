@@ -1,0 +1,109 @@
+{
+  "step": "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\aircraft_052_windows\\final.step",
+  "step_sha256": "9bd49df4d73abd81cca59518224da73dcbd290a1166f2c9fe31fe59039ad34b4",
+  "gmsh_version": "4.15.2",
+  "status": "SUCCESS",
+  "runs": [
+    {
+      "repeat": 0,
+      "mesh_seconds": 6.370965100009926,
+      "import_seconds": 0.5840929000405595,
+      "triangle_count": 55210,
+      "referenced_node_count": 27613,
+      "degenerate_triangle_count": 0,
+      "minimum_angle_deg": 0.051094540906392295,
+      "minimum_angle_p05_deg": 23.14138091588616,
+      "mean_ratio_min": 0.001544586610271303,
+      "mean_ratio_p05": 0.5885930021945568,
+      "mean_ratio_median": 0.9116815350939311,
+      "adjacent_size_ratio_p95": 1.7124505330238962,
+      "adjacent_size_ratio_max": 28.54110786901586,
+      "adjacent_size_ratio_definition": "max/min equivalent equilateral edge length across each shared triangle edge",
+      "boundary_mesh_edges": 0,
+      "nonmanifold_mesh_edges": 0,
+      "minSICN_min": 0.0015445866101530402,
+      "minSICN_p05": 0.5885930021946207
+    }
+  ],
+  "phase": "FINISHED",
+  "import_seconds": 0.5840929000405595,
+  "imported_bounds": [
+    -518.1600000999999,
+    -2047.974090118,
+    -214.2744001,
+    1371.130201761,
+    2047.974090118,
+    318.21120010000004
+  ],
+  "cad_surface_count": 192,
+  "cad_volume_count": 4,
+  "controls": {
+    "reference_bounds": [
+      -518.1600000999999,
+      -2047.974090118,
+      -214.2744001,
+      1371.130201761,
+      2047.974090118,
+      318.21120010000004
+    ],
+    "reference_diagonal": 4541.998445227269,
+    "level": "medium",
+    "size_max": 100.9332987828282,
+    "size_local": 40.373319513131285,
+    "size_min": 1.009332987828282,
+    "transition_width": 363.35987561818155,
+    "refinement_regions": [
+      [
+        -518.1600000999999,
+        -2047.974090118,
+        -214.2744001,
+        1371.130201761,
+        -1433.5818630826002,
+        318.21120010000004
+      ],
+      [
+        -518.1600000999999,
+        1433.5818630826002,
+        -214.2744001,
+        1371.130201761,
+        2047.974090118,
+        318.21120010000004
+      ]
+    ],
+    "region_policy": "longest-axis end bands, 15% at each end"
+  },
+  "last_mesh_seconds": 6.370965100009926,
+  "mesh_seconds_median": 6.370965100009926,
+  "gmsh_messages": [
+    "Warning: 4 elements remain invalid in surface 137",
+    "Warning: 4 elements remain invalid in surface 146"
+  ],
+  "job": {
+    "id": "052",
+    "variant": "simplified",
+    "level": "medium",
+    "repeat": 1
+  },
+  "worker_finished": true,
+  "worker_returncode": 0,
+  "worker_wall_seconds": 7.451300382614136,
+  "protocol_sha256": "82039f4c5cc8dfff0c8a1ddad7f4c587b1ba92c0094ab74140ea7ee22726b761",
+  "worker_source_sha256": "282fe795dba2da8581cf0ab1bc71d5ed3e38cd0b86311cbf8c5be29bd54f75b0",
+  "controls_sha256": "d3143d343f1bc445189250eaf4a55b397e9e857ec46f02fa22e018f38b426c65",
+  "cpu_percent_before": 5.3,
+  "cpu_percent_after": 9.7,
+  "command": [
+    "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+    "-B",
+    "D:\\projects\\gjy_byproject\\results\\mesh_followup_20261214\\source\\gmsh_surface.py",
+    "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\aircraft_052_windows\\final.step",
+    "--gmsh-module-dir",
+    "D:\\projects\\gjy_byproject\\work\\gmsh_runtime_4_15_2",
+    "--controls",
+    "D:\\projects\\gjy_byproject\\results\\mesh_followup_20261214\\controls\\052\\medium.json",
+    "--repeats",
+    "1",
+    "--output",
+    "D:\\projects\\gjy_byproject\\results\\mesh_followup_20261214\\meshes\\052\\medium\\r1_simplified.json"
+  ]
+}

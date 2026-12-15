@@ -1,0 +1,139 @@
+{
+  "status": "FINDINGS",
+  "candidate_sha256": "b27cd30ab1d7ffa7a8215d24951e46d3052b3d7508476a4dc7e02b051de920e9",
+  "profile_loaded": true,
+  "findings": [
+    {
+      "code": "PROSE010",
+      "artifact": "candidate",
+      "match": "directed-graph, six-dimensional, sender-to-receiver, surface-type",
+      "count": 4,
+      "message": "dense lexical hyphenation in one sentence; inspect clarity and field convention"
+    },
+    {
+      "code": "PROSE010",
+      "artifact": "candidate",
+      "match": "mixed-convexity, skin-to-fastener, Z-score, one-hot",
+      "count": 4,
+      "message": "dense lexical hyphenation in one sentence; inspect clarity and field convention"
+    },
+    {
+      "code": "PROSE010",
+      "artifact": "candidate",
+      "match": "airframe-group, false-positive, All-background, node-only, AAGNet-adapted",
+      "count": 5,
+      "message": "dense lexical hyphenation in one sentence; inspect clarity and field convention"
+    },
+    {
+      "code": "PROSE002",
+      "artifact": "candidate",
+      "match": "begin table ht centering",
+      "count": 4,
+      "message": "repeated sentence opening"
+    },
+    {
+      "code": "PROSE004",
+      "artifact": "candidate",
+      "match": "begin tabular linewidth extracolsep fill",
+      "count": 5,
+      "message": "repeated multiword phrase across sentences"
+    },
+    {
+      "code": "PROSE004",
+      "artifact": "candidate",
+      "match": "bottomrule end tabular end table",
+      "count": 5,
+      "message": "repeated multiword phrase across sentences"
+    },
+    {
+      "code": "PROSE004",
+      "artifact": "candidate",
+      "match": "captionsetup font footnotesize skip pt",
+      "count": 5,
+      "message": "repeated multiword phrase across sentences"
+    },
+    {
+      "code": "PROSE004",
+      "artifact": "candidate",
+      "match": "font footnotesize skip pt caption",
+      "count": 5,
+      "message": "repeated multiword phrase across sentences"
+    },
+    {
+      "code": "PROSE004",
+      "artifact": "candidate",
+      "match": "begin table ht centering singlespacing",
+      "count": 4,
+      "message": "repeated multiword phrase across sentences"
+    },
+    {
+      "code": "PROSE004",
+      "artifact": "candidate",
+      "match": "centering singlespacing scriptsize captionsetup font",
+      "count": 3,
+      "message": "repeated multiword phrase across sentences"
+    },
+    {
+      "code": "PROSE004",
+      "artifact": "candidate",
+      "match": "ht centering singlespacing scriptsize captionsetup",
+      "count": 3,
+      "message": "repeated multiword phrase across sentences"
+    },
+    {
+      "code": "PROSE004",
+      "artifact": "candidate",
+      "match": "pt begin tabular linewidth extracolsep",
+      "count": 3,
+      "message": "repeated multiword phrase across sentences"
+    },
+    {
+      "code": "PROSE004",
+      "artifact": "candidate",
+      "match": "scriptsize captionsetup font footnotesize skip",
+      "count": 3,
+      "message": "repeated multiword phrase across sentences"
+    },
+    {
+      "code": "PROSE004",
+      "artifact": "candidate",
+      "match": "setlength tabcolsep pt begin tabular",
+      "count": 3,
+      "message": "repeated multiword phrase across sentences"
+    },
+    {
+      "code": "PROSE004",
+      "artifact": "candidate",
+      "match": "singlespacing scriptsize captionsetup font footnotesize",
+      "count": 3,
+      "message": "repeated multiword phrase across sentences"
+    },
+    {
+      "code": "PROSE004",
+      "artifact": "candidate",
+      "match": "tabcolsep pt begin tabular linewidth",
+      "count": 3,
+      "message": "repeated multiword phrase across sentences"
+    },
+    {
+      "code": "PROSE004",
+      "artifact": "candidate",
+      "match": "table ht centering singlespacing scriptsize",
+      "count": 3,
+      "message": "repeated multiword phrase across sentences"
+    }
+  ],
+  "manual_checks_required": [
+    "paragraph contract and adjacent-paragraph flow",
+    "claim scope and preservation of locked meaning",
+    "functional transitions and cumulative information flow",
+    "literature-example ordering from broad context to the closest precedent and gap, or another explicit evidentiary logic",
+    "function-preserving concision and sentence rhythm",
+    "natural scholarly subjects, syntax, and disciplinary accessibility",
+    "reader accessibility, including nonessential field shorthand, transition templates, and indirect verbs",
+    "claim-to-citation support and reference-list changes",
+    "observable stock or AI-like prose features without authorship inference",
+    "dash and hyphen style, including grammatical role, established open compounds, density, and suspended compounds",
+    "necessary technical repetition versus avoidable restatement"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "step": "D:\\projects\\gjy_byproject\\results\\cad_scope_safe_20261213\\cad\\aircraft_019_windows\\final.step",
+  "step_sha256": "6f8191608639040e412f180645f9c820bb7ebdc613846199730da575561550b1",
+  "gmsh_version": "4.15.2",
+  "status": "TIMEOUT",
+  "runs": [],
+  "phase": "MESHING",
+  "import_seconds": 0.3310726000054274,
+  "imported_bounds": [
+    -731.4890396165999,
+    -1169.9932601760008,
+    -453.4278985126,
+    3261.595594303,
+    1169.9932601760008,
+    723.9002667999999
+  ],
+  "cad_surface_count": 258,
+  "cad_volume_count": 25,
+  "controls": {
+    "reference_bounds": [
+      -731.4890396165999,
+      -1169.9933461899425,
+      -453.4278985126,
+      3261.595594303,
+      1169.9933461899425,
+      723.9002667999999
+    ],
+    "reference_diagonal": 4775.600927945939,
+    "level": "medium",
+    "size_max": 106.1244650654653,
+    "size_local": 42.449786026186125,
+    "size_min": 1.0612446506546531,
+    "transition_width": 382.0480742356751,
+    "refinement_regions": [
+      [
+        -731.4890396165999,
+        -1169.9933461899425,
+        -453.4278985126,
+        -132.52634452866005,
+        1169.9933461899425,
+        723.9002667999999
+      ],
+      [
+        2662.63289921506,
+        -1169.9933461899425,
+        -453.4278985126,
+        3261.595594303,
+        1169.9933461899425,
+        723.9002667999999
+      ]
+    ],
+    "region_policy": "longest-axis end bands, 15% at each end"
+  },
+  "worker_finished": true,
+  "worker_returncode": "TIMEOUT",
+  "worker_wall_seconds": 180.03604580002138,
+  "worker_source_sha256": "282fe795dba2da8581cf0ab1bc71d5ed3e38cd0b86311cbf8c5be29bd54f75b0",
+  "command": [
+    "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+    "-B",
+    "D:\\projects\\gjy_byproject\\results\\gmsh_surface_25_20261214\\source\\gmsh_surface.py",
+    "D:\\projects\\gjy_byproject\\results\\cad_scope_safe_20261213\\cad\\aircraft_019_windows\\final.step",
+    "--gmsh-module-dir",
+    "D:\\projects\\gjy_byproject\\work\\gmsh_runtime_4_15_2",
+    "--repeats",
+    "1",
+    "--output",
+    "D:\\projects\\gjy_byproject\\results\\gmsh_surface_25_20261214\\meshes\\019\\r1_simplified.json",
+    "--controls",
+    "D:\\projects\\gjy_byproject\\results\\gmsh_surface_25_20261214\\meshes\\019\\controls.json"
+  ],
+  "error": "See worker log and last saved phase"
+}

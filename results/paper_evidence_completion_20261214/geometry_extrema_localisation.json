@@ -1,0 +1,80 @@
+[
+  {
+    "id": "076",
+    "direction": "original",
+    "index": 26633,
+    "face_id": 1190,
+    "point": [
+      -493.42700371520965,
+      2926.927303413408,
+      238.6171046440632
+    ],
+    "distance": 11.040156863738126,
+    "near": false,
+    "D": 6456.198696102525,
+    "original_face_metadata": [
+      {
+        "id": 1190,
+        "label": 0,
+        "area": 49254.2,
+        "centerX": -408.499,
+        "centerY": 2946.27,
+        "centerZ": 165.805
+      }
+    ]
+  },
+  {
+    "id": "076",
+    "direction": "simplified",
+    "index": 26091,
+    "face_id": 1168,
+    "point": [
+      -493.42700371520965,
+      2926.927303413408,
+      238.6171046440632
+    ],
+    "distance": 11.040156863738126,
+    "near": false,
+    "D": 6456.198696102525,
+    "original_face_metadata": null
+  },
+  {
+    "id": "094",
+    "direction": "original",
+    "index": 4598,
+    "face_id": 222,
+    "point": [
+      17.7446672035,
+      1.526240063,
+      -71.01529634715
+    ],
+    "distance": 0.2499401690857466,
+    "near": true,
+    "D": 536.1782228408068,
+    "original_face_metadata": [
+      {
+        "id": 222,
+        "label": 2,
+        "area": 0.524839,
+        "centerX": 17.7447,
+        "centerY": 1.52624,
+        "centerZ": -70.8357
+      }
+    ]
+  },
+  {
+    "id": "094",
+    "direction": "simplified",
+    "index": 2645,
+    "face_id": 136,
+    "point": [
+      -50.94359191079344,
+      -3.873412827190357,
+      -288.2206559060493
+    ],
+    "distance": 3.0049083330531508e-12,
+    "near": false,
+    "D": 536.1782228408068,
+    "original_face_metadata": null
+  }
+]

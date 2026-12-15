@@ -1,0 +1,70 @@
+{
+  "model_name": "aircraft_095_b787.step",
+  "model_id": "gnn_local_no_geometry_skip_train75_test25_seed123_20261211",
+  "protocol_id": "annotated-input-raw-three-class-cad-v9-cosmetic-step-validated",
+  "checkpoint_sha256": "a7f9cff8067646fc8ec603061b1af923fa6c2cee178c3ae374104957d3cabd08",
+  "original": {
+    "path": "data\\plane_model\\after_two\\aircraft_095_b787.step",
+    "sha256": "55d0af29fc00fabc748e386829d8f823633ac712a91061ca41ce53f840b8681b",
+    "faces": 341,
+    "edges": 879
+  },
+  "original_predictions_sha256": "4426276f5a98cc087f22b4c30e429fd1f898cf3842edf709a007711a917666aa",
+  "rivet_candidates": 0,
+  "original_surface_candidates": 80,
+  "route": "generic",
+  "reconstruction_profile": "generic",
+  "prediction_policy": "Ground truth from test.csv, then one-to-one STEP transfer. No network inference.",
+  "detector_sha256": "5ed5651943dba015be48a9c2fd841e1253261e7306e267b84ab7ebb9cccbd3cf",
+  "operations": [
+    {
+      "returncode": 0,
+      "seconds": 3.455264799995348,
+      "command": [
+        "D:\\projects\\gjy_byproject\\build\\Release\\Detector.exe",
+        "--predict",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\aircraft_095_b787\\aircraft_095_b787_rivet_removed.step",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\aircraft_095_b787\\intermediate_features.csv"
+      ],
+      "log": "results\\controls_20261215\\cad\\aircraft_095_b787\\export.log"
+    },
+    {
+      "returncode": 0,
+      "seconds": 7.482049300044309,
+      "command": [
+        "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+        "D:\\projects\\gjy_byproject\\python\\main.py",
+        "remove-surface-partitions",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\aircraft_095_b787\\aircraft_095_b787_rivet_removed.step",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\aircraft_095_b787\\surface_candidates.csv",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\aircraft_095_b787\\surface_candidate.step",
+        "--allow-partial",
+        "--record",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\aircraft_095_b787\\partition_removal.json"
+      ],
+      "log": "results\\controls_20261215\\cad\\aircraft_095_b787\\surface_partition.log"
+    }
+  ],
+  "label_source_sha256": "35830dff9d55be4d649c45efe10af69f1d5a78d2c9d4d7b7bba1a020a3cd72bf",
+  "rivet_outcome": "no_candidates",
+  "rivet_endpoint": {
+    "path": "results\\controls_20261215\\cad\\aircraft_095_b787\\aircraft_095_b787_rivet_removed.step",
+    "sha256": "55d0af29fc00fabc748e386829d8f823633ac712a91061ca41ce53f840b8681b",
+    "faces": 341,
+    "edges": 879
+  },
+  "intermediate_predictions_sha256": "e62fa3086d8356051f1dffc5e7f77af6610e940c16364ba317d554537062c4e2",
+  "intermediate_features_sha256": "c06264d75d52e4c59f1cb034379f8a6c5787a8d41f31a9a87085e2b82168dd00",
+  "surface_candidates": 80,
+  "operator_candidates": 80,
+  "operator_predictions_sha256": "e62fa3086d8356051f1dffc5e7f77af6610e940c16364ba317d554537062c4e2",
+  "surface_validation": "results\\controls_20261215\\cad\\aircraft_095_b787\\surface_validation.json",
+  "surface_operation_succeeded": true,
+  "final": {
+    "path": "results\\controls_20261215\\cad\\aircraft_095_b787\\final.step",
+    "sha256": "9d0146396e3d17a98518842f0cf816e52815a2f9ddeb729962b1e50caaaad93e",
+    "faces": 261,
+    "edges": 799
+  },
+  "complete": true
+}

@@ -1,0 +1,7 @@
+{
+  "status": "SOURCE_INTEGRATED_PDF_PENDING",
+  "main_tex_sha256": "c885590df1b3be63a22b0c95a0cc760ca4a0b30d508a92612b16c6c325f9cae6",
+  "recognition_sha256": "07fd5aa43d11efab8138d2a585d7e7f8e3afa0f5b07f70b3402f621d82eabe1c",
+  "mesh_sha256": "d89321f689fa956578fd4e2f7b446e8f5b80bff6ba280596fdfb9099d162a315",
+  "geometry_sha256": "f7264b67703a2f8f9a6b67d10e4942f0cd1f5d3a5244d4538a07c26220acc22d"
+}

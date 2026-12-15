@@ -1,0 +1,84 @@
+{
+  "model_name": "aircraft_019_windows.step",
+  "model_id": "gnn_local_no_geometry_skip_train75_test25_seed123_20261211",
+  "protocol_id": "annotated-input-raw-three-class-cad-v9-cosmetic-step-validated",
+  "checkpoint_sha256": "a7f9cff8067646fc8ec603061b1af923fa6c2cee178c3ae374104957d3cabd08",
+  "original": {
+    "path": "data\\plane_model\\after_two\\aircraft_019_windows.step",
+    "sha256": "a69b9a5d31136f745e357bf5e077ba976cf5483ac7a042f946ac540f8fddbac4",
+    "faces": 326,
+    "edges": 1456
+  },
+  "original_predictions_sha256": "26fa893c3e786f9cb093b4956cfe97e7a8ec3bd68c240ddbcc0c7af17688a0b6",
+  "rivet_candidates": 52,
+  "original_surface_candidates": 16,
+  "route": "generic",
+  "reconstruction_profile": "generic",
+  "prediction_policy": "Ground truth from test.csv, then one-to-one STEP transfer. No network inference.",
+  "detector_sha256": "5ed5651943dba015be48a9c2fd841e1253261e7306e267b84ab7ebb9cccbd3cf",
+  "operations": [
+    {
+      "returncode": 0,
+      "seconds": 2.798167900007684,
+      "command": [
+        "D:\\projects\\gjy_byproject\\build\\Release\\Detector.exe",
+        "--remove-predicted-rivets",
+        "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_019_windows.step",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\aircraft_019_windows\\original.pred.csv",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\aircraft_019_windows\\aircraft_019_windows_rivet_removed.step"
+      ],
+      "log": "results\\controls_20261215\\cad\\aircraft_019_windows\\rivet.log"
+    },
+    {
+      "returncode": 0,
+      "seconds": 6.281512500019744,
+      "command": [
+        "D:\\projects\\gjy_byproject\\build\\Release\\Detector.exe",
+        "--predict",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\aircraft_019_windows\\aircraft_019_windows_rivet_removed.step",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\aircraft_019_windows\\intermediate_features.csv"
+      ],
+      "log": "results\\controls_20261215\\cad\\aircraft_019_windows\\export.log"
+    },
+    {
+      "returncode": 0,
+      "seconds": 7.291058900009375,
+      "command": [
+        "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+        "D:\\projects\\gjy_byproject\\python\\main.py",
+        "remove-surface-partitions",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\aircraft_019_windows\\aircraft_019_windows_rivet_removed.step",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\aircraft_019_windows\\surface_candidates.csv",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\aircraft_019_windows\\surface_candidate.step",
+        "--allow-partial",
+        "--record",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\aircraft_019_windows\\partition_removal.json"
+      ],
+      "log": "results\\controls_20261215\\cad\\aircraft_019_windows\\surface_partition.log"
+    }
+  ],
+  "label_source_sha256": "35830dff9d55be4d649c45efe10af69f1d5a78d2c9d4d7b7bba1a020a3cd72bf",
+  "remaining_selected_rivet_faces": 0,
+  "rivet_outcome": "complete",
+  "rivet_validation": "results\\controls_20261215\\cad\\aircraft_019_windows\\rivet_validation.json",
+  "rivet_endpoint": {
+    "path": "results\\controls_20261215\\cad\\aircraft_019_windows\\aircraft_019_windows_rivet_removed.step",
+    "sha256": "89f5b1f6a872d0b6f16e5d265e478b6a479e09397185f806ee4c8ec2ebc88469",
+    "faces": 274,
+    "edges": 1336
+  },
+  "intermediate_predictions_sha256": "763d34e6f41e1c1844a6e84cc507396d65676820e2ff7ec554cc5993e493d88f",
+  "intermediate_features_sha256": "6e0b898c5bd0929e1be59f26e56e2ec8db58570025652b68f906e5fc85609272",
+  "surface_candidates": 16,
+  "operator_candidates": 16,
+  "operator_predictions_sha256": "763d34e6f41e1c1844a6e84cc507396d65676820e2ff7ec554cc5993e493d88f",
+  "surface_validation": "results\\controls_20261215\\cad\\aircraft_019_windows\\surface_validation.json",
+  "surface_operation_succeeded": true,
+  "final": {
+    "path": "results\\controls_20261215\\cad\\aircraft_019_windows\\final.step",
+    "sha256": "10e18bc8bdf948285bbe49a9bf1f75c54597f23f3e89280d60ca602149f35597",
+    "faces": 258,
+    "edges": 622
+  },
+  "complete": true
+}

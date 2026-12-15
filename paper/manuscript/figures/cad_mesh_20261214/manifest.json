@@ -1,0 +1,831 @@
+{
+  "source": "results/gmsh_surface_25_20261214",
+  "records": [
+    {
+      "id": "095",
+      "name": "Boeing 787 Dreamliner - M. Mushaf Khan",
+      "cameras": {
+        "overview": {
+          "center": [
+            0.0,
+            -90.66112759999993,
+            58.90451880570887
+          ],
+          "projection": [
+            -0.95,
+            0.45,
+            0.65
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 949.4729943706016
+        },
+        "detail": {
+          "center": [
+            41.076259143659755,
+            7.051282051282001,
+            17.92714921823269
+          ],
+          "projection": [
+            0.9165151389912458,
+            -0.0,
+            0.39999999999982166
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 52.70573216645243
+        }
+      },
+      "native_size": [
+        1800,
+        975
+      ],
+      "stages": [
+        {
+          "variant": "original",
+          "step": "data\\plane_model\\after_two\\aircraft_095_b787.step",
+          "step_sha256": "55d0af29fc00fabc748e386829d8f823633ac712a91061ca41ce53f840b8681b",
+          "cad_faces": 341,
+          "nodes": 49121,
+          "triangles": 95023,
+          "npz_sha256": "b9e0b38032794b5aeddcddf87b736561c1bbabc5f2329bb8024e50bff7f2bfe3"
+        },
+        {
+          "variant": "simplified",
+          "step": "results\\cad_scope_safe_20261213\\cad\\aircraft_095_b787\\final.step",
+          "step_sha256": "10d082c8b53f672d71035dd6c61aed2b32b75ce2d31008d6eb4ff564e2ecc236",
+          "cad_faces": 247,
+          "nodes": 42547,
+          "triangles": 83726,
+          "npz_sha256": "513ac9064847c497de66b203d79b2fb0ba3c5bd82fc8ae250a767cad801a5968"
+        }
+      ],
+      "common_overview_crop": [
+        430,
+        214,
+        1434,
+        714
+      ],
+      "assets": [
+        {
+          "file": "095_after_cad_detail.png",
+          "sha256": "b798772d3cd2c20085a298bce8b0795752bfb9def798e6754e25be0c073c2fcb"
+        },
+        {
+          "file": "095_after_cad_overview.png",
+          "sha256": "228d563c5432d5a3517f17a6a214f3e1d396fc25022b2991f2c364b8f7237a7d"
+        },
+        {
+          "file": "095_after_mesh_detail.png",
+          "sha256": "71992b974fb49410415c5303c632bdeab9c9093b5d6c1757f30a169c6ef6ab40"
+        },
+        {
+          "file": "095_after_mesh_overview.png",
+          "sha256": "94ee8c2b598c13786a712148e5369cea2be0caafa67d21fd0fe2ece27b70c998"
+        },
+        {
+          "file": "095_before_cad_detail.png",
+          "sha256": "fc5d11ff8b93855b21f4d42c4218d558548058fabcf79b771b531790b287ccae"
+        },
+        {
+          "file": "095_before_cad_overview.png",
+          "sha256": "ac9a586ea3a15fd151b086a71ce28106fd07c4d706f32a6fa0bee6f8761ad018"
+        },
+        {
+          "file": "095_before_mesh_detail.png",
+          "sha256": "d1138de65ed464cf690a616ac92e3db6473a1f475c65efdb1a1cf39ebcb63ccc"
+        },
+        {
+          "file": "095_before_mesh_overview.png",
+          "sha256": "7b43948b8d0a5b3db62c5424499488f1b793ead87cde64f76a23ffccefe4fe01"
+        }
+      ]
+    },
+    {
+      "id": "036",
+      "name": "F/A-18 Hornet",
+      "cameras": {
+        "overview": {
+          "center": [
+            3964.132412432706,
+            0.0,
+            343.01229854635
+          ],
+          "projection": [
+            -1.0,
+            0.4,
+            0.65
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 7063.785508344077
+        },
+        "detail": {
+          "center": [
+            6104.4158905085,
+            -524.07935363355,
+            518.6800433966081
+          ],
+          "projection": [
+            -0.09742284386131778,
+            -0.8167310295900324,
+            -0.11651618532728159
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 1073.272811105314
+        }
+      },
+      "native_size": [
+        1800,
+        975
+      ],
+      "stages": [
+        {
+          "variant": "original",
+          "step": "data\\plane_model\\after_two\\aircraft_036_windows.step",
+          "step_sha256": "ca42137d9cca28132048c0da401ac131486564096ea3c3ecd67bc876243516b7",
+          "cad_faces": 1044,
+          "nodes": 98043,
+          "triangles": 194604
+        },
+        {
+          "variant": "simplified",
+          "step": "results\\cad_scope_safe_20261213\\cad\\aircraft_036_windows\\final.step",
+          "step_sha256": "66163e74e1ecccefa6ae5538d18e213b899db1ceb8bc39de88936f2ab8d33d03",
+          "cad_faces": 976,
+          "nodes": 96258,
+          "triangles": 191034
+        }
+      ],
+      "common_overview_crop": [
+        452,
+        138,
+        1206,
+        806
+      ],
+      "original_images_reused_after_exact_mesh_array_check": true,
+      "assets": [
+        {
+          "file": "036_after_cad_detail.png",
+          "sha256": "9513ddb6dcbaf3706184f3bfef85b9645458ad2604c853179cda99e1442638ba"
+        },
+        {
+          "file": "036_after_cad_overview.png",
+          "sha256": "403935b602aa4a7865d56ad87a6f61b5dbb3f2490fabffd667add13b2be7d8c9"
+        },
+        {
+          "file": "036_after_mesh_detail.png",
+          "sha256": "8c95ce3a3ca0e3bc9685ec4affd99818fd80b1a0efaee301297a00a843048c1f"
+        },
+        {
+          "file": "036_after_mesh_overview.png",
+          "sha256": "cf480b3e4ac575493f5bf1cf733edd2ae29110fb15fabae7f83faa69f2c0176e"
+        },
+        {
+          "file": "036_before_cad_detail.png",
+          "sha256": "ffbb9dcb947af3a74833741bb83c4dd01643b765ebc8c5e6077cfd3ae23e8b35"
+        },
+        {
+          "file": "036_before_cad_overview.png",
+          "sha256": "36313b4275d6031c7baeae6a705c0e6233d7fa0053a3605031c450452266a8ed"
+        },
+        {
+          "file": "036_before_mesh_detail.png",
+          "sha256": "0c49dac62bc43c2b56d27cf350c85cb1e0aafb1a071338abe282d7d0b8db55b5"
+        },
+        {
+          "file": "036_before_mesh_overview.png",
+          "sha256": "6389197b55aa9113ce0cb61346339d7ad2f9faf18ba5ffd8931087869b3d798e"
+        }
+      ]
+    },
+    {
+      "id": "030",
+      "name": "Embraer E175",
+      "cameras": {
+        "overview": {
+          "center": [
+            4828.032000000002,
+            0.0,
+            844.4659649525001
+          ],
+          "projection": [
+            0.45,
+            -0.95,
+            0.65
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 9083.79058187227
+        },
+        "detail": {
+          "center": [
+            4541.568767994,
+            -424.20524123015,
+            463.2655199999949
+          ],
+          "projection": [
+            0.0,
+            -0.9489615152367296,
+            0.3153918873395608
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 1121.6356090832123
+        }
+      },
+      "native_size": [
+        1800,
+        975
+      ],
+      "stages": [
+        {
+          "variant": "original",
+          "step": "data\\plane_model\\after_two\\aircraft_030_windows.step",
+          "step_sha256": "3f09b276166477a4aec160362651c0ba4950289030e3cd92b1ca252732cd5a33",
+          "cad_faces": 436,
+          "nodes": 40379,
+          "triangles": 80554
+        },
+        {
+          "variant": "simplified",
+          "step": "results\\cad_scope_safe_20261213\\cad\\aircraft_030_windows\\final.step",
+          "step_sha256": "aecdb3b8da44a9a5a719f26d77f446aacca2d810237b36b3b3ee2d8423fe5bef",
+          "cad_faces": 320,
+          "nodes": 36815,
+          "triangles": 73426
+        }
+      ],
+      "common_overview_crop": [
+        417,
+        337,
+        1425,
+        762
+      ],
+      "original_images_reused_after_exact_mesh_array_check": true,
+      "assets": [
+        {
+          "file": "030_after_cad_detail.png",
+          "sha256": "e9c201c588c7391f92a4fc9da280efc81b0a90c1a3d38ff032d84585e778f8a5"
+        },
+        {
+          "file": "030_after_cad_overview.png",
+          "sha256": "a501d1a16336fcafd50f57365d53f84b2472b26b970b3f96e0b1b28bbcf1da92"
+        },
+        {
+          "file": "030_after_mesh_detail.png",
+          "sha256": "b6a7c8631d3633590cb3245956ccd42d76d5ae7535f3a79715d35de94edb462a"
+        },
+        {
+          "file": "030_after_mesh_overview.png",
+          "sha256": "1e413ca9cc0bbd1994bf1f4ec7ad0c8a195903eed696ace2501a91685962b746"
+        },
+        {
+          "file": "030_before_cad_detail.png",
+          "sha256": "cba8c4abfbc1a6459b34839ce3c1ba0815808a7b0ee1a3851204f4dfabafcbd1"
+        },
+        {
+          "file": "030_before_cad_overview.png",
+          "sha256": "0376f0f0f5ca167a109b22cba45a08304132eaec01b6b64ec2a1482f5be16439"
+        },
+        {
+          "file": "030_before_mesh_detail.png",
+          "sha256": "991e6108e25f08b2336a9bb0eb373e8e77ca33442e2063fe98e239c8100b01f7"
+        },
+        {
+          "file": "030_before_mesh_overview.png",
+          "sha256": "c4f988173ef8724cda83954f5e1271d99479873cb7477b0bc50deeaed3bbc7bf"
+        }
+      ]
+    },
+    {
+      "id": "046",
+      "name": "Lockheed L-1011 baseline for 30mm edf",
+      "cameras": {
+        "overview": {
+          "center": [
+            12416.906038889996,
+            0.0,
+            1971.8318620892355
+          ],
+          "projection": [
+            0.45,
+            -0.95,
+            0.65
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 24222.738621716555
+        },
+        "detail": {
+          "center": [
+            11447.46250133,
+            1272.0666082905,
+            476.006647679995
+          ],
+          "projection": [
+            -0.0,
+            0.941742669739426,
+            0.3363342741857549
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 2310.32989189604
+        }
+      },
+      "native_size": [
+        1800,
+        975
+      ],
+      "stages": [
+        {
+          "variant": "original",
+          "step": "data\\plane_model\\after_two\\aircraft_046_windows.step",
+          "step_sha256": "60cae5323fa686a8f1e0371c4bc94a0fe86bdd9f84b7f56afed4b01674563fa8",
+          "cad_faces": 294,
+          "nodes": 53706,
+          "triangles": 107332
+        },
+        {
+          "variant": "simplified",
+          "step": "results\\cad_scope_safe_20261213\\cad\\aircraft_046_windows\\final.step",
+          "step_sha256": "a4961a4601c8e559cfe3cd37456d26a8b58e1752ac18f1787ed7df7d58ffaf33",
+          "cad_faces": 162,
+          "nodes": 49168,
+          "triangles": 98256
+        }
+      ],
+      "common_overview_crop": [
+        435,
+        373,
+        1421,
+        826
+      ],
+      "original_images_reused_after_exact_mesh_array_check": true,
+      "assets": [
+        {
+          "file": "046_after_cad_detail.png",
+          "sha256": "188f84b01af2987536d9e8521f4f18c2dc31ef7b17f233169d9832a10fb3f694"
+        },
+        {
+          "file": "046_after_cad_overview.png",
+          "sha256": "9bf7a419a8faf37eb2074d7b41257604fe028d983888b1286fc508b985a8845a"
+        },
+        {
+          "file": "046_after_mesh_detail.png",
+          "sha256": "e4c5331d123200975f08a533b742f7f6134e0e045b12a09463035980c2584660"
+        },
+        {
+          "file": "046_after_mesh_overview.png",
+          "sha256": "558b32b9908a462bd19e175129bd8e9e0033a92a911b419f3f817d516faea068"
+        },
+        {
+          "file": "046_before_cad_detail.png",
+          "sha256": "e1281e8040d0914bd775fab4756522fa0b90747bd6c2f697e8cf1adf378b963a"
+        },
+        {
+          "file": "046_before_cad_overview.png",
+          "sha256": "e7bf13d4554f07ba1c2c6e470327334c93e2a2ccb0b144056380a4bf3f0e51a7"
+        },
+        {
+          "file": "046_before_mesh_detail.png",
+          "sha256": "b653c71e68f1949fb529a808a79d9a12665a7952f3756d1d25883af80e04225d"
+        },
+        {
+          "file": "046_before_mesh_overview.png",
+          "sha256": "a54d5a60ac9d57495b1037f615b451e46427f71a63f65f78012a43828c740ed3"
+        }
+      ]
+    },
+    {
+      "id": "029",
+      "name": "E195-E2",
+      "cameras": {
+        "overview": {
+          "center": [
+            6339.84,
+            0.0,
+            575.5762005924803
+          ],
+          "projection": [
+            0.45,
+            -0.95,
+            0.65
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 11317.486009280665
+        },
+        "detail": {
+          "center": [
+            6109.6037052595,
+            -421.11689465919994,
+            173.583599999997
+          ],
+          "projection": [
+            0.0,
+            -0.9488009392742215,
+            0.3158746232801155
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 1243.2885823583904
+        }
+      },
+      "native_size": [
+        1800,
+        975
+      ],
+      "stages": [
+        {
+          "variant": "original",
+          "step": "data\\plane_model\\after_two\\aircraft_029_windows.step",
+          "step_sha256": "1faf538da86b5102b20b6af2d8469d157e68c3ccdbb49bfbf74d5621e78b1344",
+          "cad_faces": 510,
+          "nodes": 66693,
+          "triangles": 133298
+        },
+        {
+          "variant": "simplified",
+          "step": "results\\cad_scope_safe_20261213\\cad\\aircraft_029_windows\\final.step",
+          "step_sha256": "7b93c708ad64c579632994789976bf9f0c897cdbc3f542629c3531fe00155a8a",
+          "cad_faces": 380,
+          "nodes": 62213,
+          "triangles": 124338
+        }
+      ],
+      "common_overview_crop": [
+        393,
+        308,
+        1445,
+        775
+      ],
+      "original_images_reused_after_exact_mesh_array_check": true,
+      "assets": [
+        {
+          "file": "029_after_cad_detail.png",
+          "sha256": "3b7dc85224526139d15aaa749a0e64ddb81a7cf984e97c2c8ced725cc565c01a"
+        },
+        {
+          "file": "029_after_cad_overview.png",
+          "sha256": "dc030e7c0f379670ea321e3e46f0120b668accfff238627798570e6db6cde777"
+        },
+        {
+          "file": "029_after_mesh_detail.png",
+          "sha256": "561a99b4c67f0d9f1e247ed93f5981b9ba429f1c9d06a7b684da192e119312c6"
+        },
+        {
+          "file": "029_after_mesh_overview.png",
+          "sha256": "14c7713f9f2fc76ca7bace51aa3b4c2ee8b74babe189ea2c2a43e3acefef41ce"
+        },
+        {
+          "file": "029_before_cad_detail.png",
+          "sha256": "19bcc6d0a41e8d45e41ecdfd49b499ce22296c0e3b80eaefbf268035793e316e"
+        },
+        {
+          "file": "029_before_cad_overview.png",
+          "sha256": "0eb1ef676bd5e448dd3ecee246a4c2f98c71eda3f15da8eb868b485b43912c08"
+        },
+        {
+          "file": "029_before_mesh_detail.png",
+          "sha256": "6e15123a4af42f7abd55ef8d4f70830caebf2874d12d290cf63e62d18af38c42"
+        },
+        {
+          "file": "029_before_mesh_overview.png",
+          "sha256": "ef9d01576bc2eede8e7d8be0c358f1a9df89a52140eafefbb91f0caeab42c0a6"
+        }
+      ]
+    },
+    {
+      "id": "094",
+      "name": "AULIRA 2",
+      "cameras": {
+        "overview": {
+          "center": [
+            0.0,
+            11.183185161,
+            -142.5
+          ],
+          "projection": [
+            1,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "scale": 213.52500011700005
+        },
+        "detail": {
+          "center": [
+            18.049200718369143,
+            4.5529310015,
+            -70.835625433
+          ],
+          "projection": [
+            1,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "scale": 26.766666681333337
+        }
+      },
+      "native_size": [
+        1800,
+        975
+      ],
+      "stages": [
+        {
+          "variant": "original",
+          "step": "data\\plane_model\\after_two\\AULIRA 2_wing_rivets.step",
+          "step_sha256": "14553b9c5def46798d3238a1826bb84fdc468ef4b399393add9ffe87364b1541",
+          "cad_faces": 370,
+          "nodes": 18385,
+          "triangles": 36710
+        },
+        {
+          "variant": "simplified",
+          "step": "results\\cad_scope_safe_20261213\\cad\\AULIRA_2\\final.step",
+          "step_sha256": "9c8b59fb5628329c794968c7102f4dc5622fb6e390c7080103f03ec958aff1f1",
+          "cad_faces": 138,
+          "nodes": 15568,
+          "triangles": 31004
+        }
+      ],
+      "common_overview_crop": [
+        54,
+        357,
+        1746,
+        618
+      ],
+      "original_images_reused_after_exact_mesh_array_check": true,
+      "assets": [
+        {
+          "file": "094_after_cad_detail.png",
+          "sha256": "7b8b5c9b30fc293b16f49fbfae77728101cc2f09a5048cc09b48148e9d9480c6"
+        },
+        {
+          "file": "094_after_cad_overview.png",
+          "sha256": "4e8f2815877145578d9fcd5ec8f4f9e4bd1b5f06af8ed77733557fb163349fa1"
+        },
+        {
+          "file": "094_after_mesh_detail.png",
+          "sha256": "5f8289950dca3e8773c2aa3b695d11a744650bc6cc25d8f560279b303eb9b233"
+        },
+        {
+          "file": "094_after_mesh_overview.png",
+          "sha256": "fda38dba7dbe4d593c40b23734969fe8589b863d486ce6f104e1fb7c453c5a6a"
+        },
+        {
+          "file": "094_before_cad_detail.png",
+          "sha256": "e35c00d03d110dc29a0174774f9f4153725a8aa2e7590f176acc0f26aed1a18c"
+        },
+        {
+          "file": "094_before_cad_overview.png",
+          "sha256": "53baee14e19a96cf19b1dc308101dd7370724203f21f8f70d1d327e9e791baec"
+        },
+        {
+          "file": "094_before_mesh_detail.png",
+          "sha256": "20f5b17f9edc0ac53e6b9234cde6cec8a4677e04c87c42a42d567d565bdd9b7a"
+        },
+        {
+          "file": "094_before_mesh_overview.png",
+          "sha256": "75659e23a03604ca06833774c32dca900b1f15bb8e74cc3ecfa621cf481260c8"
+        }
+      ]
+    },
+    {
+      "id": "027",
+      "name": "Dornier 228",
+      "cameras": {
+        "overview": {
+          "center": [
+            4750.284044177,
+            0.0,
+            746.3717894762596
+          ],
+          "projection": [
+            0.45,
+            -0.95,
+            0.65
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 8136.294751989123
+        },
+        "detail": {
+          "center": [
+            4005.9594560126243,
+            -552.8914772116989,
+            172.56518044036568
+          ],
+          "projection": [
+            -0.002119022476819347,
+            -0.9893591506029715,
+            -0.14547845497498657
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 1626.329777323822
+        }
+      },
+      "native_size": [
+        1800,
+        975
+      ],
+      "stages": [
+        {
+          "variant": "original",
+          "step": "data\\plane_model\\after_two\\aircraft_027_windows.step",
+          "step_sha256": "07383b1e503ccfce3c2a7ae210115cf7bebb7a0c480f29629fe3057663d1254e",
+          "cad_faces": 752,
+          "nodes": 41488,
+          "triangles": 82352
+        },
+        {
+          "variant": "simplified",
+          "step": "results\\cad_scope_safe_20261213\\cad\\aircraft_027_windows\\final.step",
+          "step_sha256": "29e7545c7e976704c4cdcb48b4570ef457209e01e56c3583b693b5c33c92ef33",
+          "cad_faces": 680,
+          "nodes": 39526,
+          "triangles": 78428
+        }
+      ],
+      "common_overview_crop": [
+        372,
+        338,
+        1491,
+        774
+      ],
+      "original_images_reused_after_exact_mesh_array_check": true,
+      "assets": [
+        {
+          "file": "027_after_cad_detail.png",
+          "sha256": "5039b72c2e317b4dcb2c96e5ad0b9d6e575fa4a665484e2fa7e74c9e893205a8"
+        },
+        {
+          "file": "027_after_cad_overview.png",
+          "sha256": "d3682b26ca505c7f43d95b578b7ae4e5b4269f78b62869eecb81bae4ff503e7d"
+        },
+        {
+          "file": "027_after_mesh_detail.png",
+          "sha256": "08fba5caacb7924032d7feb8db309e775807ab714eb87260ba75fb9f8887570a"
+        },
+        {
+          "file": "027_after_mesh_overview.png",
+          "sha256": "ad9c6a607eca68c8f4efb377b2408bca1e7c47f2e69cfbd0ba06ede5366d1d63"
+        },
+        {
+          "file": "027_before_cad_detail.png",
+          "sha256": "aa0763f6571e2bd66c3c135f7b99d3d9e9667b20335d10870505784b234d268d"
+        },
+        {
+          "file": "027_before_cad_overview.png",
+          "sha256": "6f63cee72829b409be7f9d657ef7df763faccb43bb2399e869a0c3c9702f608d"
+        },
+        {
+          "file": "027_before_mesh_detail.png",
+          "sha256": "9b0eebfc2f4801492011993a247123ad76075ba08f8b3cde371ba7ac066e2181"
+        },
+        {
+          "file": "027_before_mesh_overview.png",
+          "sha256": "45dee020197796bb87a4d2200a867dd9b6ec3bf84c6e775a45192c11734f0ad5"
+        }
+      ]
+    },
+    {
+      "id": "076",
+      "name": "109-ww1-standart-e-1-aircraft CATIA STP_standart-e1",
+      "cameras": {
+        "overview": {
+          "center": [
+            -1537.6142423869926,
+            2444.0000000003492,
+            862.5108808244371
+          ],
+          "projection": [
+            -0.95,
+            0.45,
+            0.65
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 4755.732754917702
+        },
+        "detail": {
+          "center": [
+            -1303.317273864016,
+            2251.383106051217,
+            1236.518871495857
+          ],
+          "projection": [
+            -0.0795024461007972,
+            -0.733597832452619,
+            0.6749174625721347
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 1136.3812357105653
+        }
+      },
+      "native_size": [
+        1800,
+        975
+      ],
+      "stages": [
+        {
+          "variant": "original",
+          "step": "data\\plane_model\\after_two\\109-ww1-standart-e-1-aircraft CATIA STP_standart-e1_wing_rivets_decals.step",
+          "step_sha256": "5c6dcc1665e3a676091897cebab18b50a238d4f1365c6ebca49563fe549dd970",
+          "cad_faces": 1244,
+          "nodes": 199738,
+          "triangles": 399400
+        },
+        {
+          "variant": "simplified",
+          "step": "results\\cad_scope_safe_20261213\\cad\\109-ww1-standart-e-1-aircraft_CATIA_STP_standart-e1\\final.step",
+          "step_sha256": "fdd057774af29fa9c0d75562b3680b4646e0054601fd0b8cdbded8de5cb76b94",
+          "cad_faces": 1222,
+          "nodes": 199518,
+          "triangles": 398960
+        }
+      ],
+      "common_overview_crop": [
+        337,
+        96,
+        1297,
+        661
+      ],
+      "original_images_reused_after_exact_mesh_array_check": false,
+      "assets": [
+        {
+          "file": "076_after_cad_detail.png",
+          "sha256": "ccd51992276edb20924a2db6d503831d63f26743796060812ade191522c7117b"
+        },
+        {
+          "file": "076_after_cad_overview.png",
+          "sha256": "e8742a9e06145f116b8b1bcc5be6c95f227da4a602f417a0759fefa0d0395457"
+        },
+        {
+          "file": "076_before_cad_detail.png",
+          "sha256": "002a077066b8e8acb5f34a184946d0ac4a77ed44dbe7bd6c6cb44b67220fa7ae"
+        },
+        {
+          "file": "076_before_cad_overview.png",
+          "sha256": "0fe4ca9d7ea577e572a8ebc178d8656f7424d407b147da9cfbbdb146a224a236"
+        }
+      ]
+    }
+  ],
+  "note": "Recorded CAD-v8 outputs, including flagged B787/AULIRA cases. Reused original images require identical input hashes and mesh arrays; changed outputs are native renders. Only common white borders are cropped."
+}

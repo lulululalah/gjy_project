@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -25,7 +26,20 @@ EVIDENCE = ROOT / 'results/current_model'
 
 DETECTOR = ROOT / 'build/Release/Detector.exe'
 
-PROTOCOL_ID = 'raw-three-class-cad-v5'
+PROTOCOL_ID = 'raw-three-class-cad-v9-cosmetic-step-validated'
+
+def resolve_evidence_directory(explicit=None):
+    selected = explicit
+    active = ROOT/'results/current_model/cad_latest.json'
+    if selected is None and active.exists():
+        manifest = json.loads(active.read_text(encoding='utf-8'))
+        if manifest['protocol_id'] != PROTOCOL_ID:
+            raise ValueError('Active CAD evidence uses an obsolete processing protocol')
+        selected = ROOT/manifest['evidence_dir']
+    selected = Path(selected if selected is not None else EVIDENCE).resolve()
+    if not selected.is_relative_to((ROOT/'results').resolve()):
+        raise ValueError('Evidence directory must remain under results')
+    return selected
 
 def save(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -53,9 +67,11 @@ def geometry(path):
         counts[name] = items.Size()
     return dict(path=str(path.relative_to(ROOT)), sha256=sha256(path), **counts)
 
-def verify_completed_record(record, checkpoint_sha256):
+def verify_completed_record(record, checkpoint_sha256, detector_sha256=None):
     if record['checkpoint_sha256'] != checkpoint_sha256:
         raise ValueError('Completed CAD evidence belongs to another checkpoint')
+    if detector_sha256 is not None and record.get('detector_sha256') != detector_sha256:
+        raise ValueError('Completed CAD evidence belongs to another Detector build')
     for key in ['original', 'rivet_endpoint', 'final']:
         item = record[key]
         if sha256(ROOT/item['path']) != item['sha256']:
@@ -118,7 +134,7 @@ def run_cad(only=None, cad_subdir='cad', force=False):
             if record.get('complete') and not force:
                 if record.get('protocol_id') != PROTOCOL_ID and record.get('accepted_protocol_id') != PROTOCOL_ID:
                     raise ValueError('CAD cache uses an obsolete processing protocol')
-                verify_completed_record(record, sha256(BUNDLE/manifest['checkpoint']))
+                verify_completed_record(record, sha256(BUNDLE/manifest['checkpoint']), sha256(DETECTOR))
                 summaries.append(record)
                 continue
         source = (BUNDLE/manifest['geometry'][name]['path']).resolve()
@@ -140,8 +156,36 @@ def run_cad(only=None, cad_subdir='cad', force=False):
             record['operations'].append(op)
             if op['returncode'] or not removed.exists():
                 record['rivet_failure'] = True
+                record['rivet_outcome'] = 'rolled_back'
+                record['remaining_selected_rivet_faces'] = record['rivet_candidates']
                 shutil.copy2(source, removed)
+            else:
+                log = (folder/'rivet.log').read_text(encoding='utf-8', errors='replace')
+                residual = re.search(r'Remaining selected rivet faces:\s*(\d+)', log)
+                if residual is None:
+                    raise RuntimeError('Detector did not report the remaining rivet faces')
+                record['remaining_selected_rivet_faces'] = int(residual.group(1))
+                record['rivet_outcome'] = 'partial' if int(residual.group(1)) else 'complete'
+                from cad.rivet_validation import validate_rivet_endpoint
+                try:
+                    validation = validate_rivet_endpoint(source, removed, pred)
+                except Exception as error:
+                    validation = dict(accepted=False, error=str(error))
+                save(folder/'rivet_validation.json', validation)
+                record['rivet_validation'] = str((folder/'rivet_validation.json').relative_to(ROOT))
+                if not validation['accepted']:
+                    record['candidate_remaining_selected_rivet_faces'] = record['remaining_selected_rivet_faces']
+                    record['rivet_failure'] = True
+                    record['rivet_outcome'] = 'rolled_back'
+                    record['remaining_selected_rivet_faces'] = record['rivet_candidates']
+                    record['rivet_rollback_reason'] = 'STEP endpoint failed geometry/scope validation'
+                    shutil.copy2(source, removed)
+                else:
+                    remaining = len(validation['remaining_selected_face_ids'])
+                    record['remaining_selected_rivet_faces'] = remaining
+                    record['rivet_outcome'] = 'partial' if remaining else 'complete'
         else:
+            record['rivet_outcome'] = 'no_candidates'
             shutil.copy2(source, removed)
         record['rivet_endpoint'] = geometry(removed)
         features = folder/'intermediate_features.csv'
@@ -169,12 +213,16 @@ def run_cad(only=None, cad_subdir='cad', force=False):
             if record['route'] == 'embedded':
                 args.append(record['reconstruction_profile'])
             succeeded = False
+            partition = None
             if record['route'] == 'generic':
                 op = command([sys.executable, ROOT/'python/main.py', 'remove-surface-partitions',
-                    removed, operator_pred, candidate, '--record', folder/'partition_removal.json'],
+                    removed, operator_pred, candidate, '--allow-partial',
+                    '--record', folder/'partition_removal.json'],
                     folder/'surface_partition.log')
                 record['operations'].append(op)
                 succeeded = op['returncode'] == 0 and candidate.exists()
+                if succeeded:
+                    partition = json.loads((folder/'partition_removal.json').read_text())
             if not succeeded:
                 op = command(args, folder/'surface.log')
                 record['operations'].append(op)
@@ -188,6 +236,17 @@ def run_cad(only=None, cad_subdir='cad', force=False):
                 record['operations'].append(op)
                 succeeded = op['returncode'] == 0 and bridged.exists()
                 candidate = bridged
+            if succeeded:
+                from cad.cosmetic_validation import validate_cosmetic_endpoint
+                try:
+                    validation = validate_cosmetic_endpoint(removed, candidate, operator_pred, partition)
+                except Exception as error:
+                    validation = dict(accepted=False, error=str(error))
+                save(folder/'surface_validation.json', validation)
+                record['surface_validation'] = str((folder/'surface_validation.json').relative_to(ROOT))
+                if not validation['accepted']:
+                    record['surface_rollback_reason'] = 'STEP endpoint failed cosmetic geometry/scope validation'
+                    succeeded = False
             record['surface_operation_succeeded'] = succeeded
             shutil.copy2(candidate if succeeded else removed, final)
         else:
@@ -230,14 +289,12 @@ def main():
     parser.add_argument('--stage', choices=['cad', 'mesh'], required=True)
     parser.add_argument('--only', help='Run one aircraft stem into an isolated CAD subdirectory')
     parser.add_argument('--cad-subdir', default='cad')
-    parser.add_argument('--evidence-dir',type=Path,default=EVIDENCE)
+    parser.add_argument('--evidence-dir',type=Path)
     parser.add_argument('--detector',type=Path,default=DETECTOR)
     parser.add_argument('--force',action='store_true',help='Regenerate an explicitly selected CAD case')
     args = parser.parse_args()
-    EVIDENCE = args.evidence_dir.resolve()
+    EVIDENCE = resolve_evidence_directory(args.evidence_dir)
     DETECTOR = args.detector.resolve()
-    if not EVIDENCE.is_relative_to((ROOT/'results').resolve()):
-        raise ValueError('Evidence directory must remain under results')
     if args.force and not args.only:
         raise ValueError('--force requires one explicit aircraft stem')
     run_cad(args.only, args.cad_subdir,args.force) if args.stage == 'cad' else run_mesh()

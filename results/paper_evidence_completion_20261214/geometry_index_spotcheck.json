@@ -1,0 +1,256 @@
+{
+  "status": "PASSED",
+  "checks": [
+    {
+      "id": "014",
+      "source": "original",
+      "sample_index": 1432,
+      "cached_distance": 0.2068645971121503,
+      "full_boundary_distance": 0.20686459711217275,
+      "error_over_D": 6.97241478632651e-18,
+      "agrees_with_full_query": true,
+      "cache_sha256": "542e0800106717d17d014813e10945a4f28a60d32bdfe5dd1af3abeb001adfde"
+    },
+    {
+      "id": "014",
+      "source": "original",
+      "sample_index": 1629,
+      "cached_distance": 0.17569788830568034,
+      "full_boundary_distance": 0.17569788830573832,
+      "error_over_D": 1.8004171184964252e-17,
+      "agrees_with_full_query": true,
+      "cache_sha256": "542e0800106717d17d014813e10945a4f28a60d32bdfe5dd1af3abeb001adfde"
+    },
+    {
+      "id": "014",
+      "source": "original",
+      "sample_index": 1790,
+      "cached_distance": 0.1757339611632291,
+      "full_boundary_distance": 0.17573396116326626,
+      "error_over_D": 1.1540251420137449e-17,
+      "agrees_with_full_query": true,
+      "cache_sha256": "542e0800106717d17d014813e10945a4f28a60d32bdfe5dd1af3abeb001adfde"
+    },
+    {
+      "id": "014",
+      "source": "original",
+      "sample_index": 2771,
+      "cached_distance": 1.5888218580782548e-14,
+      "full_boundary_distance": 0.0,
+      "error_over_D": 4.933551443714452e-18,
+      "agrees_with_full_query": true,
+      "cache_sha256": "542e0800106717d17d014813e10945a4f28a60d32bdfe5dd1af3abeb001adfde"
+    },
+    {
+      "id": "014",
+      "source": "original",
+      "sample_index": 2809,
+      "cached_distance": 3.1776437161565096e-14,
+      "full_boundary_distance": 3.1776437161565096e-14,
+      "error_over_D": 0.0,
+      "agrees_with_full_query": true,
+      "cache_sha256": "542e0800106717d17d014813e10945a4f28a60d32bdfe5dd1af3abeb001adfde"
+    },
+    {
+      "id": "014",
+      "source": "simplified",
+      "sample_index": 257,
+      "cached_distance": 9.263253837009565e-13,
+      "full_boundary_distance": 4.549693413077341e-13,
+      "error_over_D": 1.4636375196054708e-16,
+      "agrees_with_full_query": true,
+      "cache_sha256": "cec790b1c0cbae5b738d34c35a96c882edd83f2fc49316ba10c1e7446046b4ff"
+    },
+    {
+      "id": "014",
+      "source": "simplified",
+      "sample_index": 316,
+      "cached_distance": 9.166827466555184e-13,
+      "full_boundary_distance": 0.0,
+      "error_over_D": 2.8464496917612986e-16,
+      "agrees_with_full_query": true,
+      "cache_sha256": "cec790b1c0cbae5b738d34c35a96c882edd83f2fc49316ba10c1e7446046b4ff"
+    },
+    {
+      "id": "014",
+      "source": "simplified",
+      "sample_index": 329,
+      "cached_distance": 4.549693413077341e-13,
+      "full_boundary_distance": 0.0,
+      "error_over_D": 1.4127541355514447e-16,
+      "agrees_with_full_query": true,
+      "cache_sha256": "cec790b1c0cbae5b738d34c35a96c882edd83f2fc49316ba10c1e7446046b4ff"
+    },
+    {
+      "id": "014",
+      "source": "simplified",
+      "sample_index": 856,
+      "cached_distance": 1.2710574864626038e-13,
+      "full_boundary_distance": 0.0,
+      "error_over_D": 3.9468411549715615e-17,
+      "agrees_with_full_query": true,
+      "cache_sha256": "cec790b1c0cbae5b738d34c35a96c882edd83f2fc49316ba10c1e7446046b4ff"
+    },
+    {
+      "id": "014",
+      "source": "simplified",
+      "sample_index": 934,
+      "cached_distance": 1.139086659085919e-13,
+      "full_boundary_distance": 7.105427357601002e-15,
+      "error_over_D": 3.3164150472095754e-17,
+      "agrees_with_full_query": true,
+      "cache_sha256": "cec790b1c0cbae5b738d34c35a96c882edd83f2fc49316ba10c1e7446046b4ff"
+    },
+    {
+      "id": "075",
+      "source": "original",
+      "sample_index": 136,
+      "cached_distance": 1.4210854715202004e-14,
+      "full_boundary_distance": 0.0,
+      "error_over_D": 1.4922019782789098e-17,
+      "agrees_with_full_query": true,
+      "cache_sha256": "3c8a59ae8f86b4a7e66628b471e8f44078ae8740a08121fec1792d46e95477ae"
+    },
+    {
+      "id": "075",
+      "source": "original",
+      "sample_index": 573,
+      "cached_distance": 0.04212681876244942,
+      "full_boundary_distance": 0.04212681876247957,
+      "error_over_D": 3.165828904112238e-17,
+      "agrees_with_full_query": true,
+      "cache_sha256": "3c8a59ae8f86b4a7e66628b471e8f44078ae8740a08121fec1792d46e95477ae"
+    },
+    {
+      "id": "075",
+      "source": "original",
+      "sample_index": 1394,
+      "cached_distance": 0.06241688609274554,
+      "full_boundary_distance": 0.062416886092773856,
+      "error_over_D": 2.973474742849722e-17,
+      "agrees_with_full_query": true,
+      "cache_sha256": "3c8a59ae8f86b4a7e66628b471e8f44078ae8740a08121fec1792d46e95477ae"
+    },
+    {
+      "id": "075",
+      "source": "original",
+      "sample_index": 2785,
+      "cached_distance": 0.0,
+      "full_boundary_distance": 0.0,
+      "error_over_D": 0.0,
+      "agrees_with_full_query": true,
+      "cache_sha256": "3c8a59ae8f86b4a7e66628b471e8f44078ae8740a08121fec1792d46e95477ae"
+    },
+    {
+      "id": "075",
+      "source": "original",
+      "sample_index": 5469,
+      "cached_distance": 1.5892801456092254e-14,
+      "full_boundary_distance": 1.1368683772161603e-13,
+      "error_over_D": 1.0268802074458453e-16,
+      "agrees_with_full_query": true,
+      "cache_sha256": "3c8a59ae8f86b4a7e66628b471e8f44078ae8740a08121fec1792d46e95477ae"
+    },
+    {
+      "id": "075",
+      "source": "simplified",
+      "sample_index": 1262,
+      "cached_distance": 4.028258782699569e-14,
+      "full_boundary_distance": 2.842170943040401e-14,
+      "error_over_D": 1.2454441736418886e-17,
+      "agrees_with_full_query": true,
+      "cache_sha256": "6fc912b2ef8eac1f021a582cf8b8f7b41e1d7e832e356716df92f925fd2cbd17"
+    },
+    {
+      "id": "075",
+      "source": "simplified",
+      "sample_index": 2299,
+      "cached_distance": 1.0634429903501374e-13,
+      "full_boundary_distance": 1.6077746776921858e-13,
+      "error_over_D": 5.715721094684033e-17,
+      "agrees_with_full_query": true,
+      "cache_sha256": "6fc912b2ef8eac1f021a582cf8b8f7b41e1d7e832e356716df92f925fd2cbd17"
+    },
+    {
+      "id": "075",
+      "source": "simplified",
+      "sample_index": 3139,
+      "cached_distance": 3.552713678800501e-15,
+      "full_boundary_distance": 3.552713678800501e-15,
+      "error_over_D": 0.0,
+      "agrees_with_full_query": true,
+      "cache_sha256": "6fc912b2ef8eac1f021a582cf8b8f7b41e1d7e832e356716df92f925fd2cbd17"
+    },
+    {
+      "id": "075",
+      "source": "simplified",
+      "sample_index": 6809,
+      "cached_distance": 4.9227844771419234e-14,
+      "full_boundary_distance": 1.4210854715202004e-14,
+      "error_over_D": 3.676937304788814e-17,
+      "agrees_with_full_query": true,
+      "cache_sha256": "6fc912b2ef8eac1f021a582cf8b8f7b41e1d7e832e356716df92f925fd2cbd17"
+    },
+    {
+      "id": "075",
+      "source": "simplified",
+      "sample_index": 8953,
+      "cached_distance": 9.760220093901732e-13,
+      "full_boundary_distance": 8.881784197001252e-15,
+      "error_over_D": 1.0155395901433978e-15,
+      "agrees_with_full_query": true,
+      "cache_sha256": "6fc912b2ef8eac1f021a582cf8b8f7b41e1d7e832e356716df92f925fd2cbd17"
+    },
+    {
+      "id": "069",
+      "source": "original",
+      "sample_index": 1178,
+      "cached_distance": 1.115512657592287,
+      "full_boundary_distance": 1.115512657592307,
+      "error_over_D": 1.0908051794931794e-18,
+      "agrees_with_full_query": true,
+      "cache_sha256": "9a8ef0ef6a1aa3eefd58b6362d1dee825ab417aa9b62fb1a9e8388946d13da76"
+    },
+    {
+      "id": "069",
+      "source": "original",
+      "sample_index": 4078,
+      "cached_distance": 6.252776074688882e-13,
+      "full_boundary_distance": 0.0,
+      "error_over_D": 3.3755026213766954e-17,
+      "agrees_with_full_query": true,
+      "cache_sha256": "9a8ef0ef6a1aa3eefd58b6362d1dee825ab417aa9b62fb1a9e8388946d13da76"
+    },
+    {
+      "id": "069",
+      "source": "original",
+      "sample_index": 5130,
+      "cached_distance": 5.684341886080802e-14,
+      "full_boundary_distance": 2.842170943040401e-14,
+      "error_over_D": 1.5343193733530433e-18,
+      "agrees_with_full_query": true,
+      "cache_sha256": "9a8ef0ef6a1aa3eefd58b6362d1dee825ab417aa9b62fb1a9e8388946d13da76"
+    },
+    {
+      "id": "069",
+      "source": "original",
+      "sample_index": 5522,
+      "cached_distance": 6.355287432313019e-14,
+      "full_boundary_distance": 2.842170943040401e-14,
+      "error_over_D": 1.896523044659241e-18,
+      "agrees_with_full_query": true,
+      "cache_sha256": "9a8ef0ef6a1aa3eefd58b6362d1dee825ab417aa9b62fb1a9e8388946d13da76"
+    },
+    {
+      "id": "069",
+      "source": "original",
+      "sample_index": 11939,
+      "cached_distance": 1.2710574864626038e-13,
+      "full_boundary_distance": 0.0,
+      "error_over_D": 6.8616848360245695e-18,
+      "agrees_with_full_query": true,
+      "cache_sha256": "9a8ef0ef6a1aa3eefd58b6362d1dee825ab417aa9b62fb1a9e8388946d13da76"
+    }
+  ],
+  "interpretation": "Deterministic checks at selected native sample points, including each cache maximum. Refined distances must not exceed the full-boundary extrema candidate. Native extrema are not used as an exact oracle after the documented periodic/narrow-surface misses. Self-distance oracles and sample coverage are checked separately; no continuous bound is certified."
+}

@@ -1,0 +1,22 @@
+{
+  "status": "COMPLETED",
+  "job": {
+    "tag": "nnconv_seed456",
+    "model": "nnconv",
+    "seed": 456,
+    "epochs": 200,
+    "split": "fixed"
+  },
+  "protocol_sha256": "89f30790298fd5ca0635033b63dfe1e2fd0832af5df78d220894883523642001",
+  "initial_state_sha256": "48dafb0f47675dd1947a35df0885d706815a5478665d44cb5d504728e769332f",
+  "final_state_sha256": "e825758b45a9e9e74c4cdab1a439b59b2ef9a3af487044a4acf6a02e532745be",
+  "updates": 10800,
+  "outputs": {
+    "model.pth": "195e61c327cd7c6105c834e345c58954aa444023b2f5a4cad7c59635270703ab",
+    "stats.npz": "17f3ce0d76c9945a0cb80f279bcd102e7aa22d123f25664530234b0818840c33",
+    "predictions.csv": "1017de3814d680751ff3f8939e6b9b9d481484269d067354adeaa06d9fe14497",
+    "history.csv": "ecee20dd6617b1423a4a75d8bfedfdcf4b1df77314b42876087d3027527b43ea",
+    "metrics.json": "50acf413424e1b77fdf7f0e36037cff815cab6f0a1dfeab98a911cb29ab6114a",
+    "run_spec.json": "d3129c6d80cabeb80520e02a6fa81a0ee0ba599b416b89b210d4cb9bdfe55ab2"
+  }
+}

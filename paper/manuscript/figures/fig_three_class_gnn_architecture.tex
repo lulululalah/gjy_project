@@ -24,8 +24,8 @@
   edgeflow/.style={flow,draw=netOchre,line width=.65pt},
   block/.style={draw=netBlue,fill=netBlueFill,line width=.65pt,
     rounded corners=.8mm,align=center,inner sep=.8mm},
-  label/.style={font=\sffamily\fontsize{9.2}{10.6}\selectfont,align=center},
-  title/.style={font=\sffamily\bfseries\fontsize{11}{12.5}\selectfont,align=center},
+  label/.style={font=\sffamily\fontsize{10}{11.6}\selectfont,align=center},
+  title/.style={font=\sffamily\bfseries\fontsize{11.7}{13}\selectfont,align=center},
   graphnode/.style={circle,draw=white,line width=.8pt,minimum size=6mm,
     inner sep=0pt,font=\sffamily\fontsize{10}{11}\selectfont},
   add/.style={circle,draw=netBlue,fill=white,line width=.65pt,
@@ -74,7 +74,7 @@
   \path[fill=\colour!65!white,draw=netInk!40,line width=.5pt,rounded corners=.8mm]
     (\x-5.6,-24.5) rectangle (\x+8.4,-38.5);
   \node[block,draw=netInk!60,fill=\colour,minimum width=12mm,minimum height=14mm,
-    font=\sffamily\fontsize{9.4}{10.8}\selectfont] (layer\n) at (\x,-33)
+    font=\sffamily\fontsize{10}{11.4}\selectfont] (layer\n) at (\x,-33)
     {$L_{\n}$\\$\dims$};
 }
 \draw[flow] (nodeenc.east) -- (layer1.west);
@@ -91,15 +91,15 @@
   \fill[netBlue] (\x,-33) circle (.35mm);
   \draw[flow,draw=netBlue,line width=.5pt] (\x,-33) -- (\x,-22) -| (\target.north);
 }
-\node[label,font=\sffamily\fontsize{8.5}{9.5}\selectfont,text=netBlue] at (125,-18) {Residual connections};
+\node[label,font=\sffamily\fontsize{9.6}{11}\selectfont,text=netBlue] at (125,-18) {Residual connections};
 \draw[edgeflow] (40,-63) -- (46,-63) -- (46,-57) -- (51,-57);
 \node[block,draw=netOchre,fill=netOchreFill,minimum width=18mm,minimum height=14mm]
   (edgeenc) at (60,-57) {Edge\\encoder\\6D};
 \draw[netOchre,line width=.65pt] (edgeenc.east) -- (146,-57);
 \foreach \x in {83,104,125,146} {\draw[edgeflow] (\x,-57) -- (\x,-40);}
-\node[label,font=\sffamily\fontsize{9}{10.2}\selectfont,text=netOchre,fill=netBranchFill,inner sep=.4mm]
+\node[label,font=\sffamily\fontsize{10}{11.5}\selectfont,text=netOchre,fill=netBranchFill,inner sep=.4mm]
   at (113,-59.8) {Encoded edge attributes};
-\node[label,font=\sffamily\fontsize{9}{10.4}\selectfont] at (106,-72)
+\node[label,font=\sffamily\fontsize{10}{11.5}\selectfont] at (106,-72)
   {NNConv $\times 4$ \quad $\cdot$ \quad four-hop neighbourhood};
 
 % The selected head receives only the final learned 64D representation.

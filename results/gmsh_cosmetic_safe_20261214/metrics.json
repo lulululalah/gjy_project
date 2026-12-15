@@ -1,0 +1,746 @@
+{
+  "pairs": 22,
+  "cases": [
+    {
+      "id": "014",
+      "name": "C-300  Avion de Transporte",
+      "original": {
+        "cad_faces": 124,
+        "nodes": 28691,
+        "triangles": 57358,
+        "seconds": 5.805424399994081,
+        "angle_p05": 32.237644794668036
+      },
+      "simplified": {
+        "cad_faces": 66,
+        "nodes": 28262,
+        "triangles": 56500,
+        "seconds": 5.615145899995696,
+        "angle_p05": 32.80445780318753
+      }
+    },
+    {
+      "id": "027",
+      "name": "Dornier 228",
+      "original": {
+        "cad_faces": 752,
+        "nodes": 41488,
+        "triangles": 82352,
+        "seconds": 12.01516339997761,
+        "angle_p05": 9.585306728146945
+      },
+      "simplified": {
+        "cad_faces": 680,
+        "nodes": 39526,
+        "triangles": 78428,
+        "seconds": 13.230627700017067,
+        "angle_p05": 9.885434439664456
+      }
+    },
+    {
+      "id": "028",
+      "name": "Dornier Do 228",
+      "original": {
+        "cad_faces": 192,
+        "nodes": 40382,
+        "triangles": 80496,
+        "seconds": 11.445801800000481,
+        "angle_p05": 5.398228852621555
+      },
+      "simplified": {
+        "cad_faces": 120,
+        "nodes": 38891,
+        "triangles": 77514,
+        "seconds": 10.571762899984606,
+        "angle_p05": 5.496408099978151
+      }
+    },
+    {
+      "id": "029",
+      "name": "E195-E2",
+      "original": {
+        "cad_faces": 510,
+        "nodes": 66693,
+        "triangles": 133298,
+        "seconds": 36.76540699999896,
+        "angle_p05": 6.475432846496957
+      },
+      "simplified": {
+        "cad_faces": 380,
+        "nodes": 62213,
+        "triangles": 124338,
+        "seconds": 34.564314700022805,
+        "angle_p05": 8.981266284574442
+      }
+    },
+    {
+      "id": "030",
+      "name": "Embraer E175",
+      "original": {
+        "cad_faces": 436,
+        "nodes": 40379,
+        "triangles": 80554,
+        "seconds": 10.592793100018753,
+        "angle_p05": 9.870949239874426
+      },
+      "simplified": {
+        "cad_faces": 320,
+        "nodes": 36815,
+        "triangles": 73426,
+        "seconds": 8.56524399999762,
+        "angle_p05": 14.722073298215948
+      }
+    },
+    {
+      "id": "031",
+      "name": "Embraer EMB-710C Carioca",
+      "original": {
+        "cad_faces": 218,
+        "nodes": 37892,
+        "triangles": 75604,
+        "seconds": 12.826335799996741,
+        "angle_p05": 24.72816841064114
+      },
+      "simplified": {
+        "cad_faces": 158,
+        "nodes": 37208,
+        "triangles": 74236,
+        "seconds": 12.170068999985233,
+        "angle_p05": 25.735742545645124
+      }
+    },
+    {
+      "id": "036",
+      "name": "F/A-18 Hornet",
+      "original": {
+        "cad_faces": 1044,
+        "nodes": 98043,
+        "triangles": 194604,
+        "seconds": 47.47342799999751,
+        "angle_p05": 11.39258024117759
+      },
+      "simplified": {
+        "cad_faces": 976,
+        "nodes": 96258,
+        "triangles": 191034,
+        "seconds": 48.317489500012016,
+        "angle_p05": 17.045226947739994
+      }
+    },
+    {
+      "id": "039",
+      "name": "Fokker 50",
+      "original": {
+        "cad_faces": 366,
+        "nodes": 50282,
+        "triangles": 100428,
+        "seconds": 13.667064999986906,
+        "angle_p05": 15.574752350041575
+      },
+      "simplified": {
+        "cad_faces": 278,
+        "nodes": 48174,
+        "triangles": 96212,
+        "seconds": 12.82540160001372,
+        "angle_p05": 23.865502009656613
+      }
+    },
+    {
+      "id": "042",
+      "name": "Honda HA-420 Hondajet",
+      "original": {
+        "cad_faces": 182,
+        "nodes": 24361,
+        "triangles": 48626,
+        "seconds": 5.281729400012409,
+        "angle_p05": 28.020568895726804
+      },
+      "simplified": {
+        "cad_faces": 130,
+        "nodes": 23986,
+        "triangles": 47876,
+        "seconds": 5.042858600005275,
+        "angle_p05": 28.82000923885799
+      }
+    },
+    {
+      "id": "044",
+      "name": "J20",
+      "original": {
+        "cad_faces": 126,
+        "nodes": 57465,
+        "triangles": 114894,
+        "seconds": 12.16857350000646,
+        "angle_p05": 5.392520809897654
+      },
+      "simplified": {
+        "cad_faces": 64,
+        "nodes": 55182,
+        "triangles": 110328,
+        "seconds": 11.397019199997885,
+        "angle_p05": 6.172252575571473
+      }
+    },
+    {
+      "id": "046",
+      "name": "Lockheed L-1011 baseline for 30mm edf",
+      "original": {
+        "cad_faces": 294,
+        "nodes": 53706,
+        "triangles": 107332,
+        "seconds": 14.405043100006878,
+        "angle_p05": 11.913752590939222
+      },
+      "simplified": {
+        "cad_faces": 162,
+        "nodes": 49168,
+        "triangles": 98256,
+        "seconds": 12.756514400010929,
+        "angle_p05": 26.840212825005672
+      }
+    },
+    {
+      "id": "048",
+      "name": "Mitsubishi_Zero",
+      "original": {
+        "cad_faces": 148,
+        "nodes": 25862,
+        "triangles": 51551,
+        "seconds": 6.441594200005056,
+        "angle_p05": 26.934746679195477
+      },
+      "simplified": {
+        "cad_faces": 96,
+        "nodes": 25468,
+        "triangles": 50763,
+        "seconds": 6.187258299993118,
+        "angle_p05": 27.336686577460807
+      }
+    },
+    {
+      "id": "052",
+      "name": "PW-5 Smyk",
+      "original": {
+        "cad_faces": 244,
+        "nodes": 27906,
+        "triangles": 55796,
+        "seconds": 6.6972389000002295,
+        "angle_p05": 22.894818063111632
+      },
+      "simplified": {
+        "cad_faces": 192,
+        "nodes": 27613,
+        "triangles": 55210,
+        "seconds": 6.4261200000182725,
+        "angle_p05": 23.14138091588616
+      }
+    },
+    {
+      "id": "057",
+      "name": "RV-12",
+      "original": {
+        "cad_faces": 194,
+        "nodes": 36528,
+        "triangles": 72970,
+        "seconds": 10.328333799989196,
+        "angle_p05": 18.927675999930567
+      },
+      "simplified": {
+        "cad_faces": 142,
+        "nodes": 36183,
+        "triangles": 72280,
+        "seconds": 10.329137399996398,
+        "angle_p05": 19.46258049915173
+      }
+    },
+    {
+      "id": "059",
+      "name": "S-3A Viking",
+      "original": {
+        "cad_faces": 176,
+        "nodes": 37440,
+        "triangles": 74848,
+        "seconds": 6.733199500013143,
+        "angle_p05": 31.323829308468742
+      },
+      "simplified": {
+        "cad_faces": 118,
+        "nodes": 36997,
+        "triangles": 73962,
+        "seconds": 6.603021800023271,
+        "angle_p05": 31.638677922674756
+      }
+    },
+    {
+      "id": "064",
+      "name": "Su-27 Flanker",
+      "original": {
+        "cad_faces": 186,
+        "nodes": 65737,
+        "triangles": 131418,
+        "seconds": 12.232445700006792,
+        "angle_p05": 19.536517674660313
+      },
+      "simplified": {
+        "cad_faces": 124,
+        "nodes": 62906,
+        "triangles": 125756,
+        "seconds": 11.220208599988837,
+        "angle_p05": 28.235870059506297
+      }
+    },
+    {
+      "id": "069",
+      "name": "Tu-22M3",
+      "original": {
+        "cad_faces": 508,
+        "nodes": 105285,
+        "triangles": 210342,
+        "seconds": 68.67238289999659,
+        "angle_p05": 20.67438534044811
+      },
+      "simplified": {
+        "cad_faces": 450,
+        "nodes": 104848,
+        "triangles": 209468,
+        "seconds": 68.55389100001776,
+        "angle_p05": 20.739686457287764
+      }
+    },
+    {
+      "id": "075",
+      "name": "Avion leger.step",
+      "original": {
+        "cad_faces": 430,
+        "nodes": 64964,
+        "triangles": 129820,
+        "seconds": 42.462718299997505,
+        "angle_p05": 23.127113162740073
+      },
+      "simplified": {
+        "cad_faces": 378,
+        "nodes": 64465,
+        "triangles": 128822,
+        "seconds": 42.36131350000505,
+        "angle_p05": 23.252277939363182
+      }
+    },
+    {
+      "id": "076",
+      "name": "109-ww1-standart-e-1-aircraft CATIA STP_standart-e1",
+      "original": {
+        "cad_faces": 1244,
+        "nodes": 199738,
+        "triangles": 399400,
+        "seconds": 48.223881600017194,
+        "angle_p05": 14.595181894858342
+      },
+      "simplified": {
+        "cad_faces": 1222,
+        "nodes": 199518,
+        "triangles": 398960,
+        "seconds": 46.888093900022795,
+        "angle_p05": 14.66206567217831
+      }
+    },
+    {
+      "id": "083",
+      "name": "27- DC-10 SolidWorks stp igs_DC 10",
+      "original": {
+        "cad_faces": 287,
+        "nodes": 67908,
+        "triangles": 135812,
+        "seconds": 37.01682390001952,
+        "angle_p05": 18.578669782279366
+      },
+      "simplified": {
+        "cad_faces": 261,
+        "nodes": 67444,
+        "triangles": 134884,
+        "seconds": 36.41745379997883,
+        "angle_p05": 18.62768775893398
+      }
+    },
+    {
+      "id": "094",
+      "name": "AULIRA 2",
+      "original": {
+        "cad_faces": 370,
+        "nodes": 18385,
+        "triangles": 36710,
+        "seconds": 8.373519399989164,
+        "angle_p05": 17.178991748920033
+      },
+      "simplified": {
+        "cad_faces": 138,
+        "nodes": 15377,
+        "triangles": 30694,
+        "seconds": 4.629635199991753,
+        "angle_p05": 26.073644138543802
+      }
+    },
+    {
+      "id": "095",
+      "name": "Boeing 787 Dreamliner - M. Mushaf Khan",
+      "original": {
+        "cad_faces": 341,
+        "nodes": 49121,
+        "triangles": 95023,
+        "seconds": 18.023000699991826,
+        "angle_p05": 3.9690189584050457
+      },
+      "simplified": {
+        "cad_faces": 261,
+        "nodes": 47344,
+        "triangles": 91469,
+        "seconds": 17.05420059998869,
+        "angle_p05": 3.9102712633616554
+      }
+    }
+  ],
+  "metrics": {
+    "cad_faces": {
+      "original_mean": 380.54545454545456,
+      "simplified_mean": 305.27272727272725,
+      "mean_percentage_change": -27.124543429046557,
+      "percentage_change_range": [
+        -62.7027027027027,
+        -1.7684887459807075
+      ],
+      "mean_absolute_change": -75.27272727272727,
+      "after_range": [
+        64.0,
+        1222.0
+      ],
+      "exact_signed_rank_p": 4.76837158203125e-07
+    },
+    "nodes": {
+      "original_mean": 56284.36363636364,
+      "simplified_mean": 54720.27272727273,
+      "mean_percentage_change": -3.5546976961232577,
+      "percentage_change_range": [
+        -16.361163992385098,
+        -0.11014428901861438
+      ],
+      "mean_absolute_change": -1564.090909090909,
+      "after_range": [
+        15377.0,
+        199518.0
+      ],
+      "exact_signed_rank_p": 4.76837158203125e-07
+    },
+    "triangles": {
+      "original_mean": 112238.0,
+      "simplified_mean": 109109.81818181818,
+      "mean_percentage_change": -3.5669363069107134,
+      "percentage_change_range": [
+        -16.387905202941976,
+        -0.11016524787180772
+      ],
+      "mean_absolute_change": -3128.181818181818,
+      "after_range": [
+        30694.0,
+        398960.0
+      ],
+      "exact_signed_rank_p": 4.76837158203125e-07
+    },
+    "seconds": {
+      "original_mean": 20.347813790910138,
+      "simplified_mean": 19.623944618184893,
+      "mean_percentage_change": -5.946078537149446,
+      "percentage_change_range": [
+        -44.710999296212954,
+        10.116086311749386
+      ],
+      "mean_absolute_change": -0.7238691727252444,
+      "after_range": [
+        4.629635199991753,
+        68.55389100001776
+      ],
+      "exact_signed_rank_p": 0.0010914802551269531
+    },
+    "angle_p05": {
+      "original_mean": 17.19685701696589,
+      "simplified_mean": 19.884064330565717,
+      "mean_percentage_change": 20.312690944704006,
+      "percentage_change_range": [
+        -1.480156574182707,
+        125.28764652556649
+      ],
+      "mean_absolute_change": 2.6872073135998282,
+      "after_range": [
+        3.9102712633616554,
+        32.80445780318753
+      ],
+      "exact_signed_rank_p": 1.430511474609375e-06
+    }
+  },
+  "verified_mesh_files": [
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\014\\r1_original.msh",
+      "sha256": "b27f7a990c970ecade92479eb5ab3c6e1fcd1778459808114ee1d456765b9a9c",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\014\\r1_original.json",
+      "worker_record_sha256": "64a2f9f70132ef0c44998adec6c79ef42a0c65e0889384d88610171936dcab6f"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\014\\r1_simplified.msh",
+      "sha256": "47322c90a79c81b1776515148e0c341ed4e6fdf25670f2dfdf9d94fa36f3d9d9",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\014\\r1_simplified.json",
+      "worker_record_sha256": "29f928a5ca0ada4bec336c969e4cffe102077ea46f90cd5f89550d6e012dad7f"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\027\\r1_original.msh",
+      "sha256": "d0211f33dfea7bee691b8be857bc88d41f50d5d88acfde92baec534dedbf749e",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\027\\r1_original.json",
+      "worker_record_sha256": "e732c38b70059234449ffdc26acc6c09a6c59f68b9c8bddbe5883826e8b77f91"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\027\\r1_simplified.msh",
+      "sha256": "2dcf2835766009d439e8b47501f66458a161c6a5be0c66dbba148adbf37d0366",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\027\\r1_simplified.json",
+      "worker_record_sha256": "0b45a18e43f7d8060162a861fed542c2efa1e00fc4d99aac9e30b132494da3e5"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\028\\r1_original.msh",
+      "sha256": "868040cd20bdeb4ff3924666d0ff4f8f201161fbdbfab88ec5d9c813f6cab6a5",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\028\\r1_original.json",
+      "worker_record_sha256": "1e4c7c354713dc5410c7e3153cb73ad1926c23de77a6f6c69335e7dfda89ae35"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\028\\r1_simplified.msh",
+      "sha256": "f76a5e275f8b05fe666a798aef12e02bc4cce6287990724f6e1ada229deac46f",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\028\\r1_simplified.json",
+      "worker_record_sha256": "07575d18647a73088f26bb8fa19c567f8494d3f38ecd1b2313a7016ee1dab0f5"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\029\\r1_original.msh",
+      "sha256": "f3ee2067a8538af3920531e047525f3db87f8c80c278b1785ffafb6c8d38911d",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\029\\r1_original.json",
+      "worker_record_sha256": "c8f49ae115af19578e1e6245bcd62351adfc232e2455815bd1d0c38164c15436"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\029\\r1_simplified.msh",
+      "sha256": "24cf93b84ade29f8bdd50de0a57e702595b530c0dff36e106170ebf39172652a",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\029\\r1_simplified.json",
+      "worker_record_sha256": "5f10f839cc9da92caf4c9c0ec499e021962edd62a8af1186bf7c5265d4496eef"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\030\\r1_original.msh",
+      "sha256": "164dada2e36b313a5eeb53b3356cdcd978e4de8ead201f6949e7f2af01aed528",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\030\\r1_original.json",
+      "worker_record_sha256": "1e88f794372254162907599fac7e0692e9b429420558972b1a33aac8a860ba94"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\030\\r1_simplified.msh",
+      "sha256": "c417fd0ef89e8cdcb1597b9c1702c7834fd7ff8ceb5c387b20073d8e81077d1f",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\030\\r1_simplified.json",
+      "worker_record_sha256": "4e39afa49af3a713ea09d7b5131af60b278b77ee9a1169243b281bc0a637582e"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\031\\r1_original.msh",
+      "sha256": "64e2a48f100c7afc2a7e69bf7913d72bd8e4e6a7fc7950173863dd7f1d47ba6f",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\031\\r1_original.json",
+      "worker_record_sha256": "86fb13f82cd0aa23d58e545bee000a29eba3dc403e9de0556cfa9c7074d43df0"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\031\\r1_simplified.msh",
+      "sha256": "822fd659ddf4905a31e2c3d6f0ec104e48f9ac9b8402d3c96e054a312d4b9fbb",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\031\\r1_simplified.json",
+      "worker_record_sha256": "97e54ba00be405eb2af534a623a39a90263a777958ad712558453b3bc075a757"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\036\\r1_original.msh",
+      "sha256": "944fb0a3be7056da2b039e3e26fb684729537674024d9430fd7a36bf62eac66c",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\036\\r1_original.json",
+      "worker_record_sha256": "89214e6db7ddd371f6d11d000a26deb69cc3ee5c22c24ee444eedc438ef599b5"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\036\\r1_simplified.msh",
+      "sha256": "c12b370df0811194b8ceaa7192101269773c474cbd4689b582f5f01767ca64f5",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\036\\r1_simplified.json",
+      "worker_record_sha256": "651bc5c90e7d61848d5e36e5321ff0bc4509be1039a50b13f190ff1b0a101004"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\039\\r1_original.msh",
+      "sha256": "2bc8ca4cd828b2a25751421af8b1cb834278b81cde635ee8e6340128d97ecc47",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\039\\r1_original.json",
+      "worker_record_sha256": "604af2e70a6998df0240ce8cf6294e8d4114b90227551faa46758fcc680c5a41"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\039\\r1_simplified.msh",
+      "sha256": "f61c8437d43e70e5bb19138035ad70e77ed30c04e5f9166f9f8bda04e9a01f24",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\039\\r1_simplified.json",
+      "worker_record_sha256": "8233c6fb7b6d6ccfbd0ff07c7a6f9678be81ba4295d0d36cad1443c3dbe608ab"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\042\\r1_original.msh",
+      "sha256": "50b0926c66bdd68ca52c7b058f449104aae7720d68be3afee7eae44f08439e52",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\042\\r1_original.json",
+      "worker_record_sha256": "626462bf1078565bf7d4f3b12b2a2fe530fe18072b5e68b996ded030a8c4b646"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\042\\r1_simplified.msh",
+      "sha256": "8d90cd121d0e2321a875e2a034f9109ef7b2ae303bbd5da8dc1b870605b628ff",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\042\\r1_simplified.json",
+      "worker_record_sha256": "ee370b80ddabaca7723a91fd85050335af199257ff9edd0568cc47e37d052418"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\044\\r1_original.msh",
+      "sha256": "74c80885d8a273ed950243c10c7cf4ea67bba1036c185a3ab4d41ab38b7545c6",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\044\\r1_original.json",
+      "worker_record_sha256": "75a77ca8ecf0d1279868702a12966ab5b72e636239fd8d02831f981e9e8d69bb"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\044\\r1_simplified.msh",
+      "sha256": "7d2076bde4c1ed9da1c70920b4ec4d1395f02c11cdb7b0c7a2e2d301229877dd",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\044\\r1_simplified.json",
+      "worker_record_sha256": "d7c901c0fe97a1125489ec59a7dbad16a18da0bd86acdf820e64add6b7a0cc12"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\046\\r1_original.msh",
+      "sha256": "ae289f6964851add616b4db494bf4a42bbfbd6ebe26ff89fe7ddc959388ce734",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\046\\r1_original.json",
+      "worker_record_sha256": "6d6b8fc28fd6499adeb2f801d4bab286a13214ba5404a95a1ffad2b8d91e1d84"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\046\\r1_simplified.msh",
+      "sha256": "9982ed227d5eb2e75d25686e1ca2d28d024009443254fcf83708fe6392346f92",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\046\\r1_simplified.json",
+      "worker_record_sha256": "a82849f6784271694379c1be68a594e3c7a88327f2ddbd88fa7e332188348940"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\048\\r1_original.msh",
+      "sha256": "05243e9a67914ae16ea0931de16a3dcfca8fce499f81811f1ebff71f4d82420b",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\048\\r1_original.json",
+      "worker_record_sha256": "bb651a8e52a180f8487af8935079248d4b7dc143e8fcf727f51d141e7ae242df"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\048\\r1_simplified.msh",
+      "sha256": "f39deb72dff89e59b3a79445287af305d1a0cd1215ebb5b029aa01bbfca02628",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\048\\r1_simplified.json",
+      "worker_record_sha256": "15fa47f4f5355b3a9d513ad0ec4dea1102354ccd452f836474a199c3a766aac0"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\052\\r1_original.msh",
+      "sha256": "92c6aa0f1db85d68333e902d106beb0d05f28b1d292d76612e8318cfb73b837f",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\052\\r1_original.json",
+      "worker_record_sha256": "2186b1e321e3dd8c70c0985be15b5ea99499a735e45f0c2bfdc1d45cf74bbb6d"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\052\\r1_simplified.msh",
+      "sha256": "e90f6e5600b1f7ee4b2a4072fb58350fe4608ef3da2a0b6b36d731c4d82388eb",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\052\\r1_simplified.json",
+      "worker_record_sha256": "8c377f3edfc9b7df4c1f7181930bbf101a43f4f473f4ee63448f79e7f0b7a2c4"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\057\\r1_original.msh",
+      "sha256": "7cc84b8d6fc2c1e739955870002236e968197e3ef70c1df666296421010234f5",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\057\\r1_original.json",
+      "worker_record_sha256": "c76325683cf5f55af9ebed068d94e9c668b30973dfa06cbf586a9042a3c3a89f"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\057\\r1_simplified.msh",
+      "sha256": "8036f542cb10081f8fb20bbf36f0efa0fdf13b6a7381461b5916a89473d06092",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\057\\r1_simplified.json",
+      "worker_record_sha256": "4f0989845ac708e45c0cc86f8f78f87ca72826460aac9259b584742846588801"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\059\\r1_original.msh",
+      "sha256": "ea13959873c932d564782186fad273afd647e9f31d7c94230422a77acb5f2028",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\059\\r1_original.json",
+      "worker_record_sha256": "f049ee05372f686648194ab568208d50d0f83a924b4536aa4739660c2d8eb074"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\059\\r1_simplified.msh",
+      "sha256": "1222bb166b76b7fb55a3e12ab082dc2d295d9e6be4aed38635b0e361a69f5606",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\059\\r1_simplified.json",
+      "worker_record_sha256": "6e5465c465ee996e34ea23b5b233e451aa7f78d8cbc3e6f7ea1c3478a954f94a"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\064\\r1_original.msh",
+      "sha256": "2e512097657ab291f5f16fb9002300ba99fd92e26ee8037f8085ff154229cde5",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\064\\r1_original.json",
+      "worker_record_sha256": "e4caf52653079a17fdeb40acdda65688bd211ac3a126e927ac3aef8821c79ce6"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\064\\r1_simplified.msh",
+      "sha256": "8b942159c6debc01aa2d3af1ee7df57614f430f2ac2bdb74f73fd38f3f62a9e8",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\064\\r1_simplified.json",
+      "worker_record_sha256": "72ed9a62cb30e151b322286f390c211a952ccaa4abd08dba3e1ff6bbffea3415"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\069\\r1_original.msh",
+      "sha256": "da189dc4da58889904a8cb2065cfbe2e1581d5fe79a058f4ba8754eb323eac23",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\069\\r1_original.json",
+      "worker_record_sha256": "8f74332c8bbdbdb17af1a9b163d404eae5792080f353dc0f19c108d8b8651a2f"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\069\\r1_simplified.msh",
+      "sha256": "8722406d97b8c28e72e3461961abe8a8fd015934e0d3ffaa2b1523a405b916e3",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\069\\r1_simplified.json",
+      "worker_record_sha256": "b7a3b5ef7df28c346b858abd35cc7d4bb3a483af5be84606190e4b2a9c8f9832"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\075\\r1_original.msh",
+      "sha256": "6d025bd13ba47c55eaafd65c47628300f384b29faef0483e2c05c45bd482ec5e",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\075\\r1_original.json",
+      "worker_record_sha256": "72c8ead637f4d5905ca7d65af0dadb36cbbd5747332af8f885528f477db162ab"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\075\\r1_simplified.msh",
+      "sha256": "91af7b4cf174b5d7d29271aa0f0fa3e5327b94758ee6f2a5f4bb6440a73d8889",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\075\\r1_simplified.json",
+      "worker_record_sha256": "0040b68108116ebdbb553a9780652ed349e1b01e5154d93a75f78623b45c0448"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\076\\r1_original.msh",
+      "sha256": "922cd539879016964ba4d953110358d389392478ef005a9db18dbca3a45c247d",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\076\\r1_original.json",
+      "worker_record_sha256": "d9d6c4b3e336f3ba91f6b63df7c18f101a214a935fe568da690aff13abcc7a5a"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\076\\r1_simplified.msh",
+      "sha256": "f241c6dd01529705a09908ca2e198e769ae52c7a4727d9ee0128a997b0a9a615",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\076\\r1_simplified.json",
+      "worker_record_sha256": "daf263b124a44c66b98e76b30e2ecedc8b8061ce01a6ce9264d32c4b7152fb46"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\083\\r1_original.msh",
+      "sha256": "730d1897bdfd459cc812b1582e6c8cbec434741c9485f1717743e8b4d90458ba",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\083\\r1_original.json",
+      "worker_record_sha256": "54977666754b5290e7ceea38f2db027370e0b6ed55cfa8e5f70600af912ef04c"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\083\\r1_simplified.msh",
+      "sha256": "ca01db61c8050429a78e995ea2e549acfec7e207d18280f1693ba4296f393f73",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\083\\r1_simplified.json",
+      "worker_record_sha256": "9d34fc4ea0895a30676cf68c9b626e8528f3ccd7f44a60f975d15d1284fd30f5"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\094\\r1_original.msh",
+      "sha256": "9c4cb0dd29a9bc09a8812230ec0dda2012f44e4730585b3e05f7c44ae3785aa6",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\094\\r1_original.json",
+      "worker_record_sha256": "0aea95533a974f224f2a01a54536037f72281ad19390afc9d17e9fe14b571864"
+    },
+    {
+      "path": "results\\gmsh_cosmetic_safe_20261214\\meshes\\094\\r2_simplified.msh",
+      "sha256": "80451e6faaa515072faec1697ee4896e36a7e5471a046c3eeca52e04d0e4f0e6",
+      "worker_record": "results\\gmsh_cosmetic_safe_20261214\\meshes\\094\\r2_simplified.json",
+      "worker_record_sha256": "d60b261a6990031be77081ebffb36cf6652d9fbe144a1e69602495a9e8443b6f"
+    },
+    {
+      "path": "results\\gmsh_surface_25_20261214\\meshes\\095\\r1_original.msh",
+      "sha256": "90ca8c7762c37052616f6e4dc8c8934d7cf3b420db0d4d813f5715a425cfccb2",
+      "worker_record": "results\\gmsh_surface_25_20261214\\meshes\\095\\r1_original.json",
+      "worker_record_sha256": "c1ef7b508305058c1f38f991a548eb0fadcda538a363c67d1a25c90a14cab371"
+    },
+    {
+      "path": "results\\gmsh_cosmetic_safe_20261214\\meshes\\095\\r1_simplified.msh",
+      "sha256": "34b03bf824d753c8460cb03560ab4132040790f402ed1dd8dcb8ce7ef4f36868",
+      "worker_record": "results\\gmsh_cosmetic_safe_20261214\\meshes\\095\\r1_simplified.json",
+      "worker_record_sha256": "2e963416297b93c89afb3526d81b12a646f51fbb3456e4f5f38608a9d3d815f3"
+    }
+  ],
+  "exact_test": "Two-sided conditional signed-rank enumeration, midranks for ties, absolute differences <=1e-12 omitted",
+  "timing_scope": "Single mesh.generate(2) measurement per endpoint; not an end-to-end CAD timing study"
+}

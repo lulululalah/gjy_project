@@ -1,0 +1,8 @@
+{
+  "created_unix": 1797229211.749173,
+  "supersedes_v2_protocol_sha256": "029574bfad12c5eef0d19aa280b547b3e8178e36c8bf4df2fc1561777dfb2b8b",
+  "reason": "A narrow BSpline face exposes approximate projection residuals on its own sampled support. Refine bounded native Grad/Tree UV candidates with monotone least-squares steps, retain trimmed-face classification and boundary extrema, and preserve the original1e-8D self-check guard. No tolerance relaxation or CAD/model change.",
+  "new_module_sha256": "2a41cc16d749d88f3a4cc1cd2a04bffeade86ac7c9e81984e6750b40cc3ec5cb",
+  "new_worker_sha256": "7766be879809e606bec119c188baf06f920e7560a785ccc6e5e673003f24b125",
+  "fixture_sha256": "1bd1126fd8d46a7ee328292303ecd2127b732a31d7164761a083ee198c3639e4"
+}

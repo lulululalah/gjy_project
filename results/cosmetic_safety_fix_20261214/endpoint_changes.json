@@ -1,0 +1,121 @@
+[
+  {
+    "stem": "aircraft_014_windows",
+    "model_name": "aircraft_014_windows.step",
+    "same_step_data": true,
+    "before": 66,
+    "after": 66
+  },
+  {
+    "stem": "aircraft_044_windows",
+    "model_name": "aircraft_044_windows.step",
+    "same_step_data": true,
+    "before": 64,
+    "after": 64
+  },
+  {
+    "stem": "aircraft_048_windows",
+    "model_name": "aircraft_048_windows.step",
+    "same_step_data": true,
+    "before": 96,
+    "after": 96
+  },
+  {
+    "stem": "aircraft_059_windows",
+    "model_name": "aircraft_059_windows.step",
+    "same_step_data": true,
+    "before": 118,
+    "after": 118
+  },
+  {
+    "stem": "aircraft_042_windows",
+    "model_name": "aircraft_042_windows.step",
+    "same_step_data": true,
+    "before": 130,
+    "after": 130
+  },
+  {
+    "stem": "aircraft_064_windows",
+    "model_name": "aircraft_064_windows.step",
+    "same_step_data": true,
+    "before": 124,
+    "after": 124
+  },
+  {
+    "stem": "aircraft_028_windows",
+    "model_name": "aircraft_028_windows.step",
+    "same_step_data": true,
+    "before": 120,
+    "after": 120
+  },
+  {
+    "stem": "aircraft_057_windows",
+    "model_name": "aircraft_057_windows.step",
+    "same_step_data": true,
+    "before": 142,
+    "after": 142
+  },
+  {
+    "stem": "aircraft_031_windows",
+    "model_name": "aircraft_031_windows.step",
+    "same_step_data": true,
+    "before": 158,
+    "after": 158
+  },
+  {
+    "stem": "aircraft_052_windows",
+    "model_name": "aircraft_052_windows.step",
+    "same_step_data": true,
+    "before": 192,
+    "after": 192
+  },
+  {
+    "stem": "27-_DC-10_SolidWorks_stp_igs_DC_10",
+    "model_name": "27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.step",
+    "same_step_data": true,
+    "before": 261,
+    "after": 261
+  },
+  {
+    "stem": "aircraft_046_windows",
+    "model_name": "aircraft_046_windows.step",
+    "same_step_data": true,
+    "before": 162,
+    "after": 162
+  },
+  {
+    "stem": "aircraft_019_windows",
+    "model_name": "aircraft_019_windows.step",
+    "same_step_data": true,
+    "before": 258,
+    "after": 258
+  },
+  {
+    "stem": "aircraft_095_b787",
+    "model_name": "aircraft_095_b787.step",
+    "same_step_data": false,
+    "before": 247,
+    "after": 261
+  },
+  {
+    "stem": "aircraft_039_windows",
+    "model_name": "aircraft_039_windows.step",
+    "same_step_data": true,
+    "before": 278,
+    "after": 278
+  },
+  {
+    "stem": "AULIRA_2",
+    "model_name": "AULIRA 2_wing_rivets.step",
+    "same_step_data": false,
+    "before": 138,
+    "after": 318
+  },
+  {
+    "stem": "aircraft_075_windows",
+    "model_name": "aircraft_075_windows.step",
+    "same_step_data": true,
+    "before": 378,
+    "after": 378
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "model_name": "aircraft_030_windows.step",
+  "model_id": "gnn_local_no_geometry_skip_train75_test25_seed123_20261211",
+  "protocol_id": "raw-three-class-cad-v9-cosmetic-step-validated",
+  "checkpoint_sha256": "a7f9cff8067646fc8ec603061b1af923fa6c2cee178c3ae374104957d3cabd08",
+  "original": {
+    "path": "data\\plane_model\\after_two\\aircraft_030_windows.step",
+    "sha256": "3f09b276166477a4aec160362651c0ba4950289030e3cd92b1ca252732cd5a33",
+    "faces": 436,
+    "edges": 2152
+  },
+  "original_predictions_sha256": "5cb63a07445c3b0ffe79bd00fbb898c36fe699f283b78cb770a3d0b378a604f7",
+  "rivet_candidates": 52,
+  "original_surface_candidates": 64,
+  "route": "generic",
+  "reconstruction_profile": "generic",
+  "prediction_policy": "softmax argmax only",
+  "detector_sha256": "5ed5651943dba015be48a9c2fd841e1253261e7306e267b84ab7ebb9cccbd3cf",
+  "operations": [
+    {
+      "command": [
+        "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+        "-B",
+        "D:\\projects\\gjy_byproject\\python\\main.py",
+        "remove-surface-partitions",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\aircraft_030_windows\\aircraft_030_windows_rivet_removed.step",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\aircraft_030_windows\\surface_candidates.csv",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\aircraft_030_windows\\surface_candidate.step",
+        "--allow-partial",
+        "--record",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\aircraft_030_windows\\partition_removal.json"
+      ],
+      "returncode": 0,
+      "seconds": 13.874470200011274,
+      "log": "results\\cosmetic_safety_fix_20261214\\cad\\aircraft_030_windows\\surface_partition.log",
+      "timeout_seconds": 180
+    }
+  ],
+  "remaining_selected_rivet_faces": 0,
+  "rivet_outcome": "complete",
+  "rivet_endpoint": {
+    "path": "results\\cosmetic_safety_fix_20261214\\cad\\aircraft_030_windows\\aircraft_030_windows_rivet_removed.step",
+    "sha256": "01b6be8046c33d4581f1956a852cf3d49c4de90614a2b2f33b8e93ea86f38ef3",
+    "faces": 384,
+    "edges": 2032
+  },
+  "intermediate_predictions_sha256": "6ae5068dc23df783ad8332569a583ac4d4766d689323abf808ea3af42b277b04",
+  "intermediate_features_sha256": "900bffbfd3de73fb5f0d373798b3a803421012e053cff9ba1cdabe9174b446d4",
+  "surface_candidates": 64,
+  "operator_candidates": 64,
+  "operator_predictions_sha256": "6ae5068dc23df783ad8332569a583ac4d4766d689323abf808ea3af42b277b04",
+  "surface_operation_succeeded": true,
+  "final": {
+    "path": "results\\cosmetic_safety_fix_20261214\\cad\\aircraft_030_windows\\final.step",
+    "sha256": "8b4e6dfb3c2554d6504caa13dad81ecdb2fc0f576753947afcb1c6635c6f70ea",
+    "faces": 320,
+    "edges": 816
+  },
+  "complete": true,
+  "stage_two_reused_from": "results\\cad_native_rivet_scoped_20261213\\cad\\aircraft_030_windows\\record.json",
+  "identical_intermediate_step_data_sha256": "09805c170f512940ba66767af1f7db5053ff7a4e4489dba832a5ae2ca5e43f48",
+  "rivet_audit": "results\\rivet_removal_scope_safe_20261213\\rivet\\aircraft_030_windows\\audit.json",
+  "rivet_validation": "results\\rivet_removal_scope_safe_20261213\\rivet\\aircraft_030_windows\\audit.json",
+  "stage_one_reused_from": "results\\cad_scope_safe_20261213\\cad\\aircraft_030_windows\\record.json",
+  "stage_one_record_sha256": "86324d07003077d1a3c66aa60b653a20fa02c6bb0d0b97263320810a17935d2b",
+  "replay_scope": "Stage II only; frozen classifier and independently validated Stage-I endpoint unchanged",
+  "surface_validation": "results\\cosmetic_safety_fix_20261214\\cad\\aircraft_030_windows\\surface_validation.json",
+  "equivalent_operator_reuse": {
+    "executed_detector_sha256": "7f9d5f6fc34a87ea94be882873edfe3838d758d679e1c5743c967cc44a60a34a",
+    "unchanged_operator_source_prefix_sha256": "7143dbe626c5aaa38ddfc307bee40dadd3bb0348ee2695a1fc3843d309d203fc",
+    "note": "Only embedded-window reconstruction changed; these non-embedded operations are byte-identical in source. Existing stronger STEP checks remain satisfied."
+  }
+}

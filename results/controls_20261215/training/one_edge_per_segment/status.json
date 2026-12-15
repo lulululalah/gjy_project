@@ -1,0 +1,10 @@
+{
+  "status": "TRAINING",
+  "job": "one_edge_per_segment",
+  "epoch": 200,
+  "loss": 0.002120917558633671,
+  "supervised_faces": 53439,
+  "updates": 10800,
+  "seconds": 1245.5652282999945,
+  "learning_rate": 0.0001
+}

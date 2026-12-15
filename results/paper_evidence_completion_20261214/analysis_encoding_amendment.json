@@ -1,0 +1,16 @@
+{
+  "created_unix": 1797226761.8263292,
+  "reason": "Explicit UTF-8 decoding for stored evidence and registries on a cp936 Windows locale. No metric, sampling or inference change. These aggregate/build/archive workers are not running.",
+  "before": {
+    "aggregate_recognition.py": "2ce6cca8296ccbbedfa3289e8cf57bbf1628f56eaf16ddf66521d69c0163238c",
+    "aggregate_mesh_geometry.py": "6ee267397fa14edb1e7d9263f832870167934c4c6f31e909aeb25d0c754e7078",
+    "build_review.py": "6e0d7399913ec79c709d536abc3912a71c77c3163c327ed078cb0b4e03eadc07",
+    "archive_evidence.py": "86eeba62362cb9bda17390daaa8de3d0378ec12ca5b0b3d656a1b2ef617b040a"
+  },
+  "after": {
+    "aggregate_recognition.py": "e6921d2911970a5875c83026438340c8f6f2007d50d223b519142cf549b1c155",
+    "aggregate_mesh_geometry.py": "9a6a9b4631532c215e33e2173c3422b0fd25edbc0cc2308bb9c64e6f6c57258c",
+    "build_review.py": "7d5b14ae26b1b52ab7c1ae13faf42144139cbf4c3958faa327a0b3c559d7e897",
+    "archive_evidence.py": "3905ead954f708d48f35858aaf8924d385fd628861e980516b8dab7b0b74fc11"
+  }
+}

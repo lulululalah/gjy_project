@@ -210,7 +210,13 @@ namespace
             if (ancestorIndex > 0 &&
                 edgeFaces.FindFromIndex(ancestorIndex).Extent() == 1)
             {
-                ++freeEdgeCount;
+                const TopoDS_Edge edge = TopoDS::Edge(edgeMap.FindKey(edgeId));
+                const TopoDS_Face owner = TopoDS::Face(
+                    edgeFaces.FindFromIndex(ancestorIndex).First());
+                if (!BRep_Tool::Degenerated(edge) && !BRep_Tool::IsClosed(edge, owner))
+                {
+                    ++freeEdgeCount;
+                }
             }
         }
         return freeEdgeCount;
@@ -246,6 +252,7 @@ namespace
         std::set<int> faceIds;
         std::vector<std::set<int>> faceGroups;
         std::map<int, std::vector<WireSignature>> contactWiresBySupportFace;
+        std::set<int> facesWithUnpredictedSidewalls;
     };
 
     WireSignature GetWireSignature(const TopoDS_Wire& wire)
@@ -329,7 +336,8 @@ namespace
         const TopTools_IndexedMapOfShape& faceMap,
         const std::set<int>& seedFaceIds,
         const double areaMultiplier = 4.0,
-        const std::size_t maximumFacesPerComponent = 256)
+        const std::size_t maximumFacesPerComponent = 256,
+        const bool allowNeighborExpansion = true)
     {
         RemovalSelection result;
         if (seedFaceIds.empty())
@@ -377,7 +385,7 @@ namespace
                         continue;
                     }
                     const double adjacentArea = FaceArea(TopoDS::Face(faceIterator.Value()));
-                    if (adjacentArea <= maximumConnectedFaceArea &&
+                    if (allowNeighborExpansion && adjacentArea <= maximumConnectedFaceArea &&
                         result.faceIds.size() < maximumFacesPerComponent)
                     {
                         result.faceIds.insert(adjacentId);
@@ -385,6 +393,10 @@ namespace
                     }
                     else
                     {
+                        if (!allowNeighborExpansion && adjacentArea <= maximumConnectedFaceArea)
+                        {
+                            result.facesWithUnpredictedSidewalls.insert(pending[cursor]);
+                        }
                         supportFaceIds.insert(adjacentId);
                     }
                 }
@@ -549,7 +561,10 @@ namespace
                     continue;
                 }
 
-                BRepBuilderAPI_MakeFace maker(surface, outerWire, Standard_True);
+                // Preserve the imported support, location and edge pcurves.
+                TopoDS_Face repairedFace = TopoDS::Face(currentFace.EmptyCopied());
+                BRep_Builder builder;
+                builder.Add(repairedFace, outerWire);
                 bool removedTargetWire = false;
                 for (TopExp_Explorer wireExplorer(currentFace, TopAbs_WIRE);
                      wireExplorer.More(); wireExplorer.Next())
@@ -566,15 +581,13 @@ namespace
                     }
                     else
                     {
-                        maker.Add(wire);
+                        builder.Add(repairedFace, wire);
                     }
                 }
-                if (!removedTargetWire || !maker.IsDone())
+                if (!removedTargetWire)
                 {
                     continue;
                 }
-                TopoDS_Face repairedFace = maker.Face();
-                repairedFace.Orientation(currentFace.Orientation());
                 BRepTools_ReShape reshaper;
                 reshaper.Replace(currentFace, repairedFace);
                 TopoDS_Shape trialShape = reshaper.Apply(shape);
@@ -615,6 +628,174 @@ namespace
         return std::abs(afterVolume - beforeVolume) / beforeVolume <= maximumRelativeChange;
     }
 
+    bool PreservesClosedVolume(const TopoDS_Shape& before, const TopoDS_Shape& after)
+    {
+        GProp_GProps first, second;
+        BRepGProp::VolumeProperties(before, first, 1.0e-9, Standard_True, Standard_False);
+        BRepGProp::VolumeProperties(after, second, 1.0e-9, Standard_True, Standard_False);
+        return std::abs(first.Mass() - second.Mass()) <=
+            std::max(std::abs(first.Mass()) * 0.01, 1.0e-12);
+    }
+
+    bool PreservesRivetTopology(
+        const TopoDS_Shape& before, const TopoDS_Shape& after,
+        const int removedSelectedSolids = 0)
+    {
+        if (after.IsNull() || !BRepCheck_Analyzer(after).IsValid() ||
+            !PreservesVolume(before, after) || CountFreeEdges(after) > CountFreeEdges(before))
+        {
+            return false;
+        }
+        TopTools_IndexedMapOfShape beforeSolids, afterSolids;
+        TopExp::MapShapes(before, TopAbs_SOLID, beforeSolids);
+        TopExp::MapShapes(after, TopAbs_SOLID, afterSolids);
+        return beforeSolids.Extent() - removedSelectedSolids == afterSolids.Extent();
+    }
+
+    bool TryRemoveRivetsWithNativeSupports(
+        const TopoDS_Shape& shape,
+        const std::set<int>& selectedIds,
+        TopoDS_Shape& result,
+        int* filledContactLoops = nullptr)
+    {
+        int filledLoopCount = 0;
+        TopTools_IndexedMapOfShape faces, boundaryEdges, filledEdges, replacedHosts;
+        TopExp::MapShapes(shape, TopAbs_FACE, faces);
+        TopTools_IndexedMapOfShape solids, selectedSolids;
+        TopExp::MapShapes(shape, TopAbs_SOLID, solids);
+        for (int id = 1; id <= solids.Extent(); ++id)
+        {
+            TopTools_IndexedMapOfShape componentFaces;
+            TopExp::MapShapes(solids.FindKey(id), TopAbs_FACE, componentFaces);
+            bool fullySelected = componentFaces.Extent() > 0 && componentFaces.Extent() <= 16;
+            for (int faceId = 1; faceId <= componentFaces.Extent(); ++faceId)
+            {
+                fullySelected = fullySelected &&
+                    selectedIds.count(faces.FindIndex(componentFaces.FindKey(faceId))) != 0;
+            }
+            if (fullySelected)
+            {
+                selectedSolids.Add(solids.FindKey(id));
+            }
+        }
+        TopTools_IndexedDataMapOfShapeListOfShape edgeFaces;
+        TopExp::MapShapesAndAncestors(shape, TopAbs_EDGE, TopAbs_FACE, edgeFaces);
+        for (const int id : selectedIds)
+        {
+            for (TopExp_Explorer edge(faces.FindKey(id), TopAbs_EDGE); edge.More(); edge.Next())
+            {
+                const int index = edgeFaces.FindIndex(edge.Current());
+                if (index <= 0)
+                {
+                    return false;
+                }
+                for (TopTools_ListIteratorOfListOfShape adjacent(edgeFaces.FindFromIndex(index));
+                     adjacent.More(); adjacent.Next())
+                {
+                    if (selectedIds.count(faces.FindIndex(adjacent.Value())) == 0)
+                    {
+                        boundaryEdges.Add(edge.Current());
+                    }
+                }
+            }
+        }
+        if (boundaryEdges.IsEmpty() && selectedSolids.IsEmpty())
+        {
+            return false;
+        }
+
+        BRepTools_ReShape reshaper;
+        BRep_Builder builder;
+        for (int id = 1; id <= selectedSolids.Extent(); ++id)
+        {
+            reshaper.Remove(selectedSolids.FindKey(id));
+        }
+        for (int id = 1; id <= faces.Extent(); ++id)
+        {
+            if (selectedIds.count(id) != 0)
+            {
+                reshaper.Remove(faces.FindKey(id));
+                continue;
+            }
+            const TopoDS_Face face = TopoDS::Face(faces.FindKey(id));
+            const TopoDS_Wire outer = BRepTools::OuterWire(face);
+            TopoDS_Face rebuilt = TopoDS::Face(face.EmptyCopied());
+            bool filled = false;
+            for (TopExp_Explorer wires(face, TopAbs_WIRE); wires.More(); wires.Next())
+            {
+                const TopoDS_Shape wire = wires.Current();
+                bool touches = false;
+                bool completeContact = true;
+                for (TopExp_Explorer edges(wire, TopAbs_EDGE); edges.More(); edges.Next())
+                {
+                    const bool onBoundary = boundaryEdges.Contains(edges.Current());
+                    touches = touches || onBoundary;
+                    completeContact = completeContact && onBoundary;
+                    const int index = edgeFaces.FindIndex(edges.Current());
+                    if (onBoundary && index > 0)
+                    {
+                        for (TopTools_ListIteratorOfListOfShape adjacent(edgeFaces.FindFromIndex(index));
+                             adjacent.More(); adjacent.Next())
+                        {
+                            if (!adjacent.Value().IsSame(face) &&
+                                selectedIds.count(faces.FindIndex(adjacent.Value())) == 0)
+                            {
+                                completeContact = false;
+                            }
+                        }
+                    }
+                }
+                if (touches)
+                {
+                    // Only a complete inner contact loop can be filled. Never
+                    // extend a panel boundary or remove an unrelated opening.
+                    if (wire.IsSame(outer) || !completeContact)
+                    {
+                        return false;
+                    }
+                    TopExp::MapShapes(wire, TopAbs_EDGE, filledEdges);
+                    filled = true;
+                    ++filledLoopCount;
+                }
+                else
+                {
+                    builder.Add(rebuilt, wire);
+                }
+            }
+            if (filled)
+            {
+                reshaper.Replace(face, rebuilt);
+                replacedHosts.Add(face);
+            }
+        }
+        if (filledEdges.Extent() != boundaryEdges.Extent())
+        {
+            return false;
+        }
+        const TopoDS_Shape candidate = reshaper.Apply(shape);
+        if (CountFaces(candidate) != faces.Extent() - static_cast<int>(selectedIds.size()) ||
+            !PreservesRivetTopology(shape, candidate, selectedSolids.Extent()))
+        {
+            return false;
+        }
+        TopTools_IndexedMapOfShape remaining;
+        TopExp::MapShapes(candidate, TopAbs_FACE, remaining);
+        for (int id = 1; id <= faces.Extent(); ++id)
+        {
+            if (selectedIds.count(id) == 0 && !replacedHosts.Contains(faces.FindKey(id)) &&
+                !remaining.Contains(faces.FindKey(id)))
+            {
+                return false;
+            }
+        }
+        result = candidate;
+        if (filledContactLoops != nullptr)
+        {
+            *filledContactLoops = filledLoopCount;
+        }
+        return true;
+    }
+
     std::set<int> MatchGroupFaces(
         const TopoDS_Shape& currentShape,
         const TopTools_IndexedMapOfShape& originalFaceMap,
@@ -623,6 +804,7 @@ namespace
         TopTools_IndexedMapOfShape currentFaceMap;
         TopExp::MapShapes(currentShape, TopAbs_FACE, currentFaceMap);
         std::set<int> matched;
+        std::map<int, FaceSignature> candidateSignatures;
         for (const int originalId : originalFaceIds)
         {
             const TopoDS_Face originalFace = TopoDS::Face(originalFaceMap.FindKey(originalId));
@@ -638,8 +820,13 @@ namespace
                     {
                         continue;
                     }
-                    const FaceSignature candidate = GetFaceSignature(
-                        TopoDS::Face(currentFaceMap.FindKey(candidateId)));
+                    auto cached = candidateSignatures.find(candidateId);
+                    if (cached == candidateSignatures.end())
+                    {
+                        cached = candidateSignatures.emplace(candidateId, GetFaceSignature(
+                            TopoDS::Face(currentFaceMap.FindKey(candidateId)))).first;
+                    }
+                    const FaceSignature& candidate = cached->second;
                     const double areaScale = std::max({original.area, candidate.area, 1.0e-12});
                     const double areaError = std::abs(original.area - candidate.area) / areaScale;
                     const double distance = original.center.Distance(candidate.center);
@@ -855,10 +1042,53 @@ namespace
         return groups;
     }
 
+    bool HasSupportedRemovalBoundary(
+        const TopoDS_Shape& shape, const std::set<int>& selectedIds)
+    {
+        TopTools_IndexedMapOfShape faces;
+        TopExp::MapShapes(shape, TopAbs_FACE, faces);
+        TopTools_IndexedDataMapOfShapeListOfShape edgeFaces;
+        TopExp::MapShapesAndAncestors(shape, TopAbs_EDGE, TopAbs_FACE, edgeFaces);
+        for (const auto& group : BuildSelectedFaceGroups(shape, faces, selectedIds))
+        {
+            bool supported = false;
+            for (const int id : group)
+            {
+                for (TopExp_Explorer edges(faces.FindKey(id), TopAbs_EDGE);
+                     edges.More() && !supported; edges.Next())
+                {
+                    const int index = edgeFaces.FindIndex(edges.Current());
+                    if (index <= 0)
+                    {
+                        continue;
+                    }
+                    for (TopTools_ListIteratorOfListOfShape owners(edgeFaces.FindFromIndex(index));
+                         owners.More(); owners.Next())
+                    {
+                        if (selectedIds.count(faces.FindIndex(owners.Value())) == 0)
+                        {
+                            supported = true;
+                            break;
+                        }
+                    }
+                }
+            }
+            if (!supported)
+            {
+                return false;
+            }
+        }
+        return !selectedIds.empty();
+    }
+
     bool TryDirectFaceRemoval(
         TopoDS_Shape& shape,
         const std::set<int>& matchedFaceIds)
     {
+        if (!HasSupportedRemovalBoundary(shape, matchedFaceIds))
+        {
+            return false;
+        }
         TopTools_IndexedMapOfShape currentFaceMap;
         TopExp::MapShapes(shape, TopAbs_FACE, currentFaceMap);
         const std::vector<EdgeSignature> removedBoundary =
@@ -894,9 +1124,14 @@ namespace
 
     bool TryScopedDefeaturing(
         TopoDS_Shape& shape,
-        const std::set<int>& faceIds)
+        const std::set<int>& faceIds,
+        const bool requireSupportedBoundary = false)
     {
         if (faceIds.empty())
+        {
+            return false;
+        }
+        if (requireSupportedBoundary && !HasSupportedRemovalBoundary(shape, faceIds))
         {
             return false;
         }
@@ -1340,114 +1575,6 @@ namespace
         return removedWireCount;
     }
 
-    int RemoveFullySelectedFreeShells(
-        TopoDS_Shape& shape,
-        const std::set<int>& selectedCurrentFaceIds)
-    {
-        TopTools_IndexedMapOfShape faceMap;
-        TopExp::MapShapes(shape, TopAbs_FACE, faceMap);
-        TopTools_IndexedMapOfShape shellMap;
-        TopExp::MapShapes(shape, TopAbs_SHELL, shellMap);
-        TopTools_IndexedMapOfShape solidMap;
-        TopExp::MapShapes(shape, TopAbs_SOLID, solidMap);
-        TopTools_IndexedDataMapOfShapeListOfShape faceShells;
-        TopExp::MapShapesAndAncestors(shape, TopAbs_FACE, TopAbs_SHELL, faceShells);
-        TopTools_IndexedDataMapOfShapeListOfShape faceSolids;
-        TopExp::MapShapesAndAncestors(shape, TopAbs_FACE, TopAbs_SOLID, faceSolids);
-
-        std::set<int> removableSolidIds;
-        std::set<int> removableShellIds;
-        for (const int faceId : selectedCurrentFaceIds)
-        {
-            const TopoDS_Shape face = faceMap.FindKey(faceId);
-            const int solidAncestorIndex = faceSolids.FindIndex(face);
-            if (solidAncestorIndex > 0 &&
-                !faceSolids.FindFromIndex(solidAncestorIndex).IsEmpty())
-            {
-                const int solidId = solidMap.FindIndex(
-                    faceSolids.FindFromIndex(solidAncestorIndex).First());
-                bool fullySelected = solidId > 0;
-                if (fullySelected)
-                {
-                    for (TopExp_Explorer explorer(solidMap.FindKey(solidId), TopAbs_FACE);
-                         explorer.More(); explorer.Next())
-                    {
-                        const int solidFaceId = faceMap.FindIndex(explorer.Current());
-                        if (selectedCurrentFaceIds.count(solidFaceId) == 0)
-                        {
-                            fullySelected = false;
-                            break;
-                        }
-                    }
-                }
-                if (fullySelected)
-                {
-                    removableSolidIds.insert(solidId);
-                    continue;
-                }
-            }
-            const int shellAncestorIndex = faceShells.FindIndex(face);
-            if (shellAncestorIndex <= 0)
-            {
-                continue;
-            }
-            const TopTools_ListOfShape& ancestors =
-                faceShells.FindFromIndex(shellAncestorIndex);
-            if (ancestors.IsEmpty())
-            {
-                continue;
-            }
-            const int shellId = shellMap.FindIndex(ancestors.First());
-            if (shellId <= 0)
-            {
-                continue;
-            }
-            bool fullySelected = true;
-            for (TopExp_Explorer explorer(shellMap.FindKey(shellId), TopAbs_FACE);
-                 explorer.More(); explorer.Next())
-            {
-                const int shellFaceId = faceMap.FindIndex(explorer.Current());
-                if (selectedCurrentFaceIds.count(shellFaceId) == 0)
-                {
-                    fullySelected = false;
-                    break;
-                }
-            }
-            if (fullySelected)
-            {
-                removableShellIds.insert(shellId);
-            }
-        }
-        if (removableSolidIds.empty() && removableShellIds.empty())
-        {
-            return 0;
-        }
-
-        BRepTools_ReShape reshaper;
-        for (const int solidId : removableSolidIds)
-        {
-            reshaper.Remove(solidMap.FindKey(solidId));
-        }
-        for (const int shellId : removableShellIds)
-        {
-            reshaper.Remove(shellMap.FindKey(shellId));
-        }
-        TopoDS_Shape trialShape = reshaper.Apply(shape);
-        ShapeFix_Shape fixer(trialShape);
-        fixer.Perform();
-        if (!fixer.Shape().IsNull())
-        {
-            trialShape = fixer.Shape();
-        }
-        if (trialShape.IsNull() ||
-            !BRepCheck_Analyzer(trialShape).IsValid())
-        {
-            return 0;
-        }
-        shape = trialShape;
-        return static_cast<int>(removableSolidIds.size() + removableShellIds.size());
-    }
-
     int StraightenRepeatedSharedSkinEdges(
         TopoDS_Shape& shape,
         const std::vector<std::pair<gp_Pnt,double>>* targetRegions = nullptr)
@@ -1778,7 +1905,7 @@ int RunPredictedRivetRemoval(
         }
 
         const RemovalSelection removal = ExpandSmallConnectedFaces(
-            inputShape, faceMap, predictions.rivetFaceIds);
+            inputShape, faceMap, predictions.rivetFaceIds, 4.0, 256, false);
         const std::vector<FaceSignature> removedFaceSignatures =
             GetFaceSignatures(faceMap, removal.faceIds);
         const bool inputIsValid = BRepCheck_Analyzer(inputShape).IsValid();
@@ -1786,81 +1913,171 @@ int RunPredictedRivetRemoval(
         TopoDS_Shape repairedShape = inputShape;
         int acceptedDefeaturingGroups = 0;
         int rejectedDefeaturingGroups = 0;
+        auto incompletePrediction = [&](const std::set<int>& group)
+        {
+            return std::any_of(group.begin(), group.end(), [&](int id) {
+                return removal.facesWithUnpredictedSidewalls.count(id) != 0;
+            });
+        };
+        // Incomplete predictions must not grow onto background/cosmetic faces.
+        std::set<int> eligibleFaceIds;
+        int eligibleGroups = 0;
+        for (const auto& group : removal.faceGroups)
+        {
+            if (!incompletePrediction(group))
+            {
+                eligibleFaceIds.insert(group.begin(), group.end());
+                ++eligibleGroups;
+            }
+        }
+        bool nativeBatchSucceeded = false;
+        int nativeFilledLoops = 0;
+        try
+        {
+            if (!eligibleFaceIds.empty())
+            {
+                nativeBatchSucceeded = TryRemoveRivetsWithNativeSupports(
+                    inputShape, eligibleFaceIds, repairedShape, &nativeFilledLoops);
+            }
+        }
+        catch (const Standard_Failure& error)
+        {
+            std::cout << "Native support reconstruction rejected: " << error << std::endl;
+        }
+        int nativeGroups = nativeBatchSucceeded ? eligibleGroups : 0;
+        acceptedDefeaturingGroups = nativeGroups;
         for (const std::set<int>& originalGroup : removal.faceGroups)
         {
-            const std::set<int> matchedIds = MatchGroupFaces(
-                repairedShape, faceMap, originalGroup);
-            if (matchedIds.empty())
+            if (incompletePrediction(originalGroup))
             {
                 ++rejectedDefeaturingGroups;
+                std::cout << "Rivet group retained: completing it would include unpredicted faces."
+                          << std::endl;
                 continue;
             }
-            TopTools_IndexedMapOfShape currentFaceMap;
-            TopExp::MapShapes(repairedShape, TopAbs_FACE, currentFaceMap);
-            TopTools_ListOfShape groupFaces;
-            for (const int currentId : matchedIds)
+            if (nativeBatchSucceeded)
             {
-                groupFaces.Append(TopoDS::Face(currentFaceMap.FindKey(currentId)));
+                continue;
             }
+            try
+            {
+                const std::set<int> matchedIds = MatchGroupFaces(
+                    repairedShape, faceMap, originalGroup);
+                if (matchedIds.size() != originalGroup.size())
+                {
+                    ++rejectedDefeaturingGroups;
+                    continue;
+                }
+                TopoDS_Shape nativeResult;
+                int groupFilledLoops = 0;
+                if (TryRemoveRivetsWithNativeSupports(
+                        repairedShape, matchedIds, nativeResult, &groupFilledLoops))
+                {
+                    repairedShape = nativeResult;
+                    ++acceptedDefeaturingGroups;
+                    ++nativeGroups;
+                    nativeFilledLoops += groupFilledLoops;
+                    continue;
+                }
+                TopoDS_Shape scopedResult = repairedShape;
+                if (TryScopedDefeaturing(scopedResult, matchedIds) &&
+                    CountFaces(scopedResult) < CountFaces(repairedShape) &&
+                    PreservesRivetTopology(repairedShape, scopedResult))
+                {
+                    repairedShape = scopedResult;
+                    ++acceptedDefeaturingGroups;
+                    continue;
+                }
+                TopTools_IndexedMapOfShape currentFaceMap;
+                TopExp::MapShapes(repairedShape, TopAbs_FACE, currentFaceMap);
+                TopTools_ListOfShape groupFaces;
+                for (const int currentId : matchedIds)
+                {
+                    groupFaces.Append(TopoDS::Face(currentFaceMap.FindKey(currentId)));
+                }
 
-            BRepAlgoAPI_Defeaturing defeaturing;
-            defeaturing.SetShape(repairedShape);
-            defeaturing.AddFacesToRemove(groupFaces);
-            defeaturing.SetRunParallel(Standard_True);
-            defeaturing.Build();
-            if (defeaturing.IsDone() &&
-                !defeaturing.Shape().IsNull() &&
-                BRepCheck_Analyzer(defeaturing.Shape()).IsValid() &&
-                PreservesVolume(repairedShape, defeaturing.Shape()))
-            {
-                repairedShape = defeaturing.Shape();
-                ++acceptedDefeaturingGroups;
+                BRepAlgoAPI_Defeaturing defeaturing;
+                defeaturing.SetShape(repairedShape);
+                defeaturing.AddFacesToRemove(groupFaces);
+                defeaturing.SetRunParallel(Standard_True);
+                defeaturing.Build();
+                if (defeaturing.IsDone() &&
+                    !defeaturing.Shape().IsNull() &&
+                    CountFaces(defeaturing.Shape()) < CountFaces(repairedShape) &&
+                    PreservesRivetTopology(repairedShape, defeaturing.Shape()))
+                {
+                    repairedShape = defeaturing.Shape();
+                    ++acceptedDefeaturingGroups;
+                }
+                else
+                {
+                    ++rejectedDefeaturingGroups;
+                }
             }
-            else
+            catch (const Standard_Failure& error)
             {
                 ++rejectedDefeaturingGroups;
+                std::cout << "Rivet group rejected: " << error << std::endl;
             }
         }
         std::cout << "Rivet groups accepted: " << acceptedDefeaturingGroups
                   << ", rejected: " << rejectedDefeaturingGroups << std::endl;
+        std::cout << "Rivet groups rebuilt on native supports: " << nativeGroups << std::endl;
         std::cout << "BRep valid after defeaturing: "
                   << (BRepCheck_Analyzer(repairedShape).IsValid() ? "yes" : "no")
                   << std::endl;
-        const int removedResidualComponentCount = RemoveResidualRivetComponents(
-            repairedShape, removedFaceSignatures);
+        int removedResidualComponentCount = 0;
+        int filledContactWireCount = nativeFilledLoops;
+        auto optionalRepair = [&](const char* stage, auto operation)
+        {
+            const TopoDS_Shape before = repairedShape;
+            try
+            {
+                operation();
+                if (!PreservesRivetTopology(before, repairedShape))
+                {
+                    repairedShape = before;
+                    std::cout << stage << " rolled back by geometry validation." << std::endl;
+                    return false;
+                }
+                return true;
+            }
+            catch (const Standard_Failure& error)
+            {
+                std::cout << stage << " rolled back: " << error << std::endl;
+            }
+            catch (const std::exception& error)
+            {
+                std::cout << stage << " rolled back: " << error.what() << std::endl;
+            }
+            repairedShape = before;
+            return false;
+        };
+        // A native reconstruction already removes the contact loops atomically.
+        // Global unification would also merge unrelated cosmetic partitions.
+        if (!nativeBatchSucceeded)
+        {
+            if (!optionalRepair("Residual removal", [&]() {
+                removedResidualComponentCount = RemoveResidualRivetComponents(
+                    repairedShape, removedFaceSignatures);
+            }))
+            {
+                removedResidualComponentCount = 0;
+            }
 
-        // Remove standalone Boolean remnants before rebuilding the host face.
-        // Otherwise those overlapping faces can make an otherwise correct
-        // contact-loop fill temporarily non-manifold and force a rollback.
-        const TopoDS_Shape shapeBeforeContactFill = repairedShape;
-        int filledContactWireCount = FillContactWiresOnSupportFaces(
-            repairedShape, removal.contactWiresBySupportFace, faceMap);
-        if (!BRepCheck_Analyzer(repairedShape).IsValid() ||
-            !PreservesVolume(shapeBeforeContactFill, repairedShape))
-        {
-            repairedShape = shapeBeforeContactFill;
-            filledContactWireCount = 0;
-            std::cout << "Contact-loop fill rolled back because it produced an invalid BRep."
-                      << std::endl;
-        }
+            // Remove standalone Boolean remnants before rebuilding the host face.
+            // Otherwise those overlapping faces can make an otherwise correct
+            // contact-loop fill temporarily non-manifold and force a rollback.
+            if (!optionalRepair("Contact-loop fill", [&]() {
+                filledContactWireCount += FillContactWiresOnSupportFaces(
+                    repairedShape, removal.contactWiresBySupportFace, faceMap);
+            }))
+            {
+                filledContactWireCount = nativeFilledLoops;
+            }
 
-        // Replacing a perforated host face with its continuous underlying
-        // surface can leave same-domain seam edges.  Merge them so a filled
-        // rivet contact does not remain visible as a circular outline.
-        const TopoDS_Shape shapeBeforeUnify = repairedShape;
-        ShapeUpgrade_UnifySameDomain unify(repairedShape, Standard_True, Standard_True);
-        unify.Build();
-        if (!unify.Shape().IsNull() &&
-            BRepCheck_Analyzer(unify.Shape()).IsValid() &&
-            PreservesVolume(shapeBeforeUnify, unify.Shape()))
-        {
-            repairedShape = unify.Shape();
-        }
-        else
-        {
-            repairedShape = shapeBeforeUnify;
-            std::cout << "Same-domain unification rolled back because it produced an invalid BRep."
-                      << std::endl;
+            // Do not unify the entire aircraft here: that also merges unrelated
+            // window/decal partitions before their recognition stage.
         }
 
         std::cout << "Boolean contact loops detected: ";
@@ -1873,20 +2090,18 @@ int RunPredictedRivetRemoval(
         std::cout << "Boolean contact loops filled: " << filledContactWireCount << std::endl;
         std::cout << "Residual rivet components removed: "
                   << removedResidualComponentCount << std::endl;
-        const TopoDS_Shape shapeBeforeFinalFix = repairedShape;
-        ShapeFix_Shape finalFixer(repairedShape);
-        finalFixer.Perform();
-        if (!finalFixer.Shape().IsNull() &&
-            BRepCheck_Analyzer(finalFixer.Shape()).IsValid() &&
-            PreservesVolume(shapeBeforeFinalFix, finalFixer.Shape()))
+        if (!nativeBatchSucceeded)
         {
-            repairedShape = finalFixer.Shape();
+            optionalRepair("Final ShapeFix", [&]() {
+                ShapeFix_Shape finalFixer(repairedShape);
+                finalFixer.Perform();
+                repairedShape = finalFixer.Shape();
+            });
         }
-        else
+        if (CountFaces(repairedShape) >= faceMap.Extent())
         {
-            repairedShape = shapeBeforeFinalFix;
-            std::cout << "Final ShapeFix rolled back because it produced an invalid BRep."
-                      << std::endl;
+            std::cerr << "No validated rivet removal; no STEP file was written." << std::endl;
+            return 1;
         }
         if (repairedShape.IsNull() || !BRepCheck_Analyzer(repairedShape).IsValid())
         {
@@ -1894,6 +2109,9 @@ int RunPredictedRivetRemoval(
             return 1;
         }
 
+        const std::size_t remainingRivetFaces = nativeBatchSucceeded ?
+            removal.faceIds.size() - eligibleFaceIds.size() :
+            MatchGroupFaces(repairedShape, faceMap, removal.faceIds).size();
         const std::filesystem::path outputPath(outputFile);
         if (outputPath.has_parent_path())
         {
@@ -1909,6 +2127,8 @@ int RunPredictedRivetRemoval(
         std::cout << "Small connected faces selected: " << removal.faceIds.size() << std::endl;
         std::cout << "Input BRep valid: " << (inputIsValid ? "yes" : "no") << std::endl;
         std::cout << "Output BRep valid: yes" << std::endl;
+        std::cout << "Remaining selected rivet faces: "
+                  << remainingRivetFaces << std::endl;
         std::cout << "Face count: " << faceMap.Extent() << " -> " << CountFaces(repairedShape) << std::endl;
         std::cout << "Repaired STEP: " << outputFile << std::endl;
         return 0;
@@ -1916,7 +2136,7 @@ int RunPredictedRivetRemoval(
     catch (const Standard_Failure& error)
     {
         std::cerr << "Predicted rivet removal failed in OpenCASCADE: "
-                  << error.GetMessageString() << std::endl;
+                  << error << std::endl;
         return 1;
     }
     catch (const std::exception& error)
@@ -2025,7 +2245,6 @@ int RunPredictedSurfaceFeatureRemoval(
         }
         const std::vector<std::set<int>> groups = BuildSelectedFaceGroups(
             inputShape, originalFaceMap, surfaceFaceIds);
-        int removedFreeShellCount = 0;
         int directRemovalAccepted = 0;
         int scopedDefeaturingAccepted = 0;
         int rejectedGroups = 0;
@@ -2038,13 +2257,6 @@ int RunPredictedSurfaceFeatureRemoval(
             repairedShape, originalFaceMap, surfaceFaceIds);
         if (!remainingAfterMerge.empty())
         {
-            removedFreeShellCount = RemoveFullySelectedFreeShells(
-                repairedShape, remainingAfterMerge);
-            remainingAfterMerge = FindOriginalFacesStillPresent(
-                repairedShape, originalFaceMap, surfaceFaceIds);
-        }
-        if (!remainingAfterMerge.empty())
-        {
             // Large decal/window-heavy models are prohibitively expensive when
             // every face is ShapeFix'ed independently.  Try one validated
             // batch operation; smaller models retain the original per-group
@@ -2055,7 +2267,7 @@ int RunPredictedSurfaceFeatureRemoval(
                 {
                     ++directRemovalAccepted;
                 }
-                else if (TryScopedDefeaturing(repairedShape, remainingAfterMerge))
+                else if (TryScopedDefeaturing(repairedShape, remainingAfterMerge, true))
                 {
                     ++scopedDefeaturingAccepted;
                 }
@@ -2091,7 +2303,7 @@ int RunPredictedSurfaceFeatureRemoval(
             {
                 const std::set<int> currentIds = FindOriginalFacesStillPresent(
                     repairedShape, originalFaceMap, originalGroup);
-                if (!currentIds.empty() && TryScopedDefeaturing(repairedShape, currentIds))
+                if (!currentIds.empty() && TryScopedDefeaturing(repairedShape, currentIds, true))
                 {
                     ++scopedDefeaturingAccepted;
                 }
@@ -2148,6 +2360,17 @@ int RunPredictedSurfaceFeatureRemoval(
             }
         }
 
+        if (CountFreeEdges(repairedShape) > CountFreeEdges(inputShape) ||
+            !PreservesClosedVolume(inputShape, repairedShape))
+        {
+            std::cerr << "Surface editing failed boundary/volume validation; "
+                      << "no candidate STEP was written. Free edges: "
+                      << CountFreeEdges(inputShape) << " -> " << CountFreeEdges(repairedShape)
+                      << "; volume: " << ShapeVolume(inputShape) << " -> " << ShapeVolume(repairedShape)
+                      << std::endl;
+            return 1;
+        }
+
         const std::set<int> remainingSurfaceFaces = FindRemainingOriginalFaceIds(
             repairedShape, originalFaceMap, surfaceFaceIds);
         if (!remainingSurfaceFaces.empty())
@@ -2178,8 +2401,6 @@ int RunPredictedSurfaceFeatureRemoval(
         std::cout << "Surface-feature groups: " << groups.size() << std::endl;
         std::cout << "Surface-feature host loops filled: "
                   << filledSurfaceWireCount << std::endl;
-        std::cout << "Fully selected free shells removed: "
-                  << removedFreeShellCount << std::endl;
         std::cout << "Groups removed directly: " << directRemovalAccepted << std::endl;
         std::cout << "Groups removed by scoped defeaturing: "
                   << scopedDefeaturingAccepted << std::endl;
@@ -3034,6 +3255,19 @@ int RunEmbeddedWindowHostRebuild(
             // for rebuilding the carrier skin and removing copied side faces.
             for (const int selectedId : selectedSurfaceFeatureFaceIds)
             {
+                if (removalContainers.count(selectedId) != 0)
+                {
+                    continue;
+                }
+                bool repeatedWindowFace = false;
+                for (const auto& group : repeatedMainSkinGroups)
+                {
+                    repeatedWindowFace = repeatedWindowFace || group.count(selectedId) != 0;
+                }
+                if (!repeatedWindowFace)
+                {
+                    continue;
+                }
                 const TopoDS_Face selectedFace = TopoDS::Face(
                     originalFaceMap.FindKey(selectedId));
                 int selectedEdgeCount = 0;
@@ -3209,6 +3443,13 @@ int RunEmbeddedWindowHostRebuild(
                 }
             }
         }
+        for (const TopoDS_Shape& solid : removableWindowSolids)
+        {
+            windowRemover.Remove(solid);
+        }
+        TopoDS_Shape residualCheckedShape = windowRemover.Apply(rebuiltShape);
+        std::cout << "Free edges before residual cleanup: "
+                  << CountFreeEdges(residualCheckedShape) << std::endl;
         // STEP import may duplicate the window-band faces into another shell,
         // so their original face IDs are no longer recoverable.  Remove any
         // small local face whose centroid coincides with a predicted window;
@@ -3267,13 +3508,18 @@ int RunEmbeddedWindowHostRebuild(
             }
             if (isResidualWindowFace)
             {
-                windowRemover.Remove(candidateFace);
-                ++residualWindowFaceCount;
+                BRepTools_ReShape residualRemover;
+                residualRemover.Remove(candidateFace);
+                const TopoDS_Shape trial = residualRemover.Apply(residualCheckedShape);
+                // Nearby window anchors alone do not justify opening another component.
+                if (!trial.IsNull() &&
+                    CountFreeEdges(trial) <= CountFreeEdges(residualCheckedShape))
+                {
+                    windowRemover.Remove(candidateFace);
+                    residualCheckedShape = trial;
+                    ++residualWindowFaceCount;
+                }
             }
-        }
-        for (const TopoDS_Shape& solid : removableWindowSolids)
-        {
-            windowRemover.Remove(solid);
         }
 
         const int inputFreeEdgeCount = CountFreeEdges(inputShape);
@@ -3413,7 +3659,8 @@ int RunEmbeddedWindowHostRebuild(
         int outputFreeEdgeCount = CountFreeEdges(rebuiltShape);
         const bool rebuiltValid = !rebuiltShape.IsNull() &&
             BRepCheck_Analyzer(rebuiltShape).IsValid();
-        if (rebuiltLoopCount <= 0 || rebuiltShape.IsNull())
+        if ((rebuiltLoopCount <= 0 && residualWindowFaceCount <= 0 &&
+             removableWindowSolids.empty()) || rebuiltShape.IsNull())
         {
             std::cerr << "Embedded-window surface reconstruction produced no "
                       << "usable shape; no candidate STEP was written. Free edges: "
@@ -3422,20 +3669,14 @@ int RunEmbeddedWindowHostRebuild(
             return 1;
         }
 
-        const TopoDS_Shape shapeBeforeUnify = rebuiltShape;
-        ShapeUpgrade_UnifySameDomain unify(
-            rebuiltShape, Standard_True, Standard_True, Standard_True);
-        unify.Build();
-        if (!unify.Shape().IsNull() &&
-            BRepCheck_Analyzer(unify.Shape()).IsValid() &&
-            CountFreeEdges(unify.Shape()) <= inputFreeEdgeCount)
+        // Local window edits retain unrelated native faces; global unification
+        // would also merge coplanar partitions outside the selected regions.
+        if (!BRepCheck_Analyzer(rebuiltShape).IsValid() ||
+            CountFreeEdges(rebuiltShape) > inputFreeEdgeCount)
         {
-            rebuiltShape = unify.Shape();
-            outputFreeEdgeCount = CountFreeEdges(rebuiltShape);
-        }
-        else
-        {
-            rebuiltShape = shapeBeforeUnify;
+            std::cerr << "Embedded-window editing failed boundary validation; "
+                      << "no candidate STEP was written." << std::endl;
+            return 1;
         }
 
         const std::filesystem::path outputPath(outputFile);

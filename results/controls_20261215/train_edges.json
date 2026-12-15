@@ -1,0 +1,602 @@
+[
+  {
+    "key": "001",
+    "faces": 3784,
+    "pairs": 12504,
+    "segments": 15000,
+    "multi_pairs": 176,
+    "max_parallel": 20
+  },
+  {
+    "key": "002",
+    "faces": 1328,
+    "pairs": 3862,
+    "segments": 4656,
+    "multi_pairs": 274,
+    "max_parallel": 20
+  },
+  {
+    "key": "003",
+    "faces": 362,
+    "pairs": 890,
+    "segments": 9648,
+    "multi_pairs": 534,
+    "max_parallel": 20
+  },
+  {
+    "key": "004",
+    "faces": 148,
+    "pairs": 442,
+    "segments": 528,
+    "multi_pairs": 62,
+    "max_parallel": 4
+  },
+  {
+    "key": "005",
+    "faces": 192,
+    "pairs": 594,
+    "segments": 664,
+    "multi_pairs": 58,
+    "max_parallel": 5
+  },
+  {
+    "key": "006",
+    "faces": 160,
+    "pairs": 492,
+    "segments": 584,
+    "multi_pairs": 68,
+    "max_parallel": 5
+  },
+  {
+    "key": "007",
+    "faces": 386,
+    "pairs": 1316,
+    "segments": 1416,
+    "multi_pairs": 88,
+    "max_parallel": 5
+  },
+  {
+    "key": "008",
+    "faces": 496,
+    "pairs": 1240,
+    "segments": 4492,
+    "multi_pairs": 346,
+    "max_parallel": 20
+  },
+  {
+    "key": "009",
+    "faces": 686,
+    "pairs": 1954,
+    "segments": 5182,
+    "multi_pairs": 332,
+    "max_parallel": 20
+  },
+  {
+    "key": "010",
+    "faces": 308,
+    "pairs": 876,
+    "segments": 4592,
+    "multi_pairs": 244,
+    "max_parallel": 20
+  },
+  {
+    "key": "011",
+    "faces": 290,
+    "pairs": 810,
+    "segments": 4556,
+    "multi_pairs": 274,
+    "max_parallel": 20
+  },
+  {
+    "key": "012",
+    "faces": 166,
+    "pairs": 464,
+    "segments": 2260,
+    "multi_pairs": 140,
+    "max_parallel": 20
+  },
+  {
+    "key": "013",
+    "faces": 214,
+    "pairs": 612,
+    "segments": 716,
+    "multi_pairs": 80,
+    "max_parallel": 4
+  },
+  {
+    "key": "015",
+    "faces": 254,
+    "pairs": 814,
+    "segments": 1032,
+    "multi_pairs": 74,
+    "max_parallel": 20
+  },
+  {
+    "key": "016",
+    "faces": 271,
+    "pairs": 822,
+    "segments": 914,
+    "multi_pairs": 80,
+    "max_parallel": 4
+  },
+  {
+    "key": "017",
+    "faces": 272,
+    "pairs": 896,
+    "segments": 1452,
+    "multi_pairs": 108,
+    "max_parallel": 20
+  },
+  {
+    "key": "018",
+    "faces": 280,
+    "pairs": 818,
+    "segments": 920,
+    "multi_pairs": 78,
+    "max_parallel": 4
+  },
+  {
+    "key": "020",
+    "faces": 144,
+    "pairs": 442,
+    "segments": 524,
+    "multi_pairs": 70,
+    "max_parallel": 5
+  },
+  {
+    "key": "021",
+    "faces": 182,
+    "pairs": 554,
+    "segments": 784,
+    "multi_pairs": 70,
+    "max_parallel": 20
+  },
+  {
+    "key": "022",
+    "faces": 276,
+    "pairs": 764,
+    "segments": 1640,
+    "multi_pairs": 140,
+    "max_parallel": 20
+  },
+  {
+    "key": "023",
+    "faces": 204,
+    "pairs": 572,
+    "segments": 1264,
+    "multi_pairs": 100,
+    "max_parallel": 20
+  },
+  {
+    "key": "024",
+    "faces": 88,
+    "pairs": 286,
+    "segments": 340,
+    "multi_pairs": 42,
+    "max_parallel": 5
+  },
+  {
+    "key": "025",
+    "faces": 332,
+    "pairs": 1030,
+    "segments": 1482,
+    "multi_pairs": 92,
+    "max_parallel": 20
+  },
+  {
+    "key": "026",
+    "faces": 398,
+    "pairs": 1254,
+    "segments": 1504,
+    "multi_pairs": 90,
+    "max_parallel": 20
+  },
+  {
+    "key": "032",
+    "faces": 174,
+    "pairs": 528,
+    "segments": 824,
+    "multi_pairs": 64,
+    "max_parallel": 20
+  },
+  {
+    "key": "033",
+    "faces": 276,
+    "pairs": 756,
+    "segments": 1736,
+    "multi_pairs": 124,
+    "max_parallel": 84
+  },
+  {
+    "key": "034",
+    "faces": 276,
+    "pairs": 756,
+    "segments": 1736,
+    "multi_pairs": 124,
+    "max_parallel": 84
+  },
+  {
+    "key": "035",
+    "faces": 2382,
+    "pairs": 7482,
+    "segments": 9112,
+    "multi_pairs": 266,
+    "max_parallel": 130
+  },
+  {
+    "key": "037",
+    "faces": 144,
+    "pairs": 432,
+    "segments": 1808,
+    "multi_pairs": 64,
+    "max_parallel": 203
+  },
+  {
+    "key": "038",
+    "faces": 174,
+    "pairs": 566,
+    "segments": 622,
+    "multi_pairs": 54,
+    "max_parallel": 3
+  },
+  {
+    "key": "040",
+    "faces": 226,
+    "pairs": 622,
+    "segments": 3440,
+    "multi_pairs": 210,
+    "max_parallel": 20
+  },
+  {
+    "key": "041",
+    "faces": 288,
+    "pairs": 1052,
+    "segments": 1708,
+    "multi_pairs": 64,
+    "max_parallel": 20
+  },
+  {
+    "key": "043",
+    "faces": 264,
+    "pairs": 842,
+    "segments": 904,
+    "multi_pairs": 50,
+    "max_parallel": 5
+  },
+  {
+    "key": "045",
+    "faces": 238,
+    "pairs": 776,
+    "segments": 848,
+    "multi_pairs": 60,
+    "max_parallel": 5
+  },
+  {
+    "key": "047",
+    "faces": 120,
+    "pairs": 376,
+    "segments": 1292,
+    "multi_pairs": 64,
+    "max_parallel": 84
+  },
+  {
+    "key": "049",
+    "faces": 960,
+    "pairs": 2870,
+    "segments": 3730,
+    "multi_pairs": 204,
+    "max_parallel": 119
+  },
+  {
+    "key": "050",
+    "faces": 220,
+    "pairs": 616,
+    "segments": 1168,
+    "multi_pairs": 104,
+    "max_parallel": 20
+  },
+  {
+    "key": "051",
+    "faces": 1228,
+    "pairs": 3590,
+    "segments": 4928,
+    "multi_pairs": 258,
+    "max_parallel": 150
+  },
+  {
+    "key": "053",
+    "faces": 180,
+    "pairs": 598,
+    "segments": 736,
+    "multi_pairs": 66,
+    "max_parallel": 20
+  },
+  {
+    "key": "054",
+    "faces": 166,
+    "pairs": 470,
+    "segments": 2384,
+    "multi_pairs": 170,
+    "max_parallel": 20
+  },
+  {
+    "key": "055",
+    "faces": 204,
+    "pairs": 544,
+    "segments": 3976,
+    "multi_pairs": 248,
+    "max_parallel": 20
+  },
+  {
+    "key": "056",
+    "faces": 196,
+    "pairs": 552,
+    "segments": 1848,
+    "multi_pairs": 128,
+    "max_parallel": 20
+  },
+  {
+    "key": "058",
+    "faces": 216,
+    "pairs": 764,
+    "segments": 796,
+    "multi_pairs": 32,
+    "max_parallel": 2
+  },
+  {
+    "key": "060",
+    "faces": 1206,
+    "pairs": 3690,
+    "segments": 6040,
+    "multi_pairs": 254,
+    "max_parallel": 203
+  },
+  {
+    "key": "061",
+    "faces": 136,
+    "pairs": 418,
+    "segments": 496,
+    "multi_pairs": 66,
+    "max_parallel": 5
+  },
+  {
+    "key": "062",
+    "faces": 178,
+    "pairs": 570,
+    "segments": 1080,
+    "multi_pairs": 62,
+    "max_parallel": 20
+  },
+  {
+    "key": "063",
+    "faces": 166,
+    "pairs": 504,
+    "segments": 2592,
+    "multi_pairs": 80,
+    "max_parallel": 226
+  },
+  {
+    "key": "065",
+    "faces": 158,
+    "pairs": 476,
+    "segments": 2884,
+    "multi_pairs": 96,
+    "max_parallel": 226
+  },
+  {
+    "key": "066",
+    "faces": 130,
+    "pairs": 394,
+    "segments": 470,
+    "multi_pairs": 52,
+    "max_parallel": 5
+  },
+  {
+    "key": "067",
+    "faces": 168,
+    "pairs": 508,
+    "segments": 600,
+    "multi_pairs": 68,
+    "max_parallel": 5
+  },
+  {
+    "key": "068",
+    "faces": 456,
+    "pairs": 1192,
+    "segments": 4072,
+    "multi_pairs": 272,
+    "max_parallel": 20
+  },
+  {
+    "key": "070",
+    "faces": 156,
+    "pairs": 482,
+    "segments": 568,
+    "multi_pairs": 74,
+    "max_parallel": 5
+  },
+  {
+    "key": "071",
+    "faces": 114,
+    "pairs": 352,
+    "segments": 640,
+    "multi_pairs": 56,
+    "max_parallel": 20
+  },
+  {
+    "key": "072",
+    "faces": 124,
+    "pairs": 382,
+    "segments": 460,
+    "multi_pairs": 66,
+    "max_parallel": 5
+  },
+  {
+    "key": "073",
+    "faces": 290,
+    "pairs": 848,
+    "segments": 992,
+    "multi_pairs": 120,
+    "max_parallel": 4
+  },
+  {
+    "key": "074",
+    "faces": 133,
+    "pairs": 560,
+    "segments": 598,
+    "multi_pairs": 22,
+    "max_parallel": 5
+  },
+  {
+    "key": "077",
+    "faces": 841,
+    "pairs": 3596,
+    "segments": 3696,
+    "multi_pairs": 98,
+    "max_parallel": 3
+  },
+  {
+    "key": "078",
+    "faces": 205,
+    "pairs": 448,
+    "segments": 496,
+    "multi_pairs": 46,
+    "max_parallel": 3
+  },
+  {
+    "key": "080",
+    "faces": 3942,
+    "pairs": 18322,
+    "segments": 19006,
+    "multi_pairs": 562,
+    "max_parallel": 19
+  },
+  {
+    "key": "081",
+    "faces": 994,
+    "pairs": 4652,
+    "segments": 4744,
+    "multi_pairs": 54,
+    "max_parallel": 12
+  },
+  {
+    "key": "084",
+    "faces": 357,
+    "pairs": 1548,
+    "segments": 1598,
+    "multi_pairs": 42,
+    "max_parallel": 4
+  },
+  {
+    "key": "085",
+    "faces": 4708,
+    "pairs": 20486,
+    "segments": 22178,
+    "multi_pairs": 1214,
+    "max_parallel": 16
+  },
+  {
+    "key": "086",
+    "faces": 1113,
+    "pairs": 4690,
+    "segments": 5114,
+    "multi_pairs": 396,
+    "max_parallel": 5
+  },
+  {
+    "key": "087",
+    "faces": 834,
+    "pairs": 4180,
+    "segments": 4398,
+    "multi_pairs": 80,
+    "max_parallel": 69
+  },
+  {
+    "key": "088",
+    "faces": 1432,
+    "pairs": 5964,
+    "segments": 6444,
+    "multi_pairs": 274,
+    "max_parallel": 10
+  },
+  {
+    "key": "089",
+    "faces": 1564,
+    "pairs": 2822,
+    "segments": 3570,
+    "multi_pairs": 662,
+    "max_parallel": 20
+  },
+  {
+    "key": "090",
+    "faces": 3578,
+    "pairs": 16724,
+    "segments": 18200,
+    "multi_pairs": 798,
+    "max_parallel": 20
+  },
+  {
+    "key": "091",
+    "faces": 2589,
+    "pairs": 10400,
+    "segments": 10786,
+    "multi_pairs": 234,
+    "max_parallel": 30
+  },
+  {
+    "key": "092",
+    "faces": 1775,
+    "pairs": 8476,
+    "segments": 9290,
+    "multi_pairs": 550,
+    "max_parallel": 8
+  },
+  {
+    "key": "093",
+    "faces": 708,
+    "pairs": 3374,
+    "segments": 3770,
+    "multi_pairs": 204,
+    "max_parallel": 8
+  },
+  {
+    "key": "096",
+    "faces": 312,
+    "pairs": 964,
+    "segments": 1022,
+    "multi_pairs": 56,
+    "max_parallel": 3
+  },
+  {
+    "key": "097",
+    "faces": 999,
+    "pairs": 4828,
+    "segments": 4854,
+    "multi_pairs": 22,
+    "max_parallel": 3
+  },
+  {
+    "key": "098",
+    "faces": 668,
+    "pairs": 3160,
+    "segments": 3478,
+    "multi_pairs": 210,
+    "max_parallel": 6
+  },
+  {
+    "key": "099",
+    "faces": 1302,
+    "pairs": 6334,
+    "segments": 6382,
+    "multi_pairs": 36,
+    "max_parallel": 5
+  },
+  {
+    "key": "100",
+    "faces": 2950,
+    "pairs": 13478,
+    "segments": 16646,
+    "multi_pairs": 1530,
+    "max_parallel": 27
+  }
+]

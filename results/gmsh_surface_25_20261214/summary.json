@@ -1,0 +1,1420 @@
+{
+  "protocol_id": "gmsh-surface-paired-cad-v8-single-pass-20261214",
+  "status": "COMPLETED_SINGLE_PASS",
+  "models_attempted": 25,
+  "gmsh_version": "4.15.2",
+  "cad_protocol_id": "raw-three-class-cad-v8-rivet-step-validated",
+  "variant_attempts": 50,
+  "complete_pairs": 22,
+  "incomplete_pairs": 3,
+  "fresh_meshes_generated_and_reopened": 44,
+  "complete_pairs_with_cad_face_reduction": 22,
+  "complete_pairs_without_cad_face_reduction": 0,
+  "timeout_pair_ids": [
+    "019",
+    "079"
+  ],
+  "failure_pair_ids": [
+    "082"
+  ],
+  "same_physical_controls_within_each_pair": true,
+  "source_step_hashes_unchanged": true,
+  "model_weights_unchanged": true,
+  "repeats": 1,
+  "cases": [
+    {
+      "id": "014",
+      "name": "C-300  Avion de Transporte",
+      "original_cad_faces": 124,
+      "simplified_cad_faces": 66,
+      "cad_face_count_changed": true,
+      "original_status": "SUCCESS",
+      "original_phase": "FINISHED",
+      "original_error": "",
+      "original_triangle_count": 57358,
+      "original_referenced_node_count": 28691,
+      "original_mesh_seconds": 5.805424399994081,
+      "original_minimum_angle_p05_deg": 32.237644794668036,
+      "original_degenerate_triangle_count": 0,
+      "original_boundary_mesh_edges": 0,
+      "original_nonmanifold_mesh_edges": 0,
+      "original_msh": "meshes/014/r1_original.msh",
+      "simplified_status": "SUCCESS",
+      "simplified_phase": "FINISHED",
+      "simplified_error": "",
+      "simplified_triangle_count": 56500,
+      "simplified_referenced_node_count": 28262,
+      "simplified_mesh_seconds": 5.615145899995696,
+      "simplified_minimum_angle_p05_deg": 32.80445780318753,
+      "simplified_degenerate_triangle_count": 0,
+      "simplified_boundary_mesh_edges": 0,
+      "simplified_nonmanifold_mesh_edges": 0,
+      "simplified_msh": "meshes/014/r1_simplified.msh",
+      "complete_pair": true,
+      "same_controls": true,
+      "completion_category": "COMPLETE"
+    },
+    {
+      "id": "019",
+      "name": "Convair F-102A",
+      "original_cad_faces": 326,
+      "simplified_cad_faces": 258,
+      "cad_face_count_changed": true,
+      "original_status": "TIMEOUT",
+      "original_phase": "MESHING",
+      "original_error": "See worker log and last saved phase",
+      "simplified_status": "TIMEOUT",
+      "simplified_phase": "MESHING",
+      "simplified_error": "See worker log and last saved phase",
+      "complete_pair": false,
+      "same_controls": true,
+      "completion_category": "TIMEOUT"
+    },
+    {
+      "id": "027",
+      "name": "Dornier 228",
+      "original_cad_faces": 752,
+      "simplified_cad_faces": 680,
+      "cad_face_count_changed": true,
+      "original_status": "SUCCESS",
+      "original_phase": "FINISHED",
+      "original_error": "",
+      "original_triangle_count": 82352,
+      "original_referenced_node_count": 41488,
+      "original_mesh_seconds": 12.01516339997761,
+      "original_minimum_angle_p05_deg": 9.585306728146945,
+      "original_degenerate_triangle_count": 0,
+      "original_boundary_mesh_edges": 392,
+      "original_nonmanifold_mesh_edges": 0,
+      "original_msh": "meshes/027/r1_original.msh",
+      "simplified_status": "SUCCESS",
+      "simplified_phase": "FINISHED",
+      "simplified_error": "",
+      "simplified_triangle_count": 78428,
+      "simplified_referenced_node_count": 39526,
+      "simplified_mesh_seconds": 13.230627700017067,
+      "simplified_minimum_angle_p05_deg": 9.885434439664456,
+      "simplified_degenerate_triangle_count": 0,
+      "simplified_boundary_mesh_edges": 392,
+      "simplified_nonmanifold_mesh_edges": 0,
+      "simplified_msh": "meshes/027/r1_simplified.msh",
+      "complete_pair": true,
+      "same_controls": true,
+      "completion_category": "COMPLETE"
+    },
+    {
+      "id": "028",
+      "name": "Dornier Do 228",
+      "original_cad_faces": 192,
+      "simplified_cad_faces": 120,
+      "cad_face_count_changed": true,
+      "original_status": "SUCCESS",
+      "original_phase": "FINISHED",
+      "original_error": "",
+      "original_triangle_count": 80496,
+      "original_referenced_node_count": 40382,
+      "original_mesh_seconds": 11.445801800000481,
+      "original_minimum_angle_p05_deg": 5.398228852621555,
+      "original_degenerate_triangle_count": 0,
+      "original_boundary_mesh_edges": 220,
+      "original_nonmanifold_mesh_edges": 0,
+      "original_msh": "meshes/028/r1_original.msh",
+      "simplified_status": "SUCCESS",
+      "simplified_phase": "FINISHED",
+      "simplified_error": "",
+      "simplified_triangle_count": 77514,
+      "simplified_referenced_node_count": 38891,
+      "simplified_mesh_seconds": 10.571762899984606,
+      "simplified_minimum_angle_p05_deg": 5.496408099978151,
+      "simplified_degenerate_triangle_count": 0,
+      "simplified_boundary_mesh_edges": 220,
+      "simplified_nonmanifold_mesh_edges": 0,
+      "simplified_msh": "meshes/028/r1_simplified.msh",
+      "complete_pair": true,
+      "same_controls": true,
+      "completion_category": "COMPLETE"
+    },
+    {
+      "id": "029",
+      "name": "E195-E2",
+      "original_cad_faces": 510,
+      "simplified_cad_faces": 380,
+      "cad_face_count_changed": true,
+      "original_status": "SUCCESS",
+      "original_phase": "FINISHED",
+      "original_error": "",
+      "original_triangle_count": 133298,
+      "original_referenced_node_count": 66693,
+      "original_mesh_seconds": 36.76540699999896,
+      "original_minimum_angle_p05_deg": 6.475432846496957,
+      "original_degenerate_triangle_count": 0,
+      "original_boundary_mesh_edges": 0,
+      "original_nonmanifold_mesh_edges": 8,
+      "original_msh": "meshes/029/r1_original.msh",
+      "simplified_status": "SUCCESS",
+      "simplified_phase": "FINISHED",
+      "simplified_error": "",
+      "simplified_triangle_count": 124338,
+      "simplified_referenced_node_count": 62213,
+      "simplified_mesh_seconds": 34.564314700022805,
+      "simplified_minimum_angle_p05_deg": 8.981266284574442,
+      "simplified_degenerate_triangle_count": 0,
+      "simplified_boundary_mesh_edges": 0,
+      "simplified_nonmanifold_mesh_edges": 6,
+      "simplified_msh": "meshes/029/r1_simplified.msh",
+      "complete_pair": true,
+      "same_controls": true,
+      "completion_category": "COMPLETE"
+    },
+    {
+      "id": "030",
+      "name": "Embraer E175",
+      "original_cad_faces": 436,
+      "simplified_cad_faces": 320,
+      "cad_face_count_changed": true,
+      "original_status": "SUCCESS",
+      "original_phase": "FINISHED",
+      "original_error": "",
+      "original_triangle_count": 80554,
+      "original_referenced_node_count": 40379,
+      "original_mesh_seconds": 10.592793100018753,
+      "original_minimum_angle_p05_deg": 9.870949239874426,
+      "original_degenerate_triangle_count": 0,
+      "original_boundary_mesh_edges": 32,
+      "original_nonmanifold_mesh_edges": 0,
+      "original_msh": "meshes/030/r1_original.msh",
+      "simplified_status": "SUCCESS",
+      "simplified_phase": "FINISHED",
+      "simplified_error": "",
+      "simplified_triangle_count": 73426,
+      "simplified_referenced_node_count": 36815,
+      "simplified_mesh_seconds": 8.56524399999762,
+      "simplified_minimum_angle_p05_deg": 14.722073298215948,
+      "simplified_degenerate_triangle_count": 0,
+      "simplified_boundary_mesh_edges": 32,
+      "simplified_nonmanifold_mesh_edges": 0,
+      "simplified_msh": "meshes/030/r1_simplified.msh",
+      "complete_pair": true,
+      "same_controls": true,
+      "completion_category": "COMPLETE"
+    },
+    {
+      "id": "031",
+      "name": "Embraer EMB-710C Carioca",
+      "original_cad_faces": 218,
+      "simplified_cad_faces": 158,
+      "cad_face_count_changed": true,
+      "original_status": "SUCCESS",
+      "original_phase": "FINISHED",
+      "original_error": "",
+      "original_triangle_count": 75604,
+      "original_referenced_node_count": 37892,
+      "original_mesh_seconds": 12.826335799996741,
+      "original_minimum_angle_p05_deg": 24.72816841064114,
+      "original_degenerate_triangle_count": 0,
+      "original_boundary_mesh_edges": 144,
+      "original_nonmanifold_mesh_edges": 0,
+      "original_msh": "meshes/031/r1_original.msh",
+      "simplified_status": "SUCCESS",
+      "simplified_phase": "FINISHED",
+      "simplified_error": "",
+      "simplified_triangle_count": 74236,
+      "simplified_referenced_node_count": 37208,
+      "simplified_mesh_seconds": 12.170068999985233,
+      "simplified_minimum_angle_p05_deg": 25.735742545645124,
+      "simplified_degenerate_triangle_count": 0,
+      "simplified_boundary_mesh_edges": 144,
+      "simplified_nonmanifold_mesh_edges": 0,
+      "simplified_msh": "meshes/031/r1_simplified.msh",
+      "complete_pair": true,
+      "same_controls": true,
+      "completion_category": "COMPLETE"
+    },
+    {
+      "id": "036",
+      "name": "F/A-18 Hornet",
+      "original_cad_faces": 1044,
+      "simplified_cad_faces": 976,
+      "cad_face_count_changed": true,
+      "original_status": "SUCCESS",
+      "original_phase": "FINISHED",
+      "original_error": "",
+      "original_triangle_count": 194604,
+      "original_referenced_node_count": 98043,
+      "original_mesh_seconds": 47.47342799999751,
+      "original_minimum_angle_p05_deg": 11.39258024117759,
+      "original_degenerate_triangle_count": 0,
+      "original_boundary_mesh_edges": 1212,
+      "original_nonmanifold_mesh_edges": 1,
+      "original_msh": "meshes/036/r1_original.msh",
+      "simplified_status": "SUCCESS",
+      "simplified_phase": "FINISHED",
+      "simplified_error": "",
+      "simplified_triangle_count": 191034,
+      "simplified_referenced_node_count": 96258,
+      "simplified_mesh_seconds": 48.317489500012016,
+      "simplified_minimum_angle_p05_deg": 17.045226947739994,
+      "simplified_degenerate_triangle_count": 0,
+      "simplified_boundary_mesh_edges": 1212,
+      "simplified_nonmanifold_mesh_edges": 1,
+      "simplified_msh": "meshes/036/r1_simplified.msh",
+      "complete_pair": true,
+      "same_controls": true,
+      "completion_category": "COMPLETE"
+    },
+    {
+      "id": "039",
+      "name": "Fokker 50",
+      "original_cad_faces": 366,
+      "simplified_cad_faces": 278,
+      "cad_face_count_changed": true,
+      "original_status": "SUCCESS",
+      "original_phase": "FINISHED",
+      "original_error": "",
+      "original_triangle_count": 100428,
+      "original_referenced_node_count": 50282,
+      "original_mesh_seconds": 13.667064999986906,
+      "original_minimum_angle_p05_deg": 15.574752350041575,
+      "original_degenerate_triangle_count": 0,
+      "original_boundary_mesh_edges": 32,
+      "original_nonmanifold_mesh_edges": 0,
+      "original_msh": "meshes/039/r1_original.msh",
+      "simplified_status": "SUCCESS",
+      "simplified_phase": "FINISHED",
+      "simplified_error": "",
+      "simplified_triangle_count": 96212,
+      "simplified_referenced_node_count": 48174,
+      "simplified_mesh_seconds": 12.82540160001372,
+      "simplified_minimum_angle_p05_deg": 23.865502009656613,
+      "simplified_degenerate_triangle_count": 0,
+      "simplified_boundary_mesh_edges": 32,
+      "simplified_nonmanifold_mesh_edges": 0,
+      "simplified_msh": "meshes/039/r1_simplified.msh",
+      "complete_pair": true,
+      "same_controls": true,
+      "completion_category": "COMPLETE"
+    },
+    {
+      "id": "042",
+      "name": "Honda HA-420 Hondajet",
+      "original_cad_faces": 182,
+      "simplified_cad_faces": 130,
+      "cad_face_count_changed": true,
+      "original_status": "SUCCESS",
+      "original_phase": "FINISHED",
+      "original_error": "",
+      "original_triangle_count": 48626,
+      "original_referenced_node_count": 24361,
+      "original_mesh_seconds": 5.281729400012409,
+      "original_minimum_angle_p05_deg": 28.020568895726804,
+      "original_degenerate_triangle_count": 0,
+      "original_boundary_mesh_edges": 64,
+      "original_nonmanifold_mesh_edges": 2,
+      "original_msh": "meshes/042/r1_original.msh",
+      "simplified_status": "SUCCESS",
+      "simplified_phase": "FINISHED",
+      "simplified_error": "",
+      "simplified_triangle_count": 47876,
+      "simplified_referenced_node_count": 23986,
+      "simplified_mesh_seconds": 5.042858600005275,
+      "simplified_minimum_angle_p05_deg": 28.82000923885799,
+      "simplified_degenerate_triangle_count": 0,
+      "simplified_boundary_mesh_edges": 64,
+      "simplified_nonmanifold_mesh_edges": 1,
+      "simplified_msh": "meshes/042/r1_simplified.msh",
+      "complete_pair": true,
+      "same_controls": true,
+      "completion_category": "COMPLETE"
+    },
+    {
+      "id": "044",
+      "name": "J20",
+      "original_cad_faces": 126,
+      "simplified_cad_faces": 64,
+      "cad_face_count_changed": true,
+      "original_status": "SUCCESS",
+      "original_phase": "FINISHED",
+      "original_error": "",
+      "original_triangle_count": 114894,
+      "original_referenced_node_count": 57465,
+      "original_mesh_seconds": 12.16857350000646,
+      "original_minimum_angle_p05_deg": 5.392520809897654,
+      "original_degenerate_triangle_count": 0,
+      "original_boundary_mesh_edges": 0,
+      "original_nonmanifold_mesh_edges": 0,
+      "original_msh": "meshes/044/r1_original.msh",
+      "simplified_status": "SUCCESS",
+      "simplified_phase": "FINISHED",
+      "simplified_error": "",
+      "simplified_triangle_count": 110328,
+      "simplified_referenced_node_count": 55182,
+      "simplified_mesh_seconds": 11.397019199997885,
+      "simplified_minimum_angle_p05_deg": 6.172252575571473,
+      "simplified_degenerate_triangle_count": 0,
+      "simplified_boundary_mesh_edges": 0,
+      "simplified_nonmanifold_mesh_edges": 0,
+      "simplified_msh": "meshes/044/r1_simplified.msh",
+      "complete_pair": true,
+      "same_controls": true,
+      "completion_category": "COMPLETE"
+    },
+    {
+      "id": "046",
+      "name": "Lockheed L-1011 baseline for 30mm edf",
+      "original_cad_faces": 294,
+      "simplified_cad_faces": 162,
+      "cad_face_count_changed": true,
+      "original_status": "SUCCESS",
+      "original_phase": "FINISHED",
+      "original_error": "",
+      "original_triangle_count": 107332,
+      "original_referenced_node_count": 53706,
+      "original_mesh_seconds": 14.405043100006878,
+      "original_minimum_angle_p05_deg": 11.913752590939222,
+      "original_degenerate_triangle_count": 0,
+      "original_boundary_mesh_edges": 32,
+      "original_nonmanifold_mesh_edges": 0,
+      "original_msh": "meshes/046/r1_original.msh",
+      "simplified_status": "SUCCESS",
+      "simplified_phase": "FINISHED",
+      "simplified_error": "",
+      "simplified_triangle_count": 98256,
+      "simplified_referenced_node_count": 49168,
+      "simplified_mesh_seconds": 12.756514400010929,
+      "simplified_minimum_angle_p05_deg": 26.840212825005672,
+      "simplified_degenerate_triangle_count": 0,
+      "simplified_boundary_mesh_edges": 32,
+      "simplified_nonmanifold_mesh_edges": 0,
+      "simplified_msh": "meshes/046/r1_simplified.msh",
+      "complete_pair": true,
+      "same_controls": true,
+      "completion_category": "COMPLETE"
+    },
+    {
+      "id": "048",
+      "name": "Mitsubishi_Zero",
+      "original_cad_faces": 148,
+      "simplified_cad_faces": 96,
+      "cad_face_count_changed": true,
+      "original_status": "SUCCESS",
+      "original_phase": "FINISHED",
+      "original_error": "",
+      "original_triangle_count": 51551,
+      "original_referenced_node_count": 25862,
+      "original_mesh_seconds": 6.441594200005056,
+      "original_minimum_angle_p05_deg": 26.934746679195477,
+      "original_degenerate_triangle_count": 0,
+      "original_boundary_mesh_edges": 131,
+      "original_nonmanifold_mesh_edges": 0,
+      "original_msh": "meshes/048/r1_original.msh",
+      "simplified_status": "SUCCESS",
+      "simplified_phase": "FINISHED",
+      "simplified_error": "",
+      "simplified_triangle_count": 50763,
+      "simplified_referenced_node_count": 25468,
+      "simplified_mesh_seconds": 6.187258299993118,
+      "simplified_minimum_angle_p05_deg": 27.336686577460807,
+      "simplified_degenerate_triangle_count": 0,
+      "simplified_boundary_mesh_edges": 131,
+      "simplified_nonmanifold_mesh_edges": 0,
+      "simplified_msh": "meshes/048/r1_simplified.msh",
+      "complete_pair": true,
+      "same_controls": true,
+      "completion_category": "COMPLETE"
+    },
+    {
+      "id": "052",
+      "name": "PW-5 Smyk",
+      "original_cad_faces": 244,
+      "simplified_cad_faces": 192,
+      "cad_face_count_changed": true,
+      "original_status": "SUCCESS",
+      "original_phase": "FINISHED",
+      "original_error": "",
+      "original_triangle_count": 55796,
+      "original_referenced_node_count": 27906,
+      "original_mesh_seconds": 6.6972389000002295,
+      "original_minimum_angle_p05_deg": 22.894818063111632,
+      "original_degenerate_triangle_count": 0,
+      "original_boundary_mesh_edges": 0,
+      "original_nonmanifold_mesh_edges": 0,
+      "original_msh": "meshes/052/r1_original.msh",
+      "simplified_status": "SUCCESS",
+      "simplified_phase": "FINISHED",
+      "simplified_error": "",
+      "simplified_triangle_count": 55210,
+      "simplified_referenced_node_count": 27613,
+      "simplified_mesh_seconds": 6.4261200000182725,
+      "simplified_minimum_angle_p05_deg": 23.14138091588616,
+      "simplified_degenerate_triangle_count": 0,
+      "simplified_boundary_mesh_edges": 0,
+      "simplified_nonmanifold_mesh_edges": 0,
+      "simplified_msh": "meshes/052/r1_simplified.msh",
+      "complete_pair": true,
+      "same_controls": true,
+      "completion_category": "COMPLETE"
+    },
+    {
+      "id": "057",
+      "name": "RV-12",
+      "original_cad_faces": 194,
+      "simplified_cad_faces": 142,
+      "cad_face_count_changed": true,
+      "original_status": "SUCCESS",
+      "original_phase": "FINISHED",
+      "original_error": "",
+      "original_triangle_count": 72970,
+      "original_referenced_node_count": 36528,
+      "original_mesh_seconds": 10.328333799989196,
+      "original_minimum_angle_p05_deg": 18.927675999930567,
+      "original_degenerate_triangle_count": 0,
+      "original_boundary_mesh_edges": 50,
+      "original_nonmanifold_mesh_edges": 20,
+      "original_msh": "meshes/057/r1_original.msh",
+      "simplified_status": "SUCCESS",
+      "simplified_phase": "FINISHED",
+      "simplified_error": "",
+      "simplified_triangle_count": 72280,
+      "simplified_referenced_node_count": 36183,
+      "simplified_mesh_seconds": 10.329137399996398,
+      "simplified_minimum_angle_p05_deg": 19.46258049915173,
+      "simplified_degenerate_triangle_count": 0,
+      "simplified_boundary_mesh_edges": 50,
+      "simplified_nonmanifold_mesh_edges": 20,
+      "simplified_msh": "meshes/057/r1_simplified.msh",
+      "complete_pair": true,
+      "same_controls": true,
+      "completion_category": "COMPLETE"
+    },
+    {
+      "id": "059",
+      "name": "S-3A Viking",
+      "original_cad_faces": 176,
+      "simplified_cad_faces": 118,
+      "cad_face_count_changed": true,
+      "original_status": "SUCCESS",
+      "original_phase": "FINISHED",
+      "original_error": "",
+      "original_triangle_count": 74848,
+      "original_referenced_node_count": 37440,
+      "original_mesh_seconds": 6.733199500013143,
+      "original_minimum_angle_p05_deg": 31.323829308468742,
+      "original_degenerate_triangle_count": 0,
+      "original_boundary_mesh_edges": 0,
+      "original_nonmanifold_mesh_edges": 0,
+      "original_msh": "meshes/059/r1_original.msh",
+      "simplified_status": "SUCCESS",
+      "simplified_phase": "FINISHED",
+      "simplified_error": "",
+      "simplified_triangle_count": 73962,
+      "simplified_referenced_node_count": 36997,
+      "simplified_mesh_seconds": 6.603021800023271,
+      "simplified_minimum_angle_p05_deg": 31.638677922674756,
+      "simplified_degenerate_triangle_count": 0,
+      "simplified_boundary_mesh_edges": 0,
+      "simplified_nonmanifold_mesh_edges": 0,
+      "simplified_msh": "meshes/059/r1_simplified.msh",
+      "complete_pair": true,
+      "same_controls": true,
+      "completion_category": "COMPLETE"
+    },
+    {
+      "id": "064",
+      "name": "Su-27 Flanker",
+      "original_cad_faces": 186,
+      "simplified_cad_faces": 124,
+      "cad_face_count_changed": true,
+      "original_status": "SUCCESS",
+      "original_phase": "FINISHED",
+      "original_error": "",
+      "original_triangle_count": 131418,
+      "original_referenced_node_count": 65737,
+      "original_mesh_seconds": 12.232445700006792,
+      "original_minimum_angle_p05_deg": 19.536517674660313,
+      "original_degenerate_triangle_count": 0,
+      "original_boundary_mesh_edges": 0,
+      "original_nonmanifold_mesh_edges": 0,
+      "original_msh": "meshes/064/r1_original.msh",
+      "simplified_status": "SUCCESS",
+      "simplified_phase": "FINISHED",
+      "simplified_error": "",
+      "simplified_triangle_count": 125756,
+      "simplified_referenced_node_count": 62906,
+      "simplified_mesh_seconds": 11.220208599988837,
+      "simplified_minimum_angle_p05_deg": 28.235870059506297,
+      "simplified_degenerate_triangle_count": 0,
+      "simplified_boundary_mesh_edges": 0,
+      "simplified_nonmanifold_mesh_edges": 0,
+      "simplified_msh": "meshes/064/r1_simplified.msh",
+      "complete_pair": true,
+      "same_controls": true,
+      "completion_category": "COMPLETE"
+    },
+    {
+      "id": "069",
+      "name": "Tu-22M3",
+      "original_cad_faces": 508,
+      "simplified_cad_faces": 450,
+      "cad_face_count_changed": true,
+      "original_status": "SUCCESS",
+      "original_phase": "FINISHED",
+      "original_error": "",
+      "original_triangle_count": 210342,
+      "original_referenced_node_count": 105285,
+      "original_mesh_seconds": 68.67238289999659,
+      "original_minimum_angle_p05_deg": 20.67438534044811,
+      "original_degenerate_triangle_count": 0,
+      "original_boundary_mesh_edges": 0,
+      "original_nonmanifold_mesh_edges": 0,
+      "original_msh": "meshes/069/r1_original.msh",
+      "simplified_status": "SUCCESS",
+      "simplified_phase": "FINISHED",
+      "simplified_error": "",
+      "simplified_triangle_count": 209468,
+      "simplified_referenced_node_count": 104848,
+      "simplified_mesh_seconds": 68.55389100001776,
+      "simplified_minimum_angle_p05_deg": 20.739686457287764,
+      "simplified_degenerate_triangle_count": 0,
+      "simplified_boundary_mesh_edges": 0,
+      "simplified_nonmanifold_mesh_edges": 0,
+      "simplified_msh": "meshes/069/r1_simplified.msh",
+      "complete_pair": true,
+      "same_controls": true,
+      "completion_category": "COMPLETE"
+    },
+    {
+      "id": "075",
+      "name": "Avion leger.step",
+      "original_cad_faces": 430,
+      "simplified_cad_faces": 378,
+      "cad_face_count_changed": true,
+      "original_status": "SUCCESS",
+      "original_phase": "FINISHED",
+      "original_error": "",
+      "original_triangle_count": 129820,
+      "original_referenced_node_count": 64964,
+      "original_mesh_seconds": 42.462718299997505,
+      "original_minimum_angle_p05_deg": 23.127113162740073,
+      "original_degenerate_triangle_count": 0,
+      "original_boundary_mesh_edges": 0,
+      "original_nonmanifold_mesh_edges": 5,
+      "original_msh": "meshes/075/r1_original.msh",
+      "simplified_status": "SUCCESS",
+      "simplified_phase": "FINISHED",
+      "simplified_error": "",
+      "simplified_triangle_count": 128822,
+      "simplified_referenced_node_count": 64465,
+      "simplified_mesh_seconds": 42.36131350000505,
+      "simplified_minimum_angle_p05_deg": 23.252277939363182,
+      "simplified_degenerate_triangle_count": 0,
+      "simplified_boundary_mesh_edges": 0,
+      "simplified_nonmanifold_mesh_edges": 6,
+      "simplified_msh": "meshes/075/r1_simplified.msh",
+      "complete_pair": true,
+      "same_controls": true,
+      "completion_category": "COMPLETE"
+    },
+    {
+      "id": "076",
+      "name": "109-ww1-standart-e-1-aircraft CATIA STP_standart-e1",
+      "original_cad_faces": 1244,
+      "simplified_cad_faces": 1222,
+      "cad_face_count_changed": true,
+      "original_status": "SUCCESS",
+      "original_phase": "FINISHED",
+      "original_error": "",
+      "original_triangle_count": 399400,
+      "original_referenced_node_count": 199738,
+      "original_mesh_seconds": 48.223881600017194,
+      "original_minimum_angle_p05_deg": 14.595181894858342,
+      "original_degenerate_triangle_count": 0,
+      "original_boundary_mesh_edges": 0,
+      "original_nonmanifold_mesh_edges": 0,
+      "original_msh": "meshes/076/r1_original.msh",
+      "simplified_status": "SUCCESS",
+      "simplified_phase": "FINISHED",
+      "simplified_error": "",
+      "simplified_triangle_count": 398960,
+      "simplified_referenced_node_count": 199518,
+      "simplified_mesh_seconds": 46.888093900022795,
+      "simplified_minimum_angle_p05_deg": 14.66206567217831,
+      "simplified_degenerate_triangle_count": 0,
+      "simplified_boundary_mesh_edges": 0,
+      "simplified_nonmanifold_mesh_edges": 0,
+      "simplified_msh": "meshes/076/r1_simplified.msh",
+      "complete_pair": true,
+      "same_controls": true,
+      "completion_category": "COMPLETE"
+    },
+    {
+      "id": "079",
+      "name": "1",
+      "original_cad_faces": 9220,
+      "simplified_cad_faces": 9212,
+      "cad_face_count_changed": true,
+      "original_status": "TIMEOUT",
+      "original_phase": "MESHING",
+      "original_error": "See worker log and last saved phase",
+      "simplified_status": "TIMEOUT",
+      "simplified_phase": "MESHING",
+      "simplified_error": "See worker log and last saved phase",
+      "complete_pair": false,
+      "same_controls": true,
+      "completion_category": "TIMEOUT"
+    },
+    {
+      "id": "082",
+      "name": "245-A-10 fairchild republic stp igs_A-10",
+      "original_cad_faces": 8502,
+      "simplified_cad_faces": 8502,
+      "cad_face_count_changed": false,
+      "original_status": "FAILED",
+      "original_phase": "MESHING",
+      "original_error": "The 1D mesh seems not to be forming a closed loop",
+      "simplified_status": "FAILED",
+      "simplified_phase": "MESHING",
+      "simplified_error": "The 1D mesh seems not to be forming a closed loop",
+      "complete_pair": false,
+      "same_controls": true,
+      "completion_category": "FAILED"
+    },
+    {
+      "id": "083",
+      "name": "27- DC-10 SolidWorks stp igs_DC 10",
+      "original_cad_faces": 287,
+      "simplified_cad_faces": 261,
+      "cad_face_count_changed": true,
+      "original_status": "SUCCESS",
+      "original_phase": "FINISHED",
+      "original_error": "",
+      "original_triangle_count": 135812,
+      "original_referenced_node_count": 67908,
+      "original_mesh_seconds": 37.01682390001952,
+      "original_minimum_angle_p05_deg": 18.578669782279366,
+      "original_degenerate_triangle_count": 0,
+      "original_boundary_mesh_edges": 0,
+      "original_nonmanifold_mesh_edges": 0,
+      "original_msh": "meshes/083/r1_original.msh",
+      "simplified_status": "SUCCESS",
+      "simplified_phase": "FINISHED",
+      "simplified_error": "",
+      "simplified_triangle_count": 134884,
+      "simplified_referenced_node_count": 67444,
+      "simplified_mesh_seconds": 36.41745379997883,
+      "simplified_minimum_angle_p05_deg": 18.62768775893398,
+      "simplified_degenerate_triangle_count": 0,
+      "simplified_boundary_mesh_edges": 0,
+      "simplified_nonmanifold_mesh_edges": 0,
+      "simplified_msh": "meshes/083/r1_simplified.msh",
+      "complete_pair": true,
+      "same_controls": true,
+      "completion_category": "COMPLETE"
+    },
+    {
+      "id": "094",
+      "name": "AULIRA 2",
+      "original_cad_faces": 370,
+      "simplified_cad_faces": 138,
+      "cad_face_count_changed": true,
+      "original_status": "SUCCESS",
+      "original_phase": "FINISHED",
+      "original_error": "",
+      "original_triangle_count": 36710,
+      "original_referenced_node_count": 18385,
+      "original_mesh_seconds": 8.373519399989164,
+      "original_minimum_angle_p05_deg": 17.178991748920033,
+      "original_degenerate_triangle_count": 0,
+      "original_boundary_mesh_edges": 0,
+      "original_nonmanifold_mesh_edges": 0,
+      "original_msh": "meshes/094/r1_original.msh",
+      "simplified_status": "SUCCESS",
+      "simplified_phase": "FINISHED",
+      "simplified_error": "",
+      "simplified_triangle_count": 31004,
+      "simplified_referenced_node_count": 15568,
+      "simplified_mesh_seconds": 5.665963900013594,
+      "simplified_minimum_angle_p05_deg": 26.134390091359926,
+      "simplified_degenerate_triangle_count": 0,
+      "simplified_boundary_mesh_edges": 64,
+      "simplified_nonmanifold_mesh_edges": 0,
+      "simplified_msh": "meshes/094/r1_simplified.msh",
+      "complete_pair": true,
+      "same_controls": true,
+      "completion_category": "COMPLETE"
+    },
+    {
+      "id": "095",
+      "name": "Boeing 787 Dreamliner - M. Mushaf Khan",
+      "original_cad_faces": 341,
+      "simplified_cad_faces": 247,
+      "cad_face_count_changed": true,
+      "original_status": "SUCCESS",
+      "original_phase": "FINISHED",
+      "original_error": "",
+      "original_triangle_count": 95023,
+      "original_referenced_node_count": 49121,
+      "original_mesh_seconds": 18.023000699991826,
+      "original_minimum_angle_p05_deg": 3.9690189584050457,
+      "original_degenerate_triangle_count": 0,
+      "original_boundary_mesh_edges": 3209,
+      "original_nonmanifold_mesh_edges": 0,
+      "original_msh": "meshes/095/r1_original.msh",
+      "simplified_status": "SUCCESS",
+      "simplified_phase": "FINISHED",
+      "simplified_error": "",
+      "simplified_triangle_count": 83726,
+      "simplified_referenced_node_count": 42547,
+      "simplified_mesh_seconds": 13.053478000016185,
+      "simplified_minimum_angle_p05_deg": 3.670580097193702,
+      "simplified_degenerate_triangle_count": 0,
+      "simplified_boundary_mesh_edges": 1382,
+      "simplified_nonmanifold_mesh_edges": 0,
+      "simplified_msh": "meshes/095/r1_simplified.msh",
+      "complete_pair": true,
+      "same_controls": true,
+      "completion_category": "COMPLETE"
+    }
+  ],
+  "files": [
+    {
+      "path": "meshes/014/r1_original.msh",
+      "sha256": "b27f7a990c970ecade92479eb5ab3c6e1fcd1778459808114ee1d456765b9a9c"
+    },
+    {
+      "path": "meshes/014/r1_original.npz",
+      "sha256": "817a663f39a53a492d8305fc6e898205d3e49b8e8e853fec1b505e8cb4f4cffc"
+    },
+    {
+      "path": "meshes/014/r1_original.json",
+      "sha256": "64a2f9f70132ef0c44998adec6c79ef42a0c65e0889384d88610171936dcab6f"
+    },
+    {
+      "path": "meshes/014/r1_simplified.msh",
+      "sha256": "47322c90a79c81b1776515148e0c341ed4e6fdf25670f2dfdf9d94fa36f3d9d9"
+    },
+    {
+      "path": "meshes/014/r1_simplified.npz",
+      "sha256": "50b4f0f54ac44836c83c5d43805980c81d737aa8f7b45d5c7d875053b9a38339"
+    },
+    {
+      "path": "meshes/014/r1_simplified.json",
+      "sha256": "29f928a5ca0ada4bec336c969e4cffe102077ea46f90cd5f89550d6e012dad7f"
+    },
+    {
+      "path": "meshes/027/r1_original.msh",
+      "sha256": "d0211f33dfea7bee691b8be857bc88d41f50d5d88acfde92baec534dedbf749e"
+    },
+    {
+      "path": "meshes/027/r1_original.npz",
+      "sha256": "74cea7258b129632a651e4f1235190a09280e2860faebe14ecad77aff6f68368"
+    },
+    {
+      "path": "meshes/027/r1_original.json",
+      "sha256": "e732c38b70059234449ffdc26acc6c09a6c59f68b9c8bddbe5883826e8b77f91"
+    },
+    {
+      "path": "meshes/027/r1_simplified.msh",
+      "sha256": "2dcf2835766009d439e8b47501f66458a161c6a5be0c66dbba148adbf37d0366"
+    },
+    {
+      "path": "meshes/027/r1_simplified.npz",
+      "sha256": "ba083089b042db69f5c610c142e40042066b45678032104d48bc90d477f28dd4"
+    },
+    {
+      "path": "meshes/027/r1_simplified.json",
+      "sha256": "0b45a18e43f7d8060162a861fed542c2efa1e00fc4d99aac9e30b132494da3e5"
+    },
+    {
+      "path": "meshes/028/r1_original.msh",
+      "sha256": "868040cd20bdeb4ff3924666d0ff4f8f201161fbdbfab88ec5d9c813f6cab6a5"
+    },
+    {
+      "path": "meshes/028/r1_original.npz",
+      "sha256": "db97963819cb6d13ae361e61f5f17725c3ff9c3d5bb35dbcaec9425d34b463ee"
+    },
+    {
+      "path": "meshes/028/r1_original.json",
+      "sha256": "1e4c7c354713dc5410c7e3153cb73ad1926c23de77a6f6c69335e7dfda89ae35"
+    },
+    {
+      "path": "meshes/028/r1_simplified.msh",
+      "sha256": "f76a5e275f8b05fe666a798aef12e02bc4cce6287990724f6e1ada229deac46f"
+    },
+    {
+      "path": "meshes/028/r1_simplified.npz",
+      "sha256": "f3d65789a56b0e479e59a9b45054ef312687215a61e585ccd5db4b00db2bb6dc"
+    },
+    {
+      "path": "meshes/028/r1_simplified.json",
+      "sha256": "07575d18647a73088f26bb8fa19c567f8494d3f38ecd1b2313a7016ee1dab0f5"
+    },
+    {
+      "path": "meshes/029/r1_original.msh",
+      "sha256": "f3ee2067a8538af3920531e047525f3db87f8c80c278b1785ffafb6c8d38911d"
+    },
+    {
+      "path": "meshes/029/r1_original.npz",
+      "sha256": "5f4cf29a3cfd3445fd7da9b5d2d93dc5e44b4fed4d87d2d7afcc03780c67d43d"
+    },
+    {
+      "path": "meshes/029/r1_original.json",
+      "sha256": "c8f49ae115af19578e1e6245bcd62351adfc232e2455815bd1d0c38164c15436"
+    },
+    {
+      "path": "meshes/029/r1_simplified.msh",
+      "sha256": "24cf93b84ade29f8bdd50de0a57e702595b530c0dff36e106170ebf39172652a"
+    },
+    {
+      "path": "meshes/029/r1_simplified.npz",
+      "sha256": "ad555daf40850c333feb1a600ed433aafc7c59d598c3b796f80798979607d5ba"
+    },
+    {
+      "path": "meshes/029/r1_simplified.json",
+      "sha256": "5f10f839cc9da92caf4c9c0ec499e021962edd62a8af1186bf7c5265d4496eef"
+    },
+    {
+      "path": "meshes/030/r1_original.msh",
+      "sha256": "164dada2e36b313a5eeb53b3356cdcd978e4de8ead201f6949e7f2af01aed528"
+    },
+    {
+      "path": "meshes/030/r1_original.npz",
+      "sha256": "3d0eeb655128534861faad6339be07c1a8064493cb39175410d8b7402c6492c9"
+    },
+    {
+      "path": "meshes/030/r1_original.json",
+      "sha256": "1e88f794372254162907599fac7e0692e9b429420558972b1a33aac8a860ba94"
+    },
+    {
+      "path": "meshes/030/r1_simplified.msh",
+      "sha256": "c417fd0ef89e8cdcb1597b9c1702c7834fd7ff8ceb5c387b20073d8e81077d1f"
+    },
+    {
+      "path": "meshes/030/r1_simplified.npz",
+      "sha256": "d75e57a5e7f8dc6d100915db6a544703454cf5d32252ec0a564f61818937f438"
+    },
+    {
+      "path": "meshes/030/r1_simplified.json",
+      "sha256": "4e39afa49af3a713ea09d7b5131af60b278b77ee9a1169243b281bc0a637582e"
+    },
+    {
+      "path": "meshes/031/r1_original.msh",
+      "sha256": "64e2a48f100c7afc2a7e69bf7913d72bd8e4e6a7fc7950173863dd7f1d47ba6f"
+    },
+    {
+      "path": "meshes/031/r1_original.npz",
+      "sha256": "99262abfe2b75b4d7e26dc4d55f350309c0122f9f03e6d5fd30741562c170069"
+    },
+    {
+      "path": "meshes/031/r1_original.json",
+      "sha256": "86fb13f82cd0aa23d58e545bee000a29eba3dc403e9de0556cfa9c7074d43df0"
+    },
+    {
+      "path": "meshes/031/r1_simplified.msh",
+      "sha256": "822fd659ddf4905a31e2c3d6f0ec104e48f9ac9b8402d3c96e054a312d4b9fbb"
+    },
+    {
+      "path": "meshes/031/r1_simplified.npz",
+      "sha256": "e9f4cbec99db0077f7b6d10563bb9e4a17ed7ddb913f51c088adb89cad6f3ebe"
+    },
+    {
+      "path": "meshes/031/r1_simplified.json",
+      "sha256": "97e54ba00be405eb2af534a623a39a90263a777958ad712558453b3bc075a757"
+    },
+    {
+      "path": "meshes/036/r1_original.msh",
+      "sha256": "944fb0a3be7056da2b039e3e26fb684729537674024d9430fd7a36bf62eac66c"
+    },
+    {
+      "path": "meshes/036/r1_original.npz",
+      "sha256": "fc2a1e6d6faeaeff382f2d755fb392322abb18f73becc2219894a4866e911a6b"
+    },
+    {
+      "path": "meshes/036/r1_original.json",
+      "sha256": "89214e6db7ddd371f6d11d000a26deb69cc3ee5c22c24ee444eedc438ef599b5"
+    },
+    {
+      "path": "meshes/036/r1_simplified.msh",
+      "sha256": "c12b370df0811194b8ceaa7192101269773c474cbd4689b582f5f01767ca64f5"
+    },
+    {
+      "path": "meshes/036/r1_simplified.npz",
+      "sha256": "3db45af2844f93f0fc908d0496844c475083a74d307ff2d041de4f91488924eb"
+    },
+    {
+      "path": "meshes/036/r1_simplified.json",
+      "sha256": "651bc5c90e7d61848d5e36e5321ff0bc4509be1039a50b13f190ff1b0a101004"
+    },
+    {
+      "path": "meshes/039/r1_original.msh",
+      "sha256": "2bc8ca4cd828b2a25751421af8b1cb834278b81cde635ee8e6340128d97ecc47"
+    },
+    {
+      "path": "meshes/039/r1_original.npz",
+      "sha256": "fad0d41445672dca173e6360bdc32457ce97bc6a3235fba938487d31b1a9dd30"
+    },
+    {
+      "path": "meshes/039/r1_original.json",
+      "sha256": "604af2e70a6998df0240ce8cf6294e8d4114b90227551faa46758fcc680c5a41"
+    },
+    {
+      "path": "meshes/039/r1_simplified.msh",
+      "sha256": "f61c8437d43e70e5bb19138035ad70e77ed30c04e5f9166f9f8bda04e9a01f24"
+    },
+    {
+      "path": "meshes/039/r1_simplified.npz",
+      "sha256": "1b1de1d461b5bf737ad303838dc4759a90f66edd8fc22a9ee273539b658b56a3"
+    },
+    {
+      "path": "meshes/039/r1_simplified.json",
+      "sha256": "8233c6fb7b6d6ccfbd0ff07c7a6f9678be81ba4295d0d36cad1443c3dbe608ab"
+    },
+    {
+      "path": "meshes/042/r1_original.msh",
+      "sha256": "50b0926c66bdd68ca52c7b058f449104aae7720d68be3afee7eae44f08439e52"
+    },
+    {
+      "path": "meshes/042/r1_original.npz",
+      "sha256": "1d5929885955da5bb33dda454d32432ec361cad0f50b2c09b002a1d3e79650f2"
+    },
+    {
+      "path": "meshes/042/r1_original.json",
+      "sha256": "626462bf1078565bf7d4f3b12b2a2fe530fe18072b5e68b996ded030a8c4b646"
+    },
+    {
+      "path": "meshes/042/r1_simplified.msh",
+      "sha256": "8d90cd121d0e2321a875e2a034f9109ef7b2ae303bbd5da8dc1b870605b628ff"
+    },
+    {
+      "path": "meshes/042/r1_simplified.npz",
+      "sha256": "3ac2a42a82d9944e60589042cdd4df3154aba6ab4690838182c364eac610b877"
+    },
+    {
+      "path": "meshes/042/r1_simplified.json",
+      "sha256": "ee370b80ddabaca7723a91fd85050335af199257ff9edd0568cc47e37d052418"
+    },
+    {
+      "path": "meshes/044/r1_original.msh",
+      "sha256": "74c80885d8a273ed950243c10c7cf4ea67bba1036c185a3ab4d41ab38b7545c6"
+    },
+    {
+      "path": "meshes/044/r1_original.npz",
+      "sha256": "ea2457f7d54a100c407d975432ec5425da57eaab300798e4ef1920b012b38999"
+    },
+    {
+      "path": "meshes/044/r1_original.json",
+      "sha256": "75a77ca8ecf0d1279868702a12966ab5b72e636239fd8d02831f981e9e8d69bb"
+    },
+    {
+      "path": "meshes/044/r1_simplified.msh",
+      "sha256": "7d2076bde4c1ed9da1c70920b4ec4d1395f02c11cdb7b0c7a2e2d301229877dd"
+    },
+    {
+      "path": "meshes/044/r1_simplified.npz",
+      "sha256": "660f09c3ac7bdafaf2942e8dc4a0431d01714a099157adfb6da6cf089edb5278"
+    },
+    {
+      "path": "meshes/044/r1_simplified.json",
+      "sha256": "d7c901c0fe97a1125489ec59a7dbad16a18da0bd86acdf820e64add6b7a0cc12"
+    },
+    {
+      "path": "meshes/046/r1_original.msh",
+      "sha256": "ae289f6964851add616b4db494bf4a42bbfbd6ebe26ff89fe7ddc959388ce734"
+    },
+    {
+      "path": "meshes/046/r1_original.npz",
+      "sha256": "ad100e690666f7efa753952b42f61f1b7597b1651507f3803d6f0cb88cbadf6d"
+    },
+    {
+      "path": "meshes/046/r1_original.json",
+      "sha256": "6d6b8fc28fd6499adeb2f801d4bab286a13214ba5404a95a1ffad2b8d91e1d84"
+    },
+    {
+      "path": "meshes/046/r1_simplified.msh",
+      "sha256": "9982ed227d5eb2e75d25686e1ca2d28d024009443254fcf83708fe6392346f92"
+    },
+    {
+      "path": "meshes/046/r1_simplified.npz",
+      "sha256": "08e987e39fb78e0ac2c7fab3c48474bdc991fe731a58a36953aaaa85148ea569"
+    },
+    {
+      "path": "meshes/046/r1_simplified.json",
+      "sha256": "a82849f6784271694379c1be68a594e3c7a88327f2ddbd88fa7e332188348940"
+    },
+    {
+      "path": "meshes/048/r1_original.msh",
+      "sha256": "05243e9a67914ae16ea0931de16a3dcfca8fce499f81811f1ebff71f4d82420b"
+    },
+    {
+      "path": "meshes/048/r1_original.npz",
+      "sha256": "5d243df711e7f0d3b0efecf85673c33c2c757f2619bad201ab0d0056c84c85df"
+    },
+    {
+      "path": "meshes/048/r1_original.json",
+      "sha256": "bb651a8e52a180f8487af8935079248d4b7dc143e8fcf727f51d141e7ae242df"
+    },
+    {
+      "path": "meshes/048/r1_simplified.msh",
+      "sha256": "f39deb72dff89e59b3a79445287af305d1a0cd1215ebb5b029aa01bbfca02628"
+    },
+    {
+      "path": "meshes/048/r1_simplified.npz",
+      "sha256": "7277bd86c08aa51a388a72ec955e166713f20bdc1b68f76908220f8e52bb766d"
+    },
+    {
+      "path": "meshes/048/r1_simplified.json",
+      "sha256": "15fa47f4f5355b3a9d513ad0ec4dea1102354ccd452f836474a199c3a766aac0"
+    },
+    {
+      "path": "meshes/052/r1_original.msh",
+      "sha256": "92c6aa0f1db85d68333e902d106beb0d05f28b1d292d76612e8318cfb73b837f"
+    },
+    {
+      "path": "meshes/052/r1_original.npz",
+      "sha256": "22c32847d1df92f1895a33bfe3a2530006956864da6b79b787497492f58ad194"
+    },
+    {
+      "path": "meshes/052/r1_original.json",
+      "sha256": "2186b1e321e3dd8c70c0985be15b5ea99499a735e45f0c2bfdc1d45cf74bbb6d"
+    },
+    {
+      "path": "meshes/052/r1_simplified.msh",
+      "sha256": "e90f6e5600b1f7ee4b2a4072fb58350fe4608ef3da2a0b6b36d731c4d82388eb"
+    },
+    {
+      "path": "meshes/052/r1_simplified.npz",
+      "sha256": "011005e536dbadc527ab38fd2a67f3f8ac81a0a7c4bf762cd2db07e251eff65f"
+    },
+    {
+      "path": "meshes/052/r1_simplified.json",
+      "sha256": "8c377f3edfc9b7df4c1f7181930bbf101a43f4f473f4ee63448f79e7f0b7a2c4"
+    },
+    {
+      "path": "meshes/057/r1_original.msh",
+      "sha256": "7cc84b8d6fc2c1e739955870002236e968197e3ef70c1df666296421010234f5"
+    },
+    {
+      "path": "meshes/057/r1_original.npz",
+      "sha256": "16ee7e76c7fa851e824e47091c6d0b59db734fb9c5ead3f72429a76411247889"
+    },
+    {
+      "path": "meshes/057/r1_original.json",
+      "sha256": "c76325683cf5f55af9ebed068d94e9c668b30973dfa06cbf586a9042a3c3a89f"
+    },
+    {
+      "path": "meshes/057/r1_simplified.msh",
+      "sha256": "8036f542cb10081f8fb20bbf36f0efa0fdf13b6a7381461b5916a89473d06092"
+    },
+    {
+      "path": "meshes/057/r1_simplified.npz",
+      "sha256": "3aac7d1fda4163fe723d89d868719af0c34a4fdc73d5982e5d413051114cb35e"
+    },
+    {
+      "path": "meshes/057/r1_simplified.json",
+      "sha256": "4f0989845ac708e45c0cc86f8f78f87ca72826460aac9259b584742846588801"
+    },
+    {
+      "path": "meshes/059/r1_original.msh",
+      "sha256": "ea13959873c932d564782186fad273afd647e9f31d7c94230422a77acb5f2028"
+    },
+    {
+      "path": "meshes/059/r1_original.npz",
+      "sha256": "287665c9f98e70e8fcc911462bb83457ebf760f7a3518b0348f7f7246f02b78f"
+    },
+    {
+      "path": "meshes/059/r1_original.json",
+      "sha256": "f049ee05372f686648194ab568208d50d0f83a924b4536aa4739660c2d8eb074"
+    },
+    {
+      "path": "meshes/059/r1_simplified.msh",
+      "sha256": "1222bb166b76b7fb55a3e12ab082dc2d295d9e6be4aed38635b0e361a69f5606"
+    },
+    {
+      "path": "meshes/059/r1_simplified.npz",
+      "sha256": "61daec31026e25d3fc899d981e108d8b914258a1b6f6124dfa37728531c3e78e"
+    },
+    {
+      "path": "meshes/059/r1_simplified.json",
+      "sha256": "6e5465c465ee996e34ea23b5b233e451aa7f78d8cbc3e6f7ea1c3478a954f94a"
+    },
+    {
+      "path": "meshes/064/r1_original.msh",
+      "sha256": "2e512097657ab291f5f16fb9002300ba99fd92e26ee8037f8085ff154229cde5"
+    },
+    {
+      "path": "meshes/064/r1_original.npz",
+      "sha256": "8c233965371c820914d44aaba2af754c649f9b29c4e303bd5e6af9b07d22d987"
+    },
+    {
+      "path": "meshes/064/r1_original.json",
+      "sha256": "e4caf52653079a17fdeb40acdda65688bd211ac3a126e927ac3aef8821c79ce6"
+    },
+    {
+      "path": "meshes/064/r1_simplified.msh",
+      "sha256": "8b942159c6debc01aa2d3af1ee7df57614f430f2ac2bdb74f73fd38f3f62a9e8"
+    },
+    {
+      "path": "meshes/064/r1_simplified.npz",
+      "sha256": "239f02dee1f0dbc2fcdca4cebf6aa889c6e5afd848daebfd36c4b7f2edf1a760"
+    },
+    {
+      "path": "meshes/064/r1_simplified.json",
+      "sha256": "72ed9a62cb30e151b322286f390c211a952ccaa4abd08dba3e1ff6bbffea3415"
+    },
+    {
+      "path": "meshes/069/r1_original.msh",
+      "sha256": "da189dc4da58889904a8cb2065cfbe2e1581d5fe79a058f4ba8754eb323eac23"
+    },
+    {
+      "path": "meshes/069/r1_original.npz",
+      "sha256": "64734ca051971f10016bc16fdebf00924fc42f12a5dcf628660944c50c4af81b"
+    },
+    {
+      "path": "meshes/069/r1_original.json",
+      "sha256": "8f74332c8bbdbdb17af1a9b163d404eae5792080f353dc0f19c108d8b8651a2f"
+    },
+    {
+      "path": "meshes/069/r1_simplified.msh",
+      "sha256": "8722406d97b8c28e72e3461961abe8a8fd015934e0d3ffaa2b1523a405b916e3"
+    },
+    {
+      "path": "meshes/069/r1_simplified.npz",
+      "sha256": "d2bba46ed6cf001c5ec10544e12db51179e861938130bf4779c7710a15b7e890"
+    },
+    {
+      "path": "meshes/069/r1_simplified.json",
+      "sha256": "b7a3b5ef7df28c346b858abd35cc7d4bb3a483af5be84606190e4b2a9c8f9832"
+    },
+    {
+      "path": "meshes/075/r1_original.msh",
+      "sha256": "6d025bd13ba47c55eaafd65c47628300f384b29faef0483e2c05c45bd482ec5e"
+    },
+    {
+      "path": "meshes/075/r1_original.npz",
+      "sha256": "38129c776ed77768d6b8026c7be0bb6daac880a00e7c4eaddf33409ba5c8ddda"
+    },
+    {
+      "path": "meshes/075/r1_original.json",
+      "sha256": "72c8ead637f4d5905ca7d65af0dadb36cbbd5747332af8f885528f477db162ab"
+    },
+    {
+      "path": "meshes/075/r1_simplified.msh",
+      "sha256": "91af7b4cf174b5d7d29271aa0f0fa3e5327b94758ee6f2a5f4bb6440a73d8889"
+    },
+    {
+      "path": "meshes/075/r1_simplified.npz",
+      "sha256": "7935cbd50fc309cc339829887db68f0a38eb2edb129df21d43cf47e85538229a"
+    },
+    {
+      "path": "meshes/075/r1_simplified.json",
+      "sha256": "0040b68108116ebdbb553a9780652ed349e1b01e5154d93a75f78623b45c0448"
+    },
+    {
+      "path": "meshes/076/r1_original.msh",
+      "sha256": "922cd539879016964ba4d953110358d389392478ef005a9db18dbca3a45c247d"
+    },
+    {
+      "path": "meshes/076/r1_original.npz",
+      "sha256": "be187608e0c826169ee6b461dcce67f5b8dd9307f8079dc2ff68bfc043ba99db"
+    },
+    {
+      "path": "meshes/076/r1_original.json",
+      "sha256": "d9d6c4b3e336f3ba91f6b63df7c18f101a214a935fe568da690aff13abcc7a5a"
+    },
+    {
+      "path": "meshes/076/r1_simplified.msh",
+      "sha256": "f241c6dd01529705a09908ca2e198e769ae52c7a4727d9ee0128a997b0a9a615"
+    },
+    {
+      "path": "meshes/076/r1_simplified.npz",
+      "sha256": "260a52dd2a87cd609bb88964fda88467ff26cb4ca8451c0c0d711b50334864da"
+    },
+    {
+      "path": "meshes/076/r1_simplified.json",
+      "sha256": "daf263b124a44c66b98e76b30e2ecedc8b8061ce01a6ce9264d32c4b7152fb46"
+    },
+    {
+      "path": "meshes/083/r1_original.msh",
+      "sha256": "730d1897bdfd459cc812b1582e6c8cbec434741c9485f1717743e8b4d90458ba"
+    },
+    {
+      "path": "meshes/083/r1_original.npz",
+      "sha256": "30df144fc966a40d768927fa1fe15238260361a83be8ef15ada1dcccb5a00802"
+    },
+    {
+      "path": "meshes/083/r1_original.json",
+      "sha256": "54977666754b5290e7ceea38f2db027370e0b6ed55cfa8e5f70600af912ef04c"
+    },
+    {
+      "path": "meshes/083/r1_simplified.msh",
+      "sha256": "ca01db61c8050429a78e995ea2e549acfec7e207d18280f1693ba4296f393f73"
+    },
+    {
+      "path": "meshes/083/r1_simplified.npz",
+      "sha256": "823aff82757d988766715d0931bd530fe88973b7baf644119923cc5565a3fb2f"
+    },
+    {
+      "path": "meshes/083/r1_simplified.json",
+      "sha256": "9d34fc4ea0895a30676cf68c9b626e8528f3ccd7f44a60f975d15d1284fd30f5"
+    },
+    {
+      "path": "meshes/094/r1_original.msh",
+      "sha256": "9c4cb0dd29a9bc09a8812230ec0dda2012f44e4730585b3e05f7c44ae3785aa6"
+    },
+    {
+      "path": "meshes/094/r1_original.npz",
+      "sha256": "22d3e2e8b83f6a520e0c55cd07e8a2640f964e18071dce807b30b0e6b64b6667"
+    },
+    {
+      "path": "meshes/094/r1_original.json",
+      "sha256": "0aea95533a974f224f2a01a54536037f72281ad19390afc9d17e9fe14b571864"
+    },
+    {
+      "path": "meshes/094/r1_simplified.msh",
+      "sha256": "4112769be9c3d4bfbd6bf3bfede8e767bda0808aabca866953011a12c981fc63"
+    },
+    {
+      "path": "meshes/094/r1_simplified.npz",
+      "sha256": "1367626edfdc2b3fc31f1d66a9a89ba937db8def6318d37394ad610ad8d0c0fa"
+    },
+    {
+      "path": "meshes/094/r1_simplified.json",
+      "sha256": "6f1520211aea0af75410f49ea26c3d5e84acb1ee7c08e116a139f9be9dcc36f6"
+    },
+    {
+      "path": "meshes/095/r1_original.msh",
+      "sha256": "90ca8c7762c37052616f6e4dc8c8934d7cf3b420db0d4d813f5715a425cfccb2"
+    },
+    {
+      "path": "meshes/095/r1_original.npz",
+      "sha256": "b9e0b38032794b5aeddcddf87b736561c1bbabc5f2329bb8024e50bff7f2bfe3"
+    },
+    {
+      "path": "meshes/095/r1_original.json",
+      "sha256": "c1ef7b508305058c1f38f991a548eb0fadcda538a363c67d1a25c90a14cab371"
+    },
+    {
+      "path": "meshes/095/r1_simplified.msh",
+      "sha256": "adda6dc94899eafa81ffd3d7f649e98e2ed9c6347ef610e82c0623b3f9a223e3"
+    },
+    {
+      "path": "meshes/095/r1_simplified.npz",
+      "sha256": "513ac9064847c497de66b203d79b2fb0ba3c5bd82fc8ae250a767cad801a5968"
+    },
+    {
+      "path": "meshes/095/r1_simplified.json",
+      "sha256": "e978034e439f3e5feaacc935eb1c8785a159922e2937a2b3f219e23cfc3b1e1d"
+    }
+  ],
+  "original_baseline_reproduction": [
+    {
+      "id": "014",
+      "triangle_count_equal": true,
+      "node_count_equal": true
+    },
+    {
+      "id": "027",
+      "triangle_count_equal": true,
+      "node_count_equal": true
+    },
+    {
+      "id": "028",
+      "triangle_count_equal": true,
+      "node_count_equal": true
+    },
+    {
+      "id": "029",
+      "triangle_count_equal": true,
+      "node_count_equal": true
+    },
+    {
+      "id": "030",
+      "triangle_count_equal": true,
+      "node_count_equal": true
+    },
+    {
+      "id": "031",
+      "triangle_count_equal": true,
+      "node_count_equal": true
+    },
+    {
+      "id": "036",
+      "triangle_count_equal": true,
+      "node_count_equal": true
+    },
+    {
+      "id": "039",
+      "triangle_count_equal": true,
+      "node_count_equal": true
+    },
+    {
+      "id": "042",
+      "triangle_count_equal": true,
+      "node_count_equal": true
+    },
+    {
+      "id": "044",
+      "triangle_count_equal": true,
+      "node_count_equal": true
+    },
+    {
+      "id": "046",
+      "triangle_count_equal": true,
+      "node_count_equal": true
+    },
+    {
+      "id": "048",
+      "triangle_count_equal": true,
+      "node_count_equal": true
+    },
+    {
+      "id": "052",
+      "triangle_count_equal": true,
+      "node_count_equal": true
+    },
+    {
+      "id": "057",
+      "triangle_count_equal": true,
+      "node_count_equal": true
+    },
+    {
+      "id": "059",
+      "triangle_count_equal": true,
+      "node_count_equal": true
+    },
+    {
+      "id": "064",
+      "triangle_count_equal": true,
+      "node_count_equal": true
+    },
+    {
+      "id": "069",
+      "triangle_count_equal": true,
+      "node_count_equal": true
+    },
+    {
+      "id": "075",
+      "triangle_count_equal": true,
+      "node_count_equal": true
+    },
+    {
+      "id": "076",
+      "triangle_count_equal": true,
+      "node_count_equal": true
+    },
+    {
+      "id": "083",
+      "triangle_count_equal": true,
+      "node_count_equal": true
+    },
+    {
+      "id": "094",
+      "triangle_count_equal": true,
+      "node_count_equal": true
+    },
+    {
+      "id": "095",
+      "triangle_count_equal": true,
+      "node_count_equal": true
+    }
+  ]
+}

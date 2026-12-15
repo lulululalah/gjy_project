@@ -1,0 +1,17 @@
+{
+  "policy_id": "rivet-step-scope-v1",
+  "valid": true,
+  "faces_before": 294,
+  "faces_after": 242,
+  "remaining_selected_face_ids": [],
+  "protected_faces": 240,
+  "protected_faces_preserved": 240,
+  "missing_protected_face_ids": [],
+  "solids_before": 14,
+  "solids_after": 14,
+  "fully_selected_solids": 0,
+  "free_edges_before": 8,
+  "free_edges_after": 8,
+  "relative_closed_volume_change": 5.488342649030185e-09,
+  "accepted": true
+}

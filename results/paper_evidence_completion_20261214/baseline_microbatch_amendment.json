@@ -1,0 +1,14 @@
+{
+  "id": "baseline-microbatch-alignment",
+  "created_utc": "2026-12-14T04:36:11.928688+00:00",
+  "protocol_sha256": "89f30790298fd5ca0635033b63dfe1e2fd0832af5df78d220894883523642001",
+  "source_before_sha256": "ba2e9d1b2ac34b38140b86ed8974262a5565747b69b8e7c0bdc730cc4802873e",
+  "affected_models": [
+    "gatv2",
+    "mlp"
+  ],
+  "micro_batch_size": 51,
+  "effective_batch_size": 51,
+  "reason": "Match the archived seed123 MLP and GATv2 baseline implementation; change fixed before any new MLP or GATv2 result. NNConv remains at microbatch 8.",
+  "historical_reference": "work/jcde_revision_20261213/stage1_baselines/run_stage1_baselines.py"
+}

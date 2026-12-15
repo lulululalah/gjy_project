@@ -1,0 +1,116 @@
+{
+  "id": "083",
+  "name": "27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.step",
+  "status": "COMPLETED",
+  "protocol_sha256": "8d0e62010639e10c4d71026df4d3639b1826022943fb1a8a55bb7a2a4469fb16",
+  "original_diagonal": 598.828032213218,
+  "step_sha256": {
+    "original": "074d09a8d2ead427d0051020baf12a3150ab7db740cd618be4809b589ae11b23",
+    "simplified": "1a930c17848bf418ffd890cd3c58e3127ad8194a6c14b16bf0cea39be1650509"
+  },
+  "directions": {
+    "original_to_simplified": {
+      "grid3": {
+        "n": 2210,
+        "mean": 0.002126019674708593,
+        "p95": 0.022174156801423504,
+        "maximum": 0.04464258426922237,
+        "mean_over_D": 3.5503008549065472e-06,
+        "p95_over_D": 3.702925649534089e-05,
+        "maximum_over_D": 7.454992396435942e-05
+      },
+      "grid5": {
+        "n": 6354,
+        "mean": 0.0021303649598369027,
+        "p95": 0.020552409352189535,
+        "maximum": 0.04464258426922237,
+        "mean_over_D": 3.5575571704004123e-06,
+        "p95_over_D": 3.432105420354081e-05,
+        "maximum_over_D": 7.454992396435942e-05
+      },
+      "near_features_grid5": {
+        "n": 3539,
+        "mean": 0.0038249050451226035,
+        "p95": 0.024102177087674398,
+        "maximum": 0.04464258426922237,
+        "mean_over_D": 6.387317960026148e-06,
+        "p95_over_D": 4.024891252768308e-05,
+        "maximum_over_D": 7.454992396435942e-05
+      },
+      "far_background_grid5": {
+        "n": 2815,
+        "mean": 4.077625443429802e-14,
+        "p95": 1.1466607293985124e-13,
+        "maximum": 1.6234640619065885e-12,
+        "mean_over_D": 6.809342956707024e-17,
+        "p95_over_D": 1.9148414364647409e-16,
+        "maximum_over_D": 2.7110689122324518e-15
+      },
+      "sampled_faces": 287,
+      "total_faces": 287,
+      "self_distance_check": {
+        "protocol_sha256": "8d0e62010639e10c4d71026df4d3639b1826022943fb1a8a55bb7a2a4469fb16",
+        "points": 6354,
+        "maximum": 1.6234640619065885e-12,
+        "maximum_over_D": 2.7110689122324518e-15,
+        "boundary_fallback_queries": 0,
+        "sample_payload_sha256": "858c0f94101cd066305f213b01a58b8f732c0f92137e9b4d38f7b552dc5e795a"
+      },
+      "vertex_fallback_faces": [],
+      "cache_sha256": "602f19f7df66afec7a57016ea5627c46c5c008a4e36fb4f26a1007b784a220c3",
+      "query_seconds_this_invocation": 126.51696380000794
+    },
+    "simplified_to_original": {
+      "grid3": {
+        "n": 1984,
+        "mean": 3.3905193271918756e-14,
+        "p95": 1.1375620549774627e-13,
+        "maximum": 3.4152394771562235e-13,
+        "mean_over_D": 5.661924867913751e-17,
+        "p95_over_D": 1.899647300700218e-16,
+        "maximum_over_D": 5.703205750962903e-16
+      },
+      "grid5": {
+        "n": 5712,
+        "mean": 3.379704759823786e-14,
+        "p95": 1.1374580302819886e-13,
+        "maximum": 1.6234640619065885e-12,
+        "mean_over_D": 5.643865313607116e-17,
+        "p95_over_D": 1.8994735868961237e-16,
+        "maximum_over_D": 2.7110689122324518e-15
+      },
+      "near_features_grid5": {
+        "n": 2897,
+        "mean": 2.6679625923715785e-14,
+        "p95": 5.739584601870544e-14,
+        "maximum": 2.2740836726617743e-13,
+        "mean_over_D": 4.4553067806645814e-17,
+        "p95_over_D": 9.584695927906919e-17,
+        "maximum_over_D": 3.797557145507956e-16
+      },
+      "far_background_grid5": {
+        "n": 2815,
+        "mean": 4.1121797364166975e-14,
+        "p95": 1.1462664279023953e-13,
+        "maximum": 1.6234640619065885e-12,
+        "mean_over_D": 6.867046155502153e-17,
+        "p95_over_D": 1.9141829811571967e-16,
+        "maximum_over_D": 2.7110689122324518e-15
+      },
+      "sampled_faces": 261,
+      "total_faces": 261,
+      "self_distance_check": {
+        "protocol_sha256": "8d0e62010639e10c4d71026df4d3639b1826022943fb1a8a55bb7a2a4469fb16",
+        "points": 5712,
+        "maximum": 1.6234640619065885e-12,
+        "maximum_over_D": 2.7110689122324518e-15,
+        "boundary_fallback_queries": 0,
+        "sample_payload_sha256": "a38192b9f31e07134f25f2edb694cd6dda5166ed64cd1048bdeaac72d99497d0"
+      },
+      "vertex_fallback_faces": [],
+      "cache_sha256": "e22a2201b1bc3c5152796c6315396e326a94b83863b00fe657602e737fb91c34",
+      "query_seconds_this_invocation": 101.2188689999748
+    }
+  },
+  "maximum_over_D": 7.454992396435942e-05
+}

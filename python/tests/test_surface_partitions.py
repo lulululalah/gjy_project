@@ -37,6 +37,28 @@ def split_box(offset=0):
 
 
 class SurfacePartitionTests(unittest.TestCase):
+    def test_partial_edit_retains_an_isolated_predicted_shell(self):
+        from OCC.Core.BRepBuilderAPI import BRepBuilderAPI_MakeFace
+        shape = TopoDS_Compound()
+        builder = BRep_Builder()
+        builder.MakeCompound(shape)
+        builder.Add(shape, split_box())
+        polygon = BRepBuilderAPI_MakePolygon()
+        for xyz in [(20, 0, 0), (23, 0, 0), (20, 3, 2)]:
+            polygon.Add(gp_Pnt(*xyz))
+        polygon.Close()
+        protected = BRepBuilderAPI_MakeFace(polygon.Wire()).Face()
+        builder.Add(shape, protected)
+        faces = mapped(shape)
+        shell_id = faces.FindIndex(protected)
+        seeds = [i for i in range(1, faces.Size()+1)
+                 if abs(face_signature(faces.FindKey(i))['area']-4) < 1e-6]
+        result, record = remove_partitions(shape, seeds+[shell_id], require_all=False)
+        self.assertTrue(BRepCheck_Analyzer(result).IsValid())
+        self.assertTrue(mapped(result).Contains(protected))
+        self.assertEqual(record['retained_selected_face_ids'], [shell_id])
+        self.assertEqual(record['faces_after'], 7)
+
     def test_same_support_islands_are_merged_without_changing_closed_volume(self):
         shape = split_box()
         faces = mapped(shape)

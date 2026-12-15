@@ -1,0 +1,84 @@
+{
+  "method": "same-support skin partition reconstruction",
+  "selected_face_ids": [
+    23,
+    24,
+    25,
+    26,
+    28,
+    34,
+    35,
+    36,
+    37,
+    39
+  ],
+  "removed_face_ids": [
+    23,
+    24,
+    25,
+    26,
+    28,
+    34,
+    35,
+    36,
+    37,
+    39
+  ],
+  "retained_selected_face_ids": [],
+  "additional_coincident_partitions": [],
+  "hosts": [
+    {
+      "host_face_id": 27,
+      "merged_patch_ids": [
+        23,
+        24,
+        25,
+        26,
+        28
+      ],
+      "maximum_support_distance": 4.765363863756349e-12,
+      "area_before": 563433.2484228183,
+      "area_after": 563433.2484232944
+    },
+    {
+      "host_face_id": 38,
+      "merged_patch_ids": [
+        34,
+        35,
+        36,
+        37,
+        39
+      ],
+      "maximum_support_distance": 9.323013879825752e-13,
+      "area_before": 563433.2484305582,
+      "area_after": 563433.2484232847
+    }
+  ],
+  "support_tolerance": 8.043297726639623e-05,
+  "faces_before": 74,
+  "faces_after": 64,
+  "relative_integral_tolerance": 2e-05,
+  "ordinary_brep_valid": true,
+  "untouched_native_faces_preserved": 62,
+  "solid_count_preserved": 9,
+  "closed_solid_volumes": [
+    {
+      "solid_id": 4,
+      "before": 8492106.360674806,
+      "after": 8492106.361123433
+    },
+    {
+      "solid_id": 5,
+      "before": 8492106.364852557,
+      "after": 8492106.361124836
+    }
+  ],
+  "bounding_box_preserved": true,
+  "recognition_labels_modified": false,
+  "input_step": "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\aircraft_044_windows\\aircraft_044_windows_rivet_removed.step",
+  "output_step": "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\aircraft_044_windows\\surface_candidate.step",
+  "input_sha256": "a5d4093747a43f80bdef06815ca9772884e0a9162dc13e4c308617c6ca613919",
+  "predictions_sha256": "093f40c9651e6c926c565941c16eb9ea98d1cd2b82f8efc5d6447f5c85e9dcec",
+  "output_sha256": "940de1d6ccd6092e3f3d3846aea932bc7ac667825df857808551c5f4cc565896",
+  "exported_step_readback_valid": true
+}

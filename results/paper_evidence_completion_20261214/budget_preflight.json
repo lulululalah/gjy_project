@@ -1,0 +1,20 @@
+{
+  "local_patches": 2706,
+  "full_graphs": 75,
+  "batches_per_epoch": 54,
+  "updates_each": 10800,
+  "supervised_faces_per_epoch_each": 53439,
+  "initial_state_sha256": "3c621ced1451d6335d1e692c4f13dbc900630f50ce7a9a7cdf39fc5cc709689d",
+  "reference_initial_state_matches": true,
+  "local_target_counts": {
+    "min": 60,
+    "max": 1020,
+    "mean": 989.6111111111111
+  },
+  "full_target_counts": {
+    "min": 290,
+    "max": 4708,
+    "mean": 989.6111111111111
+  },
+  "epochs": 200
+}

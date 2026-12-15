@@ -1,0 +1,29 @@
+{
+  "stem": "AULIRA_2",
+  "command": [
+    "D:\\projects\\gjy_byproject\\work\\cosmetic_safety_fix_20261214\\build\\Release\\Detector.exe",
+    "--rebuild-embedded-window-hosts",
+    "D:\\projects\\gjy_byproject\\results\\cad_scope_safe_20261213\\cad\\AULIRA_2\\AULIRA_2_rivet_removed.step",
+    "D:\\projects\\gjy_byproject\\results\\cad_scope_safe_20261213\\cad\\AULIRA_2\\surface_candidates.csv",
+    "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cases\\AULIRA_2\\corrected.step",
+    "aulira"
+  ],
+  "returncode": 0,
+  "seconds": 7.0128321000083815,
+  "detector_sha256": "7f9d5f6fc34a87ea94be882873edfe3838d758d679e1c5743c967cc44a60a34a",
+  "source": "results\\cad_scope_safe_20261213\\cad\\AULIRA_2\\AULIRA_2_rivet_removed.step",
+  "predictions": "results\\cad_scope_safe_20261213\\cad\\AULIRA_2\\surface_candidates.csv",
+  "source_sha256": "6a23a7481e53f5d679bae3b8be6121dc9d1bbdaf6c64a7065fd63f1fed890c9f",
+  "predictions_sha256": "b1db879e186f227de428530245fc19de3bb787e6318e51a952f8af7600aa3bcf",
+  "faces_before": 318,
+  "faces_after": 218,
+  "valid": true,
+  "free_edges_before": 0,
+  "free_edges_after": 0,
+  "remaining_selected_face_ids": [
+    94
+  ],
+  "relative_closed_volume_change": 0.0009736249155326053,
+  "output": "results\\cosmetic_safety_fix_20261214\\cases\\AULIRA_2\\corrected.step",
+  "output_sha256": "34950643cd849542de9626de8137657443024865d8e7ee5d4d6481cb5b2d588c"
+}

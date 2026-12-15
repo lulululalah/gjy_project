@@ -1,0 +1,70 @@
+{
+  "model_name": "aircraft_036_windows.step",
+  "model_id": "gnn_local_no_geometry_skip_train75_test25_seed123_20261211",
+  "protocol_id": "raw-three-class-cad-v9-cosmetic-step-validated",
+  "checkpoint_sha256": "a7f9cff8067646fc8ec603061b1af923fa6c2cee178c3ae374104957d3cabd08",
+  "original": {
+    "path": "data\\plane_model\\after_two\\aircraft_036_windows.step",
+    "sha256": "ca42137d9cca28132048c0da401ac131486564096ea3c3ecd67bc876243516b7",
+    "faces": 1044,
+    "edges": 3054
+  },
+  "original_predictions_sha256": "95209dfeca3ec202f1b8e165ed439b3780c7a4327b39d2a0a3e62b131634ef7d",
+  "rivet_candidates": 52,
+  "original_surface_candidates": 16,
+  "route": "generic",
+  "reconstruction_profile": "generic",
+  "prediction_policy": "softmax argmax only",
+  "detector_sha256": "5ed5651943dba015be48a9c2fd841e1253261e7306e267b84ab7ebb9cccbd3cf",
+  "operations": [
+    {
+      "command": [
+        "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+        "-B",
+        "D:\\projects\\gjy_byproject\\python\\main.py",
+        "remove-surface-partitions",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\aircraft_036_windows\\aircraft_036_windows_rivet_removed.step",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\aircraft_036_windows\\surface_candidates.csv",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\aircraft_036_windows\\surface_candidate.step",
+        "--allow-partial",
+        "--record",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\aircraft_036_windows\\partition_removal.json"
+      ],
+      "returncode": 0,
+      "seconds": 96.6825955999957,
+      "log": "results\\cosmetic_safety_fix_20261214\\cad\\aircraft_036_windows\\surface_partition.log",
+      "timeout_seconds": 180
+    }
+  ],
+  "remaining_selected_rivet_faces": 0,
+  "rivet_outcome": "complete",
+  "rivet_validation": "results\\cad_scope_safe_20261213\\cad\\aircraft_036_windows\\rivet_validation.json",
+  "rivet_endpoint": {
+    "path": "results\\cosmetic_safety_fix_20261214\\cad\\aircraft_036_windows\\aircraft_036_windows_rivet_removed.step",
+    "sha256": "f438d53b187bdb411b1795e492acea998db768f91eefb213995d24792bbfcb05",
+    "faces": 992,
+    "edges": 2934
+  },
+  "intermediate_predictions_sha256": "76c197edc8dd637d02f86952b700ca37a2838a255afc73aa69d394c7e2acc2a8",
+  "intermediate_features_sha256": "a3fccfef69b5bbd1da9a7f771d586837a1c59636789fb4bcc402038bfb4853a0",
+  "surface_candidates": 16,
+  "operator_candidates": 16,
+  "operator_predictions_sha256": "76c197edc8dd637d02f86952b700ca37a2838a255afc73aa69d394c7e2acc2a8",
+  "surface_operation_succeeded": true,
+  "final": {
+    "path": "results\\cosmetic_safety_fix_20261214\\cad\\aircraft_036_windows\\final.step",
+    "sha256": "0d6f61369c671e789cea1a0b5ecf8a3f859435f1c79a4c172cfeb50b619e131f",
+    "faces": 976,
+    "edges": 2296
+  },
+  "complete": true,
+  "stage_one_reused_from": "results\\cad_scope_safe_20261213\\cad\\aircraft_036_windows\\record.json",
+  "stage_one_record_sha256": "079b8657f560c3e2ed414c9b42109be708d1fbcf1d125d91428d087d94095098",
+  "replay_scope": "Stage II only; frozen classifier and independently validated Stage-I endpoint unchanged",
+  "surface_validation": "results\\cosmetic_safety_fix_20261214\\cad\\aircraft_036_windows\\surface_validation.json",
+  "equivalent_operator_reuse": {
+    "executed_detector_sha256": "7f9d5f6fc34a87ea94be882873edfe3838d758d679e1c5743c967cc44a60a34a",
+    "unchanged_operator_source_prefix_sha256": "7143dbe626c5aaa38ddfc307bee40dadd3bb0348ee2695a1fc3843d309d203fc",
+    "note": "Only embedded-window reconstruction changed; these non-embedded operations are byte-identical in source. Existing stronger STEP checks remain satisfied."
+  }
+}

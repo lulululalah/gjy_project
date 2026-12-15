@@ -1,0 +1,161 @@
+{
+  "pairs": 22,
+  "passed": 22,
+  "cases": [
+    {
+      "id": "014",
+      "valid": true,
+      "free_edges_before": 0,
+      "free_edges_after": 0,
+      "accepted": true
+    },
+    {
+      "id": "027",
+      "valid": true,
+      "free_edges_before": 24,
+      "free_edges_after": 24,
+      "accepted": true
+    },
+    {
+      "id": "028",
+      "valid": true,
+      "free_edges_before": 20,
+      "free_edges_after": 20,
+      "accepted": true
+    },
+    {
+      "id": "029",
+      "valid": true,
+      "free_edges_before": 0,
+      "free_edges_after": 0,
+      "accepted": true
+    },
+    {
+      "id": "030",
+      "valid": true,
+      "free_edges_before": 8,
+      "free_edges_after": 8,
+      "accepted": true
+    },
+    {
+      "id": "031",
+      "valid": true,
+      "free_edges_before": 24,
+      "free_edges_after": 24,
+      "accepted": true
+    },
+    {
+      "id": "036",
+      "valid": true,
+      "free_edges_before": 220,
+      "free_edges_after": 220,
+      "accepted": true
+    },
+    {
+      "id": "039",
+      "valid": true,
+      "free_edges_before": 8,
+      "free_edges_after": 8,
+      "accepted": true
+    },
+    {
+      "id": "042",
+      "valid": true,
+      "free_edges_before": 16,
+      "free_edges_after": 16,
+      "accepted": true
+    },
+    {
+      "id": "044",
+      "valid": true,
+      "free_edges_before": 0,
+      "free_edges_after": 0,
+      "accepted": true
+    },
+    {
+      "id": "046",
+      "valid": true,
+      "free_edges_before": 8,
+      "free_edges_after": 8,
+      "accepted": true
+    },
+    {
+      "id": "048",
+      "valid": true,
+      "free_edges_before": 20,
+      "free_edges_after": 20,
+      "accepted": true
+    },
+    {
+      "id": "052",
+      "valid": true,
+      "free_edges_before": 0,
+      "free_edges_after": 0,
+      "accepted": true
+    },
+    {
+      "id": "057",
+      "valid": true,
+      "free_edges_before": 12,
+      "free_edges_after": 12,
+      "accepted": true
+    },
+    {
+      "id": "059",
+      "valid": true,
+      "free_edges_before": 0,
+      "free_edges_after": 0,
+      "accepted": true
+    },
+    {
+      "id": "064",
+      "valid": true,
+      "free_edges_before": 0,
+      "free_edges_after": 0,
+      "accepted": true
+    },
+    {
+      "id": "069",
+      "valid": true,
+      "free_edges_before": 0,
+      "free_edges_after": 0,
+      "accepted": true
+    },
+    {
+      "id": "075",
+      "valid": true,
+      "free_edges_before": 0,
+      "free_edges_after": 0,
+      "accepted": true
+    },
+    {
+      "id": "076",
+      "valid": true,
+      "free_edges_before": 0,
+      "free_edges_after": 0,
+      "accepted": true
+    },
+    {
+      "id": "083",
+      "valid": true,
+      "free_edges_before": 0,
+      "free_edges_after": 0,
+      "accepted": true
+    },
+    {
+      "id": "095",
+      "valid": true,
+      "free_edges_before": 503,
+      "free_edges_after": 503,
+      "accepted": true
+    },
+    {
+      "id": "094",
+      "valid": true,
+      "free_edges_before": 0,
+      "free_edges_after": 0,
+      "simplified_step_sha256": "01b7e8541e36c049fee12c46e52daa47134ed5ac48b0fcf77f721f95ce83dc62",
+      "accepted": true
+    }
+  ]
+}

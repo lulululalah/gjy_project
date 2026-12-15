@@ -1,0 +1,131 @@
+{
+  "case": {
+    "id": "046",
+    "name": "Lockheed L-1011",
+    "source": "data\\plane_model\\after_two\\aircraft_046_windows.step",
+    "source_sha256": "60cae5323fa686a8f1e0371c4bc94a0fe86bdd9f84b7f56afed4b01674563fa8",
+    "output": "results\\current_model\\cad\\aircraft_046_windows\\final.step",
+    "output_sha256": "807c2e35b30c4398efedcfdce79577b687d9e64ea2b4114808760d265e49dfa3",
+    "faces": [
+      294,
+      214
+    ],
+    "cosmetic_target_faces": 80,
+    "remaining_target_faces": [],
+    "solids": [
+      14,
+      14
+    ],
+    "valid": true,
+    "closed_volume_relative_change": 4.40324917294199e-10,
+    "unchanged_native_faces_reported": 212,
+    "mesh": {
+      "original": {
+        "triangles": 107332,
+        "nodes": 53706,
+        "json_sha256": "bcb385a046ba4c49a05ed7e3aa11d12e4d4999a0683b027134c0d9d6253f666b",
+        "npz_sha256": "ad100e690666f7efa753952b42f61f1b7597b1651507f3803d6f0cb88cbadf6d"
+      },
+      "simplified": {
+        "triangles": 99192,
+        "nodes": 49636,
+        "json_sha256": "a1dd20d92fbe3a61ab50ae1314a90b8faba48e35a2e342aaf4afb27be0369968",
+        "npz_sha256": "e968c0308e2a0e68f0e5576bb5769a3aff22f856a683427ab4bb739c0bb7c624"
+      }
+    }
+  },
+  "cameras": {
+    "overview": {
+      "center": [
+        12416.906038889996,
+        0.0,
+        1971.8318620892355
+      ],
+      "projection": [
+        0.45,
+        -0.95,
+        0.65
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 24222.738621716555
+    },
+    "detail": {
+      "center": [
+        11447.46250133,
+        1272.0666082905,
+        476.006647679995
+      ],
+      "projection": [
+        -0.0,
+        0.941742669739426,
+        0.3363342741857549
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": 2310.32989189604
+    }
+  },
+  "common_overview_crop": [
+    435,
+    373,
+    1421,
+    826
+  ],
+  "paired_camera_and_scale_identical": true,
+  "mesh_data_regenerated": false,
+  "assets": [
+    {
+      "path": "figures/l1011_mesh_comparison_20261213/046_after_cad_detail.png",
+      "sha256": "9d022f7e0e90402787167b8c4ab47ee5567ebe523c2548c555d3666c1f8d2280",
+      "raw_sha256": "9d022f7e0e90402787167b8c4ab47ee5567ebe523c2548c555d3666c1f8d2280"
+    },
+    {
+      "path": "figures/l1011_mesh_comparison_20261213/046_after_cad_overview.png",
+      "sha256": "e2c66274670bdd2bf49f1f66d4d8555a3c3a357fe1b9a87e41da2c65e888367e",
+      "raw_sha256": "8216f3fca8a0fd95952be803b6d701bbb024f217376848f3237c410c8ef129c9"
+    },
+    {
+      "path": "figures/l1011_mesh_comparison_20261213/046_after_mesh_detail.png",
+      "sha256": "86c4f0e0a9fb811faf39696f8e39ae8f9b8335160ca28979ebf372c3d170b7ec",
+      "raw_sha256": "a5afb560d4e53e5173a36dafaed3e8d23b6480d033a150c4e6034d3cf246ccf9",
+      "native_render_sha256": "86c4f0e0a9fb811faf39696f8e39ae8f9b8335160ca28979ebf372c3d170b7ec",
+      "edge_width": 1.8
+    },
+    {
+      "path": "figures/l1011_mesh_comparison_20261213/046_after_mesh_overview.png",
+      "sha256": "5073077825b12b6f23ebc3559acb236d25c901a0af92956adb76d4af1f8ee397",
+      "raw_sha256": "b4df0382796402b61a669ba968c712d5c8daf3d2575f19035b921cc880d33ede"
+    },
+    {
+      "path": "figures/l1011_mesh_comparison_20261213/046_before_cad_detail.png",
+      "sha256": "e1281e8040d0914bd775fab4756522fa0b90747bd6c2f697e8cf1adf378b963a",
+      "raw_sha256": "e1281e8040d0914bd775fab4756522fa0b90747bd6c2f697e8cf1adf378b963a"
+    },
+    {
+      "path": "figures/l1011_mesh_comparison_20261213/046_before_cad_overview.png",
+      "sha256": "e7bf13d4554f07ba1c2c6e470327334c93e2a2ccb0b144056380a4bf3f0e51a7",
+      "raw_sha256": "bcb8d4b3f35033b0dc23802f829810d0d605b0dbc4588b1291a1c5a2acd3dd0c"
+    },
+    {
+      "path": "figures/l1011_mesh_comparison_20261213/046_before_mesh_detail.png",
+      "sha256": "b653c71e68f1949fb529a808a79d9a12665a7952f3756d1d25883af80e04225d",
+      "raw_sha256": "68a0197111a245d205fca0aee047c899db55fd40e6830e2830e35c9f582a215f",
+      "native_render_sha256": "b653c71e68f1949fb529a808a79d9a12665a7952f3756d1d25883af80e04225d",
+      "edge_width": 1.8
+    },
+    {
+      "path": "figures/l1011_mesh_comparison_20261213/046_before_mesh_overview.png",
+      "sha256": "a54d5a60ac9d57495b1037f615b451e46427f71a63f65f78012a43828c740ed3",
+      "raw_sha256": "08365f52cafdad584d03e0aaf57ae6d2276aaea256052f4d2d545b04b6394eda"
+    }
+  ],
+  "note": "Existing frozen CAD and Gmsh mesh endpoints. Overview crops remove only a common white border; local details are native unedited renders.",
+  "local_mesh_edge_width": 1.8
+}

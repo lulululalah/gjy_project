@@ -1,0 +1,88 @@
+{
+  "model_name": "1_wing_rivets_decals.step",
+  "model_id": "gnn_local_no_geometry_skip_train75_test25_seed123_20261211",
+  "protocol_id": "annotated-input-raw-three-class-cad-v9-cosmetic-step-validated",
+  "checkpoint_sha256": "a7f9cff8067646fc8ec603061b1af923fa6c2cee178c3ae374104957d3cabd08",
+  "original": {
+    "path": "data\\plane_model\\after_two\\1_wing_rivets_decals.step",
+    "sha256": "825bf8e6ed5bb82a3de5c71265ea7cf78df151e0dbffee663fc067909b196fba",
+    "faces": 9220,
+    "edges": 22382
+  },
+  "original_predictions_sha256": "f11fc63fb1fdb60f25fe18c83c8e4da3a9eee54c365216831e63df163820c41b",
+  "rivet_candidates": 26,
+  "original_surface_candidates": 8,
+  "route": "generic",
+  "reconstruction_profile": "generic",
+  "prediction_policy": "Ground truth from test.csv, then one-to-one STEP transfer. No network inference.",
+  "detector_sha256": "5ed5651943dba015be48a9c2fd841e1253261e7306e267b84ab7ebb9cccbd3cf",
+  "operations": [
+    {
+      "returncode": 0,
+      "seconds": 67.25828690000344,
+      "command": [
+        "D:\\projects\\gjy_byproject\\build\\Release\\Detector.exe",
+        "--remove-predicted-rivets",
+        "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\1_wing_rivets_decals.step",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\1\\original.pred.csv",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\1\\1_rivet_removed.step"
+      ],
+      "log": "results\\controls_20261215\\cad\\1\\rivet.log"
+    },
+    {
+      "returncode": 0,
+      "seconds": 98.13042389997281,
+      "command": [
+        "D:\\projects\\gjy_byproject\\build\\Release\\Detector.exe",
+        "--predict",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\1\\1_rivet_removed.step",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\1\\intermediate_features.csv"
+      ],
+      "log": "results\\controls_20261215\\cad\\1\\export.log"
+    },
+    {
+      "returncode": 0,
+      "seconds": 208.97731420001946,
+      "command": [
+        "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+        "D:\\projects\\gjy_byproject\\python\\main.py",
+        "remove-surface-partitions",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\1\\1_rivet_removed.step",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\1\\surface_candidates.csv",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\1\\surface_candidate.step",
+        "--allow-partial",
+        "--record",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\1\\partition_removal.json"
+      ],
+      "log": "results\\controls_20261215\\cad\\1\\surface_partition.log"
+    }
+  ],
+  "label_source_sha256": "35830dff9d55be4d649c45efe10af69f1d5a78d2c9d4d7b7bba1a020a3cd72bf",
+  "remaining_selected_rivet_faces": 26,
+  "rivet_outcome": "rolled_back",
+  "rivet_validation": "results\\controls_20261215\\cad\\1\\rivet_validation.json",
+  "candidate_remaining_selected_rivet_faces": 0,
+  "rivet_failure": true,
+  "rivet_rollback_reason": "STEP endpoint failed geometry/scope validation",
+  "rivet_endpoint": {
+    "path": "results\\controls_20261215\\cad\\1\\1_rivet_removed.step",
+    "sha256": "825bf8e6ed5bb82a3de5c71265ea7cf78df151e0dbffee663fc067909b196fba",
+    "faces": 9220,
+    "edges": 22382
+  },
+  "intermediate_predictions_sha256": "32690a8f56ab5e6d8d0364b941d61a19081880b5e9cb8b86c6b84061afcf5baa",
+  "intermediate_features_sha256": "fa36f01504cb990a53404d4e76f0a997647ef2dd15e602170b3f3c7630c78932",
+  "surface_candidates": 8,
+  "operator_candidates": 8,
+  "operator_predictions_sha256": "32690a8f56ab5e6d8d0364b941d61a19081880b5e9cb8b86c6b84061afcf5baa",
+  "surface_validation": "results\\controls_20261215\\cad\\1\\surface_validation.json",
+  "surface_rollback_reason": "STEP endpoint failed cosmetic geometry/scope validation",
+  "surface_operation_succeeded": false,
+  "final": {
+    "path": "results\\controls_20261215\\cad\\1\\final.step",
+    "sha256": "825bf8e6ed5bb82a3de5c71265ea7cf78df151e0dbffee663fc067909b196fba",
+    "faces": 9220,
+    "edges": 22382
+  },
+  "complete": true
+}

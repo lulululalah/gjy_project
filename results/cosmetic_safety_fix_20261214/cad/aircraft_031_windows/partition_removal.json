@@ -1,0 +1,73 @@
+{
+  "method": "same-support skin partition reconstruction",
+  "selected_face_ids": [
+    51,
+    52,
+    53,
+    55,
+    56,
+    57,
+    58,
+    60
+  ],
+  "removed_face_ids": [
+    51,
+    52,
+    53,
+    55,
+    56,
+    57,
+    58,
+    60
+  ],
+  "retained_selected_face_ids": [],
+  "additional_coincident_partitions": [],
+  "hosts": [
+    {
+      "host_face_id": 54,
+      "merged_patch_ids": [
+        51,
+        52,
+        53,
+        55
+      ],
+      "maximum_support_distance": 3.028379486447044e-12,
+      "area_before": 397482.9694857616,
+      "area_after": 397482.9701147625
+    },
+    {
+      "host_face_id": 59,
+      "merged_patch_ids": [
+        56,
+        57,
+        58,
+        60
+      ],
+      "maximum_support_distance": 3.085555862406202e-12,
+      "area_before": 397482.96951527003,
+      "area_after": 397482.9701147848
+    }
+  ],
+  "support_tolerance": 3.6533539074389895e-05,
+  "faces_before": 166,
+  "faces_after": 158,
+  "relative_integral_tolerance": 2e-05,
+  "ordinary_brep_valid": true,
+  "untouched_native_faces_preserved": 156,
+  "solid_count_preserved": 12,
+  "closed_solid_volumes": [
+    {
+      "solid_id": 3,
+      "before": 133426411.8365357,
+      "after": 133426411.77879958
+    }
+  ],
+  "bounding_box_preserved": true,
+  "recognition_labels_modified": false,
+  "input_step": "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\aircraft_031_windows\\aircraft_031_windows_rivet_removed.step",
+  "output_step": "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\aircraft_031_windows\\surface_candidate.step",
+  "input_sha256": "59a2614993cac703662fa1d49c8adb591f8a08b8fcc1bc6e72d2d77a02ca7227",
+  "predictions_sha256": "0930b7385d1e0d4fbbc77e6fc2903b1696a60bdd91bb56e2ecad3c08bef75911",
+  "output_sha256": "3c4f2b8402d914b0ec39321db80bce52a118be5cabcf42ee3d6386d23eb06aef",
+  "exported_step_readback_valid": true
+}

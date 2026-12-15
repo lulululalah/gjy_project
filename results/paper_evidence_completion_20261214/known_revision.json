@@ -1,0 +1,12 @@
+{
+  "main_tex_sha256": "6607f9a8d196702b0d792c687fd2f752c754c7c7750d5b45d21af52621011075",
+  "candidate_sha256": "49f005f47a04b69bc58f549dd9fb04a4b8438ba4316b0e64cea3fa9acd8fd27b",
+  "reference_metrics_preserved": true,
+  "changed": [
+    "Table4 and5 common rivet scores, paired-class FP and cluster intervals",
+    "current Stage-II evidence",
+    "training-development disclosure"
+  ],
+  "published": false,
+  "training_and_mesh_followups_still_running": true
+}

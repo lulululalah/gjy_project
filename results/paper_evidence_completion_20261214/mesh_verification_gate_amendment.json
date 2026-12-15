@@ -1,0 +1,12 @@
+{
+  "created_unix": 1797225601.8386505,
+  "stopped_owned_waiter_pid": 38944,
+  "prior_status": {
+    "status": "WAITING_FOR_OTHER_RESEARCH",
+    "gpu": "RUNNING",
+    "geometry": "RUNNING"
+  },
+  "reason": "Perform all recognition and native geometry aggregation before timing; avoid known CPU verification load during mesh workers.",
+  "controls_unchanged": true,
+  "mesh_workers_started": 0
+}

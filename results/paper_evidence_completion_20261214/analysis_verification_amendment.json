@@ -1,0 +1,8 @@
+{
+  "created_unix": 1797225799.6465828,
+  "prior_analysis_policy_sha256": "122a091ffd2d3b4367666910c7c47c3aca4261322ac89522c11a6762b8610ee7",
+  "changed_script": "aggregate_recognition.py",
+  "new_sha256": "2ce6cca8296ccbbedfa3289e8cf57bbf1628f56eaf16ddf66521d69c0163238c",
+  "reason": "Report actual executed job from run_spec rather than superseded original full-graph epoch proposal; independently recreate fresh initial weights and training-only class weights. Cache identical partition fits to reduce verification work. Statistical estimands and all training are unchanged.",
+  "mesh_workers_started": 0
+}

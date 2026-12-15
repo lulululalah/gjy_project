@@ -1,0 +1,79 @@
+{
+  "model_name": "27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.step",
+  "model_id": "gnn_local_no_geometry_skip_train75_test25_seed123_20261211",
+  "protocol_id": "annotated-input-raw-three-class-cad-v9-cosmetic-step-validated",
+  "checkpoint_sha256": "a7f9cff8067646fc8ec603061b1af923fa6c2cee178c3ae374104957d3cabd08",
+  "original": {
+    "path": "data\\plane_model\\after_two\\27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.step",
+    "sha256": "074d09a8d2ead427d0051020baf12a3150ab7db740cd618be4809b589ae11b23",
+    "faces": 287,
+    "edges": 1029
+  },
+  "original_predictions_sha256": "8b70c98bca9d02386556fdcae572463be36c85ec90f73ed46014a931e9249d60",
+  "rivet_candidates": 26,
+  "original_surface_candidates": 119,
+  "route": "split",
+  "reconstruction_profile": "generic",
+  "prediction_policy": "Ground truth from test.csv, then one-to-one STEP transfer. No network inference.",
+  "detector_sha256": "5ed5651943dba015be48a9c2fd841e1253261e7306e267b84ab7ebb9cccbd3cf",
+  "operations": [
+    {
+      "returncode": 0,
+      "seconds": 16.34507580002537,
+      "command": [
+        "D:\\projects\\gjy_byproject\\build\\Release\\Detector.exe",
+        "--remove-predicted-rivets",
+        "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.step",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\27-_DC-10_SolidWorks_stp_igs_DC_10\\original.pred.csv",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\27-_DC-10_SolidWorks_stp_igs_DC_10\\27-_DC-10_SolidWorks_stp_igs_DC_10_rivet_removed.step"
+      ],
+      "log": "results\\controls_20261215\\cad\\27-_DC-10_SolidWorks_stp_igs_DC_10\\rivet.log"
+    },
+    {
+      "returncode": 0,
+      "seconds": 29.42252790002385,
+      "command": [
+        "D:\\projects\\gjy_byproject\\build\\Release\\Detector.exe",
+        "--predict",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\27-_DC-10_SolidWorks_stp_igs_DC_10\\27-_DC-10_SolidWorks_stp_igs_DC_10_rivet_removed.step",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\27-_DC-10_SolidWorks_stp_igs_DC_10\\intermediate_features.csv"
+      ],
+      "log": "results\\controls_20261215\\cad\\27-_DC-10_SolidWorks_stp_igs_DC_10\\export.log"
+    },
+    {
+      "returncode": 1,
+      "seconds": 146.98500330001116,
+      "command": [
+        "D:\\projects\\gjy_byproject\\build\\Release\\Detector.exe",
+        "--rebuild-split-window-skins",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\27-_DC-10_SolidWorks_stp_igs_DC_10\\27-_DC-10_SolidWorks_stp_igs_DC_10_rivet_removed.step",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\27-_DC-10_SolidWorks_stp_igs_DC_10\\surface_candidates.csv",
+        "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\27-_DC-10_SolidWorks_stp_igs_DC_10\\surface_candidate.step"
+      ],
+      "log": "results\\controls_20261215\\cad\\27-_DC-10_SolidWorks_stp_igs_DC_10\\surface.log"
+    }
+  ],
+  "label_source_sha256": "35830dff9d55be4d649c45efe10af69f1d5a78d2c9d4d7b7bba1a020a3cd72bf",
+  "remaining_selected_rivet_faces": 0,
+  "rivet_outcome": "complete",
+  "rivet_validation": "results\\controls_20261215\\cad\\27-_DC-10_SolidWorks_stp_igs_DC_10\\rivet_validation.json",
+  "rivet_endpoint": {
+    "path": "results\\controls_20261215\\cad\\27-_DC-10_SolidWorks_stp_igs_DC_10\\27-_DC-10_SolidWorks_stp_igs_DC_10_rivet_removed.step",
+    "sha256": "aa301f689662ed9b8c2396e78a0ccccb5666106f2585ec0d76ba35adbfebfb23",
+    "faces": 261,
+    "edges": 969
+  },
+  "intermediate_predictions_sha256": "724b3702b425122e0a73b9bf7a6039e0aedcd79dfb7c9fbc8af2e00fcd1d5796",
+  "intermediate_features_sha256": "7bb7997f009e216629e1ffeaa41493047fe311d6bd3efbaed85c1614c27a52fc",
+  "surface_candidates": 119,
+  "operator_candidates": 119,
+  "operator_predictions_sha256": "724b3702b425122e0a73b9bf7a6039e0aedcd79dfb7c9fbc8af2e00fcd1d5796",
+  "surface_operation_succeeded": false,
+  "final": {
+    "path": "results\\controls_20261215\\cad\\27-_DC-10_SolidWorks_stp_igs_DC_10\\final.step",
+    "sha256": "aa301f689662ed9b8c2396e78a0ccccb5666106f2585ec0d76ba35adbfebfb23",
+    "faces": 261,
+    "edges": 969
+  },
+  "complete": true
+}

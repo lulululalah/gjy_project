@@ -1,0 +1,102 @@
+{
+  "method": "same-support skin partition reconstruction",
+  "selected_face_ids": [
+    461,
+    462,
+    463,
+    464,
+    465,
+    466,
+    467,
+    469,
+    475,
+    476,
+    477,
+    478,
+    479,
+    480,
+    481,
+    483
+  ],
+  "removed_face_ids": [
+    461,
+    462,
+    463,
+    464,
+    465,
+    466,
+    467,
+    469,
+    475,
+    476,
+    477,
+    478,
+    479,
+    480,
+    481,
+    483
+  ],
+  "retained_selected_face_ids": [],
+  "additional_coincident_partitions": [],
+  "hosts": [
+    {
+      "host_face_id": 468,
+      "merged_patch_ids": [
+        461,
+        462,
+        463,
+        464,
+        465,
+        466,
+        467,
+        469
+      ],
+      "maximum_support_distance": 3.655699217873354e-12,
+      "area_before": 1268780.4807599112,
+      "area_after": 1268780.4807598777
+    },
+    {
+      "host_face_id": 482,
+      "merged_patch_ids": [
+        475,
+        476,
+        477,
+        478,
+        479,
+        480,
+        481,
+        483
+      ],
+      "maximum_support_distance": 4.273475981156594e-12,
+      "area_before": 1268780.480759384,
+      "area_after": 1268780.480759875
+    }
+  ],
+  "support_tolerance": 9.764602496998663e-05,
+  "faces_before": 992,
+  "faces_after": 976,
+  "relative_integral_tolerance": 2e-05,
+  "ordinary_brep_valid": true,
+  "untouched_native_faces_preserved": 974,
+  "solid_count_preserved": 67,
+  "closed_solid_volumes": [
+    {
+      "solid_id": 16,
+      "before": 60445064.92237313,
+      "after": 60445064.92235793
+    },
+    {
+      "solid_id": 17,
+      "before": 60445064.92235387,
+      "after": 60445064.92235632
+    }
+  ],
+  "bounding_box_preserved": true,
+  "recognition_labels_modified": false,
+  "input_step": "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\aircraft_036_windows\\aircraft_036_windows_rivet_removed.step",
+  "output_step": "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\aircraft_036_windows\\surface_candidate.step",
+  "input_sha256": "f438d53b187bdb411b1795e492acea998db768f91eefb213995d24792bbfcb05",
+  "predictions_sha256": "76c197edc8dd637d02f86952b700ca37a2838a255afc73aa69d394c7e2acc2a8",
+  "output_sha256": "0d6f61369c671e789cea1a0b5ecf8a3f859435f1c79a4c172cfeb50b619e131f",
+  "exported_step_readback_valid": true
+}

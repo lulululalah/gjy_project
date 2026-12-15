@@ -1,0 +1,26 @@
+model_name,original,pred_rivet_n,pred_rivet,pred_remaining,pred_intermediate,pred_cosmetic_n,pred_cosmetic,pred_final,pred_reduced,gt_rivet_n,gt_rivet,gt_remaining,gt_intermediate,gt_cosmetic_n,gt_cosmetic,gt_final,gt_reduced,same_rivet_ids,same_intermediate_data,same_final_data,record_sha256
+aircraft_014_windows.step,124,52,complete,0,72,6,accepted,66,1,52,complete,0,72,6,accepted,66,1,True,True,True,9f73ff0ecd464ca791b278b41fe8a9c441d6cc2b3db54b57598badcc3e2f1fb7
+aircraft_042_windows.step,182,52,complete,0,130,0,none,130,1,52,complete,0,130,10,accepted,120,1,True,True,False,8200d93ad3d90f7b70d4f5d8ee16aac511cd0d796debb0b862e2fc4853fe0d3d
+aircraft_031_windows.step,218,52,complete,0,166,8,accepted,158,1,52,complete,0,166,8,accepted,158,1,True,True,True,538b3ce9ac8dfa3b1d5234a41447384e1682543a69a05cc4f647fb96e03a35ed
+aircraft_019_windows.step,326,52,complete,0,274,16,accepted,258,1,52,complete,0,274,16,accepted,258,1,True,True,True,31c298d14f7d0414a3942e11bf781408e95925faf0bbeecda918535ac5bd1a2b
+aircraft_075_windows.step,430,52,complete,0,378,0,none,378,1,52,complete,0,378,6,rejected,378,1,True,True,True,b0f555196e69d43e1e783474cbc89e7d6eb98851098ef248707c6bbca80b56ca
+aircraft_027_windows.step,752,52,complete,0,700,20,accepted,680,1,52,complete,0,700,20,accepted,680,1,True,True,True,1c48b746a83459a131becb6a8a98574203d530435dddc098165f1ac98180c81c
+1_wing_rivets_decals.step,9220,26,rolled_back,26,9220,6,rejected,9220,0,26,rolled_back,26,9220,8,rejected,9220,0,True,True,True,8c2de2004757d70eb42a6abef30c6d7394e559b63fe93658cbd141791e188f87
+aircraft_044_windows.step,126,52,complete,0,74,10,accepted,64,1,52,complete,0,74,10,accepted,64,1,True,True,True,df7102a6518004c92b71a2174362a299908a810916d71dc292855812bc58fd7e
+aircraft_064_windows.step,186,52,complete,0,134,10,accepted,124,1,52,complete,0,134,10,accepted,124,1,True,True,True,30c2629aace6ca5ce60505a78e234211a401cbae90f673dabeded3279c3b1dfa
+aircraft_052_windows.step,244,52,complete,0,192,0,none,192,1,52,complete,0,192,0,none,192,1,True,True,True,7b412084baaaa367496f32b3b8980c030a3b790ae289e203aabcbd8fe63208d4
+aircraft_095_b787.step,341,0,no_candidates,0,341,88,accepted,261,1,0,no_candidates,0,341,80,accepted,261,1,True,True,True,cf67e5913ebd1a588650f928a171bbb066baa473c165a6c61b48967f693ff055
+aircraft_030_windows.step,436,52,complete,0,384,64,accepted,320,1,52,complete,0,384,64,accepted,320,1,True,True,True,80e198a4e873ab418e90f7d5ddf3aa2d1500ecb8fb7dd3de1f5dfdb22c5f450c
+aircraft_036_windows.step,1044,52,complete,0,992,16,accepted,976,1,52,complete,0,992,16,accepted,976,1,True,True,True,61bfdb9a7c5997b6b366ec3658dbc68b1c8100f37cbc96aa66ffb4183a550111
+aircraft_048_windows.step,148,52,complete,0,96,0,none,96,1,52,complete,0,96,0,none,96,1,True,True,True,a9dc521e78e565629e387d488ff1d6acaa1b9c17734fda3627fb771faadd78dd
+aircraft_028_windows.step,192,52,complete,0,140,20,accepted,120,1,52,complete,0,140,20,accepted,120,1,True,True,True,a2e64f949f3f0deeee8d88cac3530b39350bd624df884e82160567cdf5ed3ab6
+27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.step,287,26,complete,0,261,87,rejected,261,1,26,complete,0,261,119,rejected,261,1,True,True,True,8dbc9820aceae19ef2df78b18a2b1eeeb0ad4b4677cf3e4898ff70fb8c607c24
+aircraft_039_windows.step,366,52,complete,0,314,36,accepted,278,1,52,complete,0,314,36,accepted,278,1,True,True,True,022cabb9685acf74d432e6b088e5c50040f8d420e8bcd8c1b9348c114d1e0fe1
+aircraft_069_windows.step,508,52,complete,0,456,6,accepted,450,1,52,complete,0,456,6,accepted,450,1,True,True,True,62aba4923365213ff3b405823a7737a77038b95c471acd2df962a8852915c4ac
+109-ww1-standart-e-1-aircraft CATIA STP_standart-e1_wing_rivets_decals.step,1244,26,partial,4,1222,0,none,1222,1,26,partial,4,1222,1,rejected,1222,1,True,True,True,7a623c57b6fafce55d0854acbea4ba498d76486bbd7d12896b42a165f5ea903d
+aircraft_059_windows.step,176,52,complete,0,124,6,accepted,118,1,52,complete,0,124,6,accepted,118,1,True,True,True,95c3df5d4fc017f2989e769703040207cba83737e426f434b02d53db897c992b
+aircraft_057_windows.step,194,52,complete,0,142,0,none,142,1,52,complete,0,142,0,none,142,1,True,True,True,3672ee0eb98943eb789e954cdecb69dfa79dbc0bfc005477d4c39319d4a80489
+aircraft_046_windows.step,294,52,complete,0,242,80,accepted,162,1,52,complete,0,242,80,accepted,162,1,True,True,True,ced3e8c26e61676dcf5d869e0bb75790a8236f113958579bf786a55ecf03254a
+AULIRA 2_wing_rivets.step,370,52,complete,0,318,101,accepted,138,1,52,complete,0,318,100,accepted,138,1,True,True,True,8ab11526e876c292e2374930a34494b84b25e538ce7e9f41a23c268acce42fa4
+aircraft_029_windows.step,510,52,complete,0,458,78,accepted,380,1,52,complete,0,458,80,accepted,378,1,True,True,False,015012726bafaf0d53292cdf917ef2732147210566aa8b47c584d81f7727c273
+245-A-10 fairchild republic stp igs_A-10_wing_rivets_decals.step,8502,56,rolled_back,56,8502,40,rejected,8502,0,52,rolled_back,52,8502,110,rejected,8502,0,False,True,True,384f5eefe4f6b84710155ca1817edcc87988a4264e63594d4987efda8e9ade72

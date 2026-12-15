@@ -1,0 +1,6 @@
+{
+  "created_unix": 1797226779.2572412,
+  "reason": "Require exact original-benchmark per-face prediction and truth reproduction for the ten newly trained fixed-split models when common-scope outputs are available, in addition to their confusion matrices. No statistical or training change.",
+  "script_sha256": "84f23609815f07cc8f0238ce70d418828ad0fe97f4a19722a39eecca536c843f",
+  "mesh_workers_started": 0
+}

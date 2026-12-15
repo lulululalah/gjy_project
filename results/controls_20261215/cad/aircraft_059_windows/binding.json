@@ -1,0 +1,14 @@
+{
+  "source": "66bc9a199db542d4f2eb446ad7d861f8121d7600dac84cd1544d26ecc3bf26cd",
+  "intermediate": "10a361283014c87296f867b0ac8ed6baebaa9f572dc5fead58b55580c3728850",
+  "mapped": {
+    "7": 7,
+    "8": 8,
+    "10": 10,
+    "11": 11,
+    "12": 12,
+    "14": 14
+  },
+  "reference_geometry_identical": true,
+  "classes": "cosmetic target versus other for Stage II"
+}

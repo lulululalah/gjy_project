@@ -1,0 +1,143 @@
+{
+  "status": "PASS",
+  "models": 17,
+  "records": [
+    {
+      "model": "nnconv_frozen",
+      "original_predictions_identical": true,
+      "compared_faces": 26420,
+      "previous_predictions": "model\\final_detection_model\\evaluation\\predictions.csv",
+      "previous_sha256": "fa8f97a8af9e6b5e6a6539c6b072e756a4c1c3ecb6e24713657b25cae963ac2f",
+      "current_sha256": "332c40ab85ec37d1f8224dd86b9e179b9ab53b815569255c5938058a317931ee"
+    },
+    {
+      "model": "mlp_46d",
+      "original_predictions_identical": true,
+      "compared_faces": 26420,
+      "previous_predictions": "work\\jcde_revision_20261213\\stage1_baselines\\predictions\\mlp_46d.csv",
+      "previous_sha256": "3313c76e68fdde934234850811ba667a6f9dad9c45a15f9108539a977389f429",
+      "current_sha256": "7b035750aa50d2ed1456dc8cc55e8f9cb82b337e328a1eac61a4cf128755cc1e"
+    },
+    {
+      "model": "graphsage_4l",
+      "original_predictions_identical": true,
+      "compared_faces": 26420,
+      "previous_predictions": "work\\jcde_revision_20261213\\stage1_baselines\\predictions\\graphsage_4l.csv",
+      "previous_sha256": "a79488087869ff1760029f5d156f80c58740063ad4921e12bf3ed3ed0a9ba96e",
+      "current_sha256": "a83e123efcc38e2423d8bb39ba74920005bc908c0ad6606caebd7619673654f5"
+    },
+    {
+      "model": "gcn_4l",
+      "original_predictions_identical": true,
+      "compared_faces": 26420,
+      "previous_predictions": "work\\jcde_revision_20261213\\stage1_baselines\\predictions\\gcn_4l.csv",
+      "previous_sha256": "cffa802ca296444dcc60886df424084176b651723776a168f1f201f32fc53152",
+      "current_sha256": "4e1a81c6e2f166c8fa1e7c5e89771cc3af5a92b15ea7dbf2a86021cc220bdbd2"
+    },
+    {
+      "model": "aagnet_adapted",
+      "original_predictions_identical": true,
+      "compared_faces": 26420,
+      "previous_predictions": "work\\jcde_revision_20261213\\stage1_baselines\\predictions\\aagnet_adapted.csv",
+      "previous_sha256": "137d6a5a467c2b524e1331e3ee14830cc1921f5770c4651507dc13bc57b678c4",
+      "current_sha256": "a5a0bce3a9b2fa6edf79a23c8dbbbee930ecd90481bdccbd4e25c73217c2a5a6"
+    },
+    {
+      "model": "gatv2_4l",
+      "original_predictions_identical": true,
+      "compared_faces": 26420,
+      "previous_predictions": "work\\jcde_revision_20261213\\stage1_baselines\\predictions\\gatv2_4l.csv",
+      "previous_sha256": "27a887017a7aeb86ea60fc9e0bd570ff626735a3aba4d7284189991dc1006b48",
+      "current_sha256": "808abe3b7ee891380a6eb640ae2068096b0339e968a68ae3149d7d2245dd7a08"
+    },
+    {
+      "model": "abl_full_graph",
+      "original_predictions_identical": true,
+      "compared_faces": 26420,
+      "previous_predictions": "work\\jcde_revision_20261213\\stage2_ablations\\predictions\\abl_full_graph.csv",
+      "previous_sha256": "1b321eb5030d9e3c26a1c843ad244ecfcb930af48eeae6d403eab8802bf1c63e",
+      "current_sha256": "b88f14edfaa8aa57c39e1f203f56fd88fa1ee4a5738b257731c88594cd09a5da"
+    },
+    {
+      "model": "abl_k2_layers",
+      "original_predictions_identical": true,
+      "compared_faces": 26420,
+      "previous_predictions": "work\\jcde_revision_20261213\\stage2_ablations\\predictions\\abl_k2_layers.csv",
+      "previous_sha256": "07cb67cc87cc87c4fdc08ff974a224385c4c1ac6f9c91a19f680ed658e4174ce",
+      "current_sha256": "aebd3bcc2ddabfc9f3bb963dfa16797a0d4bdad978d0f0dd858696f12f5345b1"
+    },
+    {
+      "model": "abl_k3_layers",
+      "original_predictions_identical": true,
+      "compared_faces": 26420,
+      "previous_predictions": "work\\jcde_revision_20261213\\stage2_ablations\\predictions\\abl_k3_layers.csv",
+      "previous_sha256": "d1606e9fb993bfa35c7368bff8ac3c80a3660027c415111aad5e58cee3ef14fd",
+      "current_sha256": "dfa18d5fe5fa01bae884b74ca1f8c1e06ac983aac8bf688f21b99c13374b52e7"
+    },
+    {
+      "model": "abl_with_edge_counts",
+      "original_predictions_identical": true,
+      "compared_faces": 26420,
+      "previous_predictions": "work\\jcde_revision_20261213\\stage2_ablations\\predictions\\abl_with_edge_counts.csv",
+      "previous_sha256": "9480ebe7b647099dad3957d0857a3cf1b4fd03151c1abe9af9cd8d25ce4ad159",
+      "current_sha256": "453118162a1c2e1c5f009c8a2488d9917533ba9ad7020c9272fa531ea199d546"
+    },
+    {
+      "model": "abl_no_edge_attrs",
+      "original_predictions_identical": true,
+      "compared_faces": 26420,
+      "previous_predictions": "work\\jcde_revision_20261213\\stage2_ablations\\predictions\\abl_no_edge_attrs.csv",
+      "previous_sha256": "0784cf2ee21899338e995eb3f18caed5fa1bd308a654031c4ab1b6986683bd97",
+      "current_sha256": "b6a314a79fa6ff553274fb017bcece1c8804844313ef5730d7dc8036e1806d8e"
+    },
+    {
+      "model": "abl_no_position",
+      "original_predictions_identical": true,
+      "compared_faces": 26420,
+      "previous_predictions": "work\\jcde_revision_20261213\\stage2_ablations\\predictions\\abl_no_position.csv",
+      "previous_sha256": "15eb8861cb3fb551c5816f1aae5216602efcef3ae1d806b3f4a63a98a4f02783",
+      "current_sha256": "e0a383a7c5dd85e87c5fa56a687459e87096d0171b553a248a36a06766de189f"
+    },
+    {
+      "model": "all_background",
+      "original_predictions_identical": true,
+      "compared_faces": 26420,
+      "previous_predictions": "work\\jcde_revision_20261213\\stage1_baselines\\predictions\\all_background.csv",
+      "previous_sha256": "3dca7c4383335bbb544432f375783b57bce24de04b290f9253fd80364532ff48",
+      "current_sha256": "23f041a87bb7d18ae87fd349efcecd944a32a4dab613eff59d7d37c524c00709"
+    },
+    {
+      "model": "rule_area",
+      "original_predictions_identical": true,
+      "compared_faces": 26420,
+      "previous_predictions": "work\\jcde_revision_20261213\\stage1_baselines\\predictions\\rule_area.csv",
+      "previous_sha256": "3bcca5bb632a1ca8cf3261a82937f324ebd80382180d9d72cf7806128014dfb0",
+      "current_sha256": "473473aad11900da9cd377cf0472adfcf9d6721bf9cb590b79c823859e37c3d7"
+    },
+    {
+      "model": "rule_area_fixed1e4",
+      "original_predictions_identical": true,
+      "compared_faces": 26420,
+      "previous_predictions": "work\\jcde_revision_20261213\\stage1_baselines\\predictions\\rule_area_fixed1e4.csv",
+      "previous_sha256": "0dd26e896edb1651d80ec0cdee63bcb2b1b8057cba6e174adf80ddb381a538d7",
+      "current_sha256": "e271b04f7c7ee1c39e1c0c5f31f354f1edd1b885ca31c2855c67d129bf5d2162"
+    },
+    {
+      "model": "rule_area_surftype_tree",
+      "original_predictions_identical": true,
+      "compared_faces": 26420,
+      "previous_predictions": "work\\jcde_revision_20261213\\stage1_baselines\\predictions\\rule_area_surftype_tree.csv",
+      "previous_sha256": "8b1a9678f9656792ef438f77e02eac5b2e9009022a8d7a32f0927a8189fc45db",
+      "current_sha256": "ae43ce6e4f87d47216725fd8cf57a96ecc0bd8df41faf16563acf40e834b2045"
+    },
+    {
+      "model": "rule_geom_tree",
+      "original_predictions_identical": true,
+      "compared_faces": 26420,
+      "previous_predictions": "work\\jcde_revision_20261213\\stage1_baselines\\predictions\\rule_geom_tree.csv",
+      "previous_sha256": "bca4cc471e834aee88879df38686e779d223ba447a75945e19d1e94997a27d12",
+      "current_sha256": "e54e5bca97d59479791f4ac5c01581dd4ec5feb3e4e7981f1f21bbf392f9b863"
+    }
+  ],
+  "implication": "Original cosmetic metrics and existing aircraft-bootstrap intervals remain applicable because every original truth/prediction pair is unchanged. All rivet scores are recomputed on the shared expanded task."
+}

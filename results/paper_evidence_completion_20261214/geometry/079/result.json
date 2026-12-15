@@ -1,0 +1,9 @@
+{
+  "id": "079",
+  "name": "1_wing_rivets_decals.step",
+  "status": "COMPLETED",
+  "protocol_sha256": "8d0e62010639e10c4d71026df4d3639b1826022943fb1a8a55bb7a2a4469fb16",
+  "exact_step_data_identity": true,
+  "maximum_over_D": 0.0,
+  "reason": "Identical complete STEP DATA sections, including topology and geometry."
+}

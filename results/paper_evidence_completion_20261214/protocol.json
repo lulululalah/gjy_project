@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-14T04:11:57.033134+00:00",
+  "purpose": "Post-development sensitivity and repeatability assessment of the frozen recipe; not a newly untouched independent test.",
+  "jobs": [
+    {
+      "tag": "nnconv_seed456",
+      "model": "nnconv",
+      "seed": 456,
+      "epochs": 200,
+      "split": "fixed"
+    },
+    {
+      "tag": "nnconv_seed789",
+      "model": "nnconv",
+      "seed": 789,
+      "epochs": 200,
+      "split": "fixed"
+    },
+    {
+      "tag": "gatv2_seed456",
+      "model": "gatv2",
+      "seed": 456,
+      "epochs": 200,
+      "split": "fixed"
+    },
+    {
+      "tag": "gatv2_seed789",
+      "model": "gatv2",
+      "seed": 789,
+      "epochs": 200,
+      "split": "fixed"
+    },
+    {
+      "tag": "mlp_seed456",
+      "model": "mlp",
+      "seed": 456,
+      "epochs": 200,
+      "split": "fixed"
+    },
+    {
+      "tag": "mlp_seed789",
+      "model": "mlp",
+      "seed": 789,
+      "epochs": 200,
+      "split": "fixed"
+    },
+    {
+      "tag": "no_class_weights",
+      "model": "nnconv",
+      "seed": 123,
+      "epochs": 200,
+      "split": "fixed",
+      "loss_variant": "no_class_weights"
+    },
+    {
+      "tag": "no_rivet_penalty",
+      "model": "nnconv",
+      "seed": 123,
+      "epochs": 200,
+      "split": "fixed",
+      "loss_variant": "no_rivet_penalty"
+    },
+    {
+      "tag": "no_area_penalty",
+      "model": "nnconv",
+      "seed": 123,
+      "epochs": 200,
+      "split": "fixed",
+      "loss_variant": "no_area_penalty"
+    },
+    {
+      "tag": "full_graph_update_matched",
+      "model": "nnconv",
+      "seed": 123,
+      "epochs": 1080,
+      "split": "fixed",
+      "full_graph": true,
+      "target_updates": 10800
+    },
+    {
+      "tag": "cv0_nnconv",
+      "model": "nnconv",
+      "seed": 123,
+      "epochs": 200,
+      "split": "cv",
+      "fold": 0
+    },
+    {
+      "tag": "cv0_gatv2",
+      "model": "gatv2",
+      "seed": 123,
+      "epochs": 200,
+      "split": "cv",
+      "fold": 0
+    },
+    {
+      "tag": "cv0_mlp",
+      "model": "mlp",
+      "seed": 123,
+      "epochs": 200,
+      "split": "cv",
+      "fold": 0
+    },
+    {
+      "tag": "cv1_nnconv",
+      "model": "nnconv",
+      "seed": 123,
+      "epochs": 200,
+      "split": "cv",
+      "fold": 1
+    },
+    {
+      "tag": "cv1_gatv2",
+      "model": "gatv2",
+      "seed": 123,
+      "epochs": 200,
+      "split": "cv",
+      "fold": 1
+    },
+    {
+      "tag": "cv1_mlp",
+      "model": "mlp",
+      "seed": 123,
+      "epochs": 200,
+      "split": "cv",
+      "fold": 1
+    },
+    {
+      "tag": "cv2_nnconv",
+      "model": "nnconv",
+      "seed": 123,
+      "epochs": 200,
+      "split": "cv",
+      "fold": 2
+    },
+    {
+      "tag": "cv2_gatv2",
+      "model": "gatv2",
+      "seed": 123,
+      "epochs": 200,
+      "split": "cv",
+      "fold": 2
+    },
+    {
+      "tag": "cv2_mlp",
+      "model": "mlp",
+      "seed": 123,
+      "epochs": 200,
+      "split": "cv",
+      "fold": 2
+    },
+    {
+      "tag": "cv3_nnconv",
+      "model": "nnconv",
+      "seed": 123,
+      "epochs": 200,
+      "split": "cv",
+      "fold": 3
+    },
+    {
+      "tag": "cv3_gatv2",
+      "model": "gatv2",
+      "seed": 123,
+      "epochs": 200,
+      "split": "cv",
+      "fold": 3
+    },
+    {
+      "tag": "cv3_mlp",
+      "model": "mlp",
+      "seed": 123,
+      "epochs": 200,
+      "split": "cv",
+      "fold": 3
+    },
+    {
+      "tag": "cv4_nnconv",
+      "model": "nnconv",
+      "seed": 123,
+      "epochs": 200,
+      "split": "cv",
+      "fold": 4
+    },
+    {
+      "tag": "cv4_gatv2",
+      "model": "gatv2",
+      "seed": 123,
+      "epochs": 200,
+      "split": "cv",
+      "fold": 4
+    },
+    {
+      "tag": "cv4_mlp",
+      "model": "mlp",
+      "seed": 123,
+      "epochs": 200,
+      "split": "cv",
+      "fold": 4
+    }
+  ],
+  "inputs": {
+    "data/splits/train.csv": "6c8b6e5b4bc6315e70d26eac17d9ab44ae3f28c427fb450033e4fedb6f080945",
+    "data/splits/test.csv": "35830dff9d55be4d649c45efe10af69f1d5a78d2c9d4d7b7bba1a020a3cd72bf",
+    "data/manifest.json": "f09f5be9f59e2aa77d1bfd456efd9de00d862b1922dc780a0acc5225439c9803",
+    "model/final_detection_model/model.pth": "a7f9cff8067646fc8ec603061b1af923fa6c2cee178c3ae374104957d3cabd08",
+    "model/final_detection_model/stats.npz": "2e69dd5e78d2b64b1e8ec639a1c5adcec3bbd906a58b97cfd5d2a968f4d327f0",
+    "work/jcde_revision_20261213/stage2b_cv_multiseed/grouped_5fold_assignment.json": "7f5864c3a583927326cab4e36e01439e6243e95f10174e687369d11d7fb5b6bc"
+  },
+  "sources": {
+    "python/recognition/model.py": "f79cc590ee439e260b0dc559d633e9c5a78baf7d49769f0c81e077bf0a9b3010",
+    "python/recognition/graph.py": "79db279ac4ee01eb579455900429d52856a8f0210bcd45f4bd70ec72f30efaba",
+    "python/recognition/local.py": "ea3cbbf894c91e8e450f587f9a1679643e0a83df4fd941a8ec060d23bb34b081",
+    "python/recognition/train_scratch.py": "ba3f0c7e05867b99b3a3bf040f157166d350f3f881a3e3e43bd7fa87a818a707",
+    "work/jcde_revision_20261213/stage1_baselines/run_stage1_baselines.py": "e159863d6ca8e2b2c52a003794c57cc9433743d15d0ec0dc9d4afd8333fdf676"
+  },
+  "fixed_recipe": {
+    "core_size": 20,
+    "hops": 4,
+    "epochs": 200,
+    "batch_size": 51,
+    "micro_batch_size": 8,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "gradient_clip": 2.0,
+    "normalization": "fit on each training partition only",
+    "area_scale": "99th percentile of training cosmetic face normalized areas only",
+    "class_weights": "training-label counts only, inverse square root capped at 5 and mean-normalized",
+    "checkpoint": "last epoch, no evaluation-based checkpoint or configuration selection"
+  },
+  "budget_control": {
+    "local_updates": 10800,
+    "full_graph_batch_size": 8,
+    "full_graph_steps_per_epoch": 10,
+    "full_graph_epochs": 1080,
+    "matched_dimensions": [
+      "architecture",
+      "initial weights",
+      "optimizer update count",
+      "learning-rate sequence"
+    ],
+    "not_matched": [
+      "training-face exposures",
+      "floating-point work",
+      "wall-clock time"
+    ],
+    "historical_full_graph": {
+      "epochs": 200,
+      "batch_size": 8,
+      "updates": 2000,
+      "incorrect_manuscript_updates": 400
+    }
+  },
+  "multi_seed": {
+    "seeds": [
+      123,
+      456,
+      789
+    ],
+    "seed123": "reuse hash-verified frozen runs, do not substitute zero training time as a measured runtime"
+  },
+  "cross_validation": {
+    "folds": 5,
+    "scope": "100-model corpus, whole airframe groups; all transformations fitted per training fold",
+    "interpretation": "post-hoc grouped resampling of a previously developed recipe, not proof of development independence"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "cohort_sha256": "c2cb927b0e5d0315e85beec798fdc3c436fa1b95e043cab5d3018bab29aeb2cc",
+  "train_csv_sha256": "6c8b6e5b4bc6315e70d26eac17d9ab44ae3f28c427fb450033e4fedb6f080945",
+  "test_csv_sha256": "35830dff9d55be4d649c45efe10af69f1d5a78d2c9d4d7b7bba1a020a3cd72bf",
+  "checkpoints": {
+    "nnconv_frozen": "a7f9cff8067646fc8ec603061b1af923fa6c2cee178c3ae374104957d3cabd08",
+    "mlp_46d": "2fe2d47ec304a09f7f6cc80c8797dc72c6d0831e416f5cae670a2b979e6b6e12",
+    "graphsage_4l": "75614c0189a5548b8e53f65dc792cb838cfbb0a31db1398593764605f48adb11",
+    "gcn_4l": "ec0e88ff749e384f172f81a5eff4bb6f2c045cec4e7cd6d0665106d5b3b0e9b9",
+    "aagnet_adapted": "ab7e5dc762e1d89010be24deb8590280936ea3600f1f4661ee0994ad6ac159cd",
+    "gatv2_4l": "46eaec7362ae14de94f4ed4938be491122f4aaa7c2065d92512a349f35c70e09",
+    "abl_full_graph": "636990864afc8a6e5e56d444956694941e5b9cc89f08d2a987479d994dc11f37",
+    "abl_k2_layers": "32b7339cc1598e7c5b2f01f3221f34793e822ca49795e878df3d69e885130102",
+    "abl_k3_layers": "30316d27c175d01307399a59f181ae03dba74296b16aa813d7a164a60f70606a",
+    "abl_with_edge_counts": "88e3090c01a72f8dfc0f11c41864a9fdeee02617c9b151a3e7bf904e6bc8b270",
+    "abl_no_edge_attrs": "db4d11e4bdf7df19a0cc759198feb5dd220edda8f9b615146576e67119558de1",
+    "abl_no_position": "ca9640aabe47f4364f2d7894bca1f89d8d79fe6db04d2e0f42555094aaebd6a8"
+  },
+  "class_scope": "Rivet counts pool the fixed original benchmark and exactly the same 121 probe graphs for every model; cosmetic, background and overall accuracy use the original 25-aircraft corpus only.",
+  "macro_policy": "Do not average differently scoped class scores or retain the original foreground macro-F1 in a row that displays pooled rivet F1.",
+  "source_sha256": "b83badedc91f73026d8ddde37e12c93390a8e6832056a093e41074797e3a893a"
+}

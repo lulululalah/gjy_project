@@ -1,21 +1,36 @@
 \begingroup
 \setstretch{1}
-
-\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\fontsize{8}{10}\selectfont,
+\begin{tikzpicture}[x=1mm,y=1mm,font=\sffamily\fontsize{9}{11}\selectfont,
+  head/.style={font=\sffamily\bfseries\fontsize{9.5}{11}\selectfont,text=blue!55!black},
   junction/.style={circle,fill=white,draw=blue!65!black,line width=.65pt,
-  minimum size=1.8mm,inner sep=0pt}]
-\path[use as bounding box] (0,6) rectangle (160,-46);
-\node[font=\sffamily\bfseries] at (30,2) {(A) One closed edge};
-\node[font=\sffamily\bfseries] at (130,2) {(B) Four circular arcs};
-\node[inner sep=0pt] at (30,-19) {\aircraftpanel{figures/muted_cad_20261211/unified_20261210/fig_res_b787_window_closeup.png}};
-\node[inner sep=0pt] at (130,-19) {\aircraftpanel{figures/muted_cad_20261211/unified_20261210/fig_res_b787_window_closeup.png}};
-\node[junction] at ({15+30*.636655},{-29+20*.502597}) {};
-\foreach \u/\v in {.636655/.502597,.500000/.770270,.363345/.502597,.500000/.229730}{
-  \node[junction] at ({115+30*\u},{-29+20*\v}) {};
+    minimum size=1.8mm,inner sep=0pt},
+  flow/.style={-{Latex[length=1.9mm]},line width=.75pt,draw=blue!60!black}]
+\path[use as bounding box] (0,4) rectangle (164,-43);
+\node[head] at (20,0) {(A) One closed edge};
+\node[head] at (65,0) {(B) Four segments};
+\node[head] at (138,0) {(C) One adjacency};
+\foreach \x in {20,65}{
+  \node[inner sep=0pt] at (\x,-18)
+    {\aircraftpanel{figures/muted_cad_20261211/unified_20261210/fig_res_b787_window_closeup.png}};
 }
-\draw[{Latex[length=1.7mm]}-{Latex[length=1.7mm]},line width=.7pt] (59,-19)--(101,-19);
-\node[align=center,fill=white,inner sep=2mm] at (80,-10) {Same trimmed face\\Same physical curve};
-\node[align=center] at (80,-29) {$L=\sum_{j=1}^{4}\ell_j$\\Arc-length pooling};
-\node[align=center] at (80,-42) {Raw edge-segment counts excluded from the input};
+\node[junction] at (24.10,-17.95) {};
+\foreach \x/\y in {69.10/-17.95,65/-12.59,60.90/-17.95,65/-23.41}{
+  \node[junction] at (\x,\y) {};
+}
+\node at (42.5,-18) {or};
+\node at (20,-35) {$L_{ij}=\ell_1$};
+\node at (65,-35) {$L_{ij}=\sum_{k=1}^{4}\ell_k$};
+\node[align=center] at (98,-11) {Arc-length\\pooling};
+\draw[flow] (86,-18)--(110,-18);
+\node at (98,-25) {$\omega_k=\ell_k/L_{ij}$};
+\node[circle,minimum size=10mm,draw=orange!70!black,fill=orange!45,inner sep=0pt] (window) at (119,-18) {$v_i$};
+\node[circle,minimum size=10mm,draw=black!50,fill=black!12,inner sep=0pt] (skin) at (157,-18) {$v_j$};
+\draw[flow] (window.22)--(skin.158);
+\draw[flow] (skin.202)--(window.338);
+\node at (138,-12) {$\mathbf e_{i\to j}$};
+\node at (138,-24) {$\mathbf e_{j\to i}$};
+\node at (119,-28) {Window};
+\node at (157,-28) {Skin};
+\node at (138,-35) {$L_{ij},\ \bar\theta_{ij},\ \sigma_{ij}$};
 \end{tikzpicture}%
 \endgroup

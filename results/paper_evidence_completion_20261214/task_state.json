@@ -1,0 +1,69 @@
+{
+  "user_objective": "Complete the five requested manuscript evidence fixes: common rivet comparison scope, current Stage-II reevaluation, truthful training-development claim, matched-budget/loss/multiseed experiments, and repeated/finer meshing plus geometric deviation.",
+  "status": "COMPLETED",
+  "official_model_preserved": true,
+  "locked_reference_metrics": {
+    "rivet_f1": 0.9399,
+    "cosmetic_f1": 0.8619
+  },
+  "source_manuscript": "paper/manuscript/main.tex",
+  "published_pdf_before_this_round": "paper/manuscript/main.pdf",
+  "source_pdf_sha256_before_round": "d2fdb40a00805c39695beb0066c3ddc63f08b61f2a0ed0ae4347edda4de85d07",
+  "completed_evidence": {
+    "common_scope": "scope_evaluation/summary.json; 17 frozen methods and ablations use the identical 7230 rivet targets. All original benchmark confusion matrices reproduced. Reference counts are 6434 TP, 27 FP, 796 FN.",
+    "native_probe_binding": "rivet_cohort/index.json; 121 existing probe graphs, 6060 target faces, all labels bound to native STEP signatures. One tiny AULIRA cone face required full native search because exported mass moments were inaccurate; strict native binding tolerances were retained.",
+    "stage2": "stage2/summary.json; current 25332 intermediate faces on 25 models, all 812 cosmetic targets matched independently. Fresh F1 0.8596026490, Stage-I mapped F1 0.8618638467. On 22 rivet-modified models: fresh 0.9558573854, mapped 0.9585097375. Delete old 26033/25806 and four-model subset claims.",
+    "training_disclosure": "Live model/final_detection_model/README.md explicitly states prior test-set use during diagnosis/development and model choice after a single-seed comparison. Remove the manuscript claim that all choices predated testing; frame fixed-split results as development-benchmark scores. New CV is post-hoc resampling, not proof of an untouched independent test.",
+    "first_new_seed": "training/nnconv_seed456/complete.json; 200 epochs, 10800 updates, cosmetic F1 0.8590163934. Canonical reference remains unchanged.",
+    "native_distance_spotcheck": "Current geometry_index_spotcheck.json PASSED,25 selected native point comparisons; refined distances do not exceed full-native boundary extrema candidates. All sample self checks and5 distance tests independently provide the zero-distance oracles; do not call the full native query exact after documented misses.",
+    "geometry_status": "Corrected v3 COMPLETE. Largest sampled maximum0.0004661513D, median0.0000627201D on23 changed pairs;2 exact STEP DATA identities. Outside feature zones maximum3.71e-12D; maximum self-distance8.88e-12D; all15672 face occurrences covered,22 vertex fallbacks. V1/V2 records are superseded and must not be used.",
+    "matched_full_graph": "Complete:200epochs,10800updates,same53439 supervised faces/epoch and same initial weights/LR. Cosmetic F1 0.8791946309, higher than local reference0.8618638467. Do not claim local-patch accuracy superiority. Common rivet score waits final extra evaluation.",
+    "fixed_split_controls": "All10 new fixed-split runs complete and verified by aggregate_recognition.py --partial, including exact fresh initial states and training-only stats/weights. Three-seed COS mean±SD NN0.825569±0.060414;GAT0.855126±0.014594;MLP0.702441±0.023765. Loss COS F1 uniformweights0.869450,noRVpenalty0.873258,noAreapenalty0.836761."
+  },
+  "running_jobs": {
+    "training": "All ten fixed-split runs retained.",
+    "geometry": "COMPLETED v3, all25 pairs. geometry_aggregate.json independently verified;25 selected-point upper-bound comparisons passed;379152 source samples pass zero self-distance checks. Geometry CPU coordinator82352 is complete.",
+    "mesh": "Waiting for fixed-split verification."
+  },
+  "planned_training": {
+    "fixed_split_seeds": "NNConv, GATv2 and MLP each use 123/456/789; reuse frozen seed123 artifacts after hash checks. New six 456/789 runs, first NNConv456 done.",
+    "loss_ablations": "NNConv seed123 removing class weights, rivet-background penalty, and area-calibrated cosmetic penalty individually.",
+    "full_graph": "Use full_graph_budget_amendment.json. It supersedes the initial unexecuted 1080-epoch proposal: 200 epochs, 54 nonempty whole-aircraft batches per epoch, every training face exactly once, 10800 updates. Initial weights and learning-rate sequence match the reference. New python/recognition/budget_sampler.py. Batch composition still differs and must be disclosed. Historical full-graph used batch8, 200 epochs, 2000 updates, not the incorrect 400 in the manuscript.",
+    "microbatches": "NNConv uses 8, full-graph uses 1; GATv2/MLP use 51 to match archived baseline seed123. See baseline_microbatch_amendment.json, fixed before any new GATv2/MLP result."
+  },
+  "important_code_policy": "Do not edit train_suite.py while its long-lived process is running and assume changes are reloaded. Checkpoint/RNG/optimizer resume is implemented; use a documented owned-process restart if necessary. Official recognition source files remain unchanged. Root protocol is immutable; prospective amendments are sidecars and actual per-run specs record worker hashes.",
+  "new_production_code_and_tests": [
+    "python/geometry/surface_distance.py: NativeSurfaceIndex with conservative AABB pruning; point-to-face boundaries avoid solid-containment zero distances.",
+    "python/tests/test_native_surface_distance.py: 3 passing analytical/full-shell comparison tests.",
+    "python/recognition/budget_sampler.py: whole-graph packing with exact update and face-exposure budgets.",
+    "python/tests/test_full_graph_budget.py: 4 passing coverage, determinism/label-independence and invalid-budget tests.",
+    "Two small native single-face regression fixtures: python/tests/fixtures/periodic_torus_face.brep and narrow_bspline_face.brep; generated from the observed mathematical surface failures."
+  ],
+  "pending_integration": [
+    "Verify all ten fixed-split runs and extra common rivet evaluation.",
+    "Complete the paired mesh controls, integrate the single-split results, verify and review the PDF."
+  ],
+  "memory_used": {
+    "registry": "C:/Users/25117/.codex/memories/MEMORY.md around1205-1222",
+    "rollout": "rollout_summaries/2026-12-13T04-39-33-oX7h-review_paper_feedback_and_prioritize_revisions.md",
+    "rollout_id": "01a26db2-ef98-7f22-addd-47d6aebd9b4f",
+    "citation_requirement": "Final reply must append the required memory citation block, because these files were consulted. Development disclosure was also verified live in the model README."
+  },
+  "prepared_scripts": [
+    "aggregate_recognition.py",
+    "aggregate_mesh_geometry.py",
+    "integrate_completed_evidence.py",
+    "build_review.py",
+    "archive_evidence.py",
+    "publish_completed_evidence.py"
+  ],
+  "bundle_python": "C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1213-634-0_26.1213.634.0_x64__3k8sg7r9htsxt/dependencies/python/python.exe",
+  "completion": {
+    "status": "COMPLETED_AND_PUBLISHED",
+    "pdf_sha256": "6a4ecbbea15e87fd3b21192c5a68b6f9078142e4b4e927acb57bc9d602773fcf",
+    "pages": 38,
+    "main_tex_sha256": "c885590df1b3be63a22b0c95a0cc760ca4a0b30d508a92612b16c6c325f9cae6",
+    "requested_scope_complete": true,
+    "submission_ready": false
+  }
+}

@@ -1,0 +1,944 @@
+{
+  "key": "rule_area",
+  "protocol_sha256": "96171b1f34eb035d0c70329086af00b1c726646e8654e922c8300365cd500c43",
+  "rivet": {
+    "tp": 6683,
+    "fp": 22022,
+    "fn": 547,
+    "precision": 0.2328165824769204,
+    "recall": 0.9243430152143846,
+    "f1": 0.3719493529984695,
+    "iou": 0.22846301107616573
+  },
+  "cosmetic": {
+    "tp": 117,
+    "fp": 11037,
+    "fn": 695,
+    "precision": 0.01048951048951049,
+    "recall": 0.1440886699507389,
+    "f1": 0.019555406986461642,
+    "iou": 0.009874250991644865
+  },
+  "original_benchmark": {
+    "classes": [
+      {
+        "class_id": 0,
+        "class_name": "background",
+        "support": 24438,
+        "tp": 10098,
+        "fp": 694,
+        "fn": 14340,
+        "precision": 0.9356931060044478,
+        "recall": 0.41320893690154675,
+        "f1": 0.5732614249219415,
+        "iou": 0.40179850389941113
+      },
+      {
+        "class_id": 1,
+        "class_name": "rivet",
+        "support": 1170,
+        "tp": 1101,
+        "fp": 3373,
+        "fn": 69,
+        "precision": 0.24608851139919535,
+        "recall": 0.941025641025641,
+        "f1": 0.390148830616584,
+        "iou": 0.24235086946951354
+      },
+      {
+        "class_id": 2,
+        "class_name": "surface_feature",
+        "support": 812,
+        "tp": 117,
+        "fp": 11037,
+        "fn": 695,
+        "precision": 0.01048951048951049,
+        "recall": 0.1440886699507389,
+        "f1": 0.019555406986461642,
+        "iou": 0.009874250991644865
+      }
+    ],
+    "summary": {
+      "faces": 26420,
+      "confusion": [
+        [
+          10098,
+          3372,
+          10968
+        ],
+        [
+          0,
+          1101,
+          69
+        ],
+        [
+          694,
+          1,
+          117
+        ]
+      ],
+      "accuracy": 0.4283118849356548,
+      "rivet_f1": 0.390148830616584,
+      "surface_feature_f1": 0.019555406986461642,
+      "foreground_macro_f1": 0.20485211880152282,
+      "background_fp": 14340
+    }
+  },
+  "cases": 146,
+  "case_metadata": [
+    {
+      "key": "109-ww1-standart-e-1-aircraft CATIA STP_standart-e1_wing_rivets_decals.step",
+      "scope": "original",
+      "model_name": "109-ww1-standart-e-1-aircraft CATIA STP_standart-e1_wing_rivets_decals.step"
+    },
+    {
+      "key": "1_wing_rivets_decals.step",
+      "scope": "original",
+      "model_name": "1_wing_rivets_decals.step"
+    },
+    {
+      "key": "245-A-10 fairchild republic stp igs_A-10_wing_rivets_decals.step",
+      "scope": "original",
+      "model_name": "245-A-10 fairchild republic stp igs_A-10_wing_rivets_decals.step"
+    },
+    {
+      "key": "27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.step",
+      "scope": "original",
+      "model_name": "27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.step"
+    },
+    {
+      "key": "AULIRA 2_wing_rivets.step",
+      "scope": "original",
+      "model_name": "AULIRA 2_wing_rivets.step"
+    },
+    {
+      "key": "aircraft_014_windows.step",
+      "scope": "original",
+      "model_name": "aircraft_014_windows.step"
+    },
+    {
+      "key": "aircraft_019_windows.step",
+      "scope": "original",
+      "model_name": "aircraft_019_windows.step"
+    },
+    {
+      "key": "aircraft_027_windows.step",
+      "scope": "original",
+      "model_name": "aircraft_027_windows.step"
+    },
+    {
+      "key": "aircraft_028_windows.step",
+      "scope": "original",
+      "model_name": "aircraft_028_windows.step"
+    },
+    {
+      "key": "aircraft_029_windows.step",
+      "scope": "original",
+      "model_name": "aircraft_029_windows.step"
+    },
+    {
+      "key": "aircraft_030_windows.step",
+      "scope": "original",
+      "model_name": "aircraft_030_windows.step"
+    },
+    {
+      "key": "aircraft_031_windows.step",
+      "scope": "original",
+      "model_name": "aircraft_031_windows.step"
+    },
+    {
+      "key": "aircraft_036_windows.step",
+      "scope": "original",
+      "model_name": "aircraft_036_windows.step"
+    },
+    {
+      "key": "aircraft_039_windows.step",
+      "scope": "original",
+      "model_name": "aircraft_039_windows.step"
+    },
+    {
+      "key": "aircraft_042_windows.step",
+      "scope": "original",
+      "model_name": "aircraft_042_windows.step"
+    },
+    {
+      "key": "aircraft_044_windows.step",
+      "scope": "original",
+      "model_name": "aircraft_044_windows.step"
+    },
+    {
+      "key": "aircraft_046_windows.step",
+      "scope": "original",
+      "model_name": "aircraft_046_windows.step"
+    },
+    {
+      "key": "aircraft_048_windows.step",
+      "scope": "original",
+      "model_name": "aircraft_048_windows.step"
+    },
+    {
+      "key": "aircraft_052_windows.step",
+      "scope": "original",
+      "model_name": "aircraft_052_windows.step"
+    },
+    {
+      "key": "aircraft_057_windows.step",
+      "scope": "original",
+      "model_name": "aircraft_057_windows.step"
+    },
+    {
+      "key": "aircraft_059_windows.step",
+      "scope": "original",
+      "model_name": "aircraft_059_windows.step"
+    },
+    {
+      "key": "aircraft_064_windows.step",
+      "scope": "original",
+      "model_name": "aircraft_064_windows.step"
+    },
+    {
+      "key": "aircraft_069_windows.step",
+      "scope": "original",
+      "model_name": "aircraft_069_windows.step"
+    },
+    {
+      "key": "aircraft_075_windows.step",
+      "scope": "original",
+      "model_name": "aircraft_075_windows.step"
+    },
+    {
+      "key": "aircraft_095_b787.step",
+      "scope": "original",
+      "model_name": "aircraft_095_b787.step"
+    },
+    {
+      "key": "014_square_head",
+      "scope": "probe",
+      "model_name": "014_square_head.step",
+      "dataset_id": "014"
+    },
+    {
+      "key": "014_octagon_head",
+      "scope": "probe",
+      "model_name": "014_octagon_head.step",
+      "dataset_id": "014"
+    },
+    {
+      "key": "014_cyl_small_0.6x",
+      "scope": "probe",
+      "model_name": "014_cyl_small_0.6x.step",
+      "dataset_id": "014"
+    },
+    {
+      "key": "014_cyl_large_1.8x",
+      "scope": "probe",
+      "model_name": "014_cyl_large_1.8x.step",
+      "dataset_id": "014"
+    },
+    {
+      "key": "014_chamfer_base",
+      "scope": "probe",
+      "model_name": "014_chamfer_base.step",
+      "dataset_id": "014"
+    },
+    {
+      "key": "014_dome_sphere",
+      "scope": "probe",
+      "model_name": "014_dome_sphere.step",
+      "dataset_id": "014"
+    },
+    {
+      "key": "019_square_head",
+      "scope": "probe",
+      "model_name": "019_square_head.step",
+      "dataset_id": "019"
+    },
+    {
+      "key": "019_octagon_head",
+      "scope": "probe",
+      "model_name": "019_octagon_head.step",
+      "dataset_id": "019"
+    },
+    {
+      "key": "019_cyl_small_0.6x",
+      "scope": "probe",
+      "model_name": "019_cyl_small_0.6x.step",
+      "dataset_id": "019"
+    },
+    {
+      "key": "019_cyl_large_1.8x",
+      "scope": "probe",
+      "model_name": "019_cyl_large_1.8x.step",
+      "dataset_id": "019"
+    },
+    {
+      "key": "027_square_head",
+      "scope": "probe",
+      "model_name": "027_square_head.step",
+      "dataset_id": "027"
+    },
+    {
+      "key": "027_octagon_head",
+      "scope": "probe",
+      "model_name": "027_octagon_head.step",
+      "dataset_id": "027"
+    },
+    {
+      "key": "027_cyl_small_0.6x",
+      "scope": "probe",
+      "model_name": "027_cyl_small_0.6x.step",
+      "dataset_id": "027"
+    },
+    {
+      "key": "027_cyl_large_1.8x",
+      "scope": "probe",
+      "model_name": "027_cyl_large_1.8x.step",
+      "dataset_id": "027"
+    },
+    {
+      "key": "027_chamfer_base",
+      "scope": "probe",
+      "model_name": "027_chamfer_base.step",
+      "dataset_id": "027"
+    },
+    {
+      "key": "028_square_head",
+      "scope": "probe",
+      "model_name": "028_square_head.step",
+      "dataset_id": "028"
+    },
+    {
+      "key": "028_octagon_head",
+      "scope": "probe",
+      "model_name": "028_octagon_head.step",
+      "dataset_id": "028"
+    },
+    {
+      "key": "028_cyl_small_0.6x",
+      "scope": "probe",
+      "model_name": "028_cyl_small_0.6x.step",
+      "dataset_id": "028"
+    },
+    {
+      "key": "028_cyl_large_1.8x",
+      "scope": "probe",
+      "model_name": "028_cyl_large_1.8x.step",
+      "dataset_id": "028"
+    },
+    {
+      "key": "028_chamfer_base",
+      "scope": "probe",
+      "model_name": "028_chamfer_base.step",
+      "dataset_id": "028"
+    },
+    {
+      "key": "028_dome_sphere",
+      "scope": "probe",
+      "model_name": "028_dome_sphere.step",
+      "dataset_id": "028"
+    },
+    {
+      "key": "029_square_head",
+      "scope": "probe",
+      "model_name": "029_square_head.step",
+      "dataset_id": "029"
+    },
+    {
+      "key": "029_octagon_head",
+      "scope": "probe",
+      "model_name": "029_octagon_head.step",
+      "dataset_id": "029"
+    },
+    {
+      "key": "029_cyl_small_0.6x",
+      "scope": "probe",
+      "model_name": "029_cyl_small_0.6x.step",
+      "dataset_id": "029"
+    },
+    {
+      "key": "029_cyl_large_1.8x",
+      "scope": "probe",
+      "model_name": "029_cyl_large_1.8x.step",
+      "dataset_id": "029"
+    },
+    {
+      "key": "029_chamfer_base",
+      "scope": "probe",
+      "model_name": "029_chamfer_base.step",
+      "dataset_id": "029"
+    },
+    {
+      "key": "029_dome_sphere",
+      "scope": "probe",
+      "model_name": "029_dome_sphere.step",
+      "dataset_id": "029"
+    },
+    {
+      "key": "030_square_head",
+      "scope": "probe",
+      "model_name": "030_square_head.step",
+      "dataset_id": "030"
+    },
+    {
+      "key": "030_octagon_head",
+      "scope": "probe",
+      "model_name": "030_octagon_head.step",
+      "dataset_id": "030"
+    },
+    {
+      "key": "030_cyl_small_0.6x",
+      "scope": "probe",
+      "model_name": "030_cyl_small_0.6x.step",
+      "dataset_id": "030"
+    },
+    {
+      "key": "030_cyl_large_1.8x",
+      "scope": "probe",
+      "model_name": "030_cyl_large_1.8x.step",
+      "dataset_id": "030"
+    },
+    {
+      "key": "030_chamfer_base",
+      "scope": "probe",
+      "model_name": "030_chamfer_base.step",
+      "dataset_id": "030"
+    },
+    {
+      "key": "030_dome_sphere",
+      "scope": "probe",
+      "model_name": "030_dome_sphere.step",
+      "dataset_id": "030"
+    },
+    {
+      "key": "031_square_head",
+      "scope": "probe",
+      "model_name": "031_square_head.step",
+      "dataset_id": "031"
+    },
+    {
+      "key": "031_octagon_head",
+      "scope": "probe",
+      "model_name": "031_octagon_head.step",
+      "dataset_id": "031"
+    },
+    {
+      "key": "031_cyl_small_0.6x",
+      "scope": "probe",
+      "model_name": "031_cyl_small_0.6x.step",
+      "dataset_id": "031"
+    },
+    {
+      "key": "031_cyl_large_1.8x",
+      "scope": "probe",
+      "model_name": "031_cyl_large_1.8x.step",
+      "dataset_id": "031"
+    },
+    {
+      "key": "031_chamfer_base",
+      "scope": "probe",
+      "model_name": "031_chamfer_base.step",
+      "dataset_id": "031"
+    },
+    {
+      "key": "036_square_head",
+      "scope": "probe",
+      "model_name": "036_square_head.step",
+      "dataset_id": "036"
+    },
+    {
+      "key": "036_octagon_head",
+      "scope": "probe",
+      "model_name": "036_octagon_head.step",
+      "dataset_id": "036"
+    },
+    {
+      "key": "036_cyl_small_0.6x",
+      "scope": "probe",
+      "model_name": "036_cyl_small_0.6x.step",
+      "dataset_id": "036"
+    },
+    {
+      "key": "036_cyl_large_1.8x",
+      "scope": "probe",
+      "model_name": "036_cyl_large_1.8x.step",
+      "dataset_id": "036"
+    },
+    {
+      "key": "036_chamfer_base",
+      "scope": "probe",
+      "model_name": "036_chamfer_base.step",
+      "dataset_id": "036"
+    },
+    {
+      "key": "039_square_head",
+      "scope": "probe",
+      "model_name": "039_square_head.step",
+      "dataset_id": "039"
+    },
+    {
+      "key": "039_octagon_head",
+      "scope": "probe",
+      "model_name": "039_octagon_head.step",
+      "dataset_id": "039"
+    },
+    {
+      "key": "039_cyl_large_1.8x",
+      "scope": "probe",
+      "model_name": "039_cyl_large_1.8x.step",
+      "dataset_id": "039"
+    },
+    {
+      "key": "039_chamfer_base",
+      "scope": "probe",
+      "model_name": "039_chamfer_base.step",
+      "dataset_id": "039"
+    },
+    {
+      "key": "039_dome_sphere",
+      "scope": "probe",
+      "model_name": "039_dome_sphere.step",
+      "dataset_id": "039"
+    },
+    {
+      "key": "042_square_head",
+      "scope": "probe",
+      "model_name": "042_square_head.step",
+      "dataset_id": "042"
+    },
+    {
+      "key": "042_octagon_head",
+      "scope": "probe",
+      "model_name": "042_octagon_head.step",
+      "dataset_id": "042"
+    },
+    {
+      "key": "042_cyl_small_0.6x",
+      "scope": "probe",
+      "model_name": "042_cyl_small_0.6x.step",
+      "dataset_id": "042"
+    },
+    {
+      "key": "042_cyl_large_1.8x",
+      "scope": "probe",
+      "model_name": "042_cyl_large_1.8x.step",
+      "dataset_id": "042"
+    },
+    {
+      "key": "042_dome_sphere",
+      "scope": "probe",
+      "model_name": "042_dome_sphere.step",
+      "dataset_id": "042"
+    },
+    {
+      "key": "044_square_head",
+      "scope": "probe",
+      "model_name": "044_square_head.step",
+      "dataset_id": "044"
+    },
+    {
+      "key": "044_octagon_head",
+      "scope": "probe",
+      "model_name": "044_octagon_head.step",
+      "dataset_id": "044"
+    },
+    {
+      "key": "044_cyl_small_0.6x",
+      "scope": "probe",
+      "model_name": "044_cyl_small_0.6x.step",
+      "dataset_id": "044"
+    },
+    {
+      "key": "044_cyl_large_1.8x",
+      "scope": "probe",
+      "model_name": "044_cyl_large_1.8x.step",
+      "dataset_id": "044"
+    },
+    {
+      "key": "046_square_head",
+      "scope": "probe",
+      "model_name": "046_square_head.step",
+      "dataset_id": "046"
+    },
+    {
+      "key": "046_octagon_head",
+      "scope": "probe",
+      "model_name": "046_octagon_head.step",
+      "dataset_id": "046"
+    },
+    {
+      "key": "046_cyl_small_0.6x",
+      "scope": "probe",
+      "model_name": "046_cyl_small_0.6x.step",
+      "dataset_id": "046"
+    },
+    {
+      "key": "046_cyl_large_1.8x",
+      "scope": "probe",
+      "model_name": "046_cyl_large_1.8x.step",
+      "dataset_id": "046"
+    },
+    {
+      "key": "046_chamfer_base",
+      "scope": "probe",
+      "model_name": "046_chamfer_base.step",
+      "dataset_id": "046"
+    },
+    {
+      "key": "046_dome_sphere",
+      "scope": "probe",
+      "model_name": "046_dome_sphere.step",
+      "dataset_id": "046"
+    },
+    {
+      "key": "048_square_head",
+      "scope": "probe",
+      "model_name": "048_square_head.step",
+      "dataset_id": "048"
+    },
+    {
+      "key": "048_octagon_head",
+      "scope": "probe",
+      "model_name": "048_octagon_head.step",
+      "dataset_id": "048"
+    },
+    {
+      "key": "048_cyl_small_0.6x",
+      "scope": "probe",
+      "model_name": "048_cyl_small_0.6x.step",
+      "dataset_id": "048"
+    },
+    {
+      "key": "048_cyl_large_1.8x",
+      "scope": "probe",
+      "model_name": "048_cyl_large_1.8x.step",
+      "dataset_id": "048"
+    },
+    {
+      "key": "048_chamfer_base",
+      "scope": "probe",
+      "model_name": "048_chamfer_base.step",
+      "dataset_id": "048"
+    },
+    {
+      "key": "048_dome_sphere",
+      "scope": "probe",
+      "model_name": "048_dome_sphere.step",
+      "dataset_id": "048"
+    },
+    {
+      "key": "052_square_head",
+      "scope": "probe",
+      "model_name": "052_square_head.step",
+      "dataset_id": "052"
+    },
+    {
+      "key": "052_octagon_head",
+      "scope": "probe",
+      "model_name": "052_octagon_head.step",
+      "dataset_id": "052"
+    },
+    {
+      "key": "052_cyl_small_0.6x",
+      "scope": "probe",
+      "model_name": "052_cyl_small_0.6x.step",
+      "dataset_id": "052"
+    },
+    {
+      "key": "052_cyl_large_1.8x",
+      "scope": "probe",
+      "model_name": "052_cyl_large_1.8x.step",
+      "dataset_id": "052"
+    },
+    {
+      "key": "052_chamfer_base",
+      "scope": "probe",
+      "model_name": "052_chamfer_base.step",
+      "dataset_id": "052"
+    },
+    {
+      "key": "052_dome_sphere",
+      "scope": "probe",
+      "model_name": "052_dome_sphere.step",
+      "dataset_id": "052"
+    },
+    {
+      "key": "057_square_head",
+      "scope": "probe",
+      "model_name": "057_square_head.step",
+      "dataset_id": "057"
+    },
+    {
+      "key": "057_octagon_head",
+      "scope": "probe",
+      "model_name": "057_octagon_head.step",
+      "dataset_id": "057"
+    },
+    {
+      "key": "057_cyl_small_0.6x",
+      "scope": "probe",
+      "model_name": "057_cyl_small_0.6x.step",
+      "dataset_id": "057"
+    },
+    {
+      "key": "057_cyl_large_1.8x",
+      "scope": "probe",
+      "model_name": "057_cyl_large_1.8x.step",
+      "dataset_id": "057"
+    },
+    {
+      "key": "057_chamfer_base",
+      "scope": "probe",
+      "model_name": "057_chamfer_base.step",
+      "dataset_id": "057"
+    },
+    {
+      "key": "057_dome_sphere",
+      "scope": "probe",
+      "model_name": "057_dome_sphere.step",
+      "dataset_id": "057"
+    },
+    {
+      "key": "059_square_head",
+      "scope": "probe",
+      "model_name": "059_square_head.step",
+      "dataset_id": "059"
+    },
+    {
+      "key": "059_octagon_head",
+      "scope": "probe",
+      "model_name": "059_octagon_head.step",
+      "dataset_id": "059"
+    },
+    {
+      "key": "059_cyl_small_0.6x",
+      "scope": "probe",
+      "model_name": "059_cyl_small_0.6x.step",
+      "dataset_id": "059"
+    },
+    {
+      "key": "059_cyl_large_1.8x",
+      "scope": "probe",
+      "model_name": "059_cyl_large_1.8x.step",
+      "dataset_id": "059"
+    },
+    {
+      "key": "059_dome_sphere",
+      "scope": "probe",
+      "model_name": "059_dome_sphere.step",
+      "dataset_id": "059"
+    },
+    {
+      "key": "064_square_head",
+      "scope": "probe",
+      "model_name": "064_square_head.step",
+      "dataset_id": "064"
+    },
+    {
+      "key": "064_octagon_head",
+      "scope": "probe",
+      "model_name": "064_octagon_head.step",
+      "dataset_id": "064"
+    },
+    {
+      "key": "064_cyl_small_0.6x",
+      "scope": "probe",
+      "model_name": "064_cyl_small_0.6x.step",
+      "dataset_id": "064"
+    },
+    {
+      "key": "064_cyl_large_1.8x",
+      "scope": "probe",
+      "model_name": "064_cyl_large_1.8x.step",
+      "dataset_id": "064"
+    },
+    {
+      "key": "064_dome_sphere",
+      "scope": "probe",
+      "model_name": "064_dome_sphere.step",
+      "dataset_id": "064"
+    },
+    {
+      "key": "069_square_head",
+      "scope": "probe",
+      "model_name": "069_square_head.step",
+      "dataset_id": "069"
+    },
+    {
+      "key": "069_octagon_head",
+      "scope": "probe",
+      "model_name": "069_octagon_head.step",
+      "dataset_id": "069"
+    },
+    {
+      "key": "069_cyl_small_0.6x",
+      "scope": "probe",
+      "model_name": "069_cyl_small_0.6x.step",
+      "dataset_id": "069"
+    },
+    {
+      "key": "069_cyl_large_1.8x",
+      "scope": "probe",
+      "model_name": "069_cyl_large_1.8x.step",
+      "dataset_id": "069"
+    },
+    {
+      "key": "069_chamfer_base",
+      "scope": "probe",
+      "model_name": "069_chamfer_base.step",
+      "dataset_id": "069"
+    },
+    {
+      "key": "069_dome_sphere",
+      "scope": "probe",
+      "model_name": "069_dome_sphere.step",
+      "dataset_id": "069"
+    },
+    {
+      "key": "075_square_head",
+      "scope": "probe",
+      "model_name": "075_square_head.step",
+      "dataset_id": "075"
+    },
+    {
+      "key": "075_octagon_head",
+      "scope": "probe",
+      "model_name": "075_octagon_head.step",
+      "dataset_id": "075"
+    },
+    {
+      "key": "075_cyl_small_0.6x",
+      "scope": "probe",
+      "model_name": "075_cyl_small_0.6x.step",
+      "dataset_id": "075"
+    },
+    {
+      "key": "075_cyl_large_1.8x",
+      "scope": "probe",
+      "model_name": "075_cyl_large_1.8x.step",
+      "dataset_id": "075"
+    },
+    {
+      "key": "076_square_head",
+      "scope": "probe",
+      "model_name": "076_square_head.step",
+      "dataset_id": "076"
+    },
+    {
+      "key": "076_octagon_head",
+      "scope": "probe",
+      "model_name": "076_octagon_head.step",
+      "dataset_id": "076"
+    },
+    {
+      "key": "076_cyl_small_0.6x",
+      "scope": "probe",
+      "model_name": "076_cyl_small_0.6x.step",
+      "dataset_id": "076"
+    },
+    {
+      "key": "076_cyl_large_1.8x",
+      "scope": "probe",
+      "model_name": "076_cyl_large_1.8x.step",
+      "dataset_id": "076"
+    },
+    {
+      "key": "076_chamfer_base",
+      "scope": "probe",
+      "model_name": "076_chamfer_base.step",
+      "dataset_id": "076"
+    },
+    {
+      "key": "079_square_head",
+      "scope": "probe",
+      "model_name": "079_square_head.step",
+      "dataset_id": "079"
+    },
+    {
+      "key": "079_octagon_head",
+      "scope": "probe",
+      "model_name": "079_octagon_head.step",
+      "dataset_id": "079"
+    },
+    {
+      "key": "079_cyl_small_0.6x",
+      "scope": "probe",
+      "model_name": "079_cyl_small_0.6x.step",
+      "dataset_id": "079"
+    },
+    {
+      "key": "079_cyl_large_1.8x",
+      "scope": "probe",
+      "model_name": "079_cyl_large_1.8x.step",
+      "dataset_id": "079"
+    },
+    {
+      "key": "079_chamfer_base",
+      "scope": "probe",
+      "model_name": "079_chamfer_base.step",
+      "dataset_id": "079"
+    },
+    {
+      "key": "079_dome_sphere",
+      "scope": "probe",
+      "model_name": "079_dome_sphere.step",
+      "dataset_id": "079"
+    },
+    {
+      "key": "082_square_head",
+      "scope": "probe",
+      "model_name": "082_square_head.step",
+      "dataset_id": "082"
+    },
+    {
+      "key": "082_octagon_head",
+      "scope": "probe",
+      "model_name": "082_octagon_head.step",
+      "dataset_id": "082"
+    },
+    {
+      "key": "082_cyl_small_0.6x",
+      "scope": "probe",
+      "model_name": "082_cyl_small_0.6x.step",
+      "dataset_id": "082"
+    },
+    {
+      "key": "082_cyl_large_1.8x",
+      "scope": "probe",
+      "model_name": "082_cyl_large_1.8x.step",
+      "dataset_id": "082"
+    },
+    {
+      "key": "094_square_head",
+      "scope": "probe",
+      "model_name": "094_square_head.step",
+      "dataset_id": "094"
+    },
+    {
+      "key": "094_octagon_head",
+      "scope": "probe",
+      "model_name": "094_octagon_head.step",
+      "dataset_id": "094"
+    },
+    {
+      "key": "094_cyl_small_0.6x",
+      "scope": "probe",
+      "model_name": "094_cyl_small_0.6x.step",
+      "dataset_id": "094"
+    },
+    {
+      "key": "094_cyl_large_1.8x",
+      "scope": "probe",
+      "model_name": "094_cyl_large_1.8x.step",
+      "dataset_id": "094"
+    },
+    {
+      "key": "094_chamfer_base",
+      "scope": "probe",
+      "model_name": "094_chamfer_base.step",
+      "dataset_id": "094"
+    }
+  ],
+  "accuracy": 0.4283118849356548,
+  "device": "cuda",
+  "original_benchmark_reproduced": true
+}

@@ -1,0 +1,78 @@
+{
+  "model_name": "AULIRA 2_wing_rivets.step",
+  "model_id": "gnn_local_no_geometry_skip_train75_test25_seed123_20261211",
+  "protocol_id": "raw-three-class-cad-v9-cosmetic-step-validated",
+  "checkpoint_sha256": "a7f9cff8067646fc8ec603061b1af923fa6c2cee178c3ae374104957d3cabd08",
+  "original": {
+    "path": "data\\plane_model\\after_two\\AULIRA 2_wing_rivets.step",
+    "sha256": "14553b9c5def46798d3238a1826bb84fdc468ef4b399393add9ffe87364b1541",
+    "faces": 370,
+    "edges": 900
+  },
+  "original_predictions_sha256": "5e0ce47ef0a4a9f6fdc48564a488b8bfd77ae3771ae38c52a5a83ab3b200e2c9",
+  "rivet_candidates": 52,
+  "original_surface_candidates": 101,
+  "route": "embedded",
+  "reconstruction_profile": "aulira",
+  "prediction_policy": "softmax argmax only",
+  "detector_sha256": "5ed5651943dba015be48a9c2fd841e1253261e7306e267b84ab7ebb9cccbd3cf",
+  "operations": [
+    {
+      "command": [
+        "D:\\projects\\gjy_byproject\\work\\cosmetic_safety_fix_20261214\\build\\Release\\Detector.exe",
+        "--rebuild-embedded-window-hosts",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\AULIRA_2\\AULIRA_2_rivet_removed.step",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\AULIRA_2\\surface_candidates.csv",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\AULIRA_2\\surface_candidate.step",
+        "aulira"
+      ],
+      "returncode": 0,
+      "seconds": 7.467081799986772,
+      "log": "results\\cosmetic_safety_fix_20261214\\cad\\AULIRA_2\\surface.log",
+      "timeout_seconds": 180
+    },
+    {
+      "command": [
+        "D:\\projects\\gjy_byproject\\work\\cosmetic_safety_fix_20261214\\build\\Release\\Detector.exe",
+        "--rebuild-embedded-window-hosts",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\AULIRA_2\\AULIRA_2_rivet_removed.step",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\AULIRA_2\\surface_candidates.csv",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\AULIRA_2\\window_filled.step",
+        "aulira"
+      ],
+      "returncode": 0,
+      "seconds": 5.307162600016454,
+      "log": "results\\cosmetic_safety_fix_20261214\\cad\\AULIRA_2\\surface_filled.log",
+      "supersedes": "Earlier safe candidate retained window bores; this operation reconstructs the skins."
+    }
+  ],
+  "remaining_selected_rivet_faces": 0,
+  "rivet_outcome": "complete",
+  "rivet_endpoint": {
+    "path": "results\\cosmetic_safety_fix_20261214\\cad\\AULIRA_2\\AULIRA_2_rivet_removed.step",
+    "sha256": "6a23a7481e53f5d679bae3b8be6121dc9d1bbdaf6c64a7065fd63f1fed890c9f",
+    "faces": 318,
+    "edges": 780
+  },
+  "intermediate_predictions_sha256": "b1db879e186f227de428530245fc19de3bb787e6318e51a952f8af7600aa3bcf",
+  "intermediate_features_sha256": "a8447a00734ebf6ab64753ee1e19b70074dfffcc93a217d288b6e04de6e3928b",
+  "surface_candidates": 101,
+  "operator_candidates": 101,
+  "operator_predictions_sha256": "b1db879e186f227de428530245fc19de3bb787e6318e51a952f8af7600aa3bcf",
+  "surface_operation_succeeded": true,
+  "final": {
+    "path": "results\\cosmetic_safety_fix_20261214\\cad\\AULIRA_2\\final.step",
+    "sha256": "01b7e8541e36c049fee12c46e52daa47134ed5ac48b0fcf77f721f95ce83dc62",
+    "faces": 138,
+    "edges": 300
+  },
+  "complete": true,
+  "stage_two_reused_from": "results\\cad_native_rivet_scoped_20261213\\cad\\AULIRA_2\\record.json",
+  "identical_intermediate_step_data_sha256": "35ecb30cbd699731aef6272397407efc6285c95b6b62e2a7bedecc38c17b8177",
+  "rivet_audit": "results\\rivet_removal_scope_safe_20261213\\rivet\\AULIRA_2\\audit.json",
+  "rivet_validation": "results\\rivet_removal_scope_safe_20261213\\rivet\\AULIRA_2\\audit.json",
+  "stage_one_reused_from": "results\\cad_scope_safe_20261213\\cad\\AULIRA_2\\record.json",
+  "stage_one_record_sha256": "9a96bb53e72bf7f257c342d923dd9bfe0524f17b9cd190c184b3f34b5fd2f779",
+  "replay_scope": "Stage II only; frozen classifier and independently validated Stage-I endpoint unchanged",
+  "surface_validation": "results\\cosmetic_safety_fix_20261214\\cad\\AULIRA_2\\surface_validation.json"
+}

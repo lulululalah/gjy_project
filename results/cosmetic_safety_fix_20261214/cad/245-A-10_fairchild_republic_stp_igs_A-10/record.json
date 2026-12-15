@@ -1,0 +1,88 @@
+{
+  "model_name": "245-A-10 fairchild republic stp igs_A-10_wing_rivets_decals.step",
+  "model_id": "gnn_local_no_geometry_skip_train75_test25_seed123_20261211",
+  "protocol_id": "raw-three-class-cad-v9-cosmetic-step-validated",
+  "checkpoint_sha256": "a7f9cff8067646fc8ec603061b1af923fa6c2cee178c3ae374104957d3cabd08",
+  "original": {
+    "path": "data\\plane_model\\after_two\\245-A-10 fairchild republic stp igs_A-10_wing_rivets_decals.step",
+    "sha256": "e67510b78931600d53b1fa23c777449d7ed6a364311b177be3eb2deb61d4611d",
+    "faces": 8502,
+    "edges": 21136
+  },
+  "original_predictions_sha256": "07c93a570ab78d49916e7b93cc73539a5af9e8bdf0c8a694daf30ccd11dcfb44",
+  "rivet_candidates": 56,
+  "original_surface_candidates": 40,
+  "route": "generic",
+  "reconstruction_profile": "generic",
+  "prediction_policy": "softmax argmax only",
+  "detector_sha256": "5ed5651943dba015be48a9c2fd841e1253261e7306e267b84ab7ebb9cccbd3cf",
+  "operations": [
+    {
+      "command": [
+        "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+        "-B",
+        "D:\\projects\\gjy_byproject\\python\\main.py",
+        "remove-surface-partitions",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\245-A-10_fairchild_republic_stp_igs_A-10_rivet_removed.step",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\surface_candidates.csv",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\surface_candidate.step",
+        "--allow-partial",
+        "--record",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\partition_removal.json"
+      ],
+      "returncode": 1,
+      "seconds": 38.703787399979774,
+      "log": "results\\cosmetic_safety_fix_20261214\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\surface_partition.log",
+      "timeout_seconds": 180
+    },
+    {
+      "command": [
+        "D:\\projects\\gjy_byproject\\work\\cosmetic_safety_fix_20261214\\build\\Release\\Detector.exe",
+        "--remove-predicted-surface-features",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\245-A-10_fairchild_republic_stp_igs_A-10_rivet_removed.step",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\surface_candidates.csv",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\surface_candidate.step"
+      ],
+      "returncode": 124,
+      "seconds": 180.02954529999988,
+      "log": "results\\cosmetic_safety_fix_20261214\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\surface.log",
+      "timeout_seconds": 180
+    }
+  ],
+  "rivet_failure": true,
+  "rivet_endpoint": {
+    "path": "results\\cosmetic_safety_fix_20261214\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\245-A-10_fairchild_republic_stp_igs_A-10_rivet_removed.step",
+    "sha256": "e67510b78931600d53b1fa23c777449d7ed6a364311b177be3eb2deb61d4611d",
+    "faces": 8502,
+    "edges": 21136
+  },
+  "intermediate_predictions_sha256": "f7872aa2eda2a0869c130d3e1fdb457276638e6914613af71566d20dabaeccdc",
+  "intermediate_features_sha256": "4b414f7a3163add9777c2a34dd6f40fbf4bd158e3f7c136f28fbb8719ed060c8",
+  "surface_candidates": 40,
+  "operator_candidates": 40,
+  "operator_predictions_sha256": "f7872aa2eda2a0869c130d3e1fdb457276638e6914613af71566d20dabaeccdc",
+  "surface_operation_succeeded": false,
+  "final": {
+    "path": "results\\cosmetic_safety_fix_20261214\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\final.step",
+    "sha256": "e67510b78931600d53b1fa23c777449d7ed6a364311b177be3eb2deb61d4611d",
+    "faces": 8502,
+    "edges": 21136
+  },
+  "complete": true,
+  "stage_two_reused_from": "results\\current_model\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\record.json",
+  "identical_intermediate_step_data_sha256": "1cf3254cba90993ce3c043162380d52fcb8bfc481f316dea334ac3a8bb9dd49d",
+  "rivet_outcome": "rolled_back",
+  "remaining_selected_rivet_faces": 56,
+  "candidate_remaining_selected_rivet_faces": 4,
+  "rivet_rollback_reason": "STEP endpoint failed geometry/scope validation",
+  "rivet_audit": "results\\rivet_removal_scope_safe_20261213\\rivet\\245-A-10_fairchild_republic_stp_igs_A-10\\audit.json",
+  "rivet_validation": "results\\rivet_removal_scope_safe_20261213\\rivet\\245-A-10_fairchild_republic_stp_igs_A-10\\audit.json",
+  "stage_one_reused_from": "results\\cad_scope_safe_20261213\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\record.json",
+  "stage_one_record_sha256": "1e56a245a9ed8dd6dcd7a78f1404148665fb9aabc6197021775f5f8e856d2da1",
+  "replay_scope": "Stage II only; frozen classifier and independently validated Stage-I endpoint unchanged",
+  "equivalent_operator_reuse": {
+    "executed_detector_sha256": "7f9d5f6fc34a87ea94be882873edfe3838d758d679e1c5743c967cc44a60a34a",
+    "unchanged_operator_source_prefix_sha256": "7143dbe626c5aaa38ddfc307bee40dadd3bb0348ee2695a1fc3843d309d203fc",
+    "note": "Only embedded-window reconstruction changed; these non-embedded operations are byte-identical in source. Existing stronger STEP checks remain satisfied."
+  }
+}

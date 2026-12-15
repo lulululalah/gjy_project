@@ -1,0 +1,119 @@
+{
+  "step": "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\aircraft_069_windows\\final.step",
+  "step_sha256": "a2f251b12abadcd5ffd304ed9f937c79cc931fd72c81434ac299e308b2c91114",
+  "gmsh_version": "4.15.2",
+  "status": "SUCCESS",
+  "runs": [
+    {
+      "repeat": 0,
+      "mesh_seconds": 79.04201040003682,
+      "import_seconds": 1.5557756999623962,
+      "triangle_count": 259540,
+      "referenced_node_count": 129884,
+      "degenerate_triangle_count": 0,
+      "minimum_angle_deg": 0.0,
+      "minimum_angle_p05_deg": 22.581314717742288,
+      "mean_ratio_min": 1.424592103404322e-13,
+      "mean_ratio_p05": 0.5650887364893005,
+      "mean_ratio_median": 0.9247718262721654,
+      "adjacent_size_ratio_p95": 1.6476069884090154,
+      "adjacent_size_ratio_max": 2033896.1821385438,
+      "adjacent_size_ratio_definition": "max/min equivalent equilateral edge length across each shared triangle edge",
+      "boundary_mesh_edges": 0,
+      "nonmanifold_mesh_edges": 0,
+      "minSICN_min": NaN,
+      "minSICN_p05": NaN
+    }
+  ],
+  "phase": "FINISHED",
+  "import_seconds": 1.5557756999623962,
+  "imported_bounds": [
+    -1.0000065635557712e-07,
+    -5718.0480001,
+    -681.5874845774999,
+    14196.663304440002,
+    5718.0480001,
+    2606.0400001
+  ],
+  "cad_surface_count": 450,
+  "cad_volume_count": 57,
+  "controls": {
+    "reference_bounds": [
+      -1.0000065635557712e-07,
+      -5718.048000200091,
+      -681.5874845774999,
+      14196.663304440002,
+      5718.048000200091,
+      2606.0400001
+    ],
+    "reference_diagonal": 18523.985402468028,
+    "level": "fine",
+    "size_max": 284.98439080720044,
+    "size_local": 113.99375632288017,
+    "size_min": 2.849843908072004,
+    "transition_width": 1481.9188321974423,
+    "refinement_regions": [
+      [
+        -1.0000065635557712e-07,
+        -5718.048000200091,
+        -681.5874845774999,
+        2129.499495581,
+        5718.048000200091,
+        2606.0400001
+      ],
+      [
+        12067.163808759002,
+        -5718.048000200091,
+        -681.5874845774999,
+        14196.663304440002,
+        5718.048000200091,
+        2606.0400001
+      ]
+    ],
+    "region_policy": "longest-axis end bands, 15% at each end"
+  },
+  "last_mesh_seconds": 79.04201040003682,
+  "mesh_seconds_median": 79.04201040003682,
+  "gmsh_messages": [
+    "Warning: 6 elements remain invalid in surface 53",
+    "Warning: 10 elements remain invalid in surface 55",
+    "Warning: 6 elements remain invalid in surface 61",
+    "Warning: 10 elements remain invalid in surface 63",
+    "Warning: 96 elements remain invalid in surface 116",
+    "Warning: 82 elements remain invalid in surface 117",
+    "Warning: 66 elements remain invalid in surface 120",
+    "Warning: 76 elements remain invalid in surface 121",
+    "Warning: 66 elements remain invalid in surface 132",
+    "Warning: 68 elements remain invalid in surface 133",
+    "Warning: 50 elements remain invalid in surface 136",
+    "Warning: 76 elements remain invalid in surface 137"
+  ],
+  "job": {
+    "id": "069",
+    "variant": "simplified",
+    "level": "fine",
+    "repeat": 1
+  },
+  "worker_finished": true,
+  "worker_returncode": 0,
+  "worker_wall_seconds": 81.61989164352417,
+  "protocol_sha256": "82039f4c5cc8dfff0c8a1ddad7f4c587b1ba92c0094ab74140ea7ee22726b761",
+  "worker_source_sha256": "282fe795dba2da8581cf0ab1bc71d5ed3e38cd0b86311cbf8c5be29bd54f75b0",
+  "controls_sha256": "84c3624e3252f5ebdf284385475d2e7165862e71bb9e711ccc9f6135f0db689f",
+  "cpu_percent_before": 11.6,
+  "cpu_percent_after": 6.9,
+  "command": [
+    "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+    "-B",
+    "D:\\projects\\gjy_byproject\\results\\mesh_followup_20261214\\source\\gmsh_surface.py",
+    "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\aircraft_069_windows\\final.step",
+    "--gmsh-module-dir",
+    "D:\\projects\\gjy_byproject\\work\\gmsh_runtime_4_15_2",
+    "--controls",
+    "D:\\projects\\gjy_byproject\\results\\mesh_followup_20261214\\controls\\069\\fine.json",
+    "--repeats",
+    "1",
+    "--output",
+    "D:\\projects\\gjy_byproject\\results\\mesh_followup_20261214\\meshes\\069\\fine\\r1_simplified.json"
+  ]
+}

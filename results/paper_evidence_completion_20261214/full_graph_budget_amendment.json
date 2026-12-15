@@ -1,0 +1,20 @@
+{
+  "id": "full-graph-update-and-face-exposure-matching",
+  "created_utc": "2026-12-14T04:44:03.939984+00:00",
+  "protocol_sha256": "89f30790298fd5ca0635033b63dfe1e2fd0832af5df78d220894883523642001",
+  "source_before_sha256": "3e675e553a7c2a8e57d143e25b3e342efaa426b52afd927645a7b37d62f1621c",
+  "sampler_sha256": "cd4d786f0e6d4dd98c50d5ba260c7a65b340a630f5d4c4c06bc94415dc959990",
+  "epochs": 200,
+  "batches_per_epoch": 54,
+  "optimizer_updates": 10800,
+  "training_faces_per_epoch": 53439,
+  "reason": "Match both optimizer updates and labelled-face exposures. Keep whole aircraft graphs and distribute all 75 graphs into 54 nonempty face-count-balanced batches per epoch, with no repetitions. This prospective control supersedes the initial unexecuted 1080-epoch proposal.",
+  "unchanged": [
+    "initial weights",
+    "architecture",
+    "loss",
+    "learning-rate sequence",
+    "200 passes over every training face"
+  ],
+  "remaining_difference": "Whole-aircraft minibatches have different face-count and class composition than local core minibatches. The experiment compares the training strategies and does not isolate only memory residency."
+}

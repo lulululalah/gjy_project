@@ -1,0 +1,7 @@
+{
+  "created_unix": 1797229247.1273532,
+  "purpose": "Bind final geometry verification to corrected v3 projector/refinement method and per-sample self checks. Original sampling and all statistical estimands are unchanged.",
+  "aggregate_script_sha256": "c9b41e6e3ddfe171b2e8369171d599bc4674128de1d8084394a3c26ffe3b0dcc",
+  "training_runner_sha256": "e9873a0d285defe5e29a3ec09f18a749f67e47df69112e8219e7f3e20da151a8",
+  "training_resource_policy": "Release unused CUDA allocator cache after each10-epoch checkpoint; initial weights, optimizer/RNG, updates, LR and losses preserved."
+}

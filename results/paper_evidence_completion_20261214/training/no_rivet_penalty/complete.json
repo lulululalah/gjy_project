@@ -1,0 +1,23 @@
+{
+  "status": "COMPLETED",
+  "job": {
+    "tag": "no_rivet_penalty",
+    "model": "nnconv",
+    "seed": 123,
+    "epochs": 200,
+    "split": "fixed",
+    "loss_variant": "no_rivet_penalty"
+  },
+  "protocol_sha256": "89f30790298fd5ca0635033b63dfe1e2fd0832af5df78d220894883523642001",
+  "initial_state_sha256": "3c621ced1451d6335d1e692c4f13dbc900630f50ce7a9a7cdf39fc5cc709689d",
+  "final_state_sha256": "122d5eb01817456ed38c6f5b9ae18d8fd3986127d3dd3ad6ace51f477981ab61",
+  "updates": 10800,
+  "outputs": {
+    "model.pth": "601cb3da1978e7296dd9aa392bc25fd0ad1b498ab2d8ed0bcd994b78e0842204",
+    "stats.npz": "b5b882e0cfdbfe5f50afc67972aa960e2403ff3a57e8fb4e48535258b9b7a6db",
+    "predictions.csv": "9d08c3df446e774fdc5ddd0058a9dfbd11cf26b7b6de6622542909c08cfd8fb1",
+    "history.csv": "579a106fa1ff2a8fa47fc0d74e298e6b299fea7e69c607d9fdbc40aa87f9a625",
+    "metrics.json": "50eebadc6840e0160e88b8d9b9baa978ab5e3e374ff689b51f15b29c31082b16",
+    "run_spec.json": "5e6d04b1f675b122e2ac90ff972f97d6d50d854ad1806c60410261489edb4ea5"
+  }
+}

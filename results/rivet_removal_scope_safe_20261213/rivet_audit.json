@@ -1,0 +1,1621 @@
+[
+  {
+    "model_name": "aircraft_014_windows.step",
+    "source": "data\\plane_model\\after_two\\aircraft_014_windows.step",
+    "predictions": "results\\current_model\\cad\\aircraft_014_windows\\original.pred.csv",
+    "source_sha256": "13da6b7d82b480062f67f5d88e3353e0c0ea2bfba63871390093b49bfb427b22",
+    "predictions_sha256": "fba64d99b8b382771c882b85a91c45bba82f26213944f1d7f2e4e3324b815536",
+    "detector_sha256": "65f917b6b6402243889a94b6aabb403797f9cfbbe7d763c74eb54c35bb4daed5",
+    "returncode": 0,
+    "seconds": 1.2083444999880157,
+    "output": "results\\rivet_removal_scope_safe_20261213\\rivet\\aircraft_014_windows\\rivet_removed.step",
+    "output_sha256": "45e32d683c69c4871e814a1ab6c6ebb34a7663ac8494771197be2736811752fd",
+    "audit": {
+      "faces_before": 124,
+      "faces_after": 72,
+      "selected": 52,
+      "true_rivet_faces": 52,
+      "remaining_selected_face_ids": [],
+      "remaining_true_rivet_face_ids": [],
+      "valid": true,
+      "solids_before": 8,
+      "solids_after": 8,
+      "fully_selected_solids": 0,
+      "free_edges_before": 0,
+      "free_edges_after": 0,
+      "relative_closed_volume_change": 5.265901308553349e-09,
+      "bounds_max_change": 1.596513641288766e-07,
+      "protected_faces": 70,
+      "protected_faces_preserved": 70,
+      "ambiguous_protected_faces": {},
+      "accepted": true,
+      "geometry_audit_reused_from": "results\\rivet_removal_fix_20261213\\rivet\\aircraft_014_windows\\audit.json",
+      "identical_step_data_sha256": "70ddb6ba7ed0eced8eea75a457ea5769f9adfaef9b7d5e35085f4d407f4e07f8",
+      "truth_non_target_faces": 70,
+      "truth_non_target_faces_preserved": 70,
+      "safe_geometry": true,
+      "true_targets_complete": true
+    }
+  },
+  {
+    "model_name": "aircraft_044_windows.step",
+    "source": "data\\plane_model\\after_two\\aircraft_044_windows.step",
+    "predictions": "results\\current_model\\cad\\aircraft_044_windows\\original.pred.csv",
+    "source_sha256": "4305004906e68f264a9df69e1e41a9e71e9979daf40c0cc65c38eedc1b002490",
+    "predictions_sha256": "d0427ef0e74fe6a6de0ff18923b861c6f0d32a1856a7242c13c212dd3ade1e05",
+    "detector_sha256": "65f917b6b6402243889a94b6aabb403797f9cfbbe7d763c74eb54c35bb4daed5",
+    "returncode": 0,
+    "seconds": 2.6804805000138003,
+    "output": "results\\rivet_removal_scope_safe_20261213\\rivet\\aircraft_044_windows\\rivet_removed.step",
+    "output_sha256": "a5d4093747a43f80bdef06815ca9772884e0a9162dc13e4c308617c6ca613919",
+    "audit": {
+      "faces_before": 126,
+      "faces_after": 74,
+      "selected": 52,
+      "true_rivet_faces": 52,
+      "remaining_selected_face_ids": [],
+      "remaining_true_rivet_face_ids": [],
+      "valid": true,
+      "solids_before": 9,
+      "solids_after": 9,
+      "fully_selected_solids": 0,
+      "free_edges_before": 0,
+      "free_edges_after": 0,
+      "relative_closed_volume_change": 2.1456299821697713e-09,
+      "bounds_max_change": 0.0,
+      "protected_faces": 72,
+      "protected_faces_preserved": 72,
+      "ambiguous_protected_faces": {},
+      "accepted": true,
+      "geometry_audit_reused_from": "results\\rivet_removal_fix_20261213\\rivet\\aircraft_044_windows\\audit.json",
+      "identical_step_data_sha256": "2021e68d56858f1cc5b49b7b907a6991f5f4c94b0022b8b6db69a55f6a1bb9c1",
+      "truth_non_target_faces": 72,
+      "truth_non_target_faces_preserved": 72,
+      "safe_geometry": true,
+      "true_targets_complete": true
+    }
+  },
+  {
+    "model_name": "aircraft_048_windows.step",
+    "source": "data\\plane_model\\after_two\\aircraft_048_windows.step",
+    "predictions": "results\\current_model\\cad\\aircraft_048_windows\\original.pred.csv",
+    "source_sha256": "0d00a26ce17834aa0d66098eca6ce5fac4fc6c69de1548090d59a1725191f25f",
+    "predictions_sha256": "78a73fb59975c51d6fcc296af8025bd063fa0d4250e8c9d061d3807679cdba2f",
+    "detector_sha256": "65f917b6b6402243889a94b6aabb403797f9cfbbe7d763c74eb54c35bb4daed5",
+    "returncode": 0,
+    "seconds": 3.086759900004836,
+    "output": "results\\rivet_removal_scope_safe_20261213\\rivet\\aircraft_048_windows\\rivet_removed.step",
+    "output_sha256": "020c38a1eedc0a5b5b2691886b116587668b344664f39ec108ac2bbdccaea29d",
+    "audit": {
+      "faces_before": 148,
+      "faces_after": 96,
+      "selected": 52,
+      "true_rivet_faces": 52,
+      "remaining_selected_face_ids": [],
+      "remaining_true_rivet_face_ids": [],
+      "valid": true,
+      "solids_before": 11,
+      "solids_after": 11,
+      "fully_selected_solids": 0,
+      "free_edges_before": 20,
+      "free_edges_after": 20,
+      "relative_closed_volume_change": 2.251925762936287e-08,
+      "bounds_max_change": 5.525871529243886e-07,
+      "protected_faces": 94,
+      "protected_faces_preserved": 94,
+      "ambiguous_protected_faces": {},
+      "accepted": true,
+      "geometry_audit_reused_from": "results\\rivet_removal_fix_20261213\\rivet\\aircraft_048_windows\\audit.json",
+      "identical_step_data_sha256": "ea5f6d8dcdc5eea44ee6f43a4b8d8d440655ae347195a264b0ad7a2a2ecfd5ae",
+      "truth_non_target_faces": 94,
+      "truth_non_target_faces_preserved": 94,
+      "safe_geometry": true,
+      "true_targets_complete": true
+    }
+  },
+  {
+    "model_name": "aircraft_059_windows.step",
+    "source": "data\\plane_model\\after_two\\aircraft_059_windows.step",
+    "predictions": "results\\current_model\\cad\\aircraft_059_windows\\original.pred.csv",
+    "source_sha256": "66bc9a199db542d4f2eb446ad7d861f8121d7600dac84cd1544d26ecc3bf26cd",
+    "predictions_sha256": "4e3c26a5cf57ca97d9f029a5bfd5bdb86e19e887a5c885bd2a1ab4ead0b91140",
+    "detector_sha256": "65f917b6b6402243889a94b6aabb403797f9cfbbe7d763c74eb54c35bb4daed5",
+    "returncode": 0,
+    "seconds": 2.0504908000002615,
+    "output": "results\\rivet_removal_scope_safe_20261213\\rivet\\aircraft_059_windows\\rivet_removed.step",
+    "output_sha256": "b90c761361f014c0bedf4a623ea1dec623217499dfdd8667dd7e2063271e7631",
+    "audit": {
+      "faces_before": 176,
+      "faces_after": 124,
+      "selected": 52,
+      "true_rivet_faces": 52,
+      "remaining_selected_face_ids": [],
+      "remaining_true_rivet_face_ids": [],
+      "valid": true,
+      "solids_before": 16,
+      "solids_after": 16,
+      "fully_selected_solids": 0,
+      "free_edges_before": 0,
+      "free_edges_after": 0,
+      "relative_closed_volume_change": 1.1846081409236572e-08,
+      "bounds_max_change": 2.8637441573664546e-07,
+      "protected_faces": 122,
+      "protected_faces_preserved": 122,
+      "ambiguous_protected_faces": {},
+      "accepted": true,
+      "geometry_audit_reused_from": "results\\rivet_removal_fix_20261213\\rivet\\aircraft_059_windows\\audit.json",
+      "identical_step_data_sha256": "084a48d489def59809476ea8d0976c4664320c59ce9795383dad890b9c038b45",
+      "truth_non_target_faces": 122,
+      "truth_non_target_faces_preserved": 122,
+      "safe_geometry": true,
+      "true_targets_complete": true
+    }
+  },
+  {
+    "model_name": "aircraft_042_windows.step",
+    "source": "data\\plane_model\\after_two\\aircraft_042_windows.step",
+    "predictions": "results\\current_model\\cad\\aircraft_042_windows\\original.pred.csv",
+    "source_sha256": "f10f3e702509c019ad3a7300717abd106f18d05d88ee5685b490e7a862367fbc",
+    "predictions_sha256": "630cdb1498dfeaa754f6ad6eff740f9bae7f597e634f4e37aa844cc908fdebda",
+    "detector_sha256": "65f917b6b6402243889a94b6aabb403797f9cfbbe7d763c74eb54c35bb4daed5",
+    "returncode": 0,
+    "seconds": 1.3423813999979757,
+    "output": "results\\rivet_removal_scope_safe_20261213\\rivet\\aircraft_042_windows\\rivet_removed.step",
+    "output_sha256": "cc72b8b17af93d179fdf802becd964f939d63c4744197f43632526fdb503361f",
+    "audit": {
+      "faces_before": 182,
+      "faces_after": 130,
+      "selected": 52,
+      "true_rivet_faces": 52,
+      "remaining_selected_face_ids": [],
+      "remaining_true_rivet_face_ids": [],
+      "valid": true,
+      "solids_before": 8,
+      "solids_after": 8,
+      "fully_selected_solids": 0,
+      "free_edges_before": 16,
+      "free_edges_after": 16,
+      "relative_closed_volume_change": 7.653652886517388e-09,
+      "bounds_max_change": 1.8968239601235837e-07,
+      "protected_faces": 128,
+      "protected_faces_preserved": 128,
+      "ambiguous_protected_faces": {},
+      "accepted": true,
+      "geometry_audit_reused_from": "results\\rivet_removal_fix_20261213\\rivet\\aircraft_042_windows\\audit.json",
+      "identical_step_data_sha256": "8bd58a02bab9375ce7c6e3d0b2a9cd5948b7dad7ca081022db88db4cc1f54da7",
+      "truth_non_target_faces": 128,
+      "truth_non_target_faces_preserved": 128,
+      "safe_geometry": true,
+      "true_targets_complete": true
+    }
+  },
+  {
+    "model_name": "aircraft_064_windows.step",
+    "source": "data\\plane_model\\after_two\\aircraft_064_windows.step",
+    "predictions": "results\\current_model\\cad\\aircraft_064_windows\\original.pred.csv",
+    "source_sha256": "b633929f16ab85e2f9d10945352bf0cd3df5228c63180fecb039e0fc336de0bf",
+    "predictions_sha256": "a3a9c010b9b5687a25624dfec8ac18039e49d4e60db93ea15de6fcba4788271e",
+    "detector_sha256": "65f917b6b6402243889a94b6aabb403797f9cfbbe7d763c74eb54c35bb4daed5",
+    "returncode": 0,
+    "seconds": 6.0461233999812976,
+    "output": "results\\rivet_removal_scope_safe_20261213\\rivet\\aircraft_064_windows\\rivet_removed.step",
+    "output_sha256": "4ab57168a2605bf15da9f0b063141acec0e4db9479cd0b91e1a29765725dbae6",
+    "audit": {
+      "faces_before": 186,
+      "faces_after": 134,
+      "selected": 52,
+      "true_rivet_faces": 52,
+      "remaining_selected_face_ids": [],
+      "remaining_true_rivet_face_ids": [],
+      "valid": true,
+      "solids_before": 14,
+      "solids_after": 14,
+      "fully_selected_solids": 0,
+      "free_edges_before": 0,
+      "free_edges_after": 0,
+      "relative_closed_volume_change": 4.3006939543183195e-09,
+      "bounds_max_change": 2.3679149308009073e-07,
+      "protected_faces": 132,
+      "protected_faces_preserved": 132,
+      "ambiguous_protected_faces": {},
+      "accepted": true,
+      "geometry_audit_reused_from": "results\\rivet_removal_fix_20261213\\rivet\\aircraft_064_windows\\audit.json",
+      "identical_step_data_sha256": "8102983a3da192adcdb1aa061d7d6a7cd27f999453edcadc115e80b6f9ec69bd",
+      "truth_non_target_faces": 132,
+      "truth_non_target_faces_preserved": 132,
+      "safe_geometry": true,
+      "true_targets_complete": true
+    }
+  },
+  {
+    "model_name": "aircraft_028_windows.step",
+    "source": "data\\plane_model\\after_two\\aircraft_028_windows.step",
+    "predictions": "results\\current_model\\cad\\aircraft_028_windows\\original.pred.csv",
+    "source_sha256": "1cd26ee5de1f61015510273b34075d6af072d00ceeaf8119640b1e8e9e77aedc",
+    "predictions_sha256": "c51a82da44e4ab30b5ecaf357ef366cc27527d0a0ab769dfb35518f6b0489939",
+    "detector_sha256": "65f917b6b6402243889a94b6aabb403797f9cfbbe7d763c74eb54c35bb4daed5",
+    "returncode": 0,
+    "seconds": 6.726702100015245,
+    "output": "results\\rivet_removal_scope_safe_20261213\\rivet\\aircraft_028_windows\\rivet_removed.step",
+    "output_sha256": "6eebcaefe8c07381847f94609d709b8a846f86b0765048e2f095d22c9713d278",
+    "audit": {
+      "faces_before": 192,
+      "faces_after": 140,
+      "selected": 52,
+      "true_rivet_faces": 52,
+      "remaining_selected_face_ids": [],
+      "remaining_true_rivet_face_ids": [],
+      "valid": true,
+      "solids_before": 7,
+      "solids_after": 7,
+      "fully_selected_solids": 0,
+      "free_edges_before": 20,
+      "free_edges_after": 20,
+      "relative_closed_volume_change": 1.1438675028326568e-08,
+      "bounds_max_change": 1.6221292753471062e-07,
+      "protected_faces": 138,
+      "protected_faces_preserved": 138,
+      "ambiguous_protected_faces": {},
+      "accepted": true,
+      "geometry_audit_reused_from": "results\\rivet_removal_fix_20261213\\rivet\\aircraft_028_windows\\audit.json",
+      "identical_step_data_sha256": "fef74911d0579728d7e7827e545a6fbf5770a634301ceecdaa3fcf12c5408730",
+      "truth_non_target_faces": 138,
+      "truth_non_target_faces_preserved": 138,
+      "safe_geometry": true,
+      "true_targets_complete": true
+    }
+  },
+  {
+    "model_name": "aircraft_057_windows.step",
+    "source": "data\\plane_model\\after_two\\aircraft_057_windows.step",
+    "predictions": "results\\current_model\\cad\\aircraft_057_windows\\original.pred.csv",
+    "source_sha256": "76833189239b001cc50ec11d4a1706e363e6814fb4e4fd87e1fa81d4bfd3de9b",
+    "predictions_sha256": "f9985e5d108088b0865ba2606e35aff3ae51c00d914f0cd4ed67315660a5cd6b",
+    "detector_sha256": "65f917b6b6402243889a94b6aabb403797f9cfbbe7d763c74eb54c35bb4daed5",
+    "returncode": 0,
+    "seconds": 3.096647500002291,
+    "output": "results\\rivet_removal_scope_safe_20261213\\rivet\\aircraft_057_windows\\rivet_removed.step",
+    "output_sha256": "b96115e2d13c0c927158211fa7941cfb76be38c1c19c0502e05105183b8d58c4",
+    "audit": {
+      "faces_before": 194,
+      "faces_after": 142,
+      "selected": 52,
+      "true_rivet_faces": 52,
+      "remaining_selected_face_ids": [],
+      "remaining_true_rivet_face_ids": [],
+      "valid": true,
+      "solids_before": 15,
+      "solids_after": 15,
+      "fully_selected_solids": 0,
+      "free_edges_before": 12,
+      "free_edges_after": 12,
+      "relative_closed_volume_change": 1.6591159171804848e-08,
+      "bounds_max_change": 3.709574230015278e-05,
+      "protected_faces": 140,
+      "protected_faces_preserved": 140,
+      "ambiguous_protected_faces": {},
+      "accepted": true,
+      "geometry_audit_reused_from": "results\\rivet_removal_fix_20261213\\rivet\\aircraft_057_windows\\audit.json",
+      "identical_step_data_sha256": "8b27501b935aaec5277858e0b77c1737fdf9e0f26af9f297145da5204ce14cfb",
+      "truth_non_target_faces": 140,
+      "truth_non_target_faces_preserved": 140,
+      "safe_geometry": true,
+      "true_targets_complete": true
+    }
+  },
+  {
+    "model_name": "aircraft_031_windows.step",
+    "source": "data\\plane_model\\after_two\\aircraft_031_windows.step",
+    "predictions": "results\\current_model\\cad\\aircraft_031_windows\\original.pred.csv",
+    "source_sha256": "b8db39a9003fea30db989cd26e32b7ff1e58702be8b672a8f9daf8911e080cf1",
+    "predictions_sha256": "ac799e42408894f11d38cfeca84a976e26e854fddd1e0e0a2b262dcab6fb3f67",
+    "detector_sha256": "65f917b6b6402243889a94b6aabb403797f9cfbbe7d763c74eb54c35bb4daed5",
+    "returncode": 0,
+    "seconds": 2.8237353000149596,
+    "output": "results\\rivet_removal_scope_safe_20261213\\rivet\\aircraft_031_windows\\rivet_removed.step",
+    "output_sha256": "59a2614993cac703662fa1d49c8adb591f8a08b8fcc1bc6e72d2d77a02ca7227",
+    "audit": {
+      "faces_before": 218,
+      "faces_after": 166,
+      "selected": 52,
+      "true_rivet_faces": 52,
+      "remaining_selected_face_ids": [],
+      "remaining_true_rivet_face_ids": [],
+      "valid": true,
+      "solids_before": 12,
+      "solids_after": 12,
+      "fully_selected_solids": 0,
+      "free_edges_before": 24,
+      "free_edges_after": 24,
+      "relative_closed_volume_change": 1.1447447693099502e-08,
+      "bounds_max_change": 0.0,
+      "protected_faces": 164,
+      "protected_faces_preserved": 164,
+      "ambiguous_protected_faces": {},
+      "accepted": true,
+      "geometry_audit_reused_from": "results\\rivet_removal_fix_20261213\\rivet\\aircraft_031_windows\\audit.json",
+      "identical_step_data_sha256": "871ae769535aa8705080e9e70daa87a11771d43fb86c8eab1d05b23e9e2e0f84",
+      "truth_non_target_faces": 164,
+      "truth_non_target_faces_preserved": 164,
+      "safe_geometry": true,
+      "true_targets_complete": true
+    }
+  },
+  {
+    "model_name": "aircraft_052_windows.step",
+    "source": "data\\plane_model\\after_two\\aircraft_052_windows.step",
+    "predictions": "results\\current_model\\cad\\aircraft_052_windows\\original.pred.csv",
+    "source_sha256": "f3b9966d99c2fbed50628648d2ba2bc0c8ddb8542743c1576e51e4e7630fc0c8",
+    "predictions_sha256": "40fadf860b70cb1f83be5621a18570e1fbcd3ee05d9a967b9cc942a0af25c66d",
+    "detector_sha256": "65f917b6b6402243889a94b6aabb403797f9cfbbe7d763c74eb54c35bb4daed5",
+    "returncode": 0,
+    "seconds": 2.903999300004216,
+    "output": "results\\rivet_removal_scope_safe_20261213\\rivet\\aircraft_052_windows\\rivet_removed.step",
+    "output_sha256": "9bd49df4d73abd81cca59518224da73dcbd290a1166f2c9fe31fe59039ad34b4",
+    "audit": {
+      "faces_before": 244,
+      "faces_after": 192,
+      "selected": 52,
+      "true_rivet_faces": 52,
+      "remaining_selected_face_ids": [],
+      "remaining_true_rivet_face_ids": [],
+      "valid": true,
+      "solids_before": 4,
+      "solids_after": 4,
+      "fully_selected_solids": 0,
+      "free_edges_before": 0,
+      "free_edges_after": 0,
+      "relative_closed_volume_change": 1.3391883077975674e-07,
+      "bounds_max_change": 0.0,
+      "protected_faces": 190,
+      "protected_faces_preserved": 190,
+      "ambiguous_protected_faces": {},
+      "accepted": true,
+      "geometry_audit_reused_from": "results\\rivet_removal_fix_20261213\\rivet\\aircraft_052_windows\\audit.json",
+      "identical_step_data_sha256": "c4291581ed93acea1233af85c507001a9b37ce448d007197bec679e492776114",
+      "truth_non_target_faces": 190,
+      "truth_non_target_faces_preserved": 190,
+      "safe_geometry": true,
+      "true_targets_complete": true
+    }
+  },
+  {
+    "model_name": "27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.step",
+    "source": "data\\plane_model\\after_two\\27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.step",
+    "predictions": "results\\current_model\\cad\\27-_DC-10_SolidWorks_stp_igs_DC_10\\original.pred.csv",
+    "source_sha256": "074d09a8d2ead427d0051020baf12a3150ab7db740cd618be4809b589ae11b23",
+    "predictions_sha256": "a940511fb86e7bcdc428f31c744c6d9a46cdb6b6f8ac2bbf3b9095afb6fedd72",
+    "detector_sha256": "65f917b6b6402243889a94b6aabb403797f9cfbbe7d763c74eb54c35bb4daed5",
+    "returncode": 0,
+    "seconds": 14.340054300002521,
+    "output": "results\\rivet_removal_scope_safe_20261213\\rivet\\27-_DC-10_SolidWorks_stp_igs_DC_10\\rivet_removed.step",
+    "output_sha256": "1a930c17848bf418ffd890cd3c58e3127ad8194a6c14b16bf0cea39be1650509",
+    "audit": {
+      "faces_before": 287,
+      "faces_after": 261,
+      "selected": 26,
+      "true_rivet_faces": 26,
+      "remaining_selected_face_ids": [],
+      "remaining_true_rivet_face_ids": [],
+      "valid": true,
+      "solids_before": 1,
+      "solids_after": 1,
+      "fully_selected_solids": 0,
+      "free_edges_before": 0,
+      "free_edges_after": 0,
+      "relative_closed_volume_change": 1.3840550082812944e-07,
+      "bounds_max_change": 4.0245584642661925e-16,
+      "protected_faces": 260,
+      "protected_faces_preserved": 260,
+      "ambiguous_protected_faces": {},
+      "accepted": true,
+      "geometry_audit_reused_from": "results\\rivet_removal_fix_20261213\\rivet\\27-_DC-10_SolidWorks_stp_igs_DC_10\\audit.json",
+      "identical_step_data_sha256": "8350f365c5ee696ce56d2f0f1d2a9b7bf966f32b905b02c3da2529a11eae2cb3",
+      "truth_non_target_faces": 260,
+      "truth_non_target_faces_preserved": 260,
+      "safe_geometry": true,
+      "true_targets_complete": true
+    }
+  },
+  {
+    "model_name": "aircraft_046_windows.step",
+    "source": "data\\plane_model\\after_two\\aircraft_046_windows.step",
+    "predictions": "results\\current_model\\cad\\aircraft_046_windows\\original.pred.csv",
+    "source_sha256": "60cae5323fa686a8f1e0371c4bc94a0fe86bdd9f84b7f56afed4b01674563fa8",
+    "predictions_sha256": "6c7eb12449d2702eb912ae45c19aeec2df9f29324d6633d4bad3e6a5c42c4ce4",
+    "detector_sha256": "65f917b6b6402243889a94b6aabb403797f9cfbbe7d763c74eb54c35bb4daed5",
+    "returncode": 0,
+    "seconds": 7.392441200005123,
+    "output": "results\\rivet_removal_scope_safe_20261213\\rivet\\aircraft_046_windows\\rivet_removed.step",
+    "output_sha256": "865b51a13641ae4bbbd16a2d08e273ff25bead96ed5120777b652e0f0b5dcbb0",
+    "audit": {
+      "faces_before": 294,
+      "faces_after": 242,
+      "selected": 52,
+      "true_rivet_faces": 52,
+      "remaining_selected_face_ids": [],
+      "remaining_true_rivet_face_ids": [],
+      "valid": true,
+      "solids_before": 14,
+      "solids_after": 14,
+      "fully_selected_solids": 0,
+      "free_edges_before": 8,
+      "free_edges_after": 8,
+      "relative_closed_volume_change": 5.488342649030185e-09,
+      "bounds_max_change": 6.337007343743507e-08,
+      "protected_faces": 240,
+      "protected_faces_preserved": 240,
+      "ambiguous_protected_faces": {},
+      "accepted": true,
+      "geometry_audit_reused_from": "results\\rivet_removal_fix_20261213\\rivet\\aircraft_046_windows\\audit.json",
+      "identical_step_data_sha256": "c2a5e400d79d66074c35caa1ca934cdc4c0efbd5d2d254b3bac20d0c643accae",
+      "truth_non_target_faces": 240,
+      "truth_non_target_faces_preserved": 240,
+      "safe_geometry": true,
+      "true_targets_complete": true
+    }
+  },
+  {
+    "model_name": "aircraft_019_windows.step",
+    "source": "data\\plane_model\\after_two\\aircraft_019_windows.step",
+    "predictions": "results\\current_model\\cad\\aircraft_019_windows\\original.pred.csv",
+    "source_sha256": "a69b9a5d31136f745e357bf5e077ba976cf5483ac7a042f946ac540f8fddbac4",
+    "predictions_sha256": "a60c3dedb189193802a8ee63d048bee79fdf9dae7be462b89f88795f7090d55d",
+    "detector_sha256": "65f917b6b6402243889a94b6aabb403797f9cfbbe7d763c74eb54c35bb4daed5",
+    "returncode": 0,
+    "seconds": 2.8272263999970164,
+    "output": "results\\rivet_removal_scope_safe_20261213\\rivet\\aircraft_019_windows\\rivet_removed.step",
+    "output_sha256": "1bea1f4770750666157c75e07c09bbd090dfc6232459b2a1d0ab09cec9c51e44",
+    "audit": {
+      "faces_before": 326,
+      "faces_after": 274,
+      "selected": 52,
+      "true_rivet_faces": 52,
+      "remaining_selected_face_ids": [],
+      "remaining_true_rivet_face_ids": [],
+      "valid": true,
+      "solids_before": 25,
+      "solids_after": 25,
+      "fully_selected_solids": 0,
+      "free_edges_before": 0,
+      "free_edges_after": 0,
+      "relative_closed_volume_change": 2.8416569449576614e-09,
+      "bounds_max_change": 8.601394256402273e-05,
+      "protected_faces": 272,
+      "protected_faces_preserved": 272,
+      "ambiguous_protected_faces": {},
+      "accepted": true,
+      "geometry_audit_reused_from": "results\\rivet_removal_fix_20261213\\rivet\\aircraft_019_windows\\audit.json",
+      "identical_step_data_sha256": "76a98f5d512b94ba9e7b1383342db69241c5ca217cf83e3cbcca7dd4467bdd67",
+      "truth_non_target_faces": 272,
+      "truth_non_target_faces_preserved": 272,
+      "safe_geometry": true,
+      "true_targets_complete": true
+    }
+  },
+  {
+    "model_name": "aircraft_039_windows.step",
+    "source": "data\\plane_model\\after_two\\aircraft_039_windows.step",
+    "predictions": "results\\current_model\\cad\\aircraft_039_windows\\original.pred.csv",
+    "source_sha256": "94c411942dfe8b6f33c90167e32334f76464eda7b556c2c5947b3bc72cef61d3",
+    "predictions_sha256": "a182016b3fb9ed2e4e5f66d980db123b2ea9dc09c35c9605b0f5f49774076d3f",
+    "detector_sha256": "65f917b6b6402243889a94b6aabb403797f9cfbbe7d763c74eb54c35bb4daed5",
+    "returncode": 0,
+    "seconds": 7.022360199975083,
+    "output": "results\\rivet_removal_scope_safe_20261213\\rivet\\aircraft_039_windows\\rivet_removed.step",
+    "output_sha256": "5b16cb34537b466ab114ec68f198541bc109027737788cb488ecd3b599cdb47a",
+    "audit": {
+      "faces_before": 366,
+      "faces_after": 314,
+      "selected": 52,
+      "true_rivet_faces": 52,
+      "remaining_selected_face_ids": [],
+      "remaining_true_rivet_face_ids": [],
+      "valid": true,
+      "solids_before": 25,
+      "solids_after": 25,
+      "fully_selected_solids": 0,
+      "free_edges_before": 8,
+      "free_edges_after": 8,
+      "relative_closed_volume_change": 1.6541249819000364e-08,
+      "bounds_max_change": 1.9872732082149014e-07,
+      "protected_faces": 312,
+      "protected_faces_preserved": 312,
+      "ambiguous_protected_faces": {},
+      "accepted": true,
+      "geometry_audit_reused_from": "results\\rivet_removal_fix_20261213\\rivet\\aircraft_039_windows\\audit.json",
+      "identical_step_data_sha256": "5576982fdaaf73607291b916eb1ee364252dc0a1991957c1cc8c8fc7aac2512f",
+      "truth_non_target_faces": 312,
+      "truth_non_target_faces_preserved": 312,
+      "safe_geometry": true,
+      "true_targets_complete": true
+    }
+  },
+  {
+    "model_name": "AULIRA 2_wing_rivets.step",
+    "source": "data\\plane_model\\after_two\\AULIRA 2_wing_rivets.step",
+    "predictions": "results\\current_model\\cad\\AULIRA_2\\original.pred.csv",
+    "source_sha256": "14553b9c5def46798d3238a1826bb84fdc468ef4b399393add9ffe87364b1541",
+    "predictions_sha256": "5e0ce47ef0a4a9f6fdc48564a488b8bfd77ae3771ae38c52a5a83ab3b200e2c9",
+    "detector_sha256": "65f917b6b6402243889a94b6aabb403797f9cfbbe7d763c74eb54c35bb4daed5",
+    "returncode": 0,
+    "seconds": 1.658627199998591,
+    "output": "results\\rivet_removal_scope_safe_20261213\\rivet\\AULIRA_2\\rivet_removed.step",
+    "output_sha256": "6a23a7481e53f5d679bae3b8be6121dc9d1bbdaf6c64a7065fd63f1fed890c9f",
+    "audit": {
+      "faces_before": 370,
+      "faces_after": 318,
+      "selected": 52,
+      "true_rivet_faces": 52,
+      "remaining_selected_face_ids": [],
+      "remaining_true_rivet_face_ids": [],
+      "valid": true,
+      "solids_before": 29,
+      "solids_after": 29,
+      "fully_selected_solids": 0,
+      "free_edges_before": 0,
+      "free_edges_after": 0,
+      "relative_closed_volume_change": 0.00026317978575478236,
+      "bounds_max_change": 0.0023578195425812964,
+      "protected_faces": 316,
+      "protected_faces_preserved": 316,
+      "ambiguous_protected_faces": {
+        "1": [
+          1,
+          225
+        ],
+        "2": [
+          2,
+          227
+        ],
+        "3": [
+          3,
+          226
+        ],
+        "4": [
+          4,
+          228
+        ],
+        "37": [
+          11,
+          91
+        ],
+        "117": [
+          11,
+          91
+        ],
+        "251": [
+          1,
+          225
+        ],
+        "252": [
+          3,
+          226
+        ],
+        "253": [
+          2,
+          227
+        ],
+        "254": [
+          4,
+          228
+        ]
+      },
+      "accepted": true,
+      "geometry_audit_reused_from": "results\\rivet_removal_fix_20261213\\rivet\\AULIRA_2\\audit.json",
+      "identical_step_data_sha256": "35ecb30cbd699731aef6272397407efc6285c95b6b62e2a7bedecc38c17b8177",
+      "truth_non_target_faces": 316,
+      "truth_non_target_faces_preserved": 316,
+      "safe_geometry": true,
+      "true_targets_complete": true
+    }
+  },
+  {
+    "model_name": "aircraft_075_windows.step",
+    "source": "data\\plane_model\\after_two\\aircraft_075_windows.step",
+    "predictions": "results\\current_model\\cad\\aircraft_075_windows\\original.pred.csv",
+    "source_sha256": "d0706055d6d4ba07f1712a28a3c0ec8cbbf4be557ad9d0de78c763f5fbab2aef",
+    "predictions_sha256": "8681304d4f34d8c1244cebc6bf39aeb8fd38705d4e72fae4d5e3bba1d7f3bba5",
+    "detector_sha256": "65f917b6b6402243889a94b6aabb403797f9cfbbe7d763c74eb54c35bb4daed5",
+    "returncode": 0,
+    "seconds": 3.9971948000020348,
+    "output": "results\\rivet_removal_scope_safe_20261213\\rivet\\aircraft_075_windows\\rivet_removed.step",
+    "output_sha256": "c158a11b3be20d8cd508fb01a0c17276689d792911ebcac616e1d757387034ac",
+    "audit": {
+      "faces_before": 430,
+      "faces_after": 378,
+      "selected": 52,
+      "true_rivet_faces": 52,
+      "remaining_selected_face_ids": [],
+      "remaining_true_rivet_face_ids": [],
+      "valid": true,
+      "solids_before": 27,
+      "solids_after": 27,
+      "fully_selected_solids": 0,
+      "free_edges_before": 0,
+      "free_edges_after": 0,
+      "relative_closed_volume_change": 6.805962219885362e-07,
+      "bounds_max_change": 0.0,
+      "protected_faces": 376,
+      "protected_faces_preserved": 376,
+      "ambiguous_protected_faces": {
+        "2": [
+          2,
+          355
+        ],
+        "11": [
+          11,
+          361
+        ],
+        "35": [
+          17,
+          367
+        ],
+        "64": [
+          20,
+          378
+        ],
+        "134": [
+          82,
+          125
+        ],
+        "136": [
+          84,
+          336
+        ],
+        "154": [
+          102,
+          346
+        ],
+        "177": [
+          82,
+          125
+        ],
+        "388": [
+          84,
+          336
+        ],
+        "398": [
+          102,
+          346
+        ],
+        "407": [
+          2,
+          355
+        ],
+        "413": [
+          11,
+          361
+        ],
+        "419": [
+          17,
+          367
+        ],
+        "430": [
+          20,
+          378
+        ]
+      },
+      "accepted": true,
+      "geometry_audit_reused_from": "results\\rivet_removal_fix_20261213\\rivet\\aircraft_075_windows\\audit.json",
+      "identical_step_data_sha256": "c91510fdf194e23472971f54217fd113c1b40561c29a53c56e639ccdfd130f90",
+      "truth_non_target_faces": 376,
+      "truth_non_target_faces_preserved": 376,
+      "safe_geometry": true,
+      "true_targets_complete": true
+    }
+  },
+  {
+    "model_name": "aircraft_030_windows.step",
+    "source": "data\\plane_model\\after_two\\aircraft_030_windows.step",
+    "predictions": "results\\current_model\\cad\\aircraft_030_windows\\original.pred.csv",
+    "source_sha256": "3f09b276166477a4aec160362651c0ba4950289030e3cd92b1ca252732cd5a33",
+    "predictions_sha256": "5cb63a07445c3b0ffe79bd00fbb898c36fe699f283b78cb770a3d0b378a604f7",
+    "detector_sha256": "65f917b6b6402243889a94b6aabb403797f9cfbbe7d763c74eb54c35bb4daed5",
+    "returncode": 0,
+    "seconds": 6.277715700009139,
+    "output": "results\\rivet_removal_scope_safe_20261213\\rivet\\aircraft_030_windows\\rivet_removed.step",
+    "output_sha256": "01b6be8046c33d4581f1956a852cf3d49c4de90614a2b2f33b8e93ea86f38ef3",
+    "audit": {
+      "faces_before": 436,
+      "faces_after": 384,
+      "selected": 52,
+      "true_rivet_faces": 52,
+      "remaining_selected_face_ids": [],
+      "remaining_true_rivet_face_ids": [],
+      "valid": true,
+      "solids_before": 44,
+      "solids_after": 44,
+      "fully_selected_solids": 0,
+      "free_edges_before": 8,
+      "free_edges_after": 8,
+      "relative_closed_volume_change": 5.76295192317333e-09,
+      "bounds_max_change": 1.4920806279405951e-07,
+      "protected_faces": 382,
+      "protected_faces_preserved": 382,
+      "ambiguous_protected_faces": {},
+      "accepted": true,
+      "geometry_audit_reused_from": "results\\rivet_removal_fix_20261213\\rivet\\aircraft_030_windows\\audit.json",
+      "identical_step_data_sha256": "09805c170f512940ba66767af1f7db5053ff7a4e4489dba832a5ae2ca5e43f48",
+      "truth_non_target_faces": 382,
+      "truth_non_target_faces_preserved": 382,
+      "safe_geometry": true,
+      "true_targets_complete": true
+    }
+  },
+  {
+    "model_name": "aircraft_069_windows.step",
+    "source": "data\\plane_model\\after_two\\aircraft_069_windows.step",
+    "predictions": "results\\current_model\\cad\\aircraft_069_windows\\original.pred.csv",
+    "source_sha256": "c24b9b09d1150f121568fb81198d426273971fca46062f9d8c4a400539460c96",
+    "predictions_sha256": "965f6682ff510ac3aad6bb37d0c0e2d0cbdacec5e075ec9c4ee6650a8ac3e8d5",
+    "detector_sha256": "65f917b6b6402243889a94b6aabb403797f9cfbbe7d763c74eb54c35bb4daed5",
+    "returncode": 0,
+    "seconds": 8.041499700018903,
+    "output": "results\\rivet_removal_scope_safe_20261213\\rivet\\aircraft_069_windows\\rivet_removed.step",
+    "output_sha256": "c208a7b7a0bf367d7d46682f04b590a73dac3738d8bc11bbd9cd7d9ac7f1cdc0",
+    "audit": {
+      "faces_before": 508,
+      "faces_after": 456,
+      "selected": 52,
+      "true_rivet_faces": 52,
+      "remaining_selected_face_ids": [],
+      "remaining_true_rivet_face_ids": [],
+      "valid": true,
+      "solids_before": 57,
+      "solids_after": 57,
+      "fully_selected_solids": 0,
+      "free_edges_before": 0,
+      "free_edges_after": 0,
+      "relative_closed_volume_change": 7.507054442257388e-09,
+      "bounds_max_change": 1.0009182460635202e-07,
+      "protected_faces": 454,
+      "protected_faces_preserved": 454,
+      "ambiguous_protected_faces": {},
+      "accepted": true,
+      "geometry_audit_reused_from": "results\\rivet_removal_fix_20261213\\rivet\\aircraft_069_windows\\audit.json",
+      "identical_step_data_sha256": "ad2b762ffa6196720a6564557c5675de4a955de20366a02433b051afadf51973",
+      "truth_non_target_faces": 454,
+      "truth_non_target_faces_preserved": 454,
+      "safe_geometry": true,
+      "true_targets_complete": true
+    }
+  },
+  {
+    "model_name": "aircraft_029_windows.step",
+    "source": "data\\plane_model\\after_two\\aircraft_029_windows.step",
+    "predictions": "results\\current_model\\cad\\aircraft_029_windows\\original.pred.csv",
+    "source_sha256": "1faf538da86b5102b20b6af2d8469d157e68c3ccdbb49bfbf74d5621e78b1344",
+    "predictions_sha256": "677f9b0ae30414e81edc2e197421d089515acca2ce77e503e031ce8505f0ac01",
+    "detector_sha256": "65f917b6b6402243889a94b6aabb403797f9cfbbe7d763c74eb54c35bb4daed5",
+    "returncode": 0,
+    "seconds": 14.029451999987941,
+    "output": "results\\rivet_removal_scope_safe_20261213\\rivet\\aircraft_029_windows\\rivet_removed.step",
+    "output_sha256": "b96b688512b63a734a0fbdebe42756bebad3529d1900394825275b4b7806a874",
+    "audit": {
+      "faces_before": 510,
+      "faces_after": 458,
+      "selected": 52,
+      "true_rivet_faces": 52,
+      "remaining_selected_face_ids": [],
+      "remaining_true_rivet_face_ids": [],
+      "valid": true,
+      "solids_before": 28,
+      "solids_after": 28,
+      "fully_selected_solids": 0,
+      "free_edges_before": 0,
+      "free_edges_after": 0,
+      "relative_closed_volume_change": 1.3663130355905625e-08,
+      "bounds_max_change": 3.1055697036208585e-07,
+      "protected_faces": 456,
+      "protected_faces_preserved": 456,
+      "ambiguous_protected_faces": {
+        "447": [
+          395,
+          398
+        ],
+        "448": [
+          396,
+          397
+        ],
+        "449": [
+          396,
+          397
+        ],
+        "450": [
+          395,
+          398
+        ],
+        "467": [
+          415,
+          418
+        ],
+        "468": [
+          416,
+          417
+        ],
+        "469": [
+          416,
+          417
+        ],
+        "470": [
+          415,
+          418
+        ]
+      },
+      "accepted": true,
+      "geometry_audit_reused_from": "results\\rivet_removal_fix_20261213\\rivet\\aircraft_029_windows\\audit.json",
+      "identical_step_data_sha256": "1f59f6cbe651415597ee5cf3000e55428ff41fd06d12a2d9049294af168a3b75",
+      "truth_non_target_faces": 456,
+      "truth_non_target_faces_preserved": 456,
+      "safe_geometry": true,
+      "true_targets_complete": true
+    }
+  },
+  {
+    "model_name": "aircraft_027_windows.step",
+    "source": "data\\plane_model\\after_two\\aircraft_027_windows.step",
+    "predictions": "results\\current_model\\cad\\aircraft_027_windows\\original.pred.csv",
+    "source_sha256": "07383b1e503ccfce3c2a7ae210115cf7bebb7a0c480f29629fe3057663d1254e",
+    "predictions_sha256": "a4308287b56d396f86b064fd364d8943e9b717d4728d3dd345ad64ce8ab6035d",
+    "detector_sha256": "65f917b6b6402243889a94b6aabb403797f9cfbbe7d763c74eb54c35bb4daed5",
+    "returncode": 0,
+    "seconds": 12.282922899990808,
+    "output": "results\\rivet_removal_scope_safe_20261213\\rivet\\aircraft_027_windows\\rivet_removed.step",
+    "output_sha256": "a9ed5cd53a95d45d0c82bcb128684f84b7885bf06820e9ceb871bbbd8e619399",
+    "audit": {
+      "faces_before": 752,
+      "faces_after": 700,
+      "selected": 52,
+      "true_rivet_faces": 52,
+      "remaining_selected_face_ids": [],
+      "remaining_true_rivet_face_ids": [],
+      "valid": true,
+      "solids_before": 59,
+      "solids_after": 59,
+      "fully_selected_solids": 0,
+      "free_edges_before": 24,
+      "free_edges_after": 24,
+      "relative_closed_volume_change": 7.046282369982551e-09,
+      "bounds_max_change": 5.350430001271889e-07,
+      "protected_faces": 698,
+      "protected_faces_preserved": 698,
+      "ambiguous_protected_faces": {},
+      "accepted": true,
+      "geometry_audit_reused_from": "results\\rivet_removal_fix_20261213\\rivet\\aircraft_027_windows\\audit.json",
+      "identical_step_data_sha256": "e57cd561bb4ed6130ece19a136f8316d5664cae96968d810a90a33942bb8a72f",
+      "truth_non_target_faces": 698,
+      "truth_non_target_faces_preserved": 698,
+      "safe_geometry": true,
+      "true_targets_complete": true
+    }
+  },
+  {
+    "model_name": "aircraft_036_windows.step",
+    "source": "data\\plane_model\\after_two\\aircraft_036_windows.step",
+    "predictions": "results\\current_model\\cad\\aircraft_036_windows\\original.pred.csv",
+    "source_sha256": "ca42137d9cca28132048c0da401ac131486564096ea3c3ecd67bc876243516b7",
+    "predictions_sha256": "95209dfeca3ec202f1b8e165ed439b3780c7a4327b39d2a0a3e62b131634ef7d",
+    "detector_sha256": "65f917b6b6402243889a94b6aabb403797f9cfbbe7d763c74eb54c35bb4daed5",
+    "returncode": 0,
+    "seconds": 15.029847099998733,
+    "output": "results\\rivet_removal_scope_safe_20261213\\rivet\\aircraft_036_windows\\rivet_removed.step",
+    "output_sha256": "f438d53b187bdb411b1795e492acea998db768f91eefb213995d24792bbfcb05",
+    "audit": {
+      "faces_before": 1044,
+      "faces_after": 992,
+      "selected": 52,
+      "true_rivet_faces": 52,
+      "remaining_selected_face_ids": [],
+      "remaining_true_rivet_face_ids": [],
+      "valid": true,
+      "solids_before": 67,
+      "solids_after": 67,
+      "fully_selected_solids": 0,
+      "free_edges_before": 220,
+      "free_edges_after": 220,
+      "relative_closed_volume_change": 7.752651415644493e-09,
+      "bounds_max_change": 3.637851750681875e-05,
+      "protected_faces": 990,
+      "protected_faces_preserved": 990,
+      "ambiguous_protected_faces": {},
+      "accepted": true,
+      "geometry_audit_reused_from": "results\\rivet_removal_fix_20261213\\rivet\\aircraft_036_windows\\audit.json",
+      "identical_step_data_sha256": "ff2921967faa289228e7977b767418f2c9b4b47db0339bcd4bc843c02b2cdbe4",
+      "truth_non_target_faces": 990,
+      "truth_non_target_faces_preserved": 990,
+      "safe_geometry": true,
+      "true_targets_complete": true
+    }
+  },
+  {
+    "model_name": "109-ww1-standart-e-1-aircraft CATIA STP_standart-e1_wing_rivets_decals.step",
+    "source": "data\\plane_model\\after_two\\109-ww1-standart-e-1-aircraft CATIA STP_standart-e1_wing_rivets_decals.step",
+    "predictions": "results\\current_model\\cad\\109-ww1-standart-e-1-aircraft_CATIA_STP_standart-e1\\original.pred.csv",
+    "source_sha256": "5c6dcc1665e3a676091897cebab18b50a238d4f1365c6ebca49563fe549dd970",
+    "predictions_sha256": "221c7765baffbf038b9d006bb795f78f3bc9df4458ad3fab775573417433d677",
+    "detector_sha256": "65f917b6b6402243889a94b6aabb403797f9cfbbe7d763c74eb54c35bb4daed5",
+    "returncode": 0,
+    "seconds": 41.161714799993206,
+    "output": "results\\rivet_removal_scope_safe_20261213\\rivet\\109-ww1-standart-e-1-aircraft_CATIA_STP_standart-e1\\rivet_removed.step",
+    "output_sha256": "fdd057774af29fa9c0d75562b3680b4646e0054601fd0b8cdbded8de5cb76b94",
+    "audit": {
+      "faces_before": 1244,
+      "faces_after": 1222,
+      "selected": 26,
+      "true_rivet_faces": 26,
+      "remaining_selected_face_ids": [
+        56,
+        58,
+        129,
+        130
+      ],
+      "remaining_true_rivet_face_ids": [
+        56,
+        58,
+        129,
+        130
+      ],
+      "valid": true,
+      "solids_before": 116,
+      "solids_after": 116,
+      "fully_selected_solids": 0,
+      "free_edges_before": 0,
+      "free_edges_after": 0,
+      "relative_closed_volume_change": 3.381004359744821e-07,
+      "bounds_max_change": 0.0,
+      "protected_faces": 1215,
+      "protected_faces_preserved": 1215,
+      "ambiguous_protected_faces": {
+        "50": [
+          50,
+          57
+        ],
+        "59": [
+          50,
+          57
+        ]
+      },
+      "accepted": false,
+      "geometry_audit_reused_from": "results\\rivet_removal_fix_20261213\\rivet\\109-ww1-standart-e-1-aircraft_CATIA_STP_standart-e1\\audit.json",
+      "identical_step_data_sha256": "416a54084dce6a558e8906adf9e920a2947b8170d76eebd7b9ea0541f11cc526",
+      "truth_non_target_faces": 1215,
+      "truth_non_target_faces_preserved": 1215,
+      "safe_geometry": true,
+      "true_targets_complete": false
+    }
+  },
+  {
+    "model_name": "245-A-10 fairchild republic stp igs_A-10_wing_rivets_decals.step",
+    "source": "data\\plane_model\\after_two\\245-A-10 fairchild republic stp igs_A-10_wing_rivets_decals.step",
+    "predictions": "results\\current_model\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\original.pred.csv",
+    "source_sha256": "e67510b78931600d53b1fa23c777449d7ed6a364311b177be3eb2deb61d4611d",
+    "predictions_sha256": "07c93a570ab78d49916e7b93cc73539a5af9e8bdf0c8a694daf30ccd11dcfb44",
+    "detector_sha256": "65f917b6b6402243889a94b6aabb403797f9cfbbe7d763c74eb54c35bb4daed5",
+    "returncode": 0,
+    "seconds": 47.509673200023826,
+    "output": "results\\rivet_removal_scope_safe_20261213\\rivet\\245-A-10_fairchild_republic_stp_igs_A-10\\rivet_removed.step",
+    "output_sha256": "a8a5afe0845a01d7930b75ad73400f582ef24a22679678fce4d0ea623d18259a",
+    "audit": {
+      "faces_before": 8502,
+      "faces_after": 8450,
+      "selected": 56,
+      "true_rivet_faces": 52,
+      "remaining_selected_face_ids": [
+        4232,
+        4233,
+        4254,
+        4255
+      ],
+      "remaining_true_rivet_face_ids": [],
+      "valid": true,
+      "solids_before": 248,
+      "solids_after": 248,
+      "fully_selected_solids": 0,
+      "free_edges_before": 56,
+      "free_edges_after": 56,
+      "relative_closed_volume_change": 3.655062411970602e-08,
+      "bounds_max_change": 0.0,
+      "protected_faces": 8428,
+      "protected_faces_preserved": 8341,
+      "ambiguous_protected_faces": {
+        "2738": [
+          2738,
+          3215
+        ],
+        "2739": [
+          2739,
+          3212
+        ],
+        "2742": [
+          2742,
+          3216
+        ],
+        "2744": [
+          2744,
+          3240
+        ],
+        "2745": [
+          2745,
+          3244
+        ],
+        "2748": [
+          2748,
+          3243
+        ],
+        "2771": [
+          2771,
+          3134
+        ],
+        "2925": [
+          2925,
+          3300
+        ],
+        "2985": [
+          2985,
+          3231
+        ],
+        "2986": [
+          2986,
+          3233
+        ],
+        "2988": [
+          2988,
+          3235
+        ],
+        "2991": [
+          2991,
+          3234
+        ],
+        "2993": [
+          2993,
+          3236
+        ],
+        "2994": [
+          2994,
+          3238
+        ],
+        "3001": [
+          3001,
+          3204
+        ],
+        "3003": [
+          3003,
+          3206
+        ],
+        "3005": [
+          3005,
+          3208
+        ],
+        "3006": [
+          3006,
+          3205
+        ],
+        "3008": [
+          3008,
+          3207
+        ],
+        "3010": [
+          3010,
+          3209
+        ],
+        "3023": [
+          3023,
+          3157
+        ],
+        "3024": [
+          3024,
+          3159
+        ],
+        "3025": [
+          3025,
+          3156
+        ],
+        "3026": [
+          3026,
+          3161
+        ],
+        "3028": [
+          3028,
+          3163
+        ],
+        "3030": [
+          3030,
+          3165
+        ],
+        "3031": [
+          3031,
+          3162
+        ],
+        "3032": [
+          3032,
+          3167
+        ],
+        "3035": [
+          3035,
+          3166
+        ],
+        "3037": [
+          3037,
+          3168
+        ],
+        "3038": [
+          3038,
+          3173
+        ],
+        "3039": [
+          3039,
+          3170
+        ],
+        "3040": [
+          3040,
+          3175
+        ],
+        "3044": [
+          3044,
+          3179
+        ],
+        "3045": [
+          3045,
+          3176
+        ],
+        "3094": [
+          3094,
+          3298
+        ],
+        "3095": [
+          3095,
+          3296
+        ],
+        "3096": [
+          3096,
+          3297
+        ],
+        "3097": [
+          3097,
+          3294
+        ],
+        "3098": [
+          3098,
+          3295
+        ],
+        "3099": [
+          3099,
+          3292
+        ],
+        "3100": [
+          3100,
+          3293
+        ],
+        "3101": [
+          3101,
+          3290
+        ],
+        "3102": [
+          3102,
+          3291
+        ],
+        "3103": [
+          3103,
+          3288
+        ],
+        "3104": [
+          3104,
+          3289
+        ],
+        "3105": [
+          3105,
+          3286
+        ],
+        "3106": [
+          3106,
+          3287
+        ],
+        "3107": [
+          3107,
+          3284
+        ],
+        "3108": [
+          3108,
+          3285
+        ],
+        "3109": [
+          3109,
+          3282
+        ],
+        "3110": [
+          3110,
+          3283
+        ],
+        "3111": [
+          3111,
+          3281
+        ],
+        "3112": [
+          3112,
+          3280
+        ],
+        "3134": [
+          2771,
+          3134
+        ],
+        "3156": [
+          3025,
+          3156
+        ],
+        "3157": [
+          3023,
+          3157
+        ],
+        "3159": [
+          3024,
+          3159
+        ],
+        "3161": [
+          3026,
+          3161
+        ],
+        "3162": [
+          3031,
+          3162
+        ],
+        "3163": [
+          3028,
+          3163
+        ],
+        "3165": [
+          3030,
+          3165
+        ],
+        "3166": [
+          3035,
+          3166
+        ],
+        "3167": [
+          3032,
+          3167
+        ],
+        "3168": [
+          3037,
+          3168
+        ],
+        "3170": [
+          3039,
+          3170
+        ],
+        "3173": [
+          3038,
+          3173
+        ],
+        "3175": [
+          3040,
+          3175
+        ],
+        "3176": [
+          3045,
+          3176
+        ],
+        "3179": [
+          3044,
+          3179
+        ],
+        "3204": [
+          3001,
+          3204
+        ],
+        "3205": [
+          3006,
+          3205
+        ],
+        "3206": [
+          3003,
+          3206
+        ],
+        "3207": [
+          3008,
+          3207
+        ],
+        "3208": [
+          3005,
+          3208
+        ],
+        "3209": [
+          3010,
+          3209
+        ],
+        "3212": [
+          2739,
+          3212
+        ],
+        "3215": [
+          2738,
+          3215
+        ],
+        "3216": [
+          2742,
+          3216
+        ],
+        "3231": [
+          2985,
+          3231
+        ],
+        "3233": [
+          2986,
+          3233
+        ],
+        "3234": [
+          2991,
+          3234
+        ],
+        "3235": [
+          2988,
+          3235
+        ],
+        "3236": [
+          2993,
+          3236
+        ],
+        "3238": [
+          2994,
+          3238
+        ],
+        "3240": [
+          2744,
+          3240
+        ],
+        "3243": [
+          2748,
+          3243
+        ],
+        "3244": [
+          2745,
+          3244
+        ],
+        "3280": [
+          3112,
+          3280
+        ],
+        "3281": [
+          3111,
+          3281
+        ],
+        "3282": [
+          3109,
+          3282
+        ],
+        "3283": [
+          3110,
+          3283
+        ],
+        "3284": [
+          3107,
+          3284
+        ],
+        "3285": [
+          3108,
+          3285
+        ],
+        "3286": [
+          3105,
+          3286
+        ],
+        "3287": [
+          3106,
+          3287
+        ],
+        "3288": [
+          3103,
+          3288
+        ],
+        "3289": [
+          3104,
+          3289
+        ],
+        "3290": [
+          3101,
+          3290
+        ],
+        "3291": [
+          3102,
+          3291
+        ],
+        "3292": [
+          3099,
+          3292
+        ],
+        "3293": [
+          3100,
+          3293
+        ],
+        "3294": [
+          3097,
+          3294
+        ],
+        "3295": [
+          3098,
+          3295
+        ],
+        "3296": [
+          3095,
+          3296
+        ],
+        "3297": [
+          3096,
+          3297
+        ],
+        "3298": [
+          3094,
+          3298
+        ],
+        "3300": [
+          2925,
+          3300
+        ],
+        "3651": [
+          3651,
+          4236
+        ],
+        "3966": [
+          3966,
+          4258
+        ],
+        "4236": [
+          3651,
+          4236
+        ],
+        "4258": [
+          3966,
+          4258
+        ],
+        "7570": [
+          7518,
+          7542
+        ],
+        "7591": [
+          7539,
+          7552
+        ],
+        "7594": [
+          7518,
+          7542
+        ],
+        "7604": [
+          7539,
+          7552
+        ]
+      },
+      "truth_non_target_faces": 8448,
+      "truth_non_target_faces_preserved": 8361,
+      "accepted": false,
+      "safe_geometry": false,
+      "true_targets_complete": false
+    }
+  },
+  {
+    "model_name": "1_wing_rivets_decals.step",
+    "source": "data\\plane_model\\after_two\\1_wing_rivets_decals.step",
+    "predictions": "results\\current_model\\cad\\1\\original.pred.csv",
+    "source_sha256": "825bf8e6ed5bb82a3de5c71265ea7cf78df151e0dbffee663fc067909b196fba",
+    "predictions_sha256": "1e431b8ea4b67210ace93c8c227f5bd02652039d91d17223679a305ec212141e",
+    "detector_sha256": "65f917b6b6402243889a94b6aabb403797f9cfbbe7d763c74eb54c35bb4daed5",
+    "returncode": 0,
+    "seconds": 58.72658750001574,
+    "output": "results\\rivet_removal_scope_safe_20261213\\rivet\\1\\rivet_removed.step",
+    "output_sha256": "966c5b709f404851b3f7b1ab862c4736b749326f6c2fbc039e2310e32d3c3ecb",
+    "audit": {
+      "faces_before": 9220,
+      "faces_after": 9194,
+      "selected": 26,
+      "true_rivet_faces": 26,
+      "remaining_selected_face_ids": [],
+      "remaining_true_rivet_face_ids": [],
+      "valid": true,
+      "solids_before": 45,
+      "solids_after": 45,
+      "fully_selected_solids": 0,
+      "free_edges_before": 0,
+      "free_edges_after": 0,
+      "relative_closed_volume_change": 1.1383841819990582e-07,
+      "bounds_max_change": 2.842170943040401e-14,
+      "protected_faces": 9192,
+      "protected_faces_preserved": 9186,
+      "ambiguous_protected_faces": {
+        "221": [
+          221,
+          5632
+        ],
+        "5332": [
+          5319,
+          6101
+        ],
+        "5333": [
+          5320,
+          6100
+        ],
+        "5334": [
+          5321,
+          6099
+        ],
+        "5335": [
+          5322,
+          6098
+        ],
+        "5336": [
+          5323,
+          6103
+        ],
+        "5337": [
+          5324,
+          6092
+        ],
+        "5338": [
+          5325,
+          6093
+        ],
+        "5339": [
+          5326,
+          6094
+        ],
+        "5340": [
+          5327,
+          6095
+        ],
+        "5341": [
+          5328,
+          6089
+        ],
+        "5658": [
+          221,
+          5632
+        ],
+        "6115": [
+          5328,
+          6089
+        ],
+        "6118": [
+          5324,
+          6092
+        ],
+        "6119": [
+          5325,
+          6093
+        ],
+        "6120": [
+          5326,
+          6094
+        ],
+        "6121": [
+          5327,
+          6095
+        ],
+        "6124": [
+          5322,
+          6098
+        ],
+        "6125": [
+          5321,
+          6099
+        ],
+        "6126": [
+          5320,
+          6100
+        ],
+        "6127": [
+          5319,
+          6101
+        ],
+        "6129": [
+          5323,
+          6103
+        ]
+      },
+      "accepted": false,
+      "geometry_audit_reused_from": "results\\rivet_removal_fix_20261213\\rivet\\1\\audit.json",
+      "identical_step_data_sha256": "c035b53a28e1679223866f25fc72a8adc743493990151bf155d064327d5ff9c3",
+      "truth_non_target_faces": 9192,
+      "truth_non_target_faces_preserved": 9186,
+      "safe_geometry": false,
+      "true_targets_complete": false
+    }
+  }
+]

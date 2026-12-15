@@ -1,0 +1,23 @@
+{
+  "policy_id": "cosmetic-step-scope-v1",
+  "valid": true,
+  "faces_before": 274,
+  "faces_after": 258,
+  "protected_faces": 256,
+  "protected_faces_preserved": 256,
+  "missing_protected_face_ids": [],
+  "failed_protected_surface_face_ids": [],
+  "maximum_protected_support_deviation": 0.0,
+  "support_tolerance": 4.775600843654358e-05,
+  "support_sampling": "corresponding 5x5 UV grids, allowing parameter reversals/exchanges",
+  "free_edges_before": 0,
+  "free_edges_after": 0,
+  "solids_before": 25,
+  "solids_after": 25,
+  "editable_small_solids": 0,
+  "bounding_box_preserved": true,
+  "relative_closed_volume_change": 5.382592201679255e-11,
+  "recognition_labels_modified": false,
+  "accepted": true,
+  "validation_seconds": 5.168995600019116
+}

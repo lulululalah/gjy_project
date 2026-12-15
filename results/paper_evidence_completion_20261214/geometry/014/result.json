@@ -1,0 +1,116 @@
+{
+  "id": "014",
+  "name": "aircraft_014_windows.step",
+  "status": "COMPLETED",
+  "protocol_sha256": "8d0e62010639e10c4d71026df4d3639b1826022943fb1a8a55bb7a2a4469fb16",
+  "original_diagonal": 3220.4424666585355,
+  "step_sha256": {
+    "original": "13da6b7d82b480062f67f5d88e3353e0c0ea2bfba63871390093b49bfb427b22",
+    "simplified": "310c4c9f62ee9fc66b2e2e3fddf4a26c130c3a23d6717fb4313b8e19bc477f31"
+  },
+  "directions": {
+    "original_to_simplified": {
+      "grid3": {
+        "n": 1088,
+        "mean": 0.05510463415556089,
+        "p95": 0.20673805124263417,
+        "maximum": 0.2068645971121503,
+        "mean_over_D": 1.711088917937923e-05,
+        "p95_over_D": 6.419554250169273e-05,
+        "maximum_over_D": 6.42348370616255e-05
+      },
+      "grid5": {
+        "n": 3062,
+        "mean": 0.05630814032622811,
+        "p95": 0.20673702733009658,
+        "maximum": 0.2068645971121503,
+        "mean_over_D": 1.74845975076997e-05,
+        "p95_over_D": 6.419522456012159e-05,
+        "maximum_over_D": 6.42348370616255e-05
+      },
+      "near_features_grid5": {
+        "n": 1424,
+        "mean": 0.12107831859456708,
+        "p95": 0.20675470550340075,
+        "maximum": 0.2068645971121503,
+        "mean_over_D": 3.7596796045294804e-05,
+        "p95_over_D": 6.420071392175037e-05,
+        "maximum_over_D": 6.42348370616255e-05
+      },
+      "far_background_grid5": {
+        "n": 1638,
+        "mean": 1.507355452193592e-13,
+        "p95": 4.558562219570331e-13,
+        "maximum": 9.263253837009565e-13,
+        "mean_over_D": 4.680584943837214e-17,
+        "p95_over_D": 1.4155080448619848e-16,
+        "maximum_over_D": 2.8763916551569157e-16
+      },
+      "sampled_faces": 124,
+      "total_faces": 124,
+      "self_distance_check": {
+        "protocol_sha256": "8d0e62010639e10c4d71026df4d3639b1826022943fb1a8a55bb7a2a4469fb16",
+        "points": 3062,
+        "maximum": 1.3665080326089803e-12,
+        "maximum_over_D": 4.243230695025708e-16,
+        "boundary_fallback_queries": 0,
+        "sample_payload_sha256": "728a5b8e2478df274553368efdd48d1a6aa6f097a2d24509cacded3c798c3e46"
+      },
+      "vertex_fallback_faces": [],
+      "cache_sha256": "542e0800106717d17d014813e10945a4f28a60d32bdfe5dd1af3abeb001adfde",
+      "query_seconds_this_invocation": 11.687420700036455
+    },
+    "simplified_to_original": {
+      "grid3": {
+        "n": 594,
+        "mean": 1.4652663573999489e-13,
+        "p95": 4.556346636343676e-13,
+        "maximum": 9.122660370453579e-13,
+        "mean_over_D": 4.5498914281809197e-17,
+        "p95_over_D": 1.4148200700729322e-16,
+        "maximum_over_D": 2.8327350868401206e-16
+      },
+      "grid5": {
+        "n": 1650,
+        "mean": 1.5022607577014013e-13,
+        "p95": 4.558126086260671e-13,
+        "maximum": 9.263253837009565e-13,
+        "mean_over_D": 4.6647650850912915e-17,
+        "p95_over_D": 1.4153726183439906e-16,
+        "maximum_over_D": 2.8763916551569157e-16
+      },
+      "near_features_grid5": {
+        "n": 12,
+        "mean": 8.068349595173555e-14,
+        "p95": 1.723035344031939e-13,
+        "maximum": 1.7302846319304764e-13,
+        "mean_over_D": 2.5053543662728766e-17,
+        "p95_over_D": 5.350306244780472e-17,
+        "maximum_over_D": 5.3728164680606265e-17
+      },
+      "far_background_grid5": {
+        "n": 1638,
+        "mean": 1.507355452193592e-13,
+        "p95": 4.558562219570331e-13,
+        "maximum": 9.263253837009565e-13,
+        "mean_over_D": 4.680584943837214e-17,
+        "p95_over_D": 1.4155080448619848e-16,
+        "maximum_over_D": 2.8763916551569157e-16
+      },
+      "sampled_faces": 66,
+      "total_faces": 66,
+      "self_distance_check": {
+        "protocol_sha256": "8d0e62010639e10c4d71026df4d3639b1826022943fb1a8a55bb7a2a4469fb16",
+        "points": 1650,
+        "maximum": 1.3665080326089803e-12,
+        "maximum_over_D": 4.243230695025708e-16,
+        "boundary_fallback_queries": 0,
+        "sample_payload_sha256": "e3342a2185a761a1620c5386bbf24343a0286559a593bff74cd72ec743858c19"
+      },
+      "vertex_fallback_faces": [],
+      "cache_sha256": "cec790b1c0cbae5b738d34c35a96c882edd83f2fc49316ba10c1e7446046b4ff",
+      "query_seconds_this_invocation": 6.517304399982095
+    }
+  },
+  "maximum_over_D": 6.42348370616255e-05
+}

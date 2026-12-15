@@ -1,0 +1,38 @@
+{
+  "status": "BUILT_VISUAL_REVIEW_PENDING",
+  "pages": 38,
+  "main_tex_sha256": "c885590df1b3be63a22b0c95a0cc760ca4a0b30d508a92612b16c6c325f9cae6",
+  "pdf_sha256": "6a4ecbbea15e87fd3b21192c5a68b6f9078142e4b4e927acb57bc9d602773fcf",
+  "candidate_sha256": "b27cd30ab1d7ffa7a8215d24951e46d3052b3d7508476a4dc7e02b051de920e9",
+  "candidate_audit_status": "FINDINGS",
+  "structure": {
+    "undefined_references": [],
+    "duplicate_labels": [],
+    "missing_citations": [],
+    "duplicate_bibliography_keys": [],
+    "missing_assets": [],
+    "unregistered_assets": [],
+    "forbidden_route_wording": []
+  },
+  "referenced_assets": 134,
+  "focus_pages": [
+    19,
+    21,
+    22,
+    23,
+    28,
+    29,
+    35
+  ],
+  "overfull_warnings": [],
+  "build_command": [
+    "latexmk.exe",
+    "-pdf",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "-file-line-error",
+    "-outdir=D:/projects/gjy_byproject/work/paper_evidence_completion_20261214/latex",
+    "main.tex"
+  ],
+  "submission_ready": false
+}

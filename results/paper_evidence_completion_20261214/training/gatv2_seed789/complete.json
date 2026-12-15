@@ -1,0 +1,22 @@
+{
+  "status": "COMPLETED",
+  "job": {
+    "tag": "gatv2_seed789",
+    "model": "gatv2",
+    "seed": 789,
+    "epochs": 200,
+    "split": "fixed"
+  },
+  "protocol_sha256": "89f30790298fd5ca0635033b63dfe1e2fd0832af5df78d220894883523642001",
+  "initial_state_sha256": "4b4d46e68009a64bda594e54c669a93f8aeab387f33c0c512ece9435c44dd6ee",
+  "final_state_sha256": "1c42f5722ecd645c48448b86c5c8becbcef6998280b9c8670c3d54d946fd6b9a",
+  "updates": 10800,
+  "outputs": {
+    "model.pth": "36f566dce9669e04d61e1e94a7e0b361a60b79b3ad9299f28a9721d0bbac9fba",
+    "stats.npz": "8e55e62e983b06a72aa8a5da83936f07e7cd25c4e7e704d495f68a48dacefb2d",
+    "predictions.csv": "a046e197954f9a9cd3fde46ae016b0f1d1a56bfa3ea0b4e6485b1307ee7765d4",
+    "history.csv": "dbaca6e37e7bea757df894aea7abf9a66dbb426d5915b075ac3452c075bd0bb3",
+    "metrics.json": "8e962589d11d4cb52e2804b39355a9fa47c39018906e9ca846daae3078bcd39f",
+    "run_spec.json": "73c040e9200037b996aac4a87c9f2ebeb48438235b74f4fdb6bd76e7fe8b7fb6"
+  }
+}

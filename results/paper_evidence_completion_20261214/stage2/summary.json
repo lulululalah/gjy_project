@@ -1,0 +1,703 @@
+{
+  "status": "COMPLETED",
+  "source_index_sha256": "7698f1a581d3bb3932288f0a8a8a941f3ff1e5e165410ed44e05f99f42f597f8",
+  "checkpoint_sha256": "a7f9cff8067646fc8ec603061b1af923fa6c2cee178c3ae374104957d3cabd08",
+  "device": "cuda",
+  "aircraft": 25,
+  "current_intermediate_faces": 25332,
+  "cosmetic_targets": 812,
+  "rivet_changed_aircraft": 22,
+  "all_aircraft": {
+    "stage1_mapped": {
+      "tp": 652,
+      "fp": 49,
+      "fn": 160,
+      "precision": 0.9300998573466477,
+      "recall": 0.8029556650246306,
+      "f1": 0.8618638466622605,
+      "iou": 0.7572590011614402
+    },
+    "stage2": {
+      "tp": 649,
+      "fp": 49,
+      "fn": 163,
+      "precision": 0.9297994269340975,
+      "recall": 0.7992610837438424,
+      "f1": 0.8596026490066225,
+      "iou": 0.7537746806039489
+    }
+  },
+  "rivet_changed_only": {
+    "stage1_mapped": {
+      "tp": 566,
+      "fp": 1,
+      "fn": 48,
+      "precision": 0.9982363315696648,
+      "recall": 0.9218241042345277,
+      "f1": 0.9585097375105842,
+      "iou": 0.9203252032520325
+    },
+    "stage2": {
+      "tp": 563,
+      "fp": 1,
+      "fn": 51,
+      "precision": 0.99822695035461,
+      "recall": 0.9169381107491856,
+      "f1": 0.9558573853989814,
+      "iou": 0.9154471544715447
+    }
+  },
+  "per_aircraft": [
+    {
+      "model_name": "aircraft_014_windows.step",
+      "intermediate_faces": 72,
+      "cosmetic_targets": 6,
+      "rivet_changed": true,
+      "stage1_mapped": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0
+      },
+      "stage2": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0
+      },
+      "unmatched_stage1_cosmetic_predictions": [],
+      "predictions_sha256": "7d450a549d7d106ba257c114389a9662ff4ca7f70b7eee0e0db6bd2667d8ce59"
+    },
+    {
+      "model_name": "aircraft_042_windows.step",
+      "intermediate_faces": 130,
+      "cosmetic_targets": 10,
+      "rivet_changed": true,
+      "stage1_mapped": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "iou": 0.0
+      },
+      "stage2": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "iou": 0.0
+      },
+      "unmatched_stage1_cosmetic_predictions": [],
+      "predictions_sha256": "b413b5d632d212c653d6973e808cbb9846ca0237b80d9113e7897486c7832df8"
+    },
+    {
+      "model_name": "aircraft_031_windows.step",
+      "intermediate_faces": 166,
+      "cosmetic_targets": 8,
+      "rivet_changed": true,
+      "stage1_mapped": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0
+      },
+      "stage2": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0
+      },
+      "unmatched_stage1_cosmetic_predictions": [],
+      "predictions_sha256": "eb216f7b28860196262d110949adbdef043c613ad378354caa4c115b4d0ae7d0"
+    },
+    {
+      "model_name": "aircraft_019_windows.step",
+      "intermediate_faces": 274,
+      "cosmetic_targets": 16,
+      "rivet_changed": true,
+      "stage1_mapped": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0
+      },
+      "stage2": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0
+      },
+      "unmatched_stage1_cosmetic_predictions": [],
+      "predictions_sha256": "e5b72d09a8e8d2ba8f706d4c0944434206d372ef966f44bade85626411765969"
+    },
+    {
+      "model_name": "aircraft_075_windows.step",
+      "intermediate_faces": 378,
+      "cosmetic_targets": 6,
+      "rivet_changed": true,
+      "stage1_mapped": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "iou": 0.0
+      },
+      "stage2": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "iou": 0.0
+      },
+      "unmatched_stage1_cosmetic_predictions": [],
+      "predictions_sha256": "fb59946f6754116290b6dd705fbc1e31d841c5554fba9cb505591c91b9ef784a"
+    },
+    {
+      "model_name": "aircraft_027_windows.step",
+      "intermediate_faces": 700,
+      "cosmetic_targets": 20,
+      "rivet_changed": true,
+      "stage1_mapped": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0
+      },
+      "stage2": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0
+      },
+      "unmatched_stage1_cosmetic_predictions": [],
+      "predictions_sha256": "4ae9da8c265752d1bb4d8c6650a6e7c8af8886f8802bf1925499fa3fe52f71ed"
+    },
+    {
+      "model_name": "1_wing_rivets_decals.step",
+      "intermediate_faces": 9220,
+      "cosmetic_targets": 8,
+      "rivet_changed": false,
+      "stage1_mapped": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571428571428571,
+        "iou": 0.75
+      },
+      "stage2": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571428571428571,
+        "iou": 0.75
+      },
+      "unmatched_stage1_cosmetic_predictions": [],
+      "predictions_sha256": "61f8410502a0a0da4e643033ccf3eda7257af2debe676f66ceb141056ea4dbe5"
+    },
+    {
+      "model_name": "aircraft_044_windows.step",
+      "intermediate_faces": 74,
+      "cosmetic_targets": 10,
+      "rivet_changed": true,
+      "stage1_mapped": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0
+      },
+      "stage2": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0
+      },
+      "unmatched_stage1_cosmetic_predictions": [],
+      "predictions_sha256": "f7ef46f181e2b8f3957cbd7617a61b6193a8ab7c44586bd158b97e4247b03e7e"
+    },
+    {
+      "model_name": "aircraft_064_windows.step",
+      "intermediate_faces": 134,
+      "cosmetic_targets": 10,
+      "rivet_changed": true,
+      "stage1_mapped": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0
+      },
+      "stage2": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0
+      },
+      "unmatched_stage1_cosmetic_predictions": [],
+      "predictions_sha256": "47d1ac7ef5c6c393902cc6e2ef3bbafbfaf83b8c0a4f7a66ebd58b9a1134b6b8"
+    },
+    {
+      "model_name": "aircraft_052_windows.step",
+      "intermediate_faces": 192,
+      "cosmetic_targets": 0,
+      "rivet_changed": true,
+      "stage1_mapped": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "iou": 0.0
+      },
+      "stage2": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "iou": 0.0
+      },
+      "unmatched_stage1_cosmetic_predictions": [],
+      "predictions_sha256": "314f1b9e8cebd0421dd55ed86bb93cb9cb86a5f62694556295a47bf001b0f5e4"
+    },
+    {
+      "model_name": "aircraft_095_b787.step",
+      "intermediate_faces": 341,
+      "cosmetic_targets": 80,
+      "rivet_changed": false,
+      "stage1_mapped": {
+        "tp": 80,
+        "fp": 8,
+        "fn": 0,
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1": 0.9523809523809523,
+        "iou": 0.9090909090909091
+      },
+      "stage2": {
+        "tp": 80,
+        "fp": 8,
+        "fn": 0,
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1": 0.9523809523809523,
+        "iou": 0.9090909090909091
+      },
+      "unmatched_stage1_cosmetic_predictions": [],
+      "predictions_sha256": "76cce57ca4e0a905c0ee761c4b43bf61fc2a153ffd8850dfae57127a380b5a78"
+    },
+    {
+      "model_name": "aircraft_030_windows.step",
+      "intermediate_faces": 384,
+      "cosmetic_targets": 64,
+      "rivet_changed": true,
+      "stage1_mapped": {
+        "tp": 64,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0
+      },
+      "stage2": {
+        "tp": 64,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0
+      },
+      "unmatched_stage1_cosmetic_predictions": [],
+      "predictions_sha256": "bcdb68f054dfd08b31d7bb95ca48ec33189ee52c7a9912e22d52edb2ce1d58b9"
+    },
+    {
+      "model_name": "aircraft_036_windows.step",
+      "intermediate_faces": 992,
+      "cosmetic_targets": 16,
+      "rivet_changed": true,
+      "stage1_mapped": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0
+      },
+      "stage2": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0
+      },
+      "unmatched_stage1_cosmetic_predictions": [],
+      "predictions_sha256": "b928b6cafcdec813f054827dde7eaa872e72d56605f57e986d3e34a610c1f0b6"
+    },
+    {
+      "model_name": "aircraft_048_windows.step",
+      "intermediate_faces": 96,
+      "cosmetic_targets": 0,
+      "rivet_changed": true,
+      "stage1_mapped": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "iou": 0.0
+      },
+      "stage2": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "iou": 0.0
+      },
+      "unmatched_stage1_cosmetic_predictions": [],
+      "predictions_sha256": "564ee29082ef67b16565951d488f18d25358851af0504eee48dc7a32dd83a6ad"
+    },
+    {
+      "model_name": "aircraft_028_windows.step",
+      "intermediate_faces": 140,
+      "cosmetic_targets": 20,
+      "rivet_changed": true,
+      "stage1_mapped": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0
+      },
+      "stage2": {
+        "tp": 20,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0
+      },
+      "unmatched_stage1_cosmetic_predictions": [],
+      "predictions_sha256": "03c54e3a46ef816cf913f65c7aeb6e50f68150f87c6a3e41886b0c571df504e9"
+    },
+    {
+      "model_name": "27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.step",
+      "intermediate_faces": 261,
+      "cosmetic_targets": 119,
+      "rivet_changed": true,
+      "stage1_mapped": {
+        "tp": 90,
+        "fp": 0,
+        "fn": 29,
+        "precision": 1.0,
+        "recall": 0.7563025210084033,
+        "f1": 0.861244019138756,
+        "iou": 0.7563025210084033
+      },
+      "stage2": {
+        "tp": 87,
+        "fp": 0,
+        "fn": 32,
+        "precision": 1.0,
+        "recall": 0.7310924369747899,
+        "f1": 0.8446601941747572,
+        "iou": 0.7310924369747899
+      },
+      "unmatched_stage1_cosmetic_predictions": [],
+      "predictions_sha256": "b090c3582a63a6acb86be4f5f2924992b16bb917554c9ac0463109c428b55ff9"
+    },
+    {
+      "model_name": "aircraft_039_windows.step",
+      "intermediate_faces": 314,
+      "cosmetic_targets": 36,
+      "rivet_changed": true,
+      "stage1_mapped": {
+        "tp": 36,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0
+      },
+      "stage2": {
+        "tp": 36,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0
+      },
+      "unmatched_stage1_cosmetic_predictions": [],
+      "predictions_sha256": "1e56eb586e2577347cea4d4429b99614263e836bf6efd8a8ec29496af65612ca"
+    },
+    {
+      "model_name": "aircraft_069_windows.step",
+      "intermediate_faces": 456,
+      "cosmetic_targets": 6,
+      "rivet_changed": true,
+      "stage1_mapped": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0
+      },
+      "stage2": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0
+      },
+      "unmatched_stage1_cosmetic_predictions": [],
+      "predictions_sha256": "0ea40eea5fa412ead258c2e70f9d8ce8b319898426b76ee79cdfede6535dd59e"
+    },
+    {
+      "model_name": "109-ww1-standart-e-1-aircraft CATIA STP_standart-e1_wing_rivets_decals.step",
+      "intermediate_faces": 1222,
+      "cosmetic_targets": 1,
+      "rivet_changed": true,
+      "stage1_mapped": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "iou": 0.0
+      },
+      "stage2": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "iou": 0.0
+      },
+      "unmatched_stage1_cosmetic_predictions": [],
+      "predictions_sha256": "488b90b3c614620d7cc0c86540d734fc6e108ae6c5b67210a5e1a01a1980e3dc"
+    },
+    {
+      "model_name": "aircraft_059_windows.step",
+      "intermediate_faces": 124,
+      "cosmetic_targets": 6,
+      "rivet_changed": true,
+      "stage1_mapped": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0
+      },
+      "stage2": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0
+      },
+      "unmatched_stage1_cosmetic_predictions": [],
+      "predictions_sha256": "56873381a2b5d12a01f40dc893f08302dd01fdbb6e37b5c33143138c6ad170a6"
+    },
+    {
+      "model_name": "aircraft_057_windows.step",
+      "intermediate_faces": 142,
+      "cosmetic_targets": 0,
+      "rivet_changed": true,
+      "stage1_mapped": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "iou": 0.0
+      },
+      "stage2": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "iou": 0.0
+      },
+      "unmatched_stage1_cosmetic_predictions": [],
+      "predictions_sha256": "ac5686303da986a970c22ad82a50b3ce40bc185263f57ad4962b5cabdbe7cc5d"
+    },
+    {
+      "model_name": "aircraft_046_windows.step",
+      "intermediate_faces": 242,
+      "cosmetic_targets": 80,
+      "rivet_changed": true,
+      "stage1_mapped": {
+        "tp": 80,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0
+      },
+      "stage2": {
+        "tp": 80,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0
+      },
+      "unmatched_stage1_cosmetic_predictions": [],
+      "predictions_sha256": "032c953cca23a8e84526a467414399b389fadaf57705f3aaf3e0cfc15b394195"
+    },
+    {
+      "model_name": "AULIRA 2_wing_rivets.step",
+      "intermediate_faces": 318,
+      "cosmetic_targets": 100,
+      "rivet_changed": true,
+      "stage1_mapped": {
+        "tp": 100,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.9900990099009901,
+        "recall": 1.0,
+        "f1": 0.9950248756218906,
+        "iou": 0.9900990099009901
+      },
+      "stage2": {
+        "tp": 100,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.9900990099009901,
+        "recall": 1.0,
+        "f1": 0.9950248756218906,
+        "iou": 0.9900990099009901
+      },
+      "unmatched_stage1_cosmetic_predictions": [],
+      "predictions_sha256": "c1ac54a379fd065ac108638ac80990cf494b3ea6ce07dc6c8950ea603feb555b"
+    },
+    {
+      "model_name": "aircraft_029_windows.step",
+      "intermediate_faces": 458,
+      "cosmetic_targets": 80,
+      "rivet_changed": true,
+      "stage1_mapped": {
+        "tp": 78,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.975,
+        "f1": 0.9873417721518988,
+        "iou": 0.975
+      },
+      "stage2": {
+        "tp": 78,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.975,
+        "f1": 0.9873417721518988,
+        "iou": 0.975
+      },
+      "unmatched_stage1_cosmetic_predictions": [],
+      "predictions_sha256": "527779870851d6a92e8460054c624a910a8e7a43dbae88cc704b37158975ecad"
+    },
+    {
+      "model_name": "245-A-10 fairchild republic stp igs_A-10_wing_rivets_decals.step",
+      "intermediate_faces": 8502,
+      "cosmetic_targets": 110,
+      "rivet_changed": false,
+      "stage1_mapped": {
+        "tp": 0,
+        "fp": 40,
+        "fn": 110,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "iou": 0.0
+      },
+      "stage2": {
+        "tp": 0,
+        "fp": 40,
+        "fn": 110,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "iou": 0.0
+      },
+      "unmatched_stage1_cosmetic_predictions": [],
+      "predictions_sha256": "6a6e97caa97a989b1e06d94e6472c9fb85f285dc1295cf16fba695a52894b2f1"
+    }
+  ],
+  "truth_method": "All 812 original cosmetic ground-truth faces independently matched in native STEP geometry. Other intermediate faces are non-cosmetic. Original label propagation and fresh network inference are compared on these same intermediate faces."
+}

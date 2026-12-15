@@ -1,0 +1,2830 @@
+[
+  {
+    "key": "076",
+    "faces": 1244,
+    "pairs": 4812,
+    "segments": 5506,
+    "multi_pairs": 664,
+    "max_parallel": 10,
+    "rivet": {
+      "tp": 26,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "iou": 0.0
+    }
+  },
+  {
+    "key": "079",
+    "faces": 9220,
+    "pairs": 40766,
+    "segments": 42770,
+    "multi_pairs": 1716,
+    "max_parallel": 14,
+    "rivet": {
+      "tp": 26,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 6,
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4,
+      "iou": 0.25
+    }
+  },
+  {
+    "key": "082",
+    "faces": 8502,
+    "pairs": 39722,
+    "segments": 41954,
+    "multi_pairs": 2104,
+    "max_parallel": 10,
+    "rivet": {
+      "tp": 52,
+      "fp": 4,
+      "fn": 0,
+      "precision": 0.9285714285714286,
+      "recall": 1.0,
+      "f1": 0.9629629629629629,
+      "iou": 0.9285714285714286
+    },
+    "cosmetic": {
+      "tp": 0,
+      "fp": 28,
+      "fn": 110,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "iou": 0.0
+    }
+  },
+  {
+    "key": "083",
+    "faces": 287,
+    "pairs": 1116,
+    "segments": 2030,
+    "multi_pairs": 364,
+    "max_parallel": 22,
+    "rivet": {
+      "tp": 26,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": {
+      "tp": 85,
+      "fp": 0,
+      "fn": 34,
+      "precision": 1.0,
+      "recall": 0.7142857142857143,
+      "f1": 0.8333333333333334,
+      "iou": 0.7142857142857143
+    }
+  },
+  {
+    "key": "094",
+    "faces": 370,
+    "pairs": 1690,
+    "segments": 1742,
+    "multi_pairs": 44,
+    "max_parallel": 4,
+    "rivet": {
+      "tp": 52,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": {
+      "tp": 100,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    }
+  },
+  {
+    "key": "014",
+    "faces": 124,
+    "pairs": 390,
+    "segments": 480,
+    "multi_pairs": 66,
+    "max_parallel": 4,
+    "rivet": {
+      "tp": 52,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    }
+  },
+  {
+    "key": "019",
+    "faces": 326,
+    "pairs": 1014,
+    "segments": 2464,
+    "multi_pairs": 86,
+    "max_parallel": 140,
+    "rivet": {
+      "tp": 52,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": {
+      "tp": 16,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    }
+  },
+  {
+    "key": "027",
+    "faces": 752,
+    "pairs": 2412,
+    "segments": 3120,
+    "multi_pairs": 116,
+    "max_parallel": 20,
+    "rivet": {
+      "tp": 52,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": {
+      "tp": 18,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.9,
+      "f1": 0.9473684210526315,
+      "iou": 0.9
+    }
+  },
+  {
+    "key": "028",
+    "faces": 192,
+    "pairs": 552,
+    "segments": 1252,
+    "multi_pairs": 108,
+    "max_parallel": 20,
+    "rivet": {
+      "tp": 52,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": {
+      "tp": 20,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    }
+  },
+  {
+    "key": "029",
+    "faces": 510,
+    "pairs": 1560,
+    "segments": 4582,
+    "multi_pairs": 270,
+    "max_parallel": 20,
+    "rivet": {
+      "tp": 52,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": {
+      "tp": 78,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.975,
+      "f1": 0.9873417721518988,
+      "iou": 0.975
+    }
+  },
+  {
+    "key": "030",
+    "faces": 436,
+    "pairs": 1148,
+    "segments": 3576,
+    "multi_pairs": 252,
+    "max_parallel": 20,
+    "rivet": {
+      "tp": 52,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": {
+      "tp": 64,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    }
+  },
+  {
+    "key": "031",
+    "faces": 218,
+    "pairs": 674,
+    "segments": 920,
+    "multi_pairs": 86,
+    "max_parallel": 20,
+    "rivet": {
+      "tp": 52,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    }
+  },
+  {
+    "key": "036",
+    "faces": 1044,
+    "pairs": 3326,
+    "segments": 4722,
+    "multi_pairs": 184,
+    "max_parallel": 127,
+    "rivet": {
+      "tp": 52,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": {
+      "tp": 16,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    }
+  },
+  {
+    "key": "039",
+    "faces": 366,
+    "pairs": 1122,
+    "segments": 2436,
+    "multi_pairs": 146,
+    "max_parallel": 20,
+    "rivet": {
+      "tp": 52,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": {
+      "tp": 36,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    }
+  },
+  {
+    "key": "042",
+    "faces": 182,
+    "pairs": 592,
+    "segments": 892,
+    "multi_pairs": 68,
+    "max_parallel": 20,
+    "rivet": {
+      "tp": 52,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 10,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "iou": 0.0
+    }
+  },
+  {
+    "key": "044",
+    "faces": 126,
+    "pairs": 384,
+    "segments": 1904,
+    "multi_pairs": 56,
+    "max_parallel": 140,
+    "rivet": {
+      "tp": 52,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    }
+  },
+  {
+    "key": "046",
+    "faces": 294,
+    "pairs": 838,
+    "segments": 3836,
+    "multi_pairs": 246,
+    "max_parallel": 20,
+    "rivet": {
+      "tp": 52,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": {
+      "tp": 80,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    }
+  },
+  {
+    "key": "048",
+    "faces": 148,
+    "pairs": 448,
+    "segments": 496,
+    "multi_pairs": 48,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 52,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "iou": 0.0
+    }
+  },
+  {
+    "key": "052",
+    "faces": 244,
+    "pairs": 910,
+    "segments": 968,
+    "multi_pairs": 46,
+    "max_parallel": 5,
+    "rivet": {
+      "tp": 52,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": {
+      "tp": 0,
+      "fp": 42,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "iou": 0.0
+    }
+  },
+  {
+    "key": "057",
+    "faces": 194,
+    "pairs": 602,
+    "segments": 710,
+    "multi_pairs": 96,
+    "max_parallel": 5,
+    "rivet": {
+      "tp": 52,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "iou": 0.0
+    }
+  },
+  {
+    "key": "059",
+    "faces": 176,
+    "pairs": 530,
+    "segments": 672,
+    "multi_pairs": 118,
+    "max_parallel": 4,
+    "rivet": {
+      "tp": 52,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    }
+  },
+  {
+    "key": "064",
+    "faces": 186,
+    "pairs": 560,
+    "segments": 2732,
+    "multi_pairs": 80,
+    "max_parallel": 226,
+    "rivet": {
+      "tp": 52,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    }
+  },
+  {
+    "key": "069",
+    "faces": 508,
+    "pairs": 1422,
+    "segments": 1590,
+    "multi_pairs": 144,
+    "max_parallel": 4,
+    "rivet": {
+      "tp": 52,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    }
+  },
+  {
+    "key": "075",
+    "faces": 430,
+    "pairs": 1814,
+    "segments": 2078,
+    "multi_pairs": 150,
+    "max_parallel": 20,
+    "rivet": {
+      "tp": 52,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": {
+      "tp": 2,
+      "fp": 4,
+      "fn": 4,
+      "precision": 0.3333333333333333,
+      "recall": 0.3333333333333333,
+      "f1": 0.3333333333333333,
+      "iou": 0.2
+    }
+  },
+  {
+    "key": "095",
+    "faces": 341,
+    "pairs": 690,
+    "segments": 720,
+    "multi_pairs": 30,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "iou": 0.0
+    },
+    "cosmetic": {
+      "tp": 0,
+      "fp": 4,
+      "fn": 80,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "iou": 0.0
+    }
+  },
+  {
+    "key": "014_square_head",
+    "faces": 126,
+    "pairs": 474,
+    "segments": 504,
+    "multi_pairs": 30,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "014_octagon_head",
+    "faces": 174,
+    "pairs": 762,
+    "segments": 792,
+    "multi_pairs": 30,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 108,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "014_cyl_small_0.6x",
+    "faces": 90,
+    "pairs": 234,
+    "segments": 288,
+    "multi_pairs": 54,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "014_cyl_large_1.8x",
+    "faces": 90,
+    "pairs": 234,
+    "segments": 288,
+    "multi_pairs": 54,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "014_chamfer_base",
+    "faces": 138,
+    "pairs": 402,
+    "segments": 456,
+    "multi_pairs": 54,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 60,
+      "precision": 1.0,
+      "recall": 0.16666666666666666,
+      "f1": 0.2857142857142857,
+      "iou": 0.16666666666666666
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "014_dome_sphere",
+    "faces": 78,
+    "pairs": 210,
+    "segments": 264,
+    "multi_pairs": 54,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 4,
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1": 0.8,
+      "iou": 0.6666666666666666
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "019_square_head",
+    "faces": 318,
+    "pairs": 1078,
+    "segments": 1108,
+    "multi_pairs": 30,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "019_octagon_head",
+    "faces": 366,
+    "pairs": 1366,
+    "segments": 1396,
+    "multi_pairs": 30,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 108,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "019_cyl_small_0.6x",
+    "faces": 282,
+    "pairs": 838,
+    "segments": 892,
+    "multi_pairs": 54,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "019_cyl_large_1.8x",
+    "faces": 282,
+    "pairs": 838,
+    "segments": 892,
+    "multi_pairs": 54,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "027_square_head",
+    "faces": 740,
+    "pairs": 2468,
+    "segments": 2520,
+    "multi_pairs": 52,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "027_octagon_head",
+    "faces": 788,
+    "pairs": 2756,
+    "segments": 2808,
+    "multi_pairs": 52,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 108,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "027_cyl_small_0.6x",
+    "faces": 704,
+    "pairs": 2228,
+    "segments": 2304,
+    "multi_pairs": 76,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "027_cyl_large_1.8x",
+    "faces": 704,
+    "pairs": 2228,
+    "segments": 2304,
+    "multi_pairs": 76,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "027_chamfer_base",
+    "faces": 736,
+    "pairs": 2346,
+    "segments": 2428,
+    "multi_pairs": 74,
+    "max_parallel": 4,
+    "rivet": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 44,
+      "precision": 1.0,
+      "recall": 0.18518518518518517,
+      "f1": 0.3125,
+      "iou": 0.18518518518518517
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "028_square_head",
+    "faces": 180,
+    "pairs": 608,
+    "segments": 652,
+    "multi_pairs": 44,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "028_octagon_head",
+    "faces": 228,
+    "pairs": 896,
+    "segments": 940,
+    "multi_pairs": 44,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 108,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "028_cyl_small_0.6x",
+    "faces": 144,
+    "pairs": 368,
+    "segments": 436,
+    "multi_pairs": 68,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "028_cyl_large_1.8x",
+    "faces": 144,
+    "pairs": 368,
+    "segments": 436,
+    "multi_pairs": 68,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "028_chamfer_base",
+    "faces": 192,
+    "pairs": 536,
+    "segments": 604,
+    "multi_pairs": 68,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 48,
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "f1": 0.5,
+      "iou": 0.3333333333333333
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "028_dome_sphere",
+    "faces": 132,
+    "pairs": 344,
+    "segments": 412,
+    "multi_pairs": 68,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 12,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "iou": 0.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "029_square_head",
+    "faces": 438,
+    "pairs": 1496,
+    "segments": 1582,
+    "multi_pairs": 86,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "029_octagon_head",
+    "faces": 486,
+    "pairs": 1784,
+    "segments": 1870,
+    "multi_pairs": 86,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 108,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "029_cyl_small_0.6x",
+    "faces": 402,
+    "pairs": 1256,
+    "segments": 1366,
+    "multi_pairs": 110,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "029_cyl_large_1.8x",
+    "faces": 402,
+    "pairs": 1256,
+    "segments": 1366,
+    "multi_pairs": 110,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "029_chamfer_base",
+    "faces": 437,
+    "pairs": 1374,
+    "segments": 1508,
+    "multi_pairs": 110,
+    "max_parallel": 5,
+    "rivet": {
+      "tp": 23,
+      "fp": 0,
+      "fn": 36,
+      "precision": 1.0,
+      "recall": 0.3898305084745763,
+      "f1": 0.5609756097560976,
+      "iou": 0.3898305084745763
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "029_dome_sphere",
+    "faces": 390,
+    "pairs": 1232,
+    "segments": 1342,
+    "multi_pairs": 110,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 12,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "iou": 0.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "030_square_head",
+    "faces": 380,
+    "pairs": 1116,
+    "segments": 1216,
+    "multi_pairs": 100,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "030_octagon_head",
+    "faces": 428,
+    "pairs": 1404,
+    "segments": 1504,
+    "multi_pairs": 100,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 108,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "030_cyl_small_0.6x",
+    "faces": 344,
+    "pairs": 876,
+    "segments": 1000,
+    "multi_pairs": 124,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "030_cyl_large_1.8x",
+    "faces": 344,
+    "pairs": 876,
+    "segments": 1000,
+    "multi_pairs": 124,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "030_chamfer_base",
+    "faces": 379,
+    "pairs": 1024,
+    "segments": 1166,
+    "multi_pairs": 138,
+    "max_parallel": 4,
+    "rivet": {
+      "tp": 10,
+      "fp": 0,
+      "fn": 49,
+      "precision": 1.0,
+      "recall": 0.1694915254237288,
+      "f1": 0.2898550724637681,
+      "iou": 0.1694915254237288
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "030_dome_sphere",
+    "faces": 332,
+    "pairs": 852,
+    "segments": 976,
+    "multi_pairs": 124,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 12,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "iou": 0.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "031_square_head",
+    "faces": 218,
+    "pairs": 754,
+    "segments": 800,
+    "multi_pairs": 46,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "031_octagon_head",
+    "faces": 266,
+    "pairs": 1042,
+    "segments": 1088,
+    "multi_pairs": 46,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 108,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "031_cyl_small_0.6x",
+    "faces": 182,
+    "pairs": 514,
+    "segments": 584,
+    "multi_pairs": 70,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "031_cyl_large_1.8x",
+    "faces": 182,
+    "pairs": 514,
+    "segments": 584,
+    "multi_pairs": 70,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "031_chamfer_base",
+    "faces": 222,
+    "pairs": 634,
+    "segments": 704,
+    "multi_pairs": 70,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 28,
+      "fp": 0,
+      "fn": 36,
+      "precision": 1.0,
+      "recall": 0.4375,
+      "f1": 0.6086956521739131,
+      "iou": 0.4375
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "036_square_head",
+    "faces": 1036,
+    "pairs": 3390,
+    "segments": 3518,
+    "multi_pairs": 128,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "036_octagon_head",
+    "faces": 1084,
+    "pairs": 3678,
+    "segments": 3806,
+    "multi_pairs": 128,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 108,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "036_cyl_small_0.6x",
+    "faces": 1000,
+    "pairs": 3150,
+    "segments": 3302,
+    "multi_pairs": 152,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "036_cyl_large_1.8x",
+    "faces": 1000,
+    "pairs": 3150,
+    "segments": 3302,
+    "multi_pairs": 152,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "036_chamfer_base",
+    "faces": 979,
+    "pairs": 3108,
+    "segments": 3244,
+    "multi_pairs": 130,
+    "max_parallel": 5,
+    "rivet": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "iou": 0.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "039_square_head",
+    "faces": 338,
+    "pairs": 1146,
+    "segments": 1196,
+    "multi_pairs": 50,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "039_octagon_head",
+    "faces": 386,
+    "pairs": 1434,
+    "segments": 1484,
+    "multi_pairs": 50,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 108,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "039_cyl_large_1.8x",
+    "faces": 302,
+    "pairs": 906,
+    "segments": 980,
+    "multi_pairs": 74,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "039_chamfer_base",
+    "faces": 350,
+    "pairs": 1082,
+    "segments": 1164,
+    "multi_pairs": 82,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 32,
+      "fp": 0,
+      "fn": 40,
+      "precision": 1.0,
+      "recall": 0.4444444444444444,
+      "f1": 0.6153846153846154,
+      "iou": 0.4444444444444444
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "039_dome_sphere",
+    "faces": 290,
+    "pairs": 882,
+    "segments": 956,
+    "multi_pairs": 74,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 4,
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1": 0.8,
+      "iou": 0.6666666666666666
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "042_square_head",
+    "faces": 180,
+    "pairs": 668,
+    "segments": 692,
+    "multi_pairs": 24,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "042_octagon_head",
+    "faces": 228,
+    "pairs": 956,
+    "segments": 980,
+    "multi_pairs": 24,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 108,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "042_cyl_small_0.6x",
+    "faces": 144,
+    "pairs": 428,
+    "segments": 476,
+    "multi_pairs": 48,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "042_cyl_large_1.8x",
+    "faces": 144,
+    "pairs": 428,
+    "segments": 476,
+    "multi_pairs": 48,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "042_dome_sphere",
+    "faces": 132,
+    "pairs": 404,
+    "segments": 452,
+    "multi_pairs": 48,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 4,
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1": 0.8,
+      "iou": 0.6666666666666666
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "044_square_head",
+    "faces": 124,
+    "pairs": 460,
+    "segments": 472,
+    "multi_pairs": 12,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "044_octagon_head",
+    "faces": 172,
+    "pairs": 748,
+    "segments": 760,
+    "multi_pairs": 12,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 108,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "044_cyl_small_0.6x",
+    "faces": 88,
+    "pairs": 220,
+    "segments": 256,
+    "multi_pairs": 36,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "044_cyl_large_1.8x",
+    "faces": 88,
+    "pairs": 220,
+    "segments": 256,
+    "multi_pairs": 36,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "046_square_head",
+    "faces": 222,
+    "pairs": 774,
+    "segments": 836,
+    "multi_pairs": 62,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "046_octagon_head",
+    "faces": 270,
+    "pairs": 1062,
+    "segments": 1124,
+    "multi_pairs": 62,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 108,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "046_cyl_small_0.6x",
+    "faces": 186,
+    "pairs": 534,
+    "segments": 620,
+    "multi_pairs": 86,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "046_cyl_large_1.8x",
+    "faces": 186,
+    "pairs": 534,
+    "segments": 620,
+    "multi_pairs": 86,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "046_chamfer_base",
+    "faces": 234,
+    "pairs": 702,
+    "segments": 788,
+    "multi_pairs": 86,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 13,
+      "fp": 0,
+      "fn": 59,
+      "precision": 1.0,
+      "recall": 0.18055555555555555,
+      "f1": 0.3058823529411765,
+      "iou": 0.18055555555555555
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "046_dome_sphere",
+    "faces": 174,
+    "pairs": 510,
+    "segments": 596,
+    "multi_pairs": 86,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 12,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "iou": 0.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "048_square_head",
+    "faces": 156,
+    "pairs": 544,
+    "segments": 568,
+    "multi_pairs": 24,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "048_octagon_head",
+    "faces": 204,
+    "pairs": 832,
+    "segments": 856,
+    "multi_pairs": 24,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 108,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "048_cyl_small_0.6x",
+    "faces": 120,
+    "pairs": 304,
+    "segments": 352,
+    "multi_pairs": 48,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "048_cyl_large_1.8x",
+    "faces": 120,
+    "pairs": 304,
+    "segments": 352,
+    "multi_pairs": 48,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "048_chamfer_base",
+    "faces": 160,
+    "pairs": 450,
+    "segments": 494,
+    "multi_pairs": 44,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 11,
+      "fp": 0,
+      "fn": 53,
+      "precision": 1.0,
+      "recall": 0.171875,
+      "f1": 0.29333333333333333,
+      "iou": 0.171875
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "048_dome_sphere",
+    "faces": 107,
+    "pairs": 278,
+    "segments": 324,
+    "multi_pairs": 46,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "052_square_head",
+    "faces": 250,
+    "pairs": 1002,
+    "segments": 1020,
+    "multi_pairs": 18,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "052_octagon_head",
+    "faces": 298,
+    "pairs": 1290,
+    "segments": 1308,
+    "multi_pairs": 18,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 108,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "052_cyl_small_0.6x",
+    "faces": 214,
+    "pairs": 762,
+    "segments": 804,
+    "multi_pairs": 42,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "052_cyl_large_1.8x",
+    "faces": 214,
+    "pairs": 762,
+    "segments": 804,
+    "multi_pairs": 42,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "052_chamfer_base",
+    "faces": 247,
+    "pairs": 882,
+    "segments": 936,
+    "multi_pairs": 42,
+    "max_parallel": 4,
+    "rivet": {
+      "tp": 16,
+      "fp": 0,
+      "fn": 38,
+      "precision": 1.0,
+      "recall": 0.2962962962962963,
+      "f1": 0.45714285714285713,
+      "iou": 0.2962962962962963
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "052_dome_sphere",
+    "faces": 202,
+    "pairs": 738,
+    "segments": 780,
+    "multi_pairs": 42,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 12,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "iou": 0.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "057_square_head",
+    "faces": 200,
+    "pairs": 694,
+    "segments": 762,
+    "multi_pairs": 68,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "057_octagon_head",
+    "faces": 248,
+    "pairs": 982,
+    "segments": 1050,
+    "multi_pairs": 68,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 108,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "057_cyl_small_0.6x",
+    "faces": 164,
+    "pairs": 454,
+    "segments": 546,
+    "multi_pairs": 92,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "057_cyl_large_1.8x",
+    "faces": 164,
+    "pairs": 454,
+    "segments": 546,
+    "multi_pairs": 92,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "057_chamfer_base",
+    "faces": 212,
+    "pairs": 622,
+    "segments": 714,
+    "multi_pairs": 92,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 68,
+      "precision": 1.0,
+      "recall": 0.05555555555555555,
+      "f1": 0.10526315789473684,
+      "iou": 0.05555555555555555
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "057_dome_sphere",
+    "faces": 152,
+    "pairs": 430,
+    "segments": 522,
+    "multi_pairs": 92,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 12,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "iou": 0.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "059_square_head",
+    "faces": 178,
+    "pairs": 614,
+    "segments": 696,
+    "multi_pairs": 82,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "059_octagon_head",
+    "faces": 226,
+    "pairs": 902,
+    "segments": 984,
+    "multi_pairs": 82,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 108,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "059_cyl_small_0.6x",
+    "faces": 142,
+    "pairs": 374,
+    "segments": 480,
+    "multi_pairs": 106,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "059_cyl_large_1.8x",
+    "faces": 142,
+    "pairs": 374,
+    "segments": 480,
+    "multi_pairs": 106,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "059_dome_sphere",
+    "faces": 130,
+    "pairs": 350,
+    "segments": 456,
+    "multi_pairs": 106,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "064_square_head",
+    "faces": 184,
+    "pairs": 636,
+    "segments": 672,
+    "multi_pairs": 36,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "064_octagon_head",
+    "faces": 232,
+    "pairs": 924,
+    "segments": 960,
+    "multi_pairs": 36,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 108,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "064_cyl_small_0.6x",
+    "faces": 148,
+    "pairs": 396,
+    "segments": 456,
+    "multi_pairs": 60,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "064_cyl_large_1.8x",
+    "faces": 148,
+    "pairs": 396,
+    "segments": 456,
+    "multi_pairs": 60,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "064_dome_sphere",
+    "faces": 136,
+    "pairs": 372,
+    "segments": 432,
+    "multi_pairs": 60,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "069_square_head",
+    "faces": 510,
+    "pairs": 1506,
+    "segments": 1614,
+    "multi_pairs": 108,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "069_octagon_head",
+    "faces": 558,
+    "pairs": 1794,
+    "segments": 1902,
+    "multi_pairs": 108,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 108,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "069_cyl_small_0.6x",
+    "faces": 474,
+    "pairs": 1266,
+    "segments": 1398,
+    "multi_pairs": 132,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "069_cyl_large_1.8x",
+    "faces": 474,
+    "pairs": 1266,
+    "segments": 1398,
+    "multi_pairs": 132,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "069_chamfer_base",
+    "faces": 522,
+    "pairs": 1434,
+    "segments": 1566,
+    "multi_pairs": 132,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 72,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "iou": 0.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "069_dome_sphere",
+    "faces": 462,
+    "pairs": 1242,
+    "segments": 1374,
+    "multi_pairs": 132,
+    "max_parallel": 2,
+    "rivet": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 12,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "iou": 0.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "075_square_head",
+    "faces": 432,
+    "pairs": 1898,
+    "segments": 2038,
+    "multi_pairs": 114,
+    "max_parallel": 6,
+    "rivet": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "075_octagon_head",
+    "faces": 480,
+    "pairs": 2186,
+    "segments": 2326,
+    "multi_pairs": 114,
+    "max_parallel": 6,
+    "rivet": {
+      "tp": 108,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "075_cyl_small_0.6x",
+    "faces": 396,
+    "pairs": 1658,
+    "segments": 1814,
+    "multi_pairs": 130,
+    "max_parallel": 6,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "075_cyl_large_1.8x",
+    "faces": 396,
+    "pairs": 1658,
+    "segments": 1814,
+    "multi_pairs": 130,
+    "max_parallel": 6,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "076_square_head",
+    "faces": 1277,
+    "pairs": 4998,
+    "segments": 5658,
+    "multi_pairs": 646,
+    "max_parallel": 4,
+    "rivet": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "076_octagon_head",
+    "faces": 1325,
+    "pairs": 5286,
+    "segments": 5946,
+    "multi_pairs": 646,
+    "max_parallel": 4,
+    "rivet": {
+      "tp": 108,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "076_cyl_small_0.6x",
+    "faces": 1241,
+    "pairs": 4758,
+    "segments": 5442,
+    "multi_pairs": 670,
+    "max_parallel": 4,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "076_cyl_large_1.8x",
+    "faces": 1241,
+    "pairs": 4758,
+    "segments": 5442,
+    "multi_pairs": 670,
+    "max_parallel": 4,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "076_chamfer_base",
+    "faces": 1261,
+    "pairs": 4834,
+    "segments": 5510,
+    "multi_pairs": 662,
+    "max_parallel": 4,
+    "rivet": {
+      "tp": 15,
+      "fp": 0,
+      "fn": 29,
+      "precision": 1.0,
+      "recall": 0.3409090909090909,
+      "f1": 0.5084745762711864,
+      "iou": 0.3409090909090909
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "079_square_head",
+    "faces": 9252,
+    "pairs": 40954,
+    "segments": 42910,
+    "multi_pairs": 1700,
+    "max_parallel": 14,
+    "rivet": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "079_octagon_head",
+    "faces": 9300,
+    "pairs": 41242,
+    "segments": 43198,
+    "multi_pairs": 1700,
+    "max_parallel": 14,
+    "rivet": {
+      "tp": 108,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "079_cyl_small_0.6x",
+    "faces": 9216,
+    "pairs": 40714,
+    "segments": 42686,
+    "multi_pairs": 1716,
+    "max_parallel": 14,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "079_cyl_large_1.8x",
+    "faces": 9216,
+    "pairs": 40714,
+    "segments": 42686,
+    "multi_pairs": 1716,
+    "max_parallel": 14,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "079_chamfer_base",
+    "faces": 9240,
+    "pairs": 40774,
+    "segments": 42746,
+    "multi_pairs": 1716,
+    "max_parallel": 14,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 24,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666,
+      "iou": 0.5
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "079_dome_sphere",
+    "faces": 9204,
+    "pairs": 40690,
+    "segments": 42662,
+    "multi_pairs": 1716,
+    "max_parallel": 14,
+    "rivet": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 12,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "iou": 0.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "082_square_head",
+    "faces": 8508,
+    "pairs": 39814,
+    "segments": 41986,
+    "multi_pairs": 2076,
+    "max_parallel": 4,
+    "rivet": {
+      "tp": 60,
+      "fp": 4,
+      "fn": 0,
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1": 0.967741935483871,
+      "iou": 0.9375
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "082_octagon_head",
+    "faces": 8556,
+    "pairs": 40102,
+    "segments": 42274,
+    "multi_pairs": 2076,
+    "max_parallel": 4,
+    "rivet": {
+      "tp": 108,
+      "fp": 4,
+      "fn": 0,
+      "precision": 0.9642857142857143,
+      "recall": 1.0,
+      "f1": 0.9818181818181818,
+      "iou": 0.9642857142857143
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "082_cyl_small_0.6x",
+    "faces": 8472,
+    "pairs": 39574,
+    "segments": 41770,
+    "multi_pairs": 2100,
+    "max_parallel": 4,
+    "rivet": {
+      "tp": 24,
+      "fp": 4,
+      "fn": 0,
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "f1": 0.9230769230769231,
+      "iou": 0.8571428571428571
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "082_cyl_large_1.8x",
+    "faces": 8472,
+    "pairs": 39574,
+    "segments": 41770,
+    "multi_pairs": 2100,
+    "max_parallel": 4,
+    "rivet": {
+      "tp": 24,
+      "fp": 4,
+      "fn": 0,
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "f1": 0.9230769230769231,
+      "iou": 0.8571428571428571
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "094_square_head",
+    "faces": 378,
+    "pairs": 1786,
+    "segments": 1814,
+    "multi_pairs": 20,
+    "max_parallel": 4,
+    "rivet": {
+      "tp": 60,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "094_octagon_head",
+    "faces": 426,
+    "pairs": 2074,
+    "segments": 2102,
+    "multi_pairs": 20,
+    "max_parallel": 4,
+    "rivet": {
+      "tp": 108,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "094_cyl_small_0.6x",
+    "faces": 342,
+    "pairs": 1546,
+    "segments": 1598,
+    "multi_pairs": 44,
+    "max_parallel": 4,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "094_cyl_large_1.8x",
+    "faces": 342,
+    "pairs": 1546,
+    "segments": 1598,
+    "multi_pairs": 44,
+    "max_parallel": 4,
+    "rivet": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "iou": 1.0
+    },
+    "cosmetic": null
+  },
+  {
+    "key": "094_chamfer_base",
+    "faces": 386,
+    "pairs": 1666,
+    "segments": 1718,
+    "multi_pairs": 44,
+    "max_parallel": 4,
+    "rivet": {
+      "tp": 42,
+      "fp": 7,
+      "fn": 26,
+      "precision": 0.8571428571428571,
+      "recall": 0.6176470588235294,
+      "f1": 0.717948717948718,
+      "iou": 0.56
+    },
+    "cosmetic": null
+  }
+]

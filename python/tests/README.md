@@ -11,3 +11,5 @@
 | 查看与入口 | `test_visualize_cad_targets.py`、`test_command_retirement.py`、`test_project_layout.py` |
 
 测试文件保持平铺以便 unittest 自动发现；部分测试共享同目录的几何和图数据构造辅助函数。通用三集合输入的隔离校验测试仍保留，它不代表正式数据中存在验证集。早期 60/15/25 固定分配和 17/8 对照实验专用测试随已退役流程移除。
+
+外观特征编辑的保护检查由 `test_surface_partitions.py`、`test_cosmetic_validation.py` 和 `test_cosmetic_safety_geometry.py` 覆盖：混合候选中保留孤立壳体，检查 STEP 导出回读，并验证无体积变化时也能发现无关曲面的丢失。原生 CLI 测试可通过 `COSMETIC_REMOVAL_DETECTOR` 指定独立构建。

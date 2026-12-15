@@ -56,7 +56,7 @@ def same_support(patch, host, tolerance):
     return True, maximum
 
 
-def remove_partitions(shape, selected_ids):
+def remove_partitions(shape, selected_ids, require_all=True):
     """Heal complete same-support islands on hosts reached by raw predictions.
 
     The recognition labels are not expanded. A host is rebuilt as one skin
@@ -146,7 +146,7 @@ def remove_partitions(shape, selected_ids):
         records.append(dict(host_face_id=host_id, merged_patch_ids=patches,
                             maximum_support_distance=max(distances), area_before=before_area,
                             area_after=after_area))
-    if not selected <= removed:
+    if not removed or (require_all and not selected <= removed):
         raise ValueError('Predictions are not all removable same-support partitions: ' +
                          str(sorted(selected - removed)))
     result = replacements.Apply(shape)
@@ -173,6 +173,7 @@ def remove_partitions(shape, selected_ids):
         volumes.append(dict(solid_id=sid, before=before, after=after))
     return result, dict(method='same-support skin partition reconstruction',
         selected_face_ids=sorted(selected), removed_face_ids=sorted(removed),
+        retained_selected_face_ids=sorted(selected-removed),
         additional_coincident_partitions=sorted(removed-selected), hosts=records,
         support_tolerance=tolerance, faces_before=faces.Size(), faces_after=output_faces.Size(),
         relative_integral_tolerance=RELATIVE_INTEGRAL_TOLERANCE,
@@ -187,6 +188,8 @@ def main():
     parser.add_argument('predictions', type=Path)
     parser.add_argument('output_step', type=Path)
     parser.add_argument('--record', type=Path)
+    parser.add_argument('--allow-partial', action='store_true',
+                        help='Keep unsupported predictions and merge only verified same-support partitions')
     args = parser.parse_args()
     if args.input_step.resolve() == args.output_step.resolve():
         raise ValueError('Input and output STEP paths must differ')
@@ -195,7 +198,8 @@ def main():
     ids = predictions.face_id.astype(int)
     if ids.duplicated().any() or set(ids) != set(range(1, mapped(shape).Size()+1)):
         raise ValueError('Predictions do not cover the exact input native face domain')
-    result, record = remove_partitions(shape, ids[predictions.pred_label == 2])
+    result, record = remove_partitions(shape, ids[predictions.pred_label == 2],
+                                       require_all=not args.allow_partial)
     args.output_step.parent.mkdir(parents=True, exist_ok=True)
     temporary = args.output_step.with_name(args.output_step.stem+'.'+uuid.uuid4().hex+'.candidate.step')
     try:

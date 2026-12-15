@@ -1,0 +1,111 @@
+{
+  "step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\109-ww1-standart-e-1-aircraft CATIA STP_standart-e1_wing_rivets_decals.step",
+  "step_sha256": "5c6dcc1665e3a676091897cebab18b50a238d4f1365c6ebca49563fe549dd970",
+  "gmsh_version": "4.15.2",
+  "status": "SUCCESS",
+  "runs": [
+    {
+      "repeat": 0,
+      "mesh_seconds": 51.906804600032046,
+      "import_seconds": 2.4629344000131823,
+      "triangle_count": 468436,
+      "referenced_node_count": 234256,
+      "degenerate_triangle_count": 0,
+      "minimum_angle_deg": 0.000720660316221729,
+      "minimum_angle_p05_deg": 14.684616438556864,
+      "mean_ratio_min": 2.1785498154067105e-05,
+      "mean_ratio_p05": 0.40378860332974487,
+      "mean_ratio_median": 0.9162861280512136,
+      "adjacent_size_ratio_p95": 1.9462700357168896,
+      "adjacent_size_ratio_max": 54.77533714509513,
+      "adjacent_size_ratio_definition": "max/min equivalent equilateral edge length across each shared triangle edge",
+      "boundary_mesh_edges": 0,
+      "nonmanifold_mesh_edges": 0,
+      "minSICN_min": 2.1785494004834766e-05,
+      "minSICN_p05": 0.40378860332974453
+    }
+  ],
+  "phase": "FINISHED",
+  "import_seconds": 2.4629344000131823,
+  "imported_bounds": [
+    -3507.4345536927144,
+    30.062862651536268,
+    4.609809702263598,
+    431.54574595000196,
+    4857.937137348364,
+    1712.4206615283638
+  ],
+  "cad_surface_count": 1244,
+  "cad_volume_count": 116,
+  "controls": {
+    "reference_bounds": [
+      -3507.4345536927144,
+      30.062862651536268,
+      4.609809702263598,
+      431.54574595000196,
+      4857.937137348364,
+      1712.4206615283638
+    ],
+    "reference_diagonal": 6460.692975127965,
+    "level": "fine",
+    "size_max": 99.39527654043023,
+    "size_local": 39.7581106161721,
+    "size_min": 0.9939527654043023,
+    "transition_width": 516.8554380102372,
+    "refinement_regions": [
+      [
+        -3507.4345536927144,
+        30.062862651536268,
+        4.609809702263598,
+        431.54574595000196,
+        754.2440038560604,
+        1712.4206615283638
+      ],
+      [
+        -3507.4345536927144,
+        4133.755996143839,
+        4.609809702263598,
+        431.54574595000196,
+        4857.937137348364,
+        1712.4206615283638
+      ]
+    ],
+    "region_policy": "longest-axis end bands, 15% at each end"
+  },
+  "last_mesh_seconds": 51.906804600032046,
+  "mesh_seconds_median": 51.906804600032046,
+  "gmsh_messages": [
+    "Warning: Could not converge parametrisation of (-3022.4,2415.7,1006.28) on curve 85, taking parameter with lowest error",
+    "Warning: Could not converge parametrisation of (-3024.09,2416.83,999.901) on curve 90, taking parameter with lowest error",
+    "Warning: 88 elements remain invalid in surface 1197",
+    "Warning: 66 elements remain invalid in surface 1198"
+  ],
+  "job": {
+    "id": "076",
+    "variant": "original",
+    "level": "fine",
+    "repeat": 1
+  },
+  "worker_finished": true,
+  "worker_returncode": 0,
+  "worker_wall_seconds": 55.952932834625244,
+  "protocol_sha256": "82039f4c5cc8dfff0c8a1ddad7f4c587b1ba92c0094ab74140ea7ee22726b761",
+  "worker_source_sha256": "282fe795dba2da8581cf0ab1bc71d5ed3e38cd0b86311cbf8c5be29bd54f75b0",
+  "controls_sha256": "3895b7aa793093a76b1729b95a26213b685067893a8a63d15b8caad3e4e5f583",
+  "cpu_percent_before": 2.1,
+  "cpu_percent_after": 7.4,
+  "command": [
+    "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+    "-B",
+    "D:\\projects\\gjy_byproject\\results\\mesh_followup_20261214\\source\\gmsh_surface.py",
+    "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\109-ww1-standart-e-1-aircraft CATIA STP_standart-e1_wing_rivets_decals.step",
+    "--gmsh-module-dir",
+    "D:\\projects\\gjy_byproject\\work\\gmsh_runtime_4_15_2",
+    "--controls",
+    "D:\\projects\\gjy_byproject\\results\\mesh_followup_20261214\\controls\\076\\fine.json",
+    "--repeats",
+    "1",
+    "--output",
+    "D:\\projects\\gjy_byproject\\results\\mesh_followup_20261214\\meshes\\076\\fine\\r1_original.json"
+  ]
+}

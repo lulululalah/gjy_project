@@ -1,0 +1,74 @@
+{
+  "job": {
+    "tag": "gatv2_seed456",
+    "model": "gatv2",
+    "seed": 456,
+    "epochs": 200,
+    "split": "fixed"
+  },
+  "classes": [
+    {
+      "class_id": 0,
+      "class_name": "background",
+      "support": 24438,
+      "tp": 24295,
+      "fp": 136,
+      "fn": 143,
+      "precision": 0.9944333019524375,
+      "recall": 0.9941484573205663,
+      "f1": 0.9942908592359164,
+      "iou": 0.988646536990315
+    },
+    {
+      "class_id": 1,
+      "class_name": "rivet",
+      "support": 1170,
+      "tp": 1170,
+      "fp": 25,
+      "fn": 0,
+      "precision": 0.9790794979079498,
+      "recall": 1.0,
+      "f1": 0.9894291754756871,
+      "iou": 0.9790794979079498
+    },
+    {
+      "class_id": 2,
+      "class_name": "surface_feature",
+      "support": 812,
+      "tp": 676,
+      "fp": 118,
+      "fn": 136,
+      "precision": 0.8513853904282116,
+      "recall": 0.8325123152709359,
+      "f1": 0.8418430884184309,
+      "iou": 0.7268817204301076
+    }
+  ],
+  "summary": {
+    "faces": 26420,
+    "confusion": [
+      [
+        24295,
+        25,
+        118
+      ],
+      [
+        0,
+        1170,
+        0
+      ],
+      [
+        136,
+        0,
+        676
+      ]
+    ],
+    "accuracy": 0.9894398183194549,
+    "rivet_f1": 0.9894291754756871,
+    "surface_feature_f1": 0.8418430884184309,
+    "foreground_macro_f1": 0.915636131947059,
+    "background_fp": 143
+  },
+  "updates": 10800,
+  "training_seconds": 380.9719069999992
+}

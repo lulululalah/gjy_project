@@ -1,0 +1,53 @@
+{
+  "model_name": "aircraft_075_windows.step",
+  "model_id": "gnn_local_no_geometry_skip_train75_test25_seed123_20261211",
+  "protocol_id": "raw-three-class-cad-v9-cosmetic-step-validated",
+  "checkpoint_sha256": "a7f9cff8067646fc8ec603061b1af923fa6c2cee178c3ae374104957d3cabd08",
+  "original": {
+    "path": "data\\plane_model\\after_two\\aircraft_075_windows.step",
+    "sha256": "d0706055d6d4ba07f1712a28a3c0ec8cbbf4be557ad9d0de78c763f5fbab2aef",
+    "faces": 430,
+    "edges": 1082
+  },
+  "original_predictions_sha256": "8681304d4f34d8c1244cebc6bf39aeb8fd38705d4e72fae4d5e3bba1d7f3bba5",
+  "rivet_candidates": 52,
+  "original_surface_candidates": 0,
+  "route": "generic",
+  "reconstruction_profile": "generic",
+  "prediction_policy": "softmax argmax only",
+  "detector_sha256": "5ed5651943dba015be48a9c2fd841e1253261e7306e267b84ab7ebb9cccbd3cf",
+  "operations": [],
+  "remaining_selected_rivet_faces": 0,
+  "rivet_outcome": "complete",
+  "rivet_endpoint": {
+    "path": "results\\cosmetic_safety_fix_20261214\\cad\\aircraft_075_windows\\aircraft_075_windows_rivet_removed.step",
+    "sha256": "c158a11b3be20d8cd508fb01a0c17276689d792911ebcac616e1d757387034ac",
+    "faces": 378,
+    "edges": 962
+  },
+  "intermediate_predictions_sha256": "5073be5f4fdde15d58ae147cddee86c7474188e9562f035e3f466230d6442681",
+  "intermediate_features_sha256": "b24547fcc7853ee8d23064cfabc4142fc96d783fc60e60cc08bb3415dd264b52",
+  "surface_candidates": 0,
+  "operator_candidates": 0,
+  "operator_predictions_sha256": "5073be5f4fdde15d58ae147cddee86c7474188e9562f035e3f466230d6442681",
+  "surface_operation_succeeded": null,
+  "final": {
+    "path": "results\\cosmetic_safety_fix_20261214\\cad\\aircraft_075_windows\\final.step",
+    "sha256": "c158a11b3be20d8cd508fb01a0c17276689d792911ebcac616e1d757387034ac",
+    "faces": 378,
+    "edges": 962
+  },
+  "complete": true,
+  "stage_two_reused_from": "results\\cad_native_rivet_scoped_20261213\\cad\\aircraft_075_windows\\record.json",
+  "identical_intermediate_step_data_sha256": "c91510fdf194e23472971f54217fd113c1b40561c29a53c56e639ccdfd130f90",
+  "rivet_audit": "results\\rivet_removal_scope_safe_20261213\\rivet\\aircraft_075_windows\\audit.json",
+  "rivet_validation": "results\\rivet_removal_scope_safe_20261213\\rivet\\aircraft_075_windows\\audit.json",
+  "stage_one_reused_from": "results\\cad_scope_safe_20261213\\cad\\aircraft_075_windows\\record.json",
+  "stage_one_record_sha256": "0947f41b0dd1497ad5aee534da5ae26ed5fe57f03aa198766670016c7c4c94cd",
+  "replay_scope": "Stage II only; frozen classifier and independently validated Stage-I endpoint unchanged",
+  "equivalent_operator_reuse": {
+    "executed_detector_sha256": "7f9d5f6fc34a87ea94be882873edfe3838d758d679e1c5743c967cc44a60a34a",
+    "unchanged_operator_source_prefix_sha256": "7143dbe626c5aaa38ddfc307bee40dadd3bb0348ee2695a1fc3843d309d203fc",
+    "note": "Only embedded-window reconstruction changed; these non-embedded operations are byte-identical in source. Existing stronger STEP checks remain satisfied."
+  }
+}

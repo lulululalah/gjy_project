@@ -1,0 +1,602 @@
+[
+  {
+    "model_name": "aircraft_001_windows.step",
+    "original_faces": 3784,
+    "patches": 190,
+    "supervised_faces": 3784,
+    "node_visits": 5637,
+    "maximum_patch_nodes": 110
+  },
+  {
+    "model_name": "aircraft_002_windows.step",
+    "original_faces": 1328,
+    "patches": 67,
+    "supervised_faces": 1328,
+    "node_visits": 1968,
+    "maximum_patch_nodes": 67
+  },
+  {
+    "model_name": "aircraft_003_windows.step",
+    "original_faces": 362,
+    "patches": 19,
+    "supervised_faces": 362,
+    "node_visits": 3555,
+    "maximum_patch_nodes": 315
+  },
+  {
+    "model_name": "aircraft_004_windows.step",
+    "original_faces": 148,
+    "patches": 8,
+    "supervised_faces": 148,
+    "node_visits": 282,
+    "maximum_patch_nodes": 60
+  },
+  {
+    "model_name": "aircraft_005_windows.step",
+    "original_faces": 192,
+    "patches": 10,
+    "supervised_faces": 192,
+    "node_visits": 432,
+    "maximum_patch_nodes": 90
+  },
+  {
+    "model_name": "aircraft_006_windows.step",
+    "original_faces": 160,
+    "patches": 8,
+    "supervised_faces": 160,
+    "node_visits": 266,
+    "maximum_patch_nodes": 50
+  },
+  {
+    "model_name": "aircraft_007_windows.step",
+    "original_faces": 386,
+    "patches": 20,
+    "supervised_faces": 386,
+    "node_visits": 987,
+    "maximum_patch_nodes": 106
+  },
+  {
+    "model_name": "aircraft_008_windows.step",
+    "original_faces": 496,
+    "patches": 25,
+    "supervised_faces": 496,
+    "node_visits": 1103,
+    "maximum_patch_nodes": 160
+  },
+  {
+    "model_name": "aircraft_009_windows.step",
+    "original_faces": 686,
+    "patches": 35,
+    "supervised_faces": 686,
+    "node_visits": 1664,
+    "maximum_patch_nodes": 175
+  },
+  {
+    "model_name": "aircraft_010_windows.step",
+    "original_faces": 308,
+    "patches": 16,
+    "supervised_faces": 308,
+    "node_visits": 1067,
+    "maximum_patch_nodes": 120
+  },
+  {
+    "model_name": "aircraft_011_windows.step",
+    "original_faces": 290,
+    "patches": 15,
+    "supervised_faces": 290,
+    "node_visits": 1116,
+    "maximum_patch_nodes": 176
+  },
+  {
+    "model_name": "aircraft_012_windows.step",
+    "original_faces": 166,
+    "patches": 9,
+    "supervised_faces": 166,
+    "node_visits": 453,
+    "maximum_patch_nodes": 118
+  },
+  {
+    "model_name": "aircraft_013_windows.step",
+    "original_faces": 214,
+    "patches": 11,
+    "supervised_faces": 214,
+    "node_visits": 441,
+    "maximum_patch_nodes": 76
+  },
+  {
+    "model_name": "aircraft_015_windows.step",
+    "original_faces": 254,
+    "patches": 13,
+    "supervised_faces": 254,
+    "node_visits": 608,
+    "maximum_patch_nodes": 78
+  },
+  {
+    "model_name": "aircraft_016_windows.step",
+    "original_faces": 271,
+    "patches": 14,
+    "supervised_faces": 271,
+    "node_visits": 445,
+    "maximum_patch_nodes": 64
+  },
+  {
+    "model_name": "aircraft_017_windows.step",
+    "original_faces": 272,
+    "patches": 14,
+    "supervised_faces": 272,
+    "node_visits": 622,
+    "maximum_patch_nodes": 68
+  },
+  {
+    "model_name": "aircraft_018_windows.step",
+    "original_faces": 280,
+    "patches": 14,
+    "supervised_faces": 280,
+    "node_visits": 509,
+    "maximum_patch_nodes": 83
+  },
+  {
+    "model_name": "aircraft_020_windows.step",
+    "original_faces": 144,
+    "patches": 8,
+    "supervised_faces": 144,
+    "node_visits": 314,
+    "maximum_patch_nodes": 72
+  },
+  {
+    "model_name": "aircraft_021_windows.step",
+    "original_faces": 182,
+    "patches": 10,
+    "supervised_faces": 182,
+    "node_visits": 410,
+    "maximum_patch_nodes": 92
+  },
+  {
+    "model_name": "aircraft_022_windows.step",
+    "original_faces": 276,
+    "patches": 14,
+    "supervised_faces": 276,
+    "node_visits": 567,
+    "maximum_patch_nodes": 80
+  },
+  {
+    "model_name": "aircraft_023_windows.step",
+    "original_faces": 204,
+    "patches": 11,
+    "supervised_faces": 204,
+    "node_visits": 354,
+    "maximum_patch_nodes": 72
+  },
+  {
+    "model_name": "aircraft_024_windows.step",
+    "original_faces": 88,
+    "patches": 5,
+    "supervised_faces": 88,
+    "node_visits": 286,
+    "maximum_patch_nodes": 74
+  },
+  {
+    "model_name": "aircraft_025_windows.step",
+    "original_faces": 332,
+    "patches": 17,
+    "supervised_faces": 332,
+    "node_visits": 603,
+    "maximum_patch_nodes": 78
+  },
+  {
+    "model_name": "aircraft_026_windows.step",
+    "original_faces": 398,
+    "patches": 20,
+    "supervised_faces": 398,
+    "node_visits": 813,
+    "maximum_patch_nodes": 99
+  },
+  {
+    "model_name": "aircraft_032_windows.step",
+    "original_faces": 174,
+    "patches": 9,
+    "supervised_faces": 174,
+    "node_visits": 414,
+    "maximum_patch_nodes": 78
+  },
+  {
+    "model_name": "aircraft_033_windows.step",
+    "original_faces": 276,
+    "patches": 14,
+    "supervised_faces": 276,
+    "node_visits": 526,
+    "maximum_patch_nodes": 76
+  },
+  {
+    "model_name": "aircraft_034_windows.step",
+    "original_faces": 276,
+    "patches": 14,
+    "supervised_faces": 276,
+    "node_visits": 526,
+    "maximum_patch_nodes": 76
+  },
+  {
+    "model_name": "aircraft_035_windows.step",
+    "original_faces": 2382,
+    "patches": 120,
+    "supervised_faces": 2382,
+    "node_visits": 3958,
+    "maximum_patch_nodes": 71
+  },
+  {
+    "model_name": "aircraft_037_windows.step",
+    "original_faces": 144,
+    "patches": 8,
+    "supervised_faces": 144,
+    "node_visits": 278,
+    "maximum_patch_nodes": 60
+  },
+  {
+    "model_name": "aircraft_038_windows.step",
+    "original_faces": 174,
+    "patches": 9,
+    "supervised_faces": 174,
+    "node_visits": 369,
+    "maximum_patch_nodes": 88
+  },
+  {
+    "model_name": "aircraft_040_windows.step",
+    "original_faces": 226,
+    "patches": 12,
+    "supervised_faces": 226,
+    "node_visits": 658,
+    "maximum_patch_nodes": 106
+  },
+  {
+    "model_name": "aircraft_041_windows.step",
+    "original_faces": 288,
+    "patches": 15,
+    "supervised_faces": 288,
+    "node_visits": 921,
+    "maximum_patch_nodes": 116
+  },
+  {
+    "model_name": "aircraft_043_windows.step",
+    "original_faces": 264,
+    "patches": 14,
+    "supervised_faces": 264,
+    "node_visits": 484,
+    "maximum_patch_nodes": 68
+  },
+  {
+    "model_name": "aircraft_045_windows.step",
+    "original_faces": 238,
+    "patches": 12,
+    "supervised_faces": 238,
+    "node_visits": 513,
+    "maximum_patch_nodes": 73
+  },
+  {
+    "model_name": "aircraft_047_windows.step",
+    "original_faces": 120,
+    "patches": 6,
+    "supervised_faces": 120,
+    "node_visits": 323,
+    "maximum_patch_nodes": 72
+  },
+  {
+    "model_name": "aircraft_049_windows.step",
+    "original_faces": 960,
+    "patches": 48,
+    "supervised_faces": 960,
+    "node_visits": 1463,
+    "maximum_patch_nodes": 68
+  },
+  {
+    "model_name": "aircraft_050_windows.step",
+    "original_faces": 220,
+    "patches": 11,
+    "supervised_faces": 220,
+    "node_visits": 441,
+    "maximum_patch_nodes": 80
+  },
+  {
+    "model_name": "aircraft_051_windows.step",
+    "original_faces": 1228,
+    "patches": 62,
+    "supervised_faces": 1228,
+    "node_visits": 2421,
+    "maximum_patch_nodes": 136
+  },
+  {
+    "model_name": "aircraft_053_windows.step",
+    "original_faces": 180,
+    "patches": 9,
+    "supervised_faces": 180,
+    "node_visits": 443,
+    "maximum_patch_nodes": 78
+  },
+  {
+    "model_name": "aircraft_054_windows.step",
+    "original_faces": 166,
+    "patches": 9,
+    "supervised_faces": 166,
+    "node_visits": 443,
+    "maximum_patch_nodes": 68
+  },
+  {
+    "model_name": "aircraft_055_windows.step",
+    "original_faces": 204,
+    "patches": 11,
+    "supervised_faces": 204,
+    "node_visits": 759,
+    "maximum_patch_nodes": 100
+  },
+  {
+    "model_name": "aircraft_056_windows.step",
+    "original_faces": 196,
+    "patches": 10,
+    "supervised_faces": 196,
+    "node_visits": 437,
+    "maximum_patch_nodes": 68
+  },
+  {
+    "model_name": "aircraft_058_windows.step",
+    "original_faces": 216,
+    "patches": 11,
+    "supervised_faces": 216,
+    "node_visits": 479,
+    "maximum_patch_nodes": 76
+  },
+  {
+    "model_name": "aircraft_060_windows.step",
+    "original_faces": 1206,
+    "patches": 61,
+    "supervised_faces": 1206,
+    "node_visits": 2293,
+    "maximum_patch_nodes": 104
+  },
+  {
+    "model_name": "aircraft_061_windows.step",
+    "original_faces": 136,
+    "patches": 7,
+    "supervised_faces": 136,
+    "node_visits": 262,
+    "maximum_patch_nodes": 72
+  },
+  {
+    "model_name": "aircraft_062_windows.step",
+    "original_faces": 178,
+    "patches": 9,
+    "supervised_faces": 178,
+    "node_visits": 433,
+    "maximum_patch_nodes": 84
+  },
+  {
+    "model_name": "aircraft_063_windows.step",
+    "original_faces": 166,
+    "patches": 9,
+    "supervised_faces": 166,
+    "node_visits": 377,
+    "maximum_patch_nodes": 68
+  },
+  {
+    "model_name": "aircraft_065_windows.step",
+    "original_faces": 158,
+    "patches": 8,
+    "supervised_faces": 158,
+    "node_visits": 297,
+    "maximum_patch_nodes": 71
+  },
+  {
+    "model_name": "aircraft_066_windows.step",
+    "original_faces": 130,
+    "patches": 7,
+    "supervised_faces": 130,
+    "node_visits": 232,
+    "maximum_patch_nodes": 64
+  },
+  {
+    "model_name": "aircraft_067_windows.step",
+    "original_faces": 168,
+    "patches": 9,
+    "supervised_faces": 168,
+    "node_visits": 359,
+    "maximum_patch_nodes": 74
+  },
+  {
+    "model_name": "aircraft_068_windows.step",
+    "original_faces": 456,
+    "patches": 23,
+    "supervised_faces": 456,
+    "node_visits": 1039,
+    "maximum_patch_nodes": 100
+  },
+  {
+    "model_name": "aircraft_070_windows.step",
+    "original_faces": 156,
+    "patches": 8,
+    "supervised_faces": 156,
+    "node_visits": 429,
+    "maximum_patch_nodes": 86
+  },
+  {
+    "model_name": "aircraft_071_windows.step",
+    "original_faces": 114,
+    "patches": 6,
+    "supervised_faces": 114,
+    "node_visits": 306,
+    "maximum_patch_nodes": 78
+  },
+  {
+    "model_name": "aircraft_072_windows.step",
+    "original_faces": 124,
+    "patches": 7,
+    "supervised_faces": 124,
+    "node_visits": 353,
+    "maximum_patch_nodes": 82
+  },
+  {
+    "model_name": "aircraft_073_windows.step",
+    "original_faces": 290,
+    "patches": 15,
+    "supervised_faces": 290,
+    "node_visits": 532,
+    "maximum_patch_nodes": 60
+  },
+  {
+    "model_name": "aircraft_074_windows.step",
+    "original_faces": 133,
+    "patches": 7,
+    "supervised_faces": 133,
+    "node_visits": 667,
+    "maximum_patch_nodes": 125
+  },
+  {
+    "model_name": "116-TBF stp_TBM-1 Avenger v1_wing_rivets.step",
+    "original_faces": 841,
+    "patches": 43,
+    "supervised_faces": 841,
+    "node_visits": 2091,
+    "maximum_patch_nodes": 106
+  },
+  {
+    "model_name": "aircraft_078_transport.step",
+    "original_faces": 205,
+    "patches": 11,
+    "supervised_faces": 205,
+    "node_visits": 261,
+    "maximum_patch_nodes": 36
+  },
+  {
+    "model_name": "221-cessna-model-grand-caravan STP_cessn CARAVAN v13_wing_rivets_decals.step",
+    "original_faces": 3942,
+    "patches": 198,
+    "supervised_faces": 3942,
+    "node_visits": 16109,
+    "maximum_patch_nodes": 253
+  },
+  {
+    "model_name": "237-an-124 STP STL_Antonov An-124 Rusian v2_wing_rivets_decals.step",
+    "original_faces": 994,
+    "patches": 50,
+    "supervised_faces": 994,
+    "node_visits": 5555,
+    "maximum_patch_nodes": 296
+  },
+  {
+    "model_name": "4-20 xi-an y20 STP STL_Xian Y-20 v3_wing_rivets.step",
+    "original_faces": 357,
+    "patches": 18,
+    "supervised_faces": 357,
+    "node_visits": 642,
+    "maximum_patch_nodes": 78
+  },
+  {
+    "model_name": "6--78 il-78 stp_IL-78 Fusion v19_wing_rivets.step",
+    "original_faces": 4708,
+    "patches": 236,
+    "supervised_faces": 4708,
+    "node_visits": 12740,
+    "maximum_patch_nodes": 213
+  },
+  {
+    "model_name": "68- KC46 pegasus STP STL_Boeing KC-46 Peguses v4_wing_rivets.step",
+    "original_faces": 1113,
+    "patches": 56,
+    "supervised_faces": 1113,
+    "node_visits": 2530,
+    "maximum_patch_nodes": 104
+  },
+  {
+    "model_name": "80- 777-300 SolidWorks stp igs_B777_wing_rivets.step",
+    "original_faces": 834,
+    "patches": 42,
+    "supervised_faces": 834,
+    "node_visits": 29853,
+    "maximum_patch_nodes": 810
+  },
+  {
+    "model_name": "87- 747-400 stp_beoing 747-400 v6_wing_rivets.stp",
+    "original_faces": 1432,
+    "patches": 72,
+    "supervised_faces": 1432,
+    "node_visits": 7637,
+    "maximum_patch_nodes": 333
+  },
+  {
+    "model_name": "91- 737-800 stp 3dm_737_wing_rivets.step",
+    "original_faces": 1564,
+    "patches": 79,
+    "supervised_faces": 1564,
+    "node_visits": 1933,
+    "maximum_patch_nodes": 48
+  },
+  {
+    "model_name": "95- 737-800-4 CREO STP_boeing_737_cj_wing_rivets.step",
+    "original_faces": 3578,
+    "patches": 179,
+    "supervised_faces": 3578,
+    "node_visits": 46308,
+    "maximum_patch_nodes": 772
+  },
+  {
+    "model_name": "A220 v14_wing_rivets.step",
+    "original_faces": 2589,
+    "patches": 130,
+    "supervised_faces": 2589,
+    "node_visits": 6175,
+    "maximum_patch_nodes": 336
+  },
+  {
+    "model_name": "Airbus_wing_rivets.step",
+    "original_faces": 1775,
+    "patches": 89,
+    "supervised_faces": 1775,
+    "node_visits": 74928,
+    "maximum_patch_nodes": 1334
+  },
+  {
+    "model_name": "Airplane body_wing_rivets.step",
+    "original_faces": 708,
+    "patches": 36,
+    "supervised_faces": 708,
+    "node_visits": 6665,
+    "maximum_patch_nodes": 422
+  },
+  {
+    "model_name": "Cessna Citation 2_wing_rivets.step",
+    "original_faces": 312,
+    "patches": 16,
+    "supervised_faces": 312,
+    "node_visits": 564,
+    "maximum_patch_nodes": 76
+  },
+  {
+    "model_name": "CRJ-900_wing_rivets.step",
+    "original_faces": 999,
+    "patches": 50,
+    "supervised_faces": 999,
+    "node_visits": 1871,
+    "maximum_patch_nodes": 70
+  },
+  {
+    "model_name": "Gulfstream G280 v17_wing_rivets.step",
+    "original_faces": 668,
+    "patches": 34,
+    "supervised_faces": 668,
+    "node_visits": 8041,
+    "maximum_patch_nodes": 412
+  },
+  {
+    "model_name": "MD-11F_wing_rivets.step",
+    "original_faces": 1302,
+    "patches": 66,
+    "supervised_faces": 1302,
+    "node_visits": 1908,
+    "maximum_patch_nodes": 69
+  },
+  {
+    "model_name": "Tu-134.step",
+    "original_faces": 2950,
+    "patches": 148,
+    "supervised_faces": 2950,
+    "node_visits": 31431,
+    "maximum_patch_nodes": 717
+  }
+]

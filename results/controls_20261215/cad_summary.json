@@ -1,0 +1,56 @@
+{
+  "aircraft": 25,
+  "original": 26420,
+  "pred": {
+    "rivet_faces": 1174,
+    "rivet": {
+      "complete": 21,
+      "rolled_back": 2,
+      "no_candidates": 1,
+      "partial": 1
+    },
+    "cosmetic_faces": 698,
+    "cosmetic": {
+      "accepted": 16,
+      "none": 6,
+      "rejected": 3
+    },
+    "final_faces": 24696,
+    "model_count_reduced": 23
+  },
+  "gt": {
+    "rivet_faces": 1170,
+    "rivet": {
+      "complete": 21,
+      "rolled_back": 2,
+      "no_candidates": 1,
+      "partial": 1
+    },
+    "cosmetic_faces": 812,
+    "cosmetic": {
+      "accepted": 17,
+      "rejected": 5,
+      "none": 3
+    },
+    "final_faces": 24684,
+    "model_count_reduced": 23
+  },
+  "identical_rivet_sets": 24,
+  "identical_intermediate": 25,
+  "identical_final_payload": 23,
+  "equal_final_counts": 23,
+  "gt_fewer": 2,
+  "gt_more": 0,
+  "transitions": {
+    "accepted_to_accepted": 16,
+    "none_to_accepted": 1,
+    "none_to_none": 3,
+    "none_to_rejected": 2,
+    "rejected_to_rejected": 3
+  },
+  "original_test_sha256": "35830dff9d55be4d649c45efe10af69f1d5a78d2c9d4d7b7bba1a020a3cd72bf",
+  "pred_source_sha256": "c2a28aaf03e3c46b895648cbcd76306fcad8e26e640df958295f4f3dd59f06f5",
+  "pair_sha256": "c1d4ec36f339d340d200f48b0eb4ed5ebae3322e21dcd088f70c3f15ba6b8f6c",
+  "pipeline_sha256": "c4f2e6f5db43c539630be360e7bbeb681feda09c74c41aab8a2e9202a333d46c",
+  "detector_sha256": "5ed5651943dba015be48a9c2fd841e1253261e7306e267b84ab7ebb9cccbd3cf"
+}

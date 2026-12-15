@@ -1,0 +1,128 @@
+{
+  "step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_029_windows.step",
+  "step_sha256": "1faf538da86b5102b20b6af2d8469d157e68c3ccdbb49bfbf74d5621e78b1344",
+  "gmsh_version": "4.15.2",
+  "status": "SUCCESS",
+  "runs": [
+    {
+      "repeat": 0,
+      "mesh_seconds": 36.01772940001683,
+      "import_seconds": 3.1137727000168525,
+      "triangle_count": 133298,
+      "referenced_node_count": 66693,
+      "degenerate_triangle_count": 0,
+      "minimum_angle_deg": 0.005530862847852719,
+      "minimum_angle_p05_deg": 6.475432846496957,
+      "mean_ratio_min": 0.00016706902038418682,
+      "mean_ratio_p05": 0.1890678364770572,
+      "mean_ratio_median": 0.9092343206767112,
+      "adjacent_size_ratio_p95": 2.023527886108779,
+      "adjacent_size_ratio_max": 171.68725201450536,
+      "adjacent_size_ratio_definition": "max/min equivalent equilateral edge length across each shared triangle edge",
+      "boundary_mesh_edges": 0,
+      "nonmanifold_mesh_edges": 8,
+      "minSICN_min": 0.00016706902103152342,
+      "minSICN_p05": 0.1890678364770558
+    }
+  ],
+  "phase": "FINISHED",
+  "import_seconds": 3.1137727000168525,
+  "imported_bounds": [
+    -1.0000032691626143e-07,
+    -5357.266464344557,
+    -919.2992657162999,
+    12679.680000100001,
+    5357.266464344557,
+    2064.29393983
+  ],
+  "cad_surface_count": 510,
+  "cad_volume_count": 28,
+  "controls": {
+    "reference_bounds": [
+      -1.0000032691626143e-07,
+      -5357.266464344557,
+      -919.2992657162999,
+      12679.680000100001,
+      5357.266464344557,
+      2064.29393983
+    ],
+    "reference_diagonal": 16866.455739236306,
+    "level": "medium",
+    "size_max": 374.8101275385846,
+    "size_local": 149.92405101543383,
+    "size_min": 3.748101275385846,
+    "transition_width": 1349.3164591389045,
+    "refinement_regions": [
+      [
+        -1.0000032691626143e-07,
+        -5357.266464344557,
+        -919.2992657162999,
+        1901.9519999299998,
+        5357.266464344557,
+        2064.29393983
+      ],
+      [
+        10777.728000070001,
+        -5357.266464344557,
+        -919.2992657162999,
+        12679.680000100001,
+        5357.266464344557,
+        2064.29393983
+      ]
+    ],
+    "region_policy": "longest-axis end bands, 15% at each end"
+  },
+  "last_mesh_seconds": 36.01772940001683,
+  "mesh_seconds_median": 36.01772940001683,
+  "gmsh_messages": [
+    "Warning: 20 elements remain invalid in surface 137",
+    "Warning: 20 elements remain invalid in surface 183",
+    "Warning: 6 elements remain invalid in surface 336",
+    "Warning: 2 elements remain invalid in surface 340",
+    "Warning: 4 elements remain invalid in surface 341",
+    "Warning: 6 elements remain invalid in surface 352",
+    "Warning: 2 elements remain invalid in surface 356",
+    "Warning: 4 elements remain invalid in surface 357",
+    "Warning: 8 elements remain invalid in surface 368",
+    "Warning: 6 elements remain invalid in surface 369",
+    "Warning: 12 elements remain invalid in surface 372",
+    "Warning: 8 elements remain invalid in surface 384",
+    "Warning: 6 elements remain invalid in surface 385",
+    "Warning: 12 elements remain invalid in surface 388",
+    "Warning: 18 elements remain invalid in surface 400",
+    "Warning: 14 elements remain invalid in surface 404",
+    "Warning: 12 elements remain invalid in surface 416",
+    "Warning: 14 elements remain invalid in surface 420",
+    "Warning: 20 elements remain invalid in surface 474",
+    "Warning: 20 elements remain invalid in surface 478",
+    "Warning: 18 elements remain invalid in surface 497"
+  ],
+  "job": {
+    "id": "029",
+    "variant": "original",
+    "level": "medium",
+    "repeat": 1
+  },
+  "worker_finished": true,
+  "worker_returncode": 0,
+  "worker_wall_seconds": 39.894933462142944,
+  "protocol_sha256": "82039f4c5cc8dfff0c8a1ddad7f4c587b1ba92c0094ab74140ea7ee22726b761",
+  "worker_source_sha256": "282fe795dba2da8581cf0ab1bc71d5ed3e38cd0b86311cbf8c5be29bd54f75b0",
+  "controls_sha256": "0874fe64402adabfc4e357c75f8048280b150c87a034e10b0aeed32b58179bf6",
+  "cpu_percent_before": 13.2,
+  "cpu_percent_after": 12.2,
+  "command": [
+    "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+    "-B",
+    "D:\\projects\\gjy_byproject\\results\\mesh_followup_20261214\\source\\gmsh_surface.py",
+    "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_029_windows.step",
+    "--gmsh-module-dir",
+    "D:\\projects\\gjy_byproject\\work\\gmsh_runtime_4_15_2",
+    "--controls",
+    "D:\\projects\\gjy_byproject\\results\\mesh_followup_20261214\\controls\\029\\medium.json",
+    "--repeats",
+    "1",
+    "--output",
+    "D:\\projects\\gjy_byproject\\results\\mesh_followup_20261214\\meshes\\029\\medium\\r1_original.json"
+  ]
+}

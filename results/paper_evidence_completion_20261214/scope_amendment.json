@@ -1,0 +1,16 @@
+{
+  "active_split": "fixed",
+  "effective_jobs": [
+    "nnconv_seed456",
+    "nnconv_seed789",
+    "gatv2_seed456",
+    "gatv2_seed789",
+    "mlp_seed456",
+    "mlp_seed789",
+    "no_class_weights",
+    "no_rivet_penalty",
+    "no_area_penalty",
+    "full_graph_update_matched"
+  ],
+  "reason": "The user discontinued grouped cross-validation after partial results had been seen and requested removal of all its outputs. No fold results retained. The initial plan is preserved to authenticate the fixed-split runs. Report only fixed-split evidence."
+}

@@ -1,0 +1,18 @@
+{
+  "source": "4305004906e68f264a9df69e1e41a9e71e9979daf40c0cc65c38eedc1b002490",
+  "intermediate": "96312f59c7e27164c08a2186949ef7d6f17aff85b93d434021a171206085e0fd",
+  "mapped": {
+    "75": 23,
+    "76": 24,
+    "77": 25,
+    "78": 26,
+    "80": 28,
+    "86": 34,
+    "87": 35,
+    "88": 36,
+    "89": 37,
+    "91": 39
+  },
+  "reference_geometry_identical": true,
+  "classes": "cosmetic target versus other for Stage II"
+}

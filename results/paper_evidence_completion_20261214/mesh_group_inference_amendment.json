@@ -1,0 +1,12 @@
+{
+  "created_unix": 1797231364.4235241,
+  "reason": "The fixed22-pair mesh cohort has21 airframe groups;027 and028 are related variants. Preserve model-weighted descriptive means, but use within-group mean raw changes for the primary exact signed-rank tests. Specified before fresh timings.",
+  "groups": 21,
+  "models": 22,
+  "related_ids": [
+    "027",
+    "028"
+  ],
+  "manifest_sha256": "f09f5be9f59e2aa77d1bfd456efd9de00d862b1922dc780a0acc5225439c9803",
+  "script_sha256": "45bafeff86c93b6bde6fad65fafc20a18636c33f0a03342a3b4d36d90177db50"
+}

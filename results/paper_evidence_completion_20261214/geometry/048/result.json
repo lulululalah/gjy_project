@@ -1,0 +1,108 @@
+{
+  "id": "048",
+  "name": "aircraft_048_windows.step",
+  "status": "COMPLETED",
+  "protocol_sha256": "8d0e62010639e10c4d71026df4d3639b1826022943fb1a8a55bb7a2a4469fb16",
+  "original_diagonal": 26430.4369526568,
+  "step_sha256": {
+    "original": "0d00a26ce17834aa0d66098eca6ce5fac4fc6c69de1548090d59a1725191f25f",
+    "simplified": "020c38a1eedc0a5b5b2691886b116587668b344664f39ec108ac2bbdccaea29d"
+  },
+  "directions": {
+    "original_to_simplified": {
+      "grid3": {
+        "n": 1316,
+        "mean": 0.4282696133106949,
+        "p95": 1.943475033581044,
+        "maximum": 1.9438295437524855,
+        "mean_over_D": 1.6203652405665014e-05,
+        "p95_over_D": 7.353170275097117e-05,
+        "maximum_over_D": 7.354511570256468e-05
+      },
+      "grid5": {
+        "n": 3684,
+        "mean": 0.4399680124332622,
+        "p95": 1.9434714003169886,
+        "maximum": 1.9438581133678101,
+        "mean_over_D": 1.6646263291876318e-05,
+        "p95_over_D": 7.353156528581833e-05,
+        "maximum_over_D": 7.354619663873595e-05
+      },
+      "near_features_grid5": {
+        "n": 1284,
+        "mean": 1.2623381291303497,
+        "p95": 1.9436576448362126,
+        "maximum": 1.9438581133678101,
+        "mean_over_D": 4.776077411779069e-05,
+        "p95_over_D": 7.353861187833428e-05,
+        "maximum_over_D": 7.354619663873595e-05
+      },
+      "far_background_grid5": {
+        "n": 2400,
+        "mean": 3.203506854445804e-13,
+        "p95": 9.206832967339633e-13,
+        "maximum": 2.207399102070167e-12,
+        "mean_over_D": 1.212052173100296e-17,
+        "p95_over_D": 3.4834206425838745e-17,
+        "maximum_over_D": 8.351731399765141e-17
+      },
+      "sampled_faces": 148,
+      "total_faces": 148,
+      "self_distance_check": {
+        "protocol_sha256": "8d0e62010639e10c4d71026df4d3639b1826022943fb1a8a55bb7a2a4469fb16",
+        "points": 3684,
+        "maximum": 1.06479255469386e-10,
+        "maximum_over_D": 4.02866042888794e-15,
+        "boundary_fallback_queries": 0,
+        "sample_payload_sha256": "b5d7fefbd4fcaa71bc990b2c37942d69ac2385cfb6cd34826032ea32cbe350da"
+      },
+      "vertex_fallback_faces": [],
+      "cache_sha256": "900354e250e375c1c994f7286278de95cbb8c19aaa66b7f7b825df90e2d8ac47",
+      "query_seconds_this_invocation": 69.35491360002197
+    },
+    "simplified_to_original": {
+      "grid3": {
+        "n": 864,
+        "mean": 3.1230249024418366e-13,
+        "p95": 9.181354772026812e-13,
+        "maximum": 1.9057386696477137e-12,
+        "mean_over_D": 1.1816016920325294e-17,
+        "p95_over_D": 3.4737809247999956e-17,
+        "maximum_over_D": 7.210394111385086e-17
+      },
+      "grid5": {
+        "n": 2400,
+        "mean": 3.203506854445804e-13,
+        "p95": 9.206832967339633e-13,
+        "maximum": 2.207399102070167e-12,
+        "mean_over_D": 1.212052173100296e-17,
+        "p95_over_D": 3.4834206425838745e-17,
+        "maximum_over_D": 8.351731399765141e-17
+      },
+      "near_features_grid5": null,
+      "far_background_grid5": {
+        "n": 2400,
+        "mean": 3.203506854445804e-13,
+        "p95": 9.206832967339633e-13,
+        "maximum": 2.207399102070167e-12,
+        "mean_over_D": 1.212052173100296e-17,
+        "p95_over_D": 3.4834206425838745e-17,
+        "maximum_over_D": 8.351731399765141e-17
+      },
+      "sampled_faces": 96,
+      "total_faces": 96,
+      "self_distance_check": {
+        "protocol_sha256": "8d0e62010639e10c4d71026df4d3639b1826022943fb1a8a55bb7a2a4469fb16",
+        "points": 2400,
+        "maximum": 1.06479255469386e-10,
+        "maximum_over_D": 4.02866042888794e-15,
+        "boundary_fallback_queries": 0,
+        "sample_payload_sha256": "d40fe8948142ff47cfd15b83459a7208ead516cbd9328ee236a8066e4679a1e4"
+      },
+      "vertex_fallback_faces": [],
+      "cache_sha256": "53614e01ba493cc9acbc36ea72b5d8fd8148c887d4f095327ceb380b3b78054e",
+      "query_seconds_this_invocation": 59.04813499999
+    }
+  },
+  "maximum_over_D": 7.354619663873595e-05
+}

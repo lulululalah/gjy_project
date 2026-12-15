@@ -1,0 +1,22 @@
+{
+  "status": "COMPLETED",
+  "job": {
+    "tag": "mlp_seed789",
+    "model": "mlp",
+    "seed": 789,
+    "epochs": 200,
+    "split": "fixed"
+  },
+  "protocol_sha256": "89f30790298fd5ca0635033b63dfe1e2fd0832af5df78d220894883523642001",
+  "initial_state_sha256": "62320cb4dfaf80ef871118a8cb0b703291fe04efc498c8fbea3679078849dcec",
+  "final_state_sha256": "59d7a88714fd8f159dd17efceaf702bbf639aee7d059d18a8302128ed6919336",
+  "updates": 10800,
+  "outputs": {
+    "model.pth": "db7f343acc3ac16b1ecebd71614739a2fa8eec85ad573ff0930a5eb33213b0f1",
+    "stats.npz": "8e55e62e983b06a72aa8a5da83936f07e7cd25c4e7e704d495f68a48dacefb2d",
+    "predictions.csv": "10085e750e493b6669e5f96d146998c1d13b13cd1698336f4e6efaf4df18a088",
+    "history.csv": "e0107f3dbf5423c00d603bf0b4413e155c9d69012588b2d991753630b883d99b",
+    "metrics.json": "fb0ccdc420d5ea4eec3c217ae02f9d02c9ccc12391b67e77c1020e14cab8a5f5",
+    "run_spec.json": "7deb374f7fa2c508eb76d844af9683d3378254489c99d225a1a60a802b50d4eb"
+  }
+}

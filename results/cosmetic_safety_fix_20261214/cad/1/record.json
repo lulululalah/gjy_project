@@ -1,0 +1,88 @@
+{
+  "model_name": "1_wing_rivets_decals.step",
+  "model_id": "gnn_local_no_geometry_skip_train75_test25_seed123_20261211",
+  "protocol_id": "raw-three-class-cad-v9-cosmetic-step-validated",
+  "checkpoint_sha256": "a7f9cff8067646fc8ec603061b1af923fa6c2cee178c3ae374104957d3cabd08",
+  "original": {
+    "path": "data\\plane_model\\after_two\\1_wing_rivets_decals.step",
+    "sha256": "825bf8e6ed5bb82a3de5c71265ea7cf78df151e0dbffee663fc067909b196fba",
+    "faces": 9220,
+    "edges": 22382
+  },
+  "original_predictions_sha256": "1e431b8ea4b67210ace93c8c227f5bd02652039d91d17223679a305ec212141e",
+  "rivet_candidates": 26,
+  "original_surface_candidates": 6,
+  "route": "generic",
+  "reconstruction_profile": "generic",
+  "prediction_policy": "softmax argmax only",
+  "detector_sha256": "5ed5651943dba015be48a9c2fd841e1253261e7306e267b84ab7ebb9cccbd3cf",
+  "operations": [
+    {
+      "command": [
+        "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+        "-B",
+        "D:\\projects\\gjy_byproject\\python\\main.py",
+        "remove-surface-partitions",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\1\\1_rivet_removed.step",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\1\\surface_candidates.csv",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\1\\surface_candidate.step",
+        "--allow-partial",
+        "--record",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\1\\partition_removal.json"
+      ],
+      "returncode": 124,
+      "seconds": 180.04176420002477,
+      "log": "results\\cosmetic_safety_fix_20261214\\cad\\1\\surface_partition.log",
+      "timeout_seconds": 180
+    },
+    {
+      "command": [
+        "D:\\projects\\gjy_byproject\\work\\cosmetic_safety_fix_20261214\\build\\Release\\Detector.exe",
+        "--remove-predicted-surface-features",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\1\\1_rivet_removed.step",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\1\\surface_candidates.csv",
+        "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\1\\surface_candidate.step"
+      ],
+      "returncode": 1,
+      "seconds": 23.844000700017205,
+      "log": "results\\cosmetic_safety_fix_20261214\\cad\\1\\surface.log",
+      "timeout_seconds": 180
+    }
+  ],
+  "rivet_failure": true,
+  "rivet_endpoint": {
+    "path": "results\\cosmetic_safety_fix_20261214\\cad\\1\\1_rivet_removed.step",
+    "sha256": "825bf8e6ed5bb82a3de5c71265ea7cf78df151e0dbffee663fc067909b196fba",
+    "faces": 9220,
+    "edges": 22382
+  },
+  "intermediate_predictions_sha256": "f8e993b80ac1fcef63e4368be036b20e17647afb948f964ec9b4845240b248e1",
+  "intermediate_features_sha256": "fa36f01504cb990a53404d4e76f0a997647ef2dd15e602170b3f3c7630c78932",
+  "surface_candidates": 6,
+  "operator_candidates": 6,
+  "operator_predictions_sha256": "f8e993b80ac1fcef63e4368be036b20e17647afb948f964ec9b4845240b248e1",
+  "surface_operation_succeeded": false,
+  "final": {
+    "path": "results\\cosmetic_safety_fix_20261214\\cad\\1\\final.step",
+    "sha256": "825bf8e6ed5bb82a3de5c71265ea7cf78df151e0dbffee663fc067909b196fba",
+    "faces": 9220,
+    "edges": 22382
+  },
+  "complete": true,
+  "stage_two_reused_from": "results\\current_model\\cad\\1\\record.json",
+  "identical_intermediate_step_data_sha256": "856d91bbbe2b5dfa602a05cf6cf04364607c1850483ff16d79fdb3b9a7fcd7a4",
+  "rivet_outcome": "rolled_back",
+  "remaining_selected_rivet_faces": 26,
+  "candidate_remaining_selected_rivet_faces": 0,
+  "rivet_rollback_reason": "STEP endpoint failed geometry/scope validation",
+  "rivet_audit": "results\\rivet_removal_scope_safe_20261213\\rivet\\1\\audit.json",
+  "rivet_validation": "results\\rivet_removal_scope_safe_20261213\\rivet\\1\\audit.json",
+  "stage_one_reused_from": "results\\cad_scope_safe_20261213\\cad\\1\\record.json",
+  "stage_one_record_sha256": "aa9df30991a4fcd1a5caa63ef27922740b3f1202cdb84c72eb451eaca192ad25",
+  "replay_scope": "Stage II only; frozen classifier and independently validated Stage-I endpoint unchanged",
+  "equivalent_operator_reuse": {
+    "executed_detector_sha256": "7f9d5f6fc34a87ea94be882873edfe3838d758d679e1c5743c967cc44a60a34a",
+    "unchanged_operator_source_prefix_sha256": "7143dbe626c5aaa38ddfc307bee40dadd3bb0348ee2695a1fc3843d309d203fc",
+    "note": "Only embedded-window reconstruction changed; these non-embedded operations are byte-identical in source. Existing stronger STEP checks remain satisfied."
+  }
+}

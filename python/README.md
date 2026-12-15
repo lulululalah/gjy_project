@@ -46,6 +46,8 @@ D:\Anaconda\envs\cad_graph_env\python.exe -B -m unittest discover -s python/test
 
 标注入口为 `labels-init`、`labels-apply`、`pick-face`、`select-host`；CAD 入口为 `cad`、`complete-windows`、`remove-surface-partitions`、`mesh`、`compare-geometry`；查看入口为 `view-predictions`、`view-cad`、`view-edges`。先使用 `<命令> --help` 查看选项。
 
+CAD 第二阶段对蒙皮分割面只执行经同支撑面检查的合并，保留不满足条件的预测面；独立调用 `remove-surface-partitions --allow-partial` 可使用同样的部分处理策略。窗体构件的处理还需补回宿主蒙皮，避免留下窗口通孔。STEP 输出需通过面对应、受保护曲面的 5×5 参数采样、自由边、包围盒、实体数量及封闭体积检查，失败则保留第二阶段输入。几何保护不会改写分类器预测。
+
 论文辅助脚本可按新位置直接执行，例如 `python/visualization/paper/render_test_gallery.py --help`。这些脚本会在显式渲染时写入论文图片目录。
 
 Gmsh 表面网格命令为 `python/main.py mesh-gmsh`。使用 `--gmsh-module-dir` 指向独立 Gmsh 安装目录，`--controls` 指向从原模型固定下来的尺寸配置；原始和简化模型必须共用同一份配置。命令保存原生 `.msh`、三角形坐标 `.npz` 和逐次测量 `.json`，不覆盖已有结果。使用 `--inspect` 可只读取 STEP 包围盒和面数。

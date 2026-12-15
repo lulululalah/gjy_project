@@ -1,0 +1,97 @@
+{
+  "method": "same-support skin partition reconstruction",
+  "selected_face_ids": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    48
+  ],
+  "removed_face_ids": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    48
+  ],
+  "retained_selected_face_ids": [],
+  "additional_coincident_partitions": [],
+  "hosts": [
+    {
+      "host_face_id": 38,
+      "merged_patch_ids": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        39
+      ],
+      "maximum_support_distance": 9.26245329617668e-13,
+      "area_before": 249261.17108764494,
+      "area_after": 249261.1711746517
+    },
+    {
+      "host_face_id": 47,
+      "merged_patch_ids": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        48
+      ],
+      "maximum_support_distance": 4.598611849735878e-13,
+      "area_before": 249261.17275782983,
+      "area_after": 249261.17117465008
+    }
+  ],
+  "support_tolerance": 4.775600843654358e-05,
+  "faces_before": 274,
+  "faces_after": 258,
+  "relative_integral_tolerance": 2e-05,
+  "ordinary_brep_valid": true,
+  "untouched_native_faces_preserved": 256,
+  "solid_count_preserved": 25,
+  "closed_solid_volumes": [
+    {
+      "solid_id": 5,
+      "before": 6803824.163974759,
+      "after": 6803824.138230426
+    }
+  ],
+  "bounding_box_preserved": true,
+  "recognition_labels_modified": false,
+  "input_step": "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\aircraft_019_windows\\aircraft_019_windows_rivet_removed.step",
+  "output_step": "D:\\projects\\gjy_byproject\\results\\controls_20261215\\cad\\aircraft_019_windows\\surface_candidate.step",
+  "input_sha256": "89f5b1f6a872d0b6f16e5d265e478b6a479e09397185f806ee4c8ec2ebc88469",
+  "predictions_sha256": "763d34e6f41e1c1844a6e84cc507396d65676820e2ff7ec554cc5993e493d88f",
+  "output_sha256": "10e18bc8bdf948285bbe49a9bf1f75c54597f23f3e89280d60ca602149f35597",
+  "exported_step_readback_valid": true
+}

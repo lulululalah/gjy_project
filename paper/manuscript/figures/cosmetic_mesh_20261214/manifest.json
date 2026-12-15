@@ -1,0 +1,1128 @@
+[
+  {
+    "id": "095",
+    "name": "Boeing 787",
+    "cameras": {
+      "overview": {
+        "center": [
+          0.0,
+          -90.66112759999993,
+          58.90451880570887
+        ],
+        "projection": [
+          -0.95,
+          0.45,
+          0.65
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": 949.4729943706016
+      },
+      "detail": {
+        "center": [
+          41.076259143659755,
+          7.051282051282001,
+          17.92714921823269
+        ],
+        "projection": [
+          0.9165151389912458,
+          -0.0,
+          0.39999999999982166
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": 52.70573216645243
+      }
+    },
+    "stages": [
+      {
+        "variant": "original",
+        "step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_095_b787.step",
+        "step_sha256": "55d0af29fc00fabc748e386829d8f823633ac712a91061ca41ce53f840b8681b",
+        "cad_faces": 341,
+        "nodes": 49121,
+        "triangles": 95023,
+        "npz_sha256": "b9e0b38032794b5aeddcddf87b736561c1bbabc5f2329bb8024e50bff7f2bfe3"
+      },
+      {
+        "variant": "simplified",
+        "step": "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\aircraft_095_b787\\final.step",
+        "step_sha256": "4fb65deb5ed98a47bb1aec65d01455e2cfcba1b04bfbd6e10901fcfc818f1de5",
+        "cad_faces": 261,
+        "nodes": 47344,
+        "triangles": 91469,
+        "npz_sha256": "73b1d92f841c3a3f0119e2eadcb461f2b3ca8d36193accad5b51ddc74344aa3a"
+      }
+    ],
+    "mesh_render_style": {
+      "edge_rgb_linear": [
+        0.015,
+        0.02,
+        0.025
+      ],
+      "edge_width": 0.55,
+      "revision": "darker_mesh_edges_20261212",
+      "geometry_and_cameras_unchanged": true
+    },
+    "overview_crop": [
+      81,
+      44,
+      1719,
+      931
+    ],
+    "overview_crop_applied": true,
+    "overview_native_crop": [
+      412,
+      196,
+      1452,
+      732
+    ],
+    "strong_detail_rendering": [
+      {
+        "id": "095",
+        "variant": "original",
+        "step_sha256": "55d0af29fc00fabc748e386829d8f823633ac712a91061ca41ce53f840b8681b",
+        "record": "results\\gmsh_surface_25_20261214\\meshes\\095\\r1_original.json",
+        "record_sha256": "c1ef7b508305058c1f38f991a548eb0fadcda538a363c67d1a25c90a14cab371",
+        "npz_sha256": "b9e0b38032794b5aeddcddf87b736561c1bbabc5f2329bb8024e50bff7f2bfe3",
+        "camera": {
+          "center": [
+            41.076259143659755,
+            7.051282051282001,
+            17.92714921823269
+          ],
+          "projection": [
+            0.9165151389912458,
+            -0.0,
+            0.39999999999982166
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 52.70573216645243
+        },
+        "edges_rgb": [
+          0,
+          0,
+          0
+        ],
+        "edge_width": 1.8,
+        "native_size": [
+          1800,
+          975
+        ],
+        "output_sha256": "d1138de65ed464cf690a616ac92e3db6473a1f475c65efdb1a1cf39ebcb63ccc",
+        "reused_exact_step_data_sha256": null
+      },
+      {
+        "id": "095",
+        "variant": "simplified",
+        "step_sha256": "4fb65deb5ed98a47bb1aec65d01455e2cfcba1b04bfbd6e10901fcfc818f1de5",
+        "record": "results\\gmsh_cosmetic_safe_20261214\\meshes\\095\\r1_simplified.json",
+        "record_sha256": "2e963416297b93c89afb3526d81b12a646f51fbb3456e4f5f38608a9d3d815f3",
+        "npz_sha256": "73b1d92f841c3a3f0119e2eadcb461f2b3ca8d36193accad5b51ddc74344aa3a",
+        "camera": {
+          "center": [
+            41.076259143659755,
+            7.051282051282001,
+            17.92714921823269
+          ],
+          "projection": [
+            0.9165151389912458,
+            -0.0,
+            0.39999999999982166
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 52.70573216645243
+        },
+        "edges_rgb": [
+          0,
+          0,
+          0
+        ],
+        "edge_width": 1.8,
+        "native_size": [
+          1800,
+          975
+        ],
+        "output_sha256": "0809f9466f5ea3f4b23db2c0d4b9bb3a43e1773a19d10dde8862a7cdea523ce0",
+        "reused_exact_step_data_sha256": null
+      }
+    ]
+  },
+  {
+    "id": "036",
+    "name": "F/A-18 Hornet",
+    "cameras": {
+      "overview": {
+        "center": [
+          3964.132412432706,
+          0.0,
+          343.01229854635
+        ],
+        "projection": [
+          -1.0,
+          0.4,
+          0.65
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": 7063.785508344077
+      },
+      "detail": {
+        "center": [
+          6104.4158905085,
+          -524.07935363355,
+          518.6800433966081
+        ],
+        "projection": [
+          -0.09742284386131778,
+          -0.8167310295900324,
+          -0.11651618532728159
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": 1073.272811105314
+      }
+    },
+    "stages": [
+      {
+        "variant": "original",
+        "step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_036_windows.step",
+        "step_sha256": "ca42137d9cca28132048c0da401ac131486564096ea3c3ecd67bc876243516b7",
+        "cad_faces": 1044,
+        "nodes": 98043,
+        "triangles": 194604,
+        "npz_sha256": "fc2a1e6d6faeaeff382f2d755fb392322abb18f73becc2219894a4866e911a6b"
+      },
+      {
+        "variant": "simplified",
+        "step": "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\aircraft_036_windows\\final.step",
+        "step_sha256": "0d6f61369c671e789cea1a0b5ecf8a3f859435f1c79a4c172cfeb50b619e131f",
+        "cad_faces": 976,
+        "nodes": 96258,
+        "triangles": 191034,
+        "npz_sha256": "3db45af2844f93f0fc908d0496844c475083a74d307ff2d041de4f91488924eb"
+      }
+    ],
+    "mesh_render_style": {
+      "edge_rgb_linear": [
+        0.015,
+        0.02,
+        0.025
+      ],
+      "edge_width": 0.55,
+      "revision": "darker_mesh_edges_20261212",
+      "geometry_and_cameras_unchanged": true
+    },
+    "overview_crop": [
+      81,
+      44,
+      1719,
+      931
+    ],
+    "overview_crop_applied": true,
+    "overview_native_crop": [
+      434,
+      120,
+      1224,
+      824
+    ],
+    "strong_detail_rendering": [
+      {
+        "id": "036",
+        "variant": "original",
+        "step_sha256": "ca42137d9cca28132048c0da401ac131486564096ea3c3ecd67bc876243516b7",
+        "record": "results\\gmsh_surface_25_20261214\\meshes\\036\\r1_original.json",
+        "record_sha256": "89214e6db7ddd371f6d11d000a26deb69cc3ee5c22c24ee444eedc438ef599b5",
+        "npz_sha256": "fc2a1e6d6faeaeff382f2d755fb392322abb18f73becc2219894a4866e911a6b",
+        "camera": {
+          "center": [
+            6104.4158905085,
+            -524.07935363355,
+            518.6800433966081
+          ],
+          "projection": [
+            -0.09742284386131778,
+            -0.8167310295900324,
+            -0.11651618532728159
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 1073.272811105314
+        },
+        "edges_rgb": [
+          0,
+          0,
+          0
+        ],
+        "edge_width": 1.8,
+        "native_size": [
+          1800,
+          975
+        ],
+        "output_sha256": "706884b797b84a84d1dc12cf17413e9cea6ce9b7ce6ab23db319193089a1086c",
+        "reused_exact_step_data_sha256": null
+      },
+      {
+        "id": "036",
+        "variant": "simplified",
+        "step_sha256": "0d6f61369c671e789cea1a0b5ecf8a3f859435f1c79a4c172cfeb50b619e131f",
+        "record": "results\\gmsh_surface_25_20261214\\meshes\\036\\r1_simplified.json",
+        "record_sha256": "651bc5c90e7d61848d5e36e5321ff0bc4509be1039a50b13f190ff1b0a101004",
+        "npz_sha256": "3db45af2844f93f0fc908d0496844c475083a74d307ff2d041de4f91488924eb",
+        "camera": {
+          "center": [
+            6104.4158905085,
+            -524.07935363355,
+            518.6800433966081
+          ],
+          "projection": [
+            -0.09742284386131778,
+            -0.8167310295900324,
+            -0.11651618532728159
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 1073.272811105314
+        },
+        "edges_rgb": [
+          0,
+          0,
+          0
+        ],
+        "edge_width": 1.8,
+        "native_size": [
+          1800,
+          975
+        ],
+        "output_sha256": "8c95ce3a3ca0e3bc9685ec4affd99818fd80b1a0efaee301297a00a843048c1f",
+        "reused_exact_step_data_sha256": "84308d2f0a8404170c2418638e2d2ad8f67eb5ce6173b24214ee643c35c625d7"
+      }
+    ]
+  },
+  {
+    "id": "030",
+    "name": "Embraer E175",
+    "cameras": {
+      "overview": {
+        "center": [
+          4828.032000000002,
+          0.0,
+          844.4659649525001
+        ],
+        "projection": [
+          0.45,
+          -0.95,
+          0.65
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": 9083.79058187227
+      },
+      "detail": {
+        "center": [
+          4541.568767994,
+          -424.20524123015,
+          463.2655199999949
+        ],
+        "projection": [
+          0.0,
+          -0.9489615152367296,
+          0.3153918873395608
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": 1121.6356090832123
+      }
+    },
+    "stages": [
+      {
+        "variant": "original",
+        "step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_030_windows.step",
+        "step_sha256": "3f09b276166477a4aec160362651c0ba4950289030e3cd92b1ca252732cd5a33",
+        "cad_faces": 436,
+        "nodes": 40379,
+        "triangles": 80554,
+        "npz_sha256": "3d0eeb655128534861faad6339be07c1a8064493cb39175410d8b7402c6492c9"
+      },
+      {
+        "variant": "simplified",
+        "step": "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\aircraft_030_windows\\final.step",
+        "step_sha256": "8b4e6dfb3c2554d6504caa13dad81ecdb2fc0f576753947afcb1c6635c6f70ea",
+        "cad_faces": 320,
+        "nodes": 36815,
+        "triangles": 73426,
+        "npz_sha256": "d75e57a5e7f8dc6d100915db6a544703454cf5d32252ec0a564f61818937f438"
+      }
+    ],
+    "mesh_render_style": {
+      "edge_rgb_linear": [
+        0.015,
+        0.02,
+        0.025
+      ],
+      "edge_width": 0.55,
+      "revision": "darker_mesh_edges_20261212",
+      "geometry_and_cameras_unchanged": true
+    },
+    "overview_crop": [
+      81,
+      44,
+      1719,
+      931
+    ],
+    "overview_crop_applied": true,
+    "overview_native_crop": [
+      399,
+      319,
+      1443,
+      780
+    ],
+    "strong_detail_rendering": [
+      {
+        "id": "030",
+        "variant": "original",
+        "step_sha256": "3f09b276166477a4aec160362651c0ba4950289030e3cd92b1ca252732cd5a33",
+        "record": "results\\gmsh_surface_25_20261214\\meshes\\030\\r1_original.json",
+        "record_sha256": "1e88f794372254162907599fac7e0692e9b429420558972b1a33aac8a860ba94",
+        "npz_sha256": "3d0eeb655128534861faad6339be07c1a8064493cb39175410d8b7402c6492c9",
+        "camera": {
+          "center": [
+            4541.568767994,
+            -424.20524123015,
+            463.2655199999949
+          ],
+          "projection": [
+            0.0,
+            -0.9489615152367296,
+            0.3153918873395608
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 1121.6356090832123
+        },
+        "edges_rgb": [
+          0,
+          0,
+          0
+        ],
+        "edge_width": 1.8,
+        "native_size": [
+          1800,
+          975
+        ],
+        "output_sha256": "e979b1fd54c9ea5c347b6464a6591e409e17f61f89f8bbe2f3799b60b90f1a37",
+        "reused_exact_step_data_sha256": null
+      },
+      {
+        "id": "030",
+        "variant": "simplified",
+        "step_sha256": "8b4e6dfb3c2554d6504caa13dad81ecdb2fc0f576753947afcb1c6635c6f70ea",
+        "record": "results\\gmsh_surface_25_20261214\\meshes\\030\\r1_simplified.json",
+        "record_sha256": "4e39afa49af3a713ea09d7b5131af60b278b77ee9a1169243b281bc0a637582e",
+        "npz_sha256": "d75e57a5e7f8dc6d100915db6a544703454cf5d32252ec0a564f61818937f438",
+        "camera": {
+          "center": [
+            4541.568767994,
+            -424.20524123015,
+            463.2655199999949
+          ],
+          "projection": [
+            0.0,
+            -0.9489615152367296,
+            0.3153918873395608
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 1121.6356090832123
+        },
+        "edges_rgb": [
+          0,
+          0,
+          0
+        ],
+        "edge_width": 1.8,
+        "native_size": [
+          1800,
+          975
+        ],
+        "output_sha256": "b6a7c8631d3633590cb3245956ccd42d76d5ae7535f3a79715d35de94edb462a",
+        "reused_exact_step_data_sha256": "2e46dcb7e3b527fd9fff7c7840115d950486d657634bdd71978d65bcaa4ae7cf"
+      }
+    ]
+  },
+  {
+    "id": "029",
+    "name": "Embraer E195-E2",
+    "cameras": {
+      "overview": {
+        "center": [
+          6339.84,
+          0.0,
+          575.5762005924803
+        ],
+        "projection": [
+          0.45,
+          -0.95,
+          0.65
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": 11317.486009280665
+      },
+      "detail": {
+        "center": [
+          6109.6037052595,
+          -421.11689465919994,
+          173.583599999997
+        ],
+        "projection": [
+          0.0,
+          -0.9488009392742215,
+          0.3158746232801155
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": 1243.2885823583904
+      }
+    },
+    "stages": [
+      {
+        "variant": "original",
+        "step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_029_windows.step",
+        "step_sha256": "1faf538da86b5102b20b6af2d8469d157e68c3ccdbb49bfbf74d5621e78b1344",
+        "cad_faces": 510,
+        "nodes": 66693,
+        "triangles": 133298,
+        "npz_sha256": "5f4cf29a3cfd3445fd7da9b5d2d93dc5e44b4fed4d87d2d7afcc03780c67d43d"
+      },
+      {
+        "variant": "simplified",
+        "step": "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\aircraft_029_windows\\final.step",
+        "step_sha256": "5b5ea438acdf781fc37517ce354e79d1e9f4435b119b5800588f68b26fd5ded0",
+        "cad_faces": 380,
+        "nodes": 62213,
+        "triangles": 124338,
+        "npz_sha256": "ad555daf40850c333feb1a600ed433aafc7c59d598c3b796f80798979607d5ba"
+      }
+    ],
+    "mesh_render_style": {
+      "edge_rgb_linear": [
+        0.015,
+        0.02,
+        0.025
+      ],
+      "edge_width": 0.55,
+      "revision": "darker_mesh_edges_20261212",
+      "geometry_and_cameras_unchanged": true
+    },
+    "overview_crop": [
+      81,
+      44,
+      1719,
+      931
+    ],
+    "overview_crop_applied": true,
+    "overview_native_crop": [
+      375,
+      290,
+      1463,
+      793
+    ],
+    "strong_detail_rendering": [
+      {
+        "id": "029",
+        "variant": "original",
+        "step_sha256": "1faf538da86b5102b20b6af2d8469d157e68c3ccdbb49bfbf74d5621e78b1344",
+        "record": "results\\gmsh_surface_25_20261214\\meshes\\029\\r1_original.json",
+        "record_sha256": "c8f49ae115af19578e1e6245bcd62351adfc232e2455815bd1d0c38164c15436",
+        "npz_sha256": "5f4cf29a3cfd3445fd7da9b5d2d93dc5e44b4fed4d87d2d7afcc03780c67d43d",
+        "camera": {
+          "center": [
+            6109.6037052595,
+            -421.11689465919994,
+            173.583599999997
+          ],
+          "projection": [
+            0.0,
+            -0.9488009392742215,
+            0.3158746232801155
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 1243.2885823583904
+        },
+        "edges_rgb": [
+          0,
+          0,
+          0
+        ],
+        "edge_width": 1.8,
+        "native_size": [
+          1800,
+          975
+        ],
+        "output_sha256": "6e15123a4af42f7abd55ef8d4f70830caebf2874d12d290cf63e62d18af38c42",
+        "reused_exact_step_data_sha256": null
+      },
+      {
+        "id": "029",
+        "variant": "simplified",
+        "step_sha256": "5b5ea438acdf781fc37517ce354e79d1e9f4435b119b5800588f68b26fd5ded0",
+        "record": "results\\gmsh_surface_25_20261214\\meshes\\029\\r1_simplified.json",
+        "record_sha256": "5f10f839cc9da92caf4c9c0ec499e021962edd62a8af1186bf7c5265d4496eef",
+        "npz_sha256": "ad555daf40850c333feb1a600ed433aafc7c59d598c3b796f80798979607d5ba",
+        "camera": {
+          "center": [
+            6109.6037052595,
+            -421.11689465919994,
+            173.583599999997
+          ],
+          "projection": [
+            0.0,
+            -0.9488009392742215,
+            0.3158746232801155
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 1243.2885823583904
+        },
+        "edges_rgb": [
+          0,
+          0,
+          0
+        ],
+        "edge_width": 1.8,
+        "native_size": [
+          1800,
+          975
+        ],
+        "output_sha256": "561a99b4c67f0d9f1e247ed93f5981b9ba429f1c9d06a7b684da192e119312c6",
+        "reused_exact_step_data_sha256": "6032e9d320550029655d637ae3d4fb54588242d0d7e123b92e9be950387a5721"
+      }
+    ]
+  },
+  {
+    "id": "027",
+    "name": "Dornier 228",
+    "cameras": {
+      "overview": {
+        "center": [
+          4750.284044177,
+          0.0,
+          746.3717894762596
+        ],
+        "projection": [
+          0.45,
+          -0.95,
+          0.65
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": 8136.294751989123
+      },
+      "detail": {
+        "center": [
+          4005.9594560126243,
+          -552.8914772116989,
+          172.56518044036568
+        ],
+        "projection": [
+          -0.002119022476819347,
+          -0.9893591506029715,
+          -0.14547845497498657
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": 1626.329777323822
+      }
+    },
+    "stages": [
+      {
+        "variant": "original",
+        "step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_027_windows.step",
+        "step_sha256": "07383b1e503ccfce3c2a7ae210115cf7bebb7a0c480f29629fe3057663d1254e",
+        "cad_faces": 752,
+        "nodes": 41488,
+        "triangles": 82352,
+        "npz_sha256": "74cea7258b129632a651e4f1235190a09280e2860faebe14ecad77aff6f68368"
+      },
+      {
+        "variant": "simplified",
+        "step": "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\aircraft_027_windows\\final.step",
+        "step_sha256": "475723d8346e8beaf0e9efe2bc399670025e70dafd0b180e085cc5b1e008eec9",
+        "cad_faces": 680,
+        "nodes": 39526,
+        "triangles": 78428,
+        "npz_sha256": "ba083089b042db69f5c610c142e40042066b45678032104d48bc90d477f28dd4"
+      }
+    ],
+    "mesh_render_style": {
+      "edge_rgb_linear": [
+        0.015,
+        0.02,
+        0.025
+      ],
+      "edge_width": 0.55,
+      "revision": "darker_mesh_edges_20261212",
+      "geometry_and_cameras_unchanged": true
+    },
+    "overview_crop": [
+      81,
+      44,
+      1719,
+      931
+    ],
+    "overview_crop_applied": true,
+    "overview_native_crop": [
+      354,
+      320,
+      1509,
+      792
+    ],
+    "strong_detail_rendering": [
+      {
+        "id": "027",
+        "variant": "original",
+        "step_sha256": "07383b1e503ccfce3c2a7ae210115cf7bebb7a0c480f29629fe3057663d1254e",
+        "record": "results\\gmsh_surface_25_20261214\\meshes\\027\\r1_original.json",
+        "record_sha256": "e732c38b70059234449ffdc26acc6c09a6c59f68b9c8bddbe5883826e8b77f91",
+        "npz_sha256": "74cea7258b129632a651e4f1235190a09280e2860faebe14ecad77aff6f68368",
+        "camera": {
+          "center": [
+            4005.9594560126243,
+            -552.8914772116989,
+            172.56518044036568
+          ],
+          "projection": [
+            -0.002119022476819347,
+            -0.9893591506029715,
+            -0.14547845497498657
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 1626.329777323822
+        },
+        "edges_rgb": [
+          0,
+          0,
+          0
+        ],
+        "edge_width": 1.8,
+        "native_size": [
+          1800,
+          975
+        ],
+        "output_sha256": "9b0eebfc2f4801492011993a247123ad76075ba08f8b3cde371ba7ac066e2181",
+        "reused_exact_step_data_sha256": null
+      },
+      {
+        "id": "027",
+        "variant": "simplified",
+        "step_sha256": "475723d8346e8beaf0e9efe2bc399670025e70dafd0b180e085cc5b1e008eec9",
+        "record": "results\\gmsh_surface_25_20261214\\meshes\\027\\r1_simplified.json",
+        "record_sha256": "0b45a18e43f7d8060162a861fed542c2efa1e00fc4d99aac9e30b132494da3e5",
+        "npz_sha256": "ba083089b042db69f5c610c142e40042066b45678032104d48bc90d477f28dd4",
+        "camera": {
+          "center": [
+            4005.9594560126243,
+            -552.8914772116989,
+            172.56518044036568
+          ],
+          "projection": [
+            -0.002119022476819347,
+            -0.9893591506029715,
+            -0.14547845497498657
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 1626.329777323822
+        },
+        "edges_rgb": [
+          0,
+          0,
+          0
+        ],
+        "edge_width": 1.8,
+        "native_size": [
+          1800,
+          975
+        ],
+        "output_sha256": "08fba5caacb7924032d7feb8db309e775807ab714eb87260ba75fb9f8887570a",
+        "reused_exact_step_data_sha256": "0de59c2eb111066a2b14f0b6bc96c4914e8db181ecbf6f6f03946be8afd213f9"
+      }
+    ]
+  },
+  {
+    "id": "046",
+    "name": "Lockheed L-1011",
+    "cameras": {
+      "overview": {
+        "center": [
+          12416.906038889996,
+          0.0,
+          1971.8318620892355
+        ],
+        "projection": [
+          0.45,
+          -0.95,
+          0.65
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": 28582.83157362553
+      },
+      "detail": {
+        "center": [
+          11447.46250133,
+          1272.0666082905,
+          476.006647679995
+        ],
+        "projection": [
+          -0.0,
+          0.941742669739426,
+          0.3363342741857549
+        ],
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": 2310.32989189604
+      }
+    },
+    "stages": [
+      {
+        "variant": "original",
+        "step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\aircraft_046_windows.step",
+        "step_sha256": "60cae5323fa686a8f1e0371c4bc94a0fe86bdd9f84b7f56afed4b01674563fa8",
+        "cad_faces": 294,
+        "nodes": 53706,
+        "triangles": 107332,
+        "npz_sha256": "ad100e690666f7efa753952b42f61f1b7597b1651507f3803d6f0cb88cbadf6d"
+      },
+      {
+        "variant": "simplified",
+        "step": "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\aircraft_046_windows\\final.step",
+        "step_sha256": "037454fa3803aecac0c15d41376c5c59995ab5d81ba7b777d5abae41a2e05498",
+        "cad_faces": 162,
+        "nodes": 49168,
+        "triangles": 98256,
+        "npz_sha256": "08e987e39fb78e0ac2c7fab3c48474bdc991fe731a58a36953aaaa85148ea569"
+      }
+    ],
+    "overview_margin_adjusted": true,
+    "overview_crop_applied": true,
+    "overview_native_crop": [
+      486,
+      371,
+      1361,
+      794
+    ],
+    "strong_detail_rendering": [
+      {
+        "id": "046",
+        "variant": "original",
+        "step_sha256": "60cae5323fa686a8f1e0371c4bc94a0fe86bdd9f84b7f56afed4b01674563fa8",
+        "record": "results\\gmsh_surface_25_20261214\\meshes\\046\\r1_original.json",
+        "record_sha256": "6d6b8fc28fd6499adeb2f801d4bab286a13214ba5404a95a1ffad2b8d91e1d84",
+        "npz_sha256": "ad100e690666f7efa753952b42f61f1b7597b1651507f3803d6f0cb88cbadf6d",
+        "camera": {
+          "center": [
+            11447.46250133,
+            1272.0666082905,
+            476.006647679995
+          ],
+          "projection": [
+            -0.0,
+            0.941742669739426,
+            0.3363342741857549
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 2310.32989189604
+        },
+        "edges_rgb": [
+          0,
+          0,
+          0
+        ],
+        "edge_width": 1.8,
+        "native_size": [
+          1800,
+          975
+        ],
+        "output_sha256": "5cf75364992a40b498a50624db8933cec7ed08eb285a882c3ad048cd87ccb679",
+        "reused_exact_step_data_sha256": null
+      },
+      {
+        "id": "046",
+        "variant": "simplified",
+        "step_sha256": "037454fa3803aecac0c15d41376c5c59995ab5d81ba7b777d5abae41a2e05498",
+        "record": "results\\gmsh_surface_25_20261214\\meshes\\046\\r1_simplified.json",
+        "record_sha256": "a82849f6784271694379c1be68a594e3c7a88327f2ddbd88fa7e332188348940",
+        "npz_sha256": "08e987e39fb78e0ac2c7fab3c48474bdc991fe731a58a36953aaaa85148ea569",
+        "camera": {
+          "center": [
+            11447.46250133,
+            1272.0666082905,
+            476.006647679995
+          ],
+          "projection": [
+            -0.0,
+            0.941742669739426,
+            0.3363342741857549
+          ],
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": 2310.32989189604
+        },
+        "edges_rgb": [
+          0,
+          0,
+          0
+        ],
+        "edge_width": 1.8,
+        "native_size": [
+          1800,
+          975
+        ],
+        "output_sha256": "e4c5331d123200975f08a533b742f7f6134e0e045b12a09463035980c2584660",
+        "reused_exact_step_data_sha256": "383308774720123434080641ff17ee80e401f937dfb99f839e7af218a266bd1f"
+      }
+    ]
+  },
+  {
+    "id": "094",
+    "name": "AULIRA 2",
+    "cameras": {
+      "overview": {
+        "center": [
+          0.0,
+          11.183185161,
+          -142.5
+        ],
+        "projection": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "scale": 213.52500011700005
+      },
+      "detail": {
+        "center": [
+          18.049200718369143,
+          4.5529310015,
+          -70.835625433
+        ],
+        "projection": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "scale": 26.766666681333337
+      }
+    },
+    "stages": [
+      {
+        "variant": "original",
+        "step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\AULIRA 2_wing_rivets.step",
+        "step_sha256": "14553b9c5def46798d3238a1826bb84fdc468ef4b399393add9ffe87364b1541",
+        "cad_faces": 370,
+        "nodes": 18385,
+        "triangles": 36710,
+        "npz_sha256": "22d3e2e8b83f6a520e0c55cd07e8a2640f964e18071dce807b30b0e6b64b6667"
+      },
+      {
+        "variant": "simplified",
+        "step": "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\AULIRA_2\\final.step",
+        "step_sha256": "01b7e8541e36c049fee12c46e52daa47134ed5ac48b0fcf77f721f95ce83dc62",
+        "cad_faces": 138,
+        "nodes": 15377,
+        "triangles": 30694,
+        "npz_sha256": "48672d69fef826fc0f732a1487670aa200894a2c1cf689fceaba1f544b8f9edc"
+      }
+    ],
+    "mesh_render_style": {
+      "edge_rgb_linear": [
+        0.015,
+        0.02,
+        0.025
+      ],
+      "edge_width": 0.55,
+      "revision": "darker_mesh_edges_20261212",
+      "geometry_and_cameras_unchanged": true
+    },
+    "overview_crop": [
+      63,
+      44,
+      1737,
+      931
+    ],
+    "overview_crop_applied": true,
+    "overview_native_crop": [
+      36,
+      339,
+      1764,
+      636
+    ],
+    "strong_detail_rendering": [
+      {
+        "id": "094",
+        "variant": "original",
+        "step_sha256": "14553b9c5def46798d3238a1826bb84fdc468ef4b399393add9ffe87364b1541",
+        "record": "results\\gmsh_surface_25_20261214\\meshes\\094\\r1_original.json",
+        "record_sha256": "0aea95533a974f224f2a01a54536037f72281ad19390afc9d17e9fe14b571864",
+        "npz_sha256": "22d3e2e8b83f6a520e0c55cd07e8a2640f964e18071dce807b30b0e6b64b6667",
+        "camera": {
+          "center": [
+            18.049200718369143,
+            4.5529310015,
+            -70.835625433
+          ],
+          "projection": [
+            1,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "scale": 26.766666681333337
+        },
+        "edges_rgb": [
+          0,
+          0,
+          0
+        ],
+        "edge_width": 1.8,
+        "native_size": [
+          1800,
+          975
+        ],
+        "output_sha256": "20f5b17f9edc0ac53e6b9234cde6cec8a4677e04c87c42a42d567d565bdd9b7a",
+        "reused_exact_step_data_sha256": null
+      },
+      {
+        "id": "094",
+        "variant": "simplified",
+        "step_sha256": "01b7e8541e36c049fee12c46e52daa47134ed5ac48b0fcf77f721f95ce83dc62",
+        "record": "results\\gmsh_cosmetic_safe_20261214\\meshes\\094\\r2_simplified.json",
+        "record_sha256": "d60b261a6990031be77081ebffb36cf6652d9fbe144a1e69602495a9e8443b6f",
+        "npz_sha256": "48672d69fef826fc0f732a1487670aa200894a2c1cf689fceaba1f544b8f9edc",
+        "camera": {
+          "center": [
+            18.049200718369143,
+            4.5529310015,
+            -70.835625433
+          ],
+          "projection": [
+            1,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "scale": 26.766666681333337
+        },
+        "edges_rgb": [
+          0,
+          0,
+          0
+        ],
+        "edge_width": 1.8,
+        "native_size": [
+          1800,
+          975
+        ],
+        "output_sha256": "5f8289950dca3e8773c2aa3b695d11a744650bc6cc25d8f560279b303eb9b233",
+        "reused_exact_step_data_sha256": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "stem": "aircraft_095_b787",
+  "command": [
+    "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+    "-B",
+    "D:\\projects\\gjy_byproject\\python\\main.py",
+    "remove-surface-partitions",
+    "D:\\projects\\gjy_byproject\\results\\cad_scope_safe_20261213\\cad\\aircraft_095_b787\\aircraft_095_b787_rivet_removed.step",
+    "D:\\projects\\gjy_byproject\\results\\cad_scope_safe_20261213\\cad\\aircraft_095_b787\\surface_candidates.csv",
+    "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cases\\aircraft_095_b787\\corrected.step",
+    "--allow-partial",
+    "--record",
+    "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cases\\aircraft_095_b787\\partitions.json"
+  ],
+  "returncode": 0,
+  "seconds": 6.979271399992285,
+  "detector_sha256": "7f9d5f6fc34a87ea94be882873edfe3838d758d679e1c5743c967cc44a60a34a",
+  "source": "results\\cad_scope_safe_20261213\\cad\\aircraft_095_b787\\aircraft_095_b787_rivet_removed.step",
+  "predictions": "results\\cad_scope_safe_20261213\\cad\\aircraft_095_b787\\surface_candidates.csv",
+  "source_sha256": "55d0af29fc00fabc748e386829d8f823633ac712a91061ca41ce53f840b8681b",
+  "predictions_sha256": "4eb216a6fb051ba978206470070fde7e25c4848dfff82267404754238acd755e",
+  "faces_before": 341,
+  "faces_after": 261,
+  "valid": true,
+  "free_edges_before": 503,
+  "free_edges_after": 503,
+  "remaining_selected_face_ids": [
+    321,
+    329,
+    333,
+    335,
+    337,
+    339,
+    340,
+    341
+  ],
+  "relative_closed_volume_change": 0.0,
+  "output": "results\\cosmetic_safety_fix_20261214\\cases\\aircraft_095_b787\\corrected.step",
+  "output_sha256": "e2f178bbdc290c88d64cd8e860215731158ea34302e4b68ef9e918df7d0eb141"
+}

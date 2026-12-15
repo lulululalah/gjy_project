@@ -1,0 +1,12 @@
+{
+  "created_unix": 1797230725.1030586,
+  "protocol_sha256": "8d0e62010639e10c4d71026df4d3639b1826022943fb1a8a55bb7a2a4469fb16",
+  "worker_sha256": "7766be879809e606bec119c188baf06f920e7560a785ccc6e5e673003f24b125",
+  "native_module_sha256": "2a41cc16d749d88f3a4cc1cd2a04bffeade86ac7c9e81984e6750b40cc3ec5cb",
+  "reason": "Independent case queries use three CPU processes; GPU training remains serial. No points, model geometry, distance algorithm, tolerance or result selection change. Geometry query wall times are not used for performance comparisons.",
+  "stopped_supervisor_pid": 37408,
+  "resumed_case_pids": [
+    14400
+  ],
+  "max_workers": 3
+}

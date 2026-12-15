@@ -1,0 +1,173 @@
+{
+  "method": "same-support skin partition reconstruction",
+  "selected_face_ids": [
+    44,
+    46,
+    50,
+    52,
+    55,
+    57,
+    58,
+    60,
+    63,
+    64,
+    66,
+    67,
+    68,
+    70,
+    73,
+    74,
+    76,
+    77,
+    78,
+    80
+  ],
+  "removed_face_ids": [
+    44,
+    46,
+    50,
+    52,
+    55,
+    57,
+    58,
+    60,
+    63,
+    64,
+    66,
+    67,
+    68,
+    70,
+    73,
+    74,
+    76,
+    77,
+    78,
+    80
+  ],
+  "retained_selected_face_ids": [],
+  "additional_coincident_partitions": [],
+  "hosts": [
+    {
+      "host_face_id": 43,
+      "merged_patch_ids": [
+        44
+      ],
+      "maximum_support_distance": 1.2579442252630402e-11,
+      "area_before": 182357.78690118564,
+      "area_after": 182357.80819696948
+    },
+    {
+      "host_face_id": 45,
+      "merged_patch_ids": [
+        46
+      ],
+      "maximum_support_distance": 2.0012723432900803e-12,
+      "area_before": 182357.78166513058,
+      "area_after": 182357.78992525535
+    },
+    {
+      "host_face_id": 49,
+      "merged_patch_ids": [
+        50
+      ],
+      "maximum_support_distance": 1.3187795682506682e-12,
+      "area_before": 149275.20040527737,
+      "area_after": 149275.19468305277
+    },
+    {
+      "host_face_id": 51,
+      "merged_patch_ids": [
+        52
+      ],
+      "maximum_support_distance": 1.4394410370756076e-12,
+      "area_before": 149275.23409671214,
+      "area_after": 149275.23569294965
+    },
+    {
+      "host_face_id": 56,
+      "merged_patch_ids": [
+        55,
+        57
+      ],
+      "maximum_support_distance": 2.1884716261411086e-12,
+      "area_before": 305238.6051774295,
+      "area_after": 305238.60547991924
+    },
+    {
+      "host_face_id": 59,
+      "merged_patch_ids": [
+        58,
+        60
+      ],
+      "maximum_support_distance": 2.1963932211248967e-12,
+      "area_before": 305238.60783623793,
+      "area_after": 305238.6054869305
+    },
+    {
+      "host_face_id": 65,
+      "merged_patch_ids": [
+        63,
+        64,
+        66
+      ],
+      "maximum_support_distance": 5.634169308805814e-12,
+      "area_before": 541134.4651120318,
+      "area_after": 541134.5343487134
+    },
+    {
+      "host_face_id": 69,
+      "merged_patch_ids": [
+        67,
+        68,
+        70
+      ],
+      "maximum_support_distance": 5.7343043941273715e-12,
+      "area_before": 541134.4205822074,
+      "area_after": 541134.4899048619
+    },
+    {
+      "host_face_id": 75,
+      "merged_patch_ids": [
+        73,
+        74,
+        76
+      ],
+      "maximum_support_distance": 2.7391642721698524e-11,
+      "area_before": 765234.2808557231,
+      "area_after": 765234.3516416061
+    },
+    {
+      "host_face_id": 79,
+      "merged_patch_ids": [
+        77,
+        78,
+        80
+      ],
+      "maximum_support_distance": 2.6943930443136752e-11,
+      "area_before": 765234.3350887126,
+      "area_after": 765234.405875548
+    }
+  ],
+  "support_tolerance": 7.34446962327455e-05,
+  "faces_before": 140,
+  "faces_after": 120,
+  "relative_integral_tolerance": 2e-05,
+  "ordinary_brep_valid": true,
+  "untouched_native_faces_preserved": 110,
+  "solid_count_preserved": 7,
+  "closed_solid_volumes": [
+    {
+      "solid_id": 1,
+      "before": 890746506.43215,
+      "after": 890746545.1312124
+    }
+  ],
+  "bounding_box_preserved": true,
+  "recognition_labels_modified": false,
+  "input_step": "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\aircraft_028_windows\\aircraft_028_windows_rivet_removed.step",
+  "output_step": "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\aircraft_028_windows\\surface_candidate.step",
+  "input_sha256": "6eebcaefe8c07381847f94609d709b8a846f86b0765048e2f095d22c9713d278",
+  "predictions_sha256": "323fbcd9a31f7f7f6d2cb7849d0aee8ea485eb760293fce2f5064de14441361e",
+  "output_sha256": "66be5f3e0e55bc691b8acd7b63aa3069ecca315e595b984eb404bcd0623f6ed3",
+  "exported_step_readback_valid": true
+}

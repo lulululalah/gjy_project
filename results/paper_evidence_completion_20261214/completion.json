@@ -1,0 +1,8 @@
+{
+  "status": "COMPLETED_AND_PUBLISHED",
+  "pdf_sha256": "6a4ecbbea15e87fd3b21192c5a68b6f9078142e4b4e927acb57bc9d602773fcf",
+  "pages": 38,
+  "main_tex_sha256": "c885590df1b3be63a22b0c95a0cc760ca4a0b30d508a92612b16c6c325f9cae6",
+  "requested_scope_complete": true,
+  "submission_ready": false
+}

@@ -1,9 +1,10 @@
 \begingroup\setstretch{1}
+\renewcommand{\aircraftpanel}[1]{\includegraphics[width=39mm,height=25mm,keepaspectratio]{#1}}
 \begin{tikzpicture}[x=1mm,y=1mm]
-\path[use as bounding box] (0,27) rectangle (160,-181);
+\path[use as bounding box] (0,27) rectangle (160,-177);
 \node[align=center,text width=150mm,font=\sffamily\bfseries\fontsize{8.5}{10}\selectfont] at (80,24) {(A) Staged B-Rep workflow};
 \node[inner sep=0pt] at (39,3) {\includegraphics[width=39mm,height=32mm,keepaspectratio]{figures/muted_cad_20261211/unified_20261210/fig6_g280_original_top_fixed.png}};
-\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (39,-17) {I: Original B-Rep};
+\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (39,-17) {I. Original B-Rep};
 \draw[line width=.3pt] (36.724550,-1.226584) rectangle (37.524550,-0.426584);
 \node[anchor=east,fill=white,inner sep=.1pt,font=\sffamily\fontsize{6}{7}\selectfont] at (36.359520,-1.081690) {1};
 \draw[line width=.3pt] (39.870800,11.818010) rectangle (40.670800,12.618010);
@@ -11,7 +12,7 @@
 \draw[line width=.3pt] (39.849800,-6.582100) rectangle (40.649800,-5.782100);
 \node[anchor=east,fill=white,inner sep=.1pt,font=\sffamily\fontsize{6}{7}\selectfont] at (39.693120,-6.794240) {3};
 \node[inner sep=0pt] at (80,3) {\includegraphics[width=39mm,height=32mm,keepaspectratio]{figures/unified_20261210/fig6_g280_rivet_removed_top_fixed.png}};
-\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (80,-17) {II: Rivet stage};
+\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (80,-17) {II. After rivet removal};
 \draw[line width=.3pt] (77.702350,-1.271836) rectangle (78.502350,-0.471836);
 \node[anchor=east,fill=white,inner sep=.1pt,font=\sffamily\fontsize{6}{7}\selectfont] at (77.335840,-1.129958) {1};
 \draw[line width=.3pt] (80.885950,11.927015) rectangle (81.685950,12.727015);
@@ -19,32 +20,32 @@
 \draw[line width=.3pt] (80.864650,-6.690700) rectangle (81.664650,-5.890700);
 \node[anchor=east,fill=white,inner sep=.1pt,font=\sffamily\fontsize{6}{7}\selectfont] at (80.708960,-6.910080) {3};
 \node[inner sep=0pt] at (121,3) {\includegraphics[width=39mm,height=32mm,keepaspectratio]{figures/unified_20261210/fig6_g280_surface_processed_top_fixed.png}};
-\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (121,-17) {III: Cosmetic stage};
+\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (121,-17) {III. After skin reconstruction};
 \node[align=center,text width=76mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (40,-29) {I $\rightarrow$ II: recognise and remove rivets};
-\node[align=center,text width=76mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (120,-29) {II $\rightarrow$ III: re-extract graph, recognise and process cosmetic features};
-\node[align=center,text width=150mm,font=\sffamily\bfseries\fontsize{8.5}{10}\selectfont] at (80,-46) {(B) Rivet regions: stages I and II};
-\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (39,-57) {Region 1};
-\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (80,-57) {Region 2};
-\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (121,-57) {Region 3};
-\node[align=center,text width=12mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (12,-71) {I};
-\node[inner sep=0pt] at (39,-71) {\aircraftpanel{figures/muted_cad_20261211/unified_20261210/fig6_g280_horizontal_original_detail_2_fixed.png}};
-\node[inner sep=0pt] at (80,-71) {\aircraftpanel{figures/muted_cad_20261211/unified_20261210/fig6_g280_horizontal_original_detail_1_fixed.png}};
-\node[inner sep=0pt] at (121,-71) {\aircraftpanel{figures/muted_cad_20261211/unified_20261210/fig6_g280_horizontal_original_detail_3_fixed.png}};
-\node[align=center,text width=12mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (12,-97) {II};
-\node[inner sep=0pt] at (39,-97) {\aircraftpanel{figures/unified_20261210/fig6_g280_horizontal_rivet_removed_detail_2_fixed.png}};
-\node[inner sep=0pt] at (80,-97) {\aircraftpanel{figures/unified_20261210/fig6_g280_horizontal_rivet_removed_detail_1_fixed.png}};
-\node[inner sep=0pt] at (121,-97) {\aircraftpanel{figures/unified_20261210/fig6_g280_horizontal_rivet_removed_detail_3_fixed.png}};
-\node[align=center,text width=150mm,font=\sffamily\bfseries\fontsize{8.5}{10}\selectfont] at (80,-116) {(C) Cosmetic-feature regions across stages I--III};
-\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (39,-127) {I};
-\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (80,-127) {II};
-\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (121,-127) {III};
-\node[align=center,text width=17mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (12,-141) {Window};
-\node[inner sep=0pt] at (39,-141) {\aircraftpanel{figures/muted_cad_20261211/unified_20261210/fig6_g280_horizontal_original_window_fixed.png}};
-\node[inner sep=0pt] at (80,-141) {\aircraftpanel{figures/unified_20261210/fig6_g280_horizontal_rivet_removed_window_fixed.png}};
-\node[inner sep=0pt] at (121,-141) {\aircraftpanel{figures/unified_20261210/fig6_g280_horizontal_surface_processed_window_fixed.png}};
-\node[align=center,text width=17mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (12,-167) {Tail};
-\node[inner sep=0pt] at (39,-167) {\aircraftpanel{figures/muted_cad_20261211/unified_20261210/fig6_g280_horizontal_original_decal_fixed.png}};
-\node[inner sep=0pt] at (80,-167) {\aircraftpanel{figures/unified_20261210/fig6_g280_horizontal_rivet_removed_decal_fixed.png}};
-\node[inner sep=0pt] at (121,-167) {\aircraftpanel{figures/unified_20261210/fig6_g280_horizontal_surface_processed_decal_fixed.png}};
+\node[align=center,text width=76mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (120,-29) {II $\rightarrow$ III: rebuild the graph and locate\\windows and decals for reconstruction};
+\node[align=center,text width=150mm,font=\sffamily\bfseries\fontsize{8.5}{10}\selectfont] at (80,-42) {(B) Rivet regions before and after removal};
+\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (39,-51) {Region 1};
+\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (80,-51) {Region 2};
+\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (121,-51) {Region 3};
+\node[align=center,text width=12mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (12,-66) {I};
+\node[inner sep=0pt] at (39,-66) {\aircraftpanel{figures/muted_cad_20261211/unified_20261210/fig6_g280_horizontal_original_detail_2_fixed.png}};
+\node[inner sep=0pt] at (80,-66) {\aircraftpanel{figures/muted_cad_20261211/unified_20261210/fig6_g280_horizontal_original_detail_1_fixed.png}};
+\node[inner sep=0pt] at (121,-66) {\aircraftpanel{figures/muted_cad_20261211/unified_20261210/fig6_g280_horizontal_original_detail_3_fixed.png}};
+\node[align=center,text width=12mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (12,-94) {II};
+\node[inner sep=0pt] at (39,-94) {\aircraftpanel{figures/unified_20261210/fig6_g280_horizontal_rivet_removed_detail_2_fixed.png}};
+\node[inner sep=0pt] at (80,-94) {\aircraftpanel{figures/unified_20261210/fig6_g280_horizontal_rivet_removed_detail_1_fixed.png}};
+\node[inner sep=0pt] at (121,-94) {\aircraftpanel{figures/unified_20261210/fig6_g280_horizontal_rivet_removed_detail_3_fixed.png}};
+\node[align=center,text width=150mm,font=\sffamily\bfseries\fontsize{8.5}{10}\selectfont] at (80,-112) {(C) Cosmetic-feature regions across stages I--III};
+\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (39,-121) {I};
+\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (80,-121) {II};
+\node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (121,-121) {III};
+\node[align=center,text width=17mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (12,-136) {Window};
+\node[inner sep=0pt] at (39,-136) {\aircraftpanel{figures/muted_cad_20261211/unified_20261210/fig6_g280_horizontal_original_window_fixed.png}};
+\node[inner sep=0pt] at (80,-136) {\aircraftpanel{figures/unified_20261210/fig6_g280_horizontal_rivet_removed_window_fixed.png}};
+\node[inner sep=0pt] at (121,-136) {\aircraftpanel{figures/unified_20261210/fig6_g280_horizontal_surface_processed_window_fixed.png}};
+\node[align=center,text width=17mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (12,-164) {Tail};
+\node[inner sep=0pt] at (39,-164) {\aircraftpanel{figures/muted_cad_20261211/unified_20261210/fig6_g280_horizontal_original_decal_fixed.png}};
+\node[inner sep=0pt] at (80,-164) {\aircraftpanel{figures/unified_20261210/fig6_g280_horizontal_rivet_removed_decal_fixed.png}};
+\node[inner sep=0pt] at (121,-164) {\aircraftpanel{figures/unified_20261210/fig6_g280_horizontal_surface_processed_decal_fixed.png}};
 \end{tikzpicture}
 \endgroup

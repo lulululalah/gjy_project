@@ -1,0 +1,23 @@
+{
+  "status": "COMPLETED",
+  "job": {
+    "tag": "one_edge_per_segment",
+    "seed": 123,
+    "model": "nnconv",
+    "epochs": 200,
+    "split": "fixed",
+    "target_updates": 10800
+  },
+  "protocol_sha256": "a08d6579e6d98ace858a74cbdc196f97ef1ec15a00bbbec0fc2e49147d5b2b1e",
+  "initial_state_sha256": "3c621ced1451d6335d1e692c4f13dbc900630f50ce7a9a7cdf39fc5cc709689d",
+  "final_state_sha256": "b5598066b98b88c22647e811a142d5cd348d3d689be99ecac362a7756ab0cd90",
+  "updates": 10800,
+  "outputs": {
+    "model.pth": "d03230d059901d9feb518dbc992e348eee58543c112e8989faddc6e116447f49",
+    "stats.npz": "ea1a2536f2afe3c8d8e79023244fbaa53adf541c6ad0258bf3c4440586d0b8d7",
+    "predictions.csv": "926127950cb064604e37012b0b4206b605122112d90f26b9087bc28a3afb922e",
+    "history.csv": "da7ecdcb4c773fa8fe31faa1192c078d6676d6c3baa8e14b3c234abefb875238",
+    "metrics.json": "056335a5aa098e555c38a84b214b68495029acd3e8520d1244f2016bf40a8f57",
+    "run_spec.json": "c5dd6f688e198e5f711f67686dbe2034c58b12b376920a09b4be78b8505a9500"
+  }
+}

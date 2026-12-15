@@ -1,0 +1,29 @@
+{
+  "created_unix": 1797228906.093499,
+  "reason": "Observed single-worker GPU occupancy near7797/8188MiB and slower epochs. Restart from atomic checkpoint and release unused CUDA allocator cache every10epochs. Preserve optimiser/RNG and all training budgets; no test score guides this resource action.",
+  "prior_execution": {
+    "status": "RUNNING",
+    "phase": "training_suite",
+    "pid": 32080,
+    "command": [
+      "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+      "-B",
+      "D:\\projects\\gjy_byproject\\work\\paper_evidence_completion_20261214\\train_suite.py"
+    ],
+    "started_unix": 1797223582.8350687,
+    "worker_sha256": "ab489574712123693c8128d66031395b51c81b402e120bdaae5e3faac27af6a2"
+  },
+  "prior_job_status": {
+    "status": "TRAINING",
+    "job": "no_rivet_penalty",
+    "epoch": 37,
+    "loss": 0.013653684643751843,
+    "supervised_faces": 53439,
+    "updates": 1998,
+    "seconds": 1080.2149539999664,
+    "learning_rate": 0.0009292608509056077
+  },
+  "checkpoint": "D:\\projects\\gjy_byproject\\work\\paper_evidence_completion_20261214\\training\\no_rivet_penalty\\resume.pth",
+  "checkpoint_sha256": "601bd27d01e0cd0b6a3fefe0486c3c45317e7a34b7b8f14fc3cf7ff0c397a45a",
+  "controller_pid": 12236
+}

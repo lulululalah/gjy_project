@@ -1,0 +1,24 @@
+{
+  "source": "ca42137d9cca28132048c0da401ac131486564096ea3c3ecd67bc876243516b7",
+  "intermediate": "fc0704104e761b3f430671eb9ff02fefd4ee73ee6175afcc8caad60b7073a52e",
+  "mapped": {
+    "513": 461,
+    "514": 462,
+    "515": 463,
+    "516": 464,
+    "517": 465,
+    "518": 466,
+    "519": 467,
+    "521": 469,
+    "527": 475,
+    "528": 476,
+    "529": 477,
+    "530": 478,
+    "531": 479,
+    "532": 480,
+    "533": 481,
+    "535": 483
+  },
+  "reference_geometry_identical": true,
+  "classes": "cosmetic target versus other for Stage II"
+}

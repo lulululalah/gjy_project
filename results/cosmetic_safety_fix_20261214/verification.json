@@ -1,0 +1,89 @@
+{
+  "models": 25,
+  "protocol_id": "raw-three-class-cad-v9-cosmetic-step-validated",
+  "detector_sha256": "5ed5651943dba015be48a9c2fd841e1253261e7306e267b84ab7ebb9cccbd3cf",
+  "checkpoint_sha256": "a7f9cff8067646fc8ec603061b1af923fa6c2cee178c3ae374104957d3cabd08",
+  "rivet_outcomes": {
+    "complete": 21,
+    "rolled_back": 2,
+    "no_candidates": 1,
+    "partial": 1
+  },
+  "cosmetic_candidates": 19,
+  "cosmetic_accepted": 16,
+  "cosmetic_rolled_back": 3,
+  "models_with_net_face_reduction": 23,
+  "unchanged_face_count": 2,
+  "accepted_outputs_with_new_free_edges": 0,
+  "regression_tests_passed": 26,
+  "aircraft_095_b787": {
+    "false_positive_faces": 8,
+    "false_positive_faces_preserved": 8,
+    "original_faces": 341,
+    "intermediate_faces": 341,
+    "final_faces": 261,
+    "audit": {
+      "policy_id": "cosmetic-step-scope-v1",
+      "valid": true,
+      "faces_before": 341,
+      "faces_after": 261,
+      "protected_faces": 250,
+      "protected_faces_preserved": 250,
+      "missing_protected_face_ids": [],
+      "failed_protected_surface_face_ids": [],
+      "maximum_protected_support_deviation": 4.263256414560601e-13,
+      "support_tolerance": 1.399154218878752e-05,
+      "support_sampling": "corresponding 5x5 UV grids, allowing parameter reversals/exchanges",
+      "free_edges_before": 503,
+      "free_edges_after": 503,
+      "solids_before": 0,
+      "solids_after": 0,
+      "editable_small_solids": 0,
+      "bounding_box_preserved": true,
+      "relative_closed_volume_change": 0.0,
+      "recognition_labels_modified": false,
+      "accepted": true,
+      "validation_seconds": 6.197641999984626
+    }
+  },
+  "AULIRA_2": {
+    "false_positive_faces": 1,
+    "false_positive_faces_preserved": 1,
+    "original_faces": 370,
+    "intermediate_faces": 318,
+    "final_faces": 138,
+    "audit": {
+      "policy_id": "cosmetic-step-scope-v1",
+      "valid": true,
+      "faces_before": 318,
+      "faces_after": 138,
+      "protected_faces": 135,
+      "protected_faces_preserved": 135,
+      "missing_protected_face_ids": [],
+      "failed_protected_surface_face_ids": [],
+      "edited_host_face_ids": [
+        23
+      ],
+      "failed_host_support_face_ids": [],
+      "maximum_protected_support_deviation": 7.634619668913001e-12,
+      "support_tolerance": 5.361782228408069e-06,
+      "support_sampling": "corresponding 5x5 UV grids, allowing parameter reversals/exchanges",
+      "free_edges_before": 0,
+      "free_edges_after": 0,
+      "solids_before": 29,
+      "solids_after": 19,
+      "editable_small_solids": 10,
+      "bounding_box_preserved": true,
+      "relative_closed_volume_change": 9.327186247051476e-05,
+      "recognition_labels_modified": false,
+      "accepted": true
+    }
+  },
+  "source_files": {
+    "src/FeatureRemover.cpp": "9ec83b5899cd6750566b8feb4d10ffb1539bac0a1c53a3286e8c34d6a8cc7b79",
+    "python/cad/pipeline.py": "c4f2e6f5db43c539630be360e7bbeb681feda09c74c41aab8a2e9202a333d46c",
+    "python/cad/surface_partitions.py": "ce2fe1529bc9cb6938ed7293fa963f22ce76f25ba61fad9232d79c40d84ebf8a",
+    "python/cad/cosmetic_validation.py": "895766afdf53523c757c6771275634119b56b4111c1056cb5557cb13c335ad06",
+    "python/cad/rivet_validation.py": "47690159b25fd2d9e4a6c4af89d92d533e7a233cc75872afaf08df75c483d4b6"
+  }
+}

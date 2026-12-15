@@ -1,0 +1,37 @@
+[
+  {
+    "phase": "common_rivet_scope",
+    "returncode": 0,
+    "elapsed_seconds": 194.19820594787598,
+    "source_sha256": "b83badedc91f73026d8ddde37e12c93390a8e6832056a093e41074797e3a893a",
+    "log": "common_rivet_scope.log"
+  },
+  {
+    "phase": "current_stage2",
+    "returncode": 0,
+    "elapsed_seconds": 12.83803415298462,
+    "source_sha256": "c938d8946dc3cf178d75b772ffb735456d2ff104db68f5b397902898543e240b",
+    "log": "current_stage2.log"
+  },
+  {
+    "phase": "training_suite",
+    "returncode": 15,
+    "elapsed_seconds": 435.4225265979767,
+    "source_sha256": "3e675e553a7c2a8e57d143e25b3e342efaa426b52afd927645a7b37d62f1621c",
+    "log": "training_suite.log"
+  },
+  {
+    "phase": "training_suite",
+    "returncode": 1,
+    "elapsed_seconds": 8.413161993026733,
+    "source_sha256": "63b8b48c6c999afb9a8f9655b7cd46c9b300739e3c390c899ce86e7ae18514da",
+    "log": "training_suite.log"
+  },
+  {
+    "phase": "followup_rivet_scope",
+    "returncode": 0,
+    "elapsed_seconds": 61.78264379501343,
+    "source_sha256": "b83badedc91f73026d8ddde37e12c93390a8e6832056a093e41074797e3a893a",
+    "log": "followup_rivet_scope.log"
+  }
+]

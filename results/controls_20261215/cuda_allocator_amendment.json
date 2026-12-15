@@ -1,0 +1,5 @@
+{
+  "created_unix": 1797233421.516447,
+  "fraction": 0.6,
+  "reason": "Limit unused caching allocation to60% of physical VRAM after observing reservation above10GB on an8GB WDDM device with peak live allocation below2GB. Preserve all model/loss/optimizer/RNG and effective budgets. No test score guides resource action."
+}

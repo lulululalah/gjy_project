@@ -1,0 +1,112 @@
+{
+  "step": "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\109-ww1-standart-e-1-aircraft_CATIA_STP_standart-e1\\final.step",
+  "step_sha256": "fdd057774af29fa9c0d75562b3680b4646e0054601fd0b8cdbded8de5cb76b94",
+  "gmsh_version": "4.15.2",
+  "status": "SUCCESS",
+  "runs": [
+    {
+      "repeat": 0,
+      "mesh_seconds": 46.11433930002386,
+      "import_seconds": 2.4314562999643385,
+      "triangle_count": 398960,
+      "referenced_node_count": 199518,
+      "degenerate_triangle_count": 0,
+      "minimum_angle_deg": 0.04869495798996576,
+      "minimum_angle_p05_deg": 14.66206567217831,
+      "mean_ratio_min": 0.0014720473549497755,
+      "mean_ratio_p05": 0.4016300656847373,
+      "mean_ratio_median": 0.9186450863781987,
+      "adjacent_size_ratio_p95": 1.945181364301846,
+      "adjacent_size_ratio_max": 123.72304585610398,
+      "adjacent_size_ratio_definition": "max/min equivalent equilateral edge length across each shared triangle edge",
+      "boundary_mesh_edges": 0,
+      "nonmanifold_mesh_edges": 0,
+      "minSICN_min": 0.001472047354956874,
+      "minSICN_p05": 0.4016300656847435
+    }
+  ],
+  "phase": "FINISHED",
+  "import_seconds": 2.4314562999643385,
+  "imported_bounds": [
+    -3507.4345536927144,
+    30.062862651536268,
+    4.609809702263598,
+    431.54574595000196,
+    4857.937137348364,
+    1712.4206615283638
+  ],
+  "cad_surface_count": 1222,
+  "cad_volume_count": 116,
+  "controls": {
+    "reference_bounds": [
+      -3507.4345536927144,
+      30.062862651536268,
+      4.609809702263598,
+      431.54574595000196,
+      4857.937137348364,
+      1712.4206615283638
+    ],
+    "reference_diagonal": 6460.692975127965,
+    "level": "medium",
+    "size_max": 143.57095500284368,
+    "size_local": 57.42838200113747,
+    "size_min": 1.4357095500284367,
+    "transition_width": 516.8554380102372,
+    "refinement_regions": [
+      [
+        -3507.4345536927144,
+        30.062862651536268,
+        4.609809702263598,
+        431.54574595000196,
+        754.2440038560604,
+        1712.4206615283638
+      ],
+      [
+        -3507.4345536927144,
+        4133.755996143839,
+        4.609809702263598,
+        431.54574595000196,
+        4857.937137348364,
+        1712.4206615283638
+      ]
+    ],
+    "region_policy": "longest-axis end bands, 15% at each end"
+  },
+  "last_mesh_seconds": 46.11433930002386,
+  "mesh_seconds_median": 46.11433930002386,
+  "gmsh_messages": [
+    "Warning: Could not converge parametrisation of (-3022.4,2415.7,1006.28) on curve 85, taking parameter with lowest error",
+    "Warning: Could not converge parametrisation of (-3024.09,2416.83,999.901) on curve 90, taking parameter with lowest error",
+    "Warning: 74 elements remain invalid in surface 1175",
+    "Warning: 86 elements remain invalid in surface 1176"
+  ],
+  "job": {
+    "id": "076",
+    "variant": "simplified",
+    "level": "medium",
+    "repeat": 3
+  },
+  "worker_finished": true,
+  "worker_returncode": 0,
+  "worker_wall_seconds": 49.51235389709473,
+  "protocol_sha256": "82039f4c5cc8dfff0c8a1ddad7f4c587b1ba92c0094ab74140ea7ee22726b761",
+  "worker_source_sha256": "282fe795dba2da8581cf0ab1bc71d5ed3e38cd0b86311cbf8c5be29bd54f75b0",
+  "controls_sha256": "80b407cece7858d23e77da8f72790ead632e6a816ab272ea75b29ef8d977f9a0",
+  "cpu_percent_before": 11.1,
+  "cpu_percent_after": 6.8,
+  "command": [
+    "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+    "-B",
+    "D:\\projects\\gjy_byproject\\results\\mesh_followup_20261214\\source\\gmsh_surface.py",
+    "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\109-ww1-standart-e-1-aircraft_CATIA_STP_standart-e1\\final.step",
+    "--gmsh-module-dir",
+    "D:\\projects\\gjy_byproject\\work\\gmsh_runtime_4_15_2",
+    "--controls",
+    "D:\\projects\\gjy_byproject\\results\\mesh_followup_20261214\\controls\\076\\medium.json",
+    "--repeats",
+    "1",
+    "--output",
+    "D:\\projects\\gjy_byproject\\results\\mesh_followup_20261214\\meshes\\076\\medium\\r3_simplified.json",
+    "--metrics-only"
+  ]
+}

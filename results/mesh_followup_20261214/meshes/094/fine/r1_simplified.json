@@ -1,0 +1,106 @@
+{
+  "step": "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\AULIRA_2\\final.step",
+  "step_sha256": "01b7e8541e36c049fee12c46e52daa47134ed5ac48b0fcf77f721f95ce83dc62",
+  "gmsh_version": "4.15.2",
+  "status": "SUCCESS",
+  "runs": [
+    {
+      "repeat": 0,
+      "mesh_seconds": 4.716538800043054,
+      "import_seconds": 0.14819749997695908,
+      "triangle_count": 33374,
+      "referenced_node_count": 16717,
+      "degenerate_triangle_count": 0,
+      "minimum_angle_deg": 0.13078878222512297,
+      "minimum_angle_p05_deg": 26.98135750501581,
+      "mean_ratio_min": 0.003953630847429785,
+      "mean_ratio_p05": 0.6479198216543647,
+      "mean_ratio_median": 0.9245138924158196,
+      "adjacent_size_ratio_p95": 1.638521725447152,
+      "adjacent_size_ratio_max": 22.076115411009436,
+      "adjacent_size_ratio_definition": "max/min equivalent equilateral edge length across each shared triangle edge",
+      "boundary_mesh_edges": 0,
+      "nonmanifold_mesh_edges": 0,
+      "minSICN_min": 0.003953630847424589,
+      "minSICN_p05": 0.6479198216543604
+    }
+  ],
+  "phase": "FINISHED",
+  "import_seconds": 0.14819749997695908,
+  "imported_bounds": [
+    -195.36796687771113,
+    -14.674342186137388,
+    -325.0000001,
+    194.6750185925533,
+    37.012601904,
+    40.21967182386851
+  ],
+  "cad_surface_count": 138,
+  "cad_volume_count": 19,
+  "controls": {
+    "reference_bounds": [
+      -195.3703246972537,
+      -14.674342186137388,
+      -325.0000001,
+      194.67503147459453,
+      37.012601904,
+      40.21967182386851
+    ],
+    "reference_diagonal": 536.8354764923598,
+    "level": "fine",
+    "size_max": 8.25900733065169,
+    "size_local": 3.303602932260676,
+    "size_min": 0.0825900733065169,
+    "transition_width": 42.94683811938879,
+    "refinement_regions": [
+      [
+        -195.3703246972537,
+        -14.674342186137388,
+        -325.0000001,
+        -136.86352127147646,
+        37.012601904,
+        40.21967182386851
+      ],
+      [
+        136.1682280488173,
+        -14.674342186137388,
+        -325.0000001,
+        194.67503147459453,
+        37.012601904,
+        40.21967182386851
+      ]
+    ],
+    "region_policy": "longest-axis end bands, 15% at each end"
+  },
+  "last_mesh_seconds": 4.716538800043054,
+  "mesh_seconds_median": 4.716538800043054,
+  "gmsh_messages": [],
+  "job": {
+    "id": "094",
+    "variant": "simplified",
+    "level": "fine",
+    "repeat": 1
+  },
+  "worker_finished": true,
+  "worker_returncode": 0,
+  "worker_wall_seconds": 5.278014183044434,
+  "protocol_sha256": "82039f4c5cc8dfff0c8a1ddad7f4c587b1ba92c0094ab74140ea7ee22726b761",
+  "worker_source_sha256": "282fe795dba2da8581cf0ab1bc71d5ed3e38cd0b86311cbf8c5be29bd54f75b0",
+  "controls_sha256": "d735dc6389ed50922dea37aec8550d4111f711223548bb8fc876a3f0098fc38d",
+  "cpu_percent_before": 0.0,
+  "cpu_percent_after": 8.7,
+  "command": [
+    "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+    "-B",
+    "D:\\projects\\gjy_byproject\\results\\mesh_followup_20261214\\source\\gmsh_surface.py",
+    "D:\\projects\\gjy_byproject\\results\\cosmetic_safety_fix_20261214\\cad\\AULIRA_2\\final.step",
+    "--gmsh-module-dir",
+    "D:\\projects\\gjy_byproject\\work\\gmsh_runtime_4_15_2",
+    "--controls",
+    "D:\\projects\\gjy_byproject\\results\\mesh_followup_20261214\\controls\\094\\fine.json",
+    "--repeats",
+    "1",
+    "--output",
+    "D:\\projects\\gjy_byproject\\results\\mesh_followup_20261214\\meshes\\094\\fine\\r1_simplified.json"
+  ]
+}

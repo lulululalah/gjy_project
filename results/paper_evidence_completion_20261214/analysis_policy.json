@@ -1,0 +1,16 @@
+{
+  "created_utc": "2026-12-14T05:09:28.496949+00:00",
+  "mesh_not_started_status": {
+    "status": "WAITING_FOR_OTHER_RESEARCH",
+    "gpu": "RUNNING",
+    "geometry": "RUNNING"
+  },
+  "scope": "Analysis specification recorded before fresh mesh workers; after initial recognition repeats, not a pre-development registration.",
+  "recognition": "All prescribed runs; seed mean and sample SD, fold mean and sample SD, pooled once-per-aircraft OOF scores separately. No run selection. Fixed-split common rivet scope only; OOF original corpus independently.",
+  "mesh": "First fresh trial for mesh discretisation/quality; per-endpoint medians of three fresh times for timing. Report all attempts and failures. Raw paired changes for exact conditional signed-rank tests with midranks and zero omission. Fine timing exploratory only. Fine-medium sensitivity uses intersection of complete cohorts.",
+  "geometry": "Per-model finite native boundary-distance samples; unweighted sample quantiles, normalized by original bounding diagonal. Native vertex fallback and uncovered faces reported. No continuous bound or CFD acceptance claim.",
+  "scripts": {
+    "aggregate_recognition.py": "49c1c7e455c3224fc8687b0d937d2c22c45b6b5f2fec828118d8b26852f3d5bf",
+    "aggregate_mesh_geometry.py": "6ee267397fa14edb1e7d9263f832870167934c4c6f31e909aeb25d0c754e7078"
+  }
+}

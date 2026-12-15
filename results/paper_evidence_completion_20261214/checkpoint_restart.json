@@ -1,0 +1,17 @@
+{
+  "reason": "Prospective matched-update control also matches labelled-face exposures. Stop the owned worker and resume unchanged local training from its latest atomic checkpoint; no validation score guides the restart.",
+  "prior_pid": 36752,
+  "prior_status": {
+    "status": "RUNNING",
+    "phase": "training_suite",
+    "pid": 36752,
+    "command": [
+      "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+      "-B",
+      "D:\\projects\\gjy_byproject\\work\\paper_evidence_completion_20261214\\train_suite.py"
+    ],
+    "started_unix": 1797223135.1151524,
+    "worker_sha256": "3e675e553a7c2a8e57d143e25b3e342efaa426b52afd927645a7b37d62f1621c"
+  },
+  "created_unix": 1797223570.08456
+}

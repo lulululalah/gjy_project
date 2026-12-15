@@ -1,0 +1,7 @@
+{
+  "epoch": 200,
+  "allocated_bytes": 21737984,
+  "reserved_bytes": 5435817984,
+  "peak_allocated_bytes": 1974600192,
+  "note": "Unused allocator cache released after atomic checkpoints; no model or optimiser state is changed."
+}

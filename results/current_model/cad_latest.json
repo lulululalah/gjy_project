@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "protocol_id": "raw-three-class-cad-v9-cosmetic-step-validated",
+  "evidence_dir": "results\\cosmetic_safety_fix_20261214",
+  "summary": "results\\cosmetic_safety_fix_20261214\\cad\\summary.json",
+  "detector_sha256": "5ed5651943dba015be48a9c2fd841e1253261e7306e267b84ab7ebb9cccbd3cf",
+  "verification": "results\\cosmetic_safety_fix_20261214\\verification.json",
+  "note": "Stage-II geometric safety fixes replayed on all 25 fixed Stage-I inputs; classifier predictions unchanged."
+}

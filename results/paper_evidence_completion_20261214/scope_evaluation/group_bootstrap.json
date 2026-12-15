@@ -1,0 +1,242 @@
+{
+  "status": "COMPLETED",
+  "clusters": 24,
+  "groups": [
+    "airframe_014",
+    "airframe_019",
+    "airframe_027",
+    "airframe_029",
+    "airframe_030",
+    "airframe_031",
+    "airframe_036",
+    "airframe_039",
+    "airframe_042",
+    "airframe_044",
+    "airframe_046",
+    "airframe_048",
+    "airframe_052",
+    "airframe_057",
+    "airframe_059",
+    "airframe_064",
+    "airframe_069",
+    "airframe_075",
+    "airframe_076",
+    "airframe_079",
+    "airframe_082",
+    "airframe_083",
+    "airframe_094",
+    "airframe_095"
+  ],
+  "resamples": 10000,
+  "seed": 20261214,
+  "unit": "airframe group; all models and probe variants of a group remain together",
+  "models": [
+    {
+      "model": "nnconv_frozen",
+      "rivet_f1_ci95": [
+        0.9258532536802513,
+        0.9549354294323497
+      ],
+      "cosmetic_f1_ci95": [
+        0.6486445536445536,
+        0.9840472105713122
+      ]
+    },
+    {
+      "model": "mlp_46d",
+      "rivet_f1_ci95": [
+        0.9272022886003289,
+        0.9607936959785248
+      ],
+      "cosmetic_f1_ci95": [
+        0.4135588456808249,
+        0.9110239412393659
+      ]
+    },
+    {
+      "model": "graphsage_4l",
+      "rivet_f1_ci95": [
+        0.896918607198683,
+        0.937620261859386
+      ],
+      "cosmetic_f1_ci95": [
+        0.38111217488640864,
+        0.9053668414123256
+      ]
+    },
+    {
+      "model": "gcn_4l",
+      "rivet_f1_ci95": [
+        0.8967496464125244,
+        0.9409375164424337
+      ],
+      "cosmetic_f1_ci95": [
+        0.5364057482157691,
+        0.9684550467124293
+      ]
+    },
+    {
+      "model": "aagnet_adapted",
+      "rivet_f1_ci95": [
+        0.8953852031570578,
+        0.9395359419770163
+      ],
+      "cosmetic_f1_ci95": [
+        0.6013546204998853,
+        0.9638759896666772
+      ]
+    },
+    {
+      "model": "gatv2_4l",
+      "rivet_f1_ci95": [
+        0.8928355461143127,
+        0.9365958927206313
+      ],
+      "cosmetic_f1_ci95": [
+        0.6833240474478792,
+        0.979322259792186
+      ]
+    },
+    {
+      "model": "abl_full_graph",
+      "rivet_f1_ci95": [
+        0.9233182339766349,
+        0.9550179958206142
+      ],
+      "cosmetic_f1_ci95": [
+        0.5808911658820272,
+        0.9713261648745519
+      ]
+    },
+    {
+      "model": "abl_k2_layers",
+      "rivet_f1_ci95": [
+        0.8971070048727883,
+        0.9397388174957287
+      ],
+      "cosmetic_f1_ci95": [
+        0.5705184641721692,
+        0.9717549244159414
+      ]
+    },
+    {
+      "model": "abl_k3_layers",
+      "rivet_f1_ci95": [
+        0.9044751464477786,
+        0.9439348732907128
+      ],
+      "cosmetic_f1_ci95": [
+        0.63232070659949,
+        0.9806885260140711
+      ]
+    },
+    {
+      "model": "abl_with_edge_counts",
+      "rivet_f1_ci95": [
+        0.909625876882624,
+        0.9460382626742002
+      ],
+      "cosmetic_f1_ci95": [
+        0.6209004897044293,
+        0.9799055849788472
+      ]
+    },
+    {
+      "model": "abl_no_edge_attrs",
+      "rivet_f1_ci95": [
+        0.8953005662865045,
+        0.9378784851236386
+      ],
+      "cosmetic_f1_ci95": [
+        0.6091238936294914,
+        0.9503942300235245
+      ]
+    },
+    {
+      "model": "abl_no_position",
+      "rivet_f1_ci95": [
+        0.8972496015544931,
+        0.9412663343017669
+      ],
+      "cosmetic_f1_ci95": [
+        0.6404412075063947,
+        0.9806835066864784
+      ]
+    },
+    {
+      "model": "all_background",
+      "rivet_f1_ci95": [
+        0.0,
+        0.0
+      ],
+      "cosmetic_f1_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "model": "rule_area",
+      "rivet_f1_ci95": [
+        0.17191733522947236,
+        0.9493392677686598
+      ],
+      "cosmetic_f1_ci95": [
+        0.0,
+        0.09242479758122372
+      ]
+    },
+    {
+      "model": "rule_area_fixed1e4",
+      "rivet_f1_ci95": [
+        0.051461889818489745,
+        0.5208471247789518
+      ],
+      "cosmetic_f1_ci95": [
+        0.06854942878172458,
+        0.34716271456107456
+      ]
+    },
+    {
+      "model": "rule_area_surftype_tree",
+      "rivet_f1_ci95": [
+        0.36387206430521113,
+        0.9469054853670238
+      ],
+      "cosmetic_f1_ci95": [
+        0.0,
+        0.02573266619013581
+      ]
+    },
+    {
+      "model": "rule_geom_tree",
+      "rivet_f1_ci95": [
+        0.3873912850291935,
+        0.92227415621818
+      ],
+      "cosmetic_f1_ci95": [
+        0.06397260772710334,
+        0.47419598691453885
+      ]
+    }
+  ],
+  "paired_cosmetic_contrasts": [
+    {
+      "contrast": "NNConv - gatv2_4l",
+      "point": -0.008884452657467401,
+      "ci95": [
+        -0.040288272450766625,
+        0.019933126843354115
+      ]
+    },
+    {
+      "contrast": "NNConv - mlp_46d",
+      "point": 0.18643049340463946,
+      "ci95": [
+        0.04548763607450997,
+        0.3323429991502185
+      ]
+    }
+  ],
+  "scope": "Conditional on the retained trained weights and corpus; does not include training-seed or development-selection uncertainty.",
+  "predictions_summary_sha256": "c2fe628d6e4434cd3820b871a83e162a1b15628c8ac9787c76716406d2cf581e"
+}

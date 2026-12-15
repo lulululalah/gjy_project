@@ -1,0 +1,22 @@
+{
+  "status": "COMPLETED",
+  "job": {
+    "tag": "gatv2_seed456",
+    "model": "gatv2",
+    "seed": 456,
+    "epochs": 200,
+    "split": "fixed"
+  },
+  "protocol_sha256": "89f30790298fd5ca0635033b63dfe1e2fd0832af5df78d220894883523642001",
+  "initial_state_sha256": "ccd098df771156722faa1b2fd41c6ced210c507a94914e11d869f43841b4d0ca",
+  "final_state_sha256": "f132018e3fb96caeb2b785a0faff4b7badb412618b4637bce3329a4d7cb7774d",
+  "updates": 10800,
+  "outputs": {
+    "model.pth": "9e1e1dbde62c571c94c2c605bfcede87bd316a6d72583b97cd63fd1174b93187",
+    "stats.npz": "defd6cc6acf9dc48b6417ccfe1214f0f4d51f5e390513a085825b64dd4c5c3b0",
+    "predictions.csv": "994b32d745fad660a42e462e5a5d011d53be29df1dc8bb8c1086b0d60487e362",
+    "history.csv": "6e655057c652765c3b1129bd95589f35b97c3ad633ee4fcbcd61a54cae49a70c",
+    "metrics.json": "dc7afa118ccb1b9d739ce8ed7c7377f6754fcfab2a177c3c9fc2619e3c6d1306",
+    "run_spec.json": "dce6e37ac82007c14b8e16be2b7bad56197a3c5564c6f20954675e5ee1656444"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "main_tex_sha256": "c885590df1b3be63a22b0c95a0cc760ca4a0b30d508a92612b16c6c325f9cae6",
+  "pdf_sha256": "6a4ecbbea15e87fd3b21192c5a68b6f9078142e4b4e927acb57bc9d602773fcf",
+  "candidate_sha256": "b27cd30ab1d7ffa7a8215d24951e46d3052b3d7508476a4dc7e02b051de920e9",
+  "visual_reviewed_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+  ],
+  "focus": [
+    19,
+    21,
+    22,
+    23,
+    28,
+    29,
+    35
+  ],
+  "audit_dispositions": [
+    {
+      "match": "directed-graph, six-dimensional, sender-to-receiver, surface-type",
+      "decision": "The direction and dimensionality refer to the existing graph equations."
+    },
+    {
+      "match": "mixed-convexity, skin-to-fastener, Z-score, one-hot",
+      "decision": "Terms describe the original categorical encoding and normalisation."
+    },
+    {
+      "match": "airframe-group, false-positive, All-background, node-only, AAGNet-adapted",
+      "decision": "Short labels identify the methods in the comparison table."
+    },
+    {
+      "match": "begin table ht centering",
+      "decision": "Repeated LaTeX table layout commands, not sentence text."
+    },
+    {
+      "match": "begin tabular linewidth extracolsep fill",
+      "decision": "Repeated LaTeX table layout commands, not sentence text."
+    },
+    {
+      "match": "bottomrule end tabular end table",
+      "decision": "Repeated LaTeX table layout commands, not sentence text."
+    },
+    {
+      "match": "captionsetup font footnotesize skip pt",
+      "decision": "Repeated LaTeX table layout commands, not sentence text."
+    },
+    {
+      "match": "font footnotesize skip pt caption",
+      "decision": "Repeated LaTeX table layout commands, not sentence text."
+    },
+    {
+      "match": "begin table ht centering singlespacing",
+      "decision": "Repeated LaTeX table layout commands, not sentence text."
+    },
+    {
+      "match": "centering singlespacing scriptsize captionsetup font",
+      "decision": "Repeated LaTeX table layout commands, not sentence text."
+    },
+    {
+      "match": "ht centering singlespacing scriptsize captionsetup",
+      "decision": "Repeated LaTeX table layout commands, not sentence text."
+    },
+    {
+      "match": "pt begin tabular linewidth extracolsep",
+      "decision": "Repeated LaTeX table layout commands, not sentence text."
+    },
+    {
+      "match": "scriptsize captionsetup font footnotesize skip",
+      "decision": "Repeated LaTeX table layout commands, not sentence text."
+    },
+    {
+      "match": "setlength tabcolsep pt begin tabular",
+      "decision": "Repeated LaTeX table layout commands, not sentence text."
+    },
+    {
+      "match": "singlespacing scriptsize captionsetup font footnotesize",
+      "decision": "Repeated LaTeX table layout commands, not sentence text."
+    },
+    {
+      "match": "tabcolsep pt begin tabular linewidth",
+      "decision": "Repeated LaTeX table layout commands, not sentence text."
+    },
+    {
+      "match": "table ht centering singlespacing scriptsize",
+      "decision": "Repeated LaTeX table layout commands, not sentence text."
+    }
+  ],
+  "checks": {
+    "argument_structure": true,
+    "source_evidence_alignment": true,
+    "scope_and_denominators": true,
+    "exact_candidate_prose": true,
+    "citation_changes": true,
+    "tables_and_references": true,
+    "figure_provenance": true,
+    "all_pages_visual": true,
+    "no_unresolved_scope_blocker": true
+  },
+  "review": [
+    "Face recognition and CAD edits remain central. Resolution only assesses downstream mesh size.",
+    "Fixed-split evidence only. Discontinued jobs excluded. All methods on a given task use identical evaluation faces. Original grouped split had prior development use.",
+    "Matched control and individual ablations reported with mixed effects. Seed check is limited to the one partition. No claim of improved stage-II F1.",
+    "Reviewed pages 1-20 unchanged by pixel hash from the first full-page review. Re-inspected pages 21-38, tables and captions after restoring the baseline paragraph. No missing citations, assets or layout overflow."
+  ],
+  "limits": [
+    "First-run Gmsh warnings and nonmanifold edges disclosed. Finite CAD samples only.",
+    "Release inventory and full reference audit outside scope."
+  ]
+}

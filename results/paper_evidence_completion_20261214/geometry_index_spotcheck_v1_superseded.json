@@ -1,0 +1,231 @@
+{
+  "status": "PASSED",
+  "checks": [
+    {
+      "id": "014",
+      "source": "original",
+      "sample_index": 1432,
+      "cached_distance": 0.20686459711217275,
+      "full_boundary_distance": 0.20686459711217275,
+      "error_over_D": 0.0,
+      "cache_sha256": "114396e4b55e747f4e4aa7412b1bc06f92ae9e282496838081cf89b487c8eb7c"
+    },
+    {
+      "id": "014",
+      "source": "original",
+      "sample_index": 1629,
+      "cached_distance": 0.17569788830573832,
+      "full_boundary_distance": 0.17569788830573832,
+      "error_over_D": 0.0,
+      "cache_sha256": "114396e4b55e747f4e4aa7412b1bc06f92ae9e282496838081cf89b487c8eb7c"
+    },
+    {
+      "id": "014",
+      "source": "original",
+      "sample_index": 1790,
+      "cached_distance": 0.17573396116326626,
+      "full_boundary_distance": 0.17573396116326626,
+      "error_over_D": 0.0,
+      "cache_sha256": "114396e4b55e747f4e4aa7412b1bc06f92ae9e282496838081cf89b487c8eb7c"
+    },
+    {
+      "id": "014",
+      "source": "original",
+      "sample_index": 2771,
+      "cached_distance": 0.0,
+      "full_boundary_distance": 0.0,
+      "error_over_D": 0.0,
+      "cache_sha256": "114396e4b55e747f4e4aa7412b1bc06f92ae9e282496838081cf89b487c8eb7c"
+    },
+    {
+      "id": "014",
+      "source": "original",
+      "sample_index": 2809,
+      "cached_distance": 3.1776437161565096e-14,
+      "full_boundary_distance": 3.1776437161565096e-14,
+      "error_over_D": 0.0,
+      "cache_sha256": "114396e4b55e747f4e4aa7412b1bc06f92ae9e282496838081cf89b487c8eb7c"
+    },
+    {
+      "id": "014",
+      "source": "simplified",
+      "sample_index": 316,
+      "cached_distance": 0.0,
+      "full_boundary_distance": 0.0,
+      "error_over_D": 0.0,
+      "cache_sha256": "7a4a960e17cf227eecc6bb86009c310a7485b07b44a3a0cffc36d04556af8fdb"
+    },
+    {
+      "id": "014",
+      "source": "simplified",
+      "sample_index": 329,
+      "cached_distance": 0.0,
+      "full_boundary_distance": 0.0,
+      "error_over_D": 0.0,
+      "cache_sha256": "7a4a960e17cf227eecc6bb86009c310a7485b07b44a3a0cffc36d04556af8fdb"
+    },
+    {
+      "id": "014",
+      "source": "simplified",
+      "sample_index": 407,
+      "cached_distance": 9.094964364947499e-13,
+      "full_boundary_distance": 9.094964364947499e-13,
+      "error_over_D": 0.0,
+      "cache_sha256": "7a4a960e17cf227eecc6bb86009c310a7485b07b44a3a0cffc36d04556af8fdb"
+    },
+    {
+      "id": "014",
+      "source": "simplified",
+      "sample_index": 856,
+      "cached_distance": 0.0,
+      "full_boundary_distance": 0.0,
+      "error_over_D": 0.0,
+      "cache_sha256": "7a4a960e17cf227eecc6bb86009c310a7485b07b44a3a0cffc36d04556af8fdb"
+    },
+    {
+      "id": "014",
+      "source": "simplified",
+      "sample_index": 934,
+      "cached_distance": 7.105427357601002e-15,
+      "full_boundary_distance": 7.105427357601002e-15,
+      "error_over_D": 0.0,
+      "cache_sha256": "7a4a960e17cf227eecc6bb86009c310a7485b07b44a3a0cffc36d04556af8fdb"
+    },
+    {
+      "id": "075",
+      "source": "original",
+      "sample_index": 136,
+      "cached_distance": 0.0,
+      "full_boundary_distance": 0.0,
+      "error_over_D": 0.0,
+      "cache_sha256": "e2e6da66220b1ce47b2d6d750865680eff8eb84fef33c6567ea787b4e6eb40c0"
+    },
+    {
+      "id": "075",
+      "source": "original",
+      "sample_index": 573,
+      "cached_distance": 0.04212681876247957,
+      "full_boundary_distance": 0.04212681876247957,
+      "error_over_D": 0.0,
+      "cache_sha256": "e2e6da66220b1ce47b2d6d750865680eff8eb84fef33c6567ea787b4e6eb40c0"
+    },
+    {
+      "id": "075",
+      "source": "original",
+      "sample_index": 1394,
+      "cached_distance": 0.062416886092773856,
+      "full_boundary_distance": 0.062416886092773856,
+      "error_over_D": 0.0,
+      "cache_sha256": "e2e6da66220b1ce47b2d6d750865680eff8eb84fef33c6567ea787b4e6eb40c0"
+    },
+    {
+      "id": "075",
+      "source": "original",
+      "sample_index": 2785,
+      "cached_distance": 0.0,
+      "full_boundary_distance": 0.0,
+      "error_over_D": 0.0,
+      "cache_sha256": "e2e6da66220b1ce47b2d6d750865680eff8eb84fef33c6567ea787b4e6eb40c0"
+    },
+    {
+      "id": "075",
+      "source": "original",
+      "sample_index": 5469,
+      "cached_distance": 1.1368683772161603e-13,
+      "full_boundary_distance": 1.1368683772161603e-13,
+      "error_over_D": 0.0,
+      "cache_sha256": "e2e6da66220b1ce47b2d6d750865680eff8eb84fef33c6567ea787b4e6eb40c0"
+    },
+    {
+      "id": "075",
+      "source": "simplified",
+      "sample_index": 1262,
+      "cached_distance": 2.842170943040401e-14,
+      "full_boundary_distance": 2.842170943040401e-14,
+      "error_over_D": 0.0,
+      "cache_sha256": "ea639ad9b1373675d6a2853a8165ce49a4380dce13df675deb32fb38569a3cab"
+    },
+    {
+      "id": "075",
+      "source": "simplified",
+      "sample_index": 2299,
+      "cached_distance": 1.6077746776921858e-13,
+      "full_boundary_distance": 1.6077746776921858e-13,
+      "error_over_D": 0.0,
+      "cache_sha256": "ea639ad9b1373675d6a2853a8165ce49a4380dce13df675deb32fb38569a3cab"
+    },
+    {
+      "id": "075",
+      "source": "simplified",
+      "sample_index": 3139,
+      "cached_distance": 3.552713678800501e-15,
+      "full_boundary_distance": 3.552713678800501e-15,
+      "error_over_D": 0.0,
+      "cache_sha256": "ea639ad9b1373675d6a2853a8165ce49a4380dce13df675deb32fb38569a3cab"
+    },
+    {
+      "id": "075",
+      "source": "simplified",
+      "sample_index": 6809,
+      "cached_distance": 1.4210854715202004e-14,
+      "full_boundary_distance": 1.4210854715202004e-14,
+      "error_over_D": 0.0,
+      "cache_sha256": "ea639ad9b1373675d6a2853a8165ce49a4380dce13df675deb32fb38569a3cab"
+    },
+    {
+      "id": "075",
+      "source": "simplified",
+      "sample_index": 8953,
+      "cached_distance": 9.742730255220327e-13,
+      "full_boundary_distance": 8.881784197001252e-15,
+      "error_over_D": 1.0137030804891085e-15,
+      "cache_sha256": "ea639ad9b1373675d6a2853a8165ce49a4380dce13df675deb32fb38569a3cab"
+    },
+    {
+      "id": "069",
+      "source": "original",
+      "sample_index": 1178,
+      "cached_distance": 1.115512657592307,
+      "full_boundary_distance": 1.115512657592307,
+      "error_over_D": 0.0,
+      "cache_sha256": "0a3e4e782986504ed2be5851fd3ca4c411ed72621193938253091be2e583f37b"
+    },
+    {
+      "id": "069",
+      "source": "original",
+      "sample_index": 4078,
+      "cached_distance": 0.0,
+      "full_boundary_distance": 0.0,
+      "error_over_D": 0.0,
+      "cache_sha256": "0a3e4e782986504ed2be5851fd3ca4c411ed72621193938253091be2e583f37b"
+    },
+    {
+      "id": "069",
+      "source": "original",
+      "sample_index": 5130,
+      "cached_distance": 2.842170943040401e-14,
+      "full_boundary_distance": 2.842170943040401e-14,
+      "error_over_D": 0.0,
+      "cache_sha256": "0a3e4e782986504ed2be5851fd3ca4c411ed72621193938253091be2e583f37b"
+    },
+    {
+      "id": "069",
+      "source": "original",
+      "sample_index": 5522,
+      "cached_distance": 2.842170943040401e-14,
+      "full_boundary_distance": 2.842170943040401e-14,
+      "error_over_D": 0.0,
+      "cache_sha256": "0a3e4e782986504ed2be5851fd3ca4c411ed72621193938253091be2e583f37b"
+    },
+    {
+      "id": "069",
+      "source": "original",
+      "sample_index": 11939,
+      "cached_distance": 0.0,
+      "full_boundary_distance": 0.0,
+      "error_over_D": 0.0,
+      "cache_sha256": "0a3e4e782986504ed2be5851fd3ca4c411ed72621193938253091be2e583f37b"
+    }
+  ],
+  "interpretation": "Deterministic numerical code checks at selected native sample points, including each cache maximum. These do not extend sampling coverage or certify a continuous geometric bound."
+}
