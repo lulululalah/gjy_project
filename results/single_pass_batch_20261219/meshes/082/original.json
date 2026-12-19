@@ -1,0 +1,55 @@
+{
+  "step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\245-A-10 fairchild republic stp igs_A-10_wing_rivets_decals.step",
+  "step_sha256": "e67510b78931600d53b1fa23c777449d7ed6a364311b177be3eb2deb61d4611d",
+  "gmsh_version": "4.15.2",
+  "status": "TIMEOUT",
+  "runs": [],
+  "phase": "MESHING",
+  "import_seconds": 59.33612940006424,
+  "imported_bounds": [
+    -245.92564402099998,
+    -267.2359849953073,
+    -69.91096193393092,
+    247.20325751770466,
+    267.2359849953073,
+    70.12167111199255
+  ],
+  "cad_surface_count": 8502,
+  "cad_volume_count": 248,
+  "controls": {
+    "reference_bounds": [
+      -245.92564402099998,
+      -267.2359849953073,
+      -69.91096193393092,
+      247.20325751770466,
+      267.2359849953073,
+      70.12167111199255
+    ],
+    "reference_diagonal": 740.5710894682511,
+    "level": "medium",
+    "size_max": 16.45713532151669,
+    "size_local": 6.582854128606677,
+    "size_min": 0.16457135321516692,
+    "transition_width": 59.24568715746009,
+    "refinement_regions": [
+      [
+        -245.92564402099998,
+        -267.2359849953073,
+        -69.91096193393092,
+        247.20325751770466,
+        -187.0651894967151,
+        70.12167111199255
+      ],
+      [
+        -245.92564402099998,
+        187.0651894967151,
+        -69.91096193393092,
+        247.20325751770466,
+        267.2359849953073,
+        70.12167111199255
+      ]
+    ],
+    "region_policy": "longest-axis end bands, 15% at each end"
+  },
+  "timeout_seconds": 180
+}

@@ -1,0 +1,109 @@
+{
+  "step": "D:\\projects\\gjy_byproject\\results\\single_pass_batch_20261219\\cad\\AULIRA_2\\final.step",
+  "step_sha256": "fc28712e57ccec6811690142f872337360cf99697b36017c0f425d6040fb5c10",
+  "gmsh_version": "4.15.2",
+  "status": "SUCCESS",
+  "runs": [
+    {
+      "repeat": 0,
+      "mesh_seconds": 4.660444000037387,
+      "import_seconds": 0.15240010002162308,
+      "triangle_count": 30694,
+      "referenced_node_count": 15377,
+      "degenerate_triangle_count": 0,
+      "minimum_angle_deg": 0.06539447629893506,
+      "minimum_angle_p05_deg": 26.073644138543802,
+      "mean_ratio_min": 0.001976823110411091,
+      "mean_ratio_p05": 0.6284425105994172,
+      "mean_ratio_median": 0.9189237590184145,
+      "adjacent_size_ratio_p95": 1.6840235833087094,
+      "adjacent_size_ratio_max": 31.220341818763234,
+      "adjacent_size_ratio_definition": "max/min equivalent equilateral edge length across each shared triangle edge",
+      "boundary_mesh_edges": 0,
+      "nonmanifold_mesh_edges": 0,
+      "minSICN_min": 0.001976823110417196,
+      "minSICN_p05": 0.6284425105994247
+    }
+  ],
+  "phase": "FINISHED",
+  "import_seconds": 0.15240010002162308,
+  "imported_bounds": [
+    -195.36796687771113,
+    -14.674342186137388,
+    -325.0000001,
+    194.6750185925533,
+    37.012601904,
+    40.21967182386851
+  ],
+  "cad_surface_count": 138,
+  "cad_volume_count": 19,
+  "controls": {
+    "reference_bounds": [
+      -195.3703246972537,
+      -14.674342186137388,
+      -325.0000001,
+      194.67503147459453,
+      37.012601904,
+      40.21967182386851
+    ],
+    "reference_diagonal": 536.8354764923598,
+    "level": "medium",
+    "size_max": 11.929677255385773,
+    "size_local": 4.771870902154309,
+    "size_min": 0.11929677255385773,
+    "transition_width": 42.94683811938879,
+    "refinement_regions": [
+      [
+        -195.3703246972537,
+        -14.674342186137388,
+        -325.0000001,
+        -136.86352127147646,
+        37.012601904,
+        40.21967182386851
+      ],
+      [
+        136.1682280488173,
+        -14.674342186137388,
+        -325.0000001,
+        194.67503147459453,
+        37.012601904,
+        40.21967182386851
+      ]
+    ],
+    "region_policy": "longest-axis end bands, 15% at each end"
+  },
+  "last_mesh_seconds": 4.660444000037387,
+  "mesh_seconds_median": 4.660444000037387,
+  "gmsh_messages": [],
+  "job": {
+    "id": "094",
+    "variant": "simplified",
+    "level": "medium",
+    "repeat": 3
+  },
+  "worker_finished": true,
+  "started_unix": 1797676351.211312,
+  "finished_unix": 1797676356.461638,
+  "worker_returncode": 0,
+  "worker_wall_seconds": 5.250325918197632,
+  "protocol_sha256": "bea6b6e2aa2e71dd7a505e67f042a88ea36d7c0da166fded100e8301d32a8adf",
+  "worker_source_sha256": "282fe795dba2da8581cf0ab1bc71d5ed3e38cd0b86311cbf8c5be29bd54f75b0",
+  "controls_sha256": "3e09f7fdf9b51f7e1b31e51c003d281d3ff8a11d30ec36ae55610a18f49913f1",
+  "cpu_percent_before": 0.0,
+  "cpu_percent_after": 9.7,
+  "command": [
+    "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+    "-B",
+    "D:\\projects\\gjy_byproject\\results\\single_pass_serial_20261219\\source\\gmsh_surface.py",
+    "D:\\projects\\gjy_byproject\\results\\single_pass_batch_20261219\\cad\\AULIRA_2\\final.step",
+    "--gmsh-module-dir",
+    "D:\\projects\\gjy_byproject\\work\\gmsh_runtime_4_15_2",
+    "--controls",
+    "D:\\projects\\gjy_byproject\\results\\single_pass_serial_20261219\\controls\\094\\medium.json",
+    "--repeats",
+    "1",
+    "--output",
+    "D:\\projects\\gjy_byproject\\results\\single_pass_serial_20261219\\meshes\\094\\medium\\r3_simplified.json",
+    "--metrics-only"
+  ]
+}

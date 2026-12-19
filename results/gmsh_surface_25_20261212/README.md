@@ -1,4 +1,6 @@
-# 25 个测试模型的单次 Gmsh 表面三角网格
+# 25 个测试模型的单次 Gmsh 表面三角网格（历史记录）
+
+本页记录 2026-12-12 的实验。当前结果见[单次识别实验](../single_pass_batch_20261219/README.md)和[串行网格计时](../single_pass_serial_20261219/README.md)。清理后保留全部尺寸参数、统计记录和 8 组绘图用网格。表中标为 Git LFS 的旧网格可从提交 `f9c8814` 按原路径恢复。
 
 已检查 25 个模型的原始、简化输入，共计划 50 份网格。已执行 50 项单次网格生成任务，成功保存并重开核对 44 份原生网格，其中 22 个模型前后均完成。失败及超时案例在下表单独标出。
 
@@ -6,26 +8,26 @@
 
 |编号|模型|原始状态|简化状态|原始三角形数|简化三角形数|网格文件|
 |---|---|---|---|---:|---:|---|
-|014|C-300  Avion de Transporte|SUCCESS|SUCCESS|57358|57318|[原始](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/014/r1_original.msh>) / [简化](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/014/r1_simplified.msh>)|
+|014|C-300  Avion de Transporte|SUCCESS|SUCCESS|57358|57318|Git LFS|
 |019|Convair F-102A|TIMEOUT|TIMEOUT|—|—||
 |027|Dornier 228|SUCCESS|SUCCESS|82352|79196|[原始](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/027/r1_original.msh>) / [简化](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/027/r1_simplified.msh>)|
-|028|Dornier Do 228|SUCCESS|SUCCESS|80496|78340|[原始](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/028/r1_original.msh>) / [简化](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/028/r1_simplified.msh>)|
+|028|Dornier Do 228|SUCCESS|SUCCESS|80496|78340|Git LFS|
 |029|E195-E2|SUCCESS|SUCCESS|133298|125304|[原始](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/029/r1_original.msh>) / [简化](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/029/r1_simplified.msh>)|
 |030|Embraer E175|SUCCESS|SUCCESS|80554|74210|[原始](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/030/r1_original.msh>) / [简化](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/030/r1_simplified.msh>)|
-|031|Embraer EMB-710C Carioca|SUCCESS|SUCCESS|75604|75068|[原始](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/031/r1_original.msh>) / [简化](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/031/r1_simplified.msh>)|
+|031|Embraer EMB-710C Carioca|SUCCESS|SUCCESS|75604|75068|Git LFS|
 |036|F/A-18 Hornet|SUCCESS|SUCCESS|194604|191650|[原始](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/036/r1_original.msh>) / [简化](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/036/r1_simplified.msh>)|
-|039|Fokker 50|SUCCESS|SUCCESS|100428|97086|[原始](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/039/r1_original.msh>) / [简化](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/039/r1_simplified.msh>)|
-|042|Honda HA-420 Hondajet|SUCCESS|SUCCESS|48626|48626|[原始](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/042/r1_original.msh>) / [简化](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/042/r1_simplified.msh>)|
-|044|J20|SUCCESS|SUCCESS|114894|111456|[原始](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/044/r1_original.msh>) / [简化](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/044/r1_simplified.msh>)|
+|039|Fokker 50|SUCCESS|SUCCESS|100428|97086|Git LFS|
+|042|Honda HA-420 Hondajet|SUCCESS|SUCCESS|48626|48626|Git LFS|
+|044|J20|SUCCESS|SUCCESS|114894|111456|Git LFS|
 |046|Lockheed L-1011 baseline for 30mm edf|SUCCESS|SUCCESS|107332|99192|[原始](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/046/r1_original.msh>) / [简化](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/046/r1_simplified.msh>)|
-|048|Mitsubishi_Zero|SUCCESS|SUCCESS|51551|51551|[原始](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/048/r1_original.msh>) / [简化](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/048/r1_simplified.msh>)|
-|052|PW-5 Smyk|SUCCESS|SUCCESS|55796|55796|[原始](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/052/r1_original.msh>) / [简化](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/052/r1_simplified.msh>)|
-|057|RV-12|SUCCESS|SUCCESS|72970|72970|[原始](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/057/r1_original.msh>) / [简化](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/057/r1_simplified.msh>)|
-|059|S-3A Viking|SUCCESS|SUCCESS|74848|74830|[原始](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/059/r1_original.msh>) / [简化](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/059/r1_simplified.msh>)|
-|064|Su-27 Flanker|SUCCESS|SUCCESS|131418|126674|[原始](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/064/r1_original.msh>) / [简化](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/064/r1_simplified.msh>)|
-|069|Tu-22M3|SUCCESS|SUCCESS|210342|210074|[原始](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/069/r1_original.msh>) / [简化](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/069/r1_simplified.msh>)|
-|075|Avion leger.step|SUCCESS|SUCCESS|129820|129026|[原始](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/075/r1_original.msh>) / [简化](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/075/r1_simplified.msh>)|
-|076|109-ww1-standart-e-1-aircraft CATIA STP_standart-e1|SUCCESS|SUCCESS|399400|398314|[原始](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/076/r1_original.msh>) / [简化](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/076/r1_simplified.msh>)|
+|048|Mitsubishi_Zero|SUCCESS|SUCCESS|51551|51551|Git LFS|
+|052|PW-5 Smyk|SUCCESS|SUCCESS|55796|55796|Git LFS|
+|057|RV-12|SUCCESS|SUCCESS|72970|72970|Git LFS|
+|059|S-3A Viking|SUCCESS|SUCCESS|74848|74830|Git LFS|
+|064|Su-27 Flanker|SUCCESS|SUCCESS|131418|126674|Git LFS|
+|069|Tu-22M3|SUCCESS|SUCCESS|210342|210074|Git LFS|
+|075|Avion leger.step|SUCCESS|SUCCESS|129820|129026|Git LFS|
+|076|109-ww1-standart-e-1-aircraft CATIA STP_standart-e1|SUCCESS|SUCCESS|399400|398314|Git LFS|
 |079|1|TIMEOUT|TIMEOUT|—|—||
 |082|245-A-10 fairchild republic stp igs_A-10|FAILED|FAILED|—|—||
 |083|27- DC-10 SolidWorks stp igs_DC 10|SUCCESS|SUCCESS|135812|134790|[原始](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/083/r1_original.msh>) / [简化](<D:/projects/gjy_byproject/results/gmsh_surface_25_20261212/meshes/083/r1_simplified.msh>)|
@@ -47,8 +49,8 @@
 
 ## 交互查看
 
-从项目根目录运行下列命令，将编号替换为索引中的成功案例。`original` 为原始版，`simplified` 为简化版。查看命令只读取现有网格，不重新生成。
+从项目根目录运行下列命令，将编号替换为表中保留网格链接的案例。`original` 为原始版，`simplified` 为简化版。查看命令只读取现有网格，不重新生成。
 
 ```powershell
-D:\Anaconda\envs\cad_graph_env\python.exe work/gmsh_surface_25_20261212/open_mesh.py 014 original
+D:\Anaconda\envs\cad_graph_env\python.exe work/gmsh_surface_25_20261212/open_mesh.py 027 original
 ```

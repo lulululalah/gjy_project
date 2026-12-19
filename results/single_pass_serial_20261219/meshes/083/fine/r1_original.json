@@ -1,0 +1,108 @@
+{
+  "step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.step",
+  "step_sha256": "074d09a8d2ead427d0051020baf12a3150ab7db740cd618be4809b589ae11b23",
+  "gmsh_version": "4.15.2",
+  "status": "SUCCESS",
+  "runs": [
+    {
+      "repeat": 0,
+      "mesh_seconds": 55.722073500044644,
+      "import_seconds": 3.6716291999910027,
+      "triangle_count": 188904,
+      "referenced_node_count": 94454,
+      "degenerate_triangle_count": 0,
+      "minimum_angle_deg": 0.12979366800032555,
+      "minimum_angle_p05_deg": 21.113861919739488,
+      "mean_ratio_min": 0.003923630475548676,
+      "mean_ratio_p05": 0.5652089825103968,
+      "mean_ratio_median": 0.9396075980857346,
+      "adjacent_size_ratio_p95": 1.5712026170061901,
+      "adjacent_size_ratio_max": 50.85620140460413,
+      "adjacent_size_ratio_definition": "max/min equivalent equilateral edge length across each shared triangle edge",
+      "boundary_mesh_edges": 0,
+      "nonmanifold_mesh_edges": 0,
+      "minSICN_min": 0.003923630475545588,
+      "minSICN_p05": 0.5652089825103982
+    }
+  ],
+  "phase": "FINISHED",
+  "import_seconds": 3.6716291999910027,
+  "imported_bounds": [
+    -188.69069888729223,
+    -30.305198335382237,
+    -447.73332840719223,
+    188.69069888732224,
+    109.58687090282223,
+    0.09898968095013724
+  ],
+  "cad_surface_count": 287,
+  "cad_volume_count": 1,
+  "controls": {
+    "reference_bounds": [
+      -188.69069888729223,
+      -30.305198335382237,
+      -447.73332840719223,
+      188.69069888732224,
+      109.58687090282223,
+      0.09898968095013724
+    ],
+    "reference_diagonal": 602.1131916394687,
+    "level": "fine",
+    "size_max": 9.263279871376442,
+    "size_local": 3.7053119485505768,
+    "size_min": 0.09263279871376441,
+    "transition_width": 48.169055331157494,
+    "refinement_regions": [
+      [
+        -188.69069888729223,
+        -30.305198335382237,
+        -447.73332840719223,
+        188.69069888732224,
+        109.58687090282223,
+        -380.55848069397086
+      ],
+      [
+        -188.69069888729223,
+        -30.305198335382237,
+        -67.07585803227121,
+        188.69069888732224,
+        109.58687090282223,
+        0.09898968095013724
+      ]
+    ],
+    "region_policy": "longest-axis end bands, 15% at each end"
+  },
+  "last_mesh_seconds": 55.722073500044644,
+  "mesh_seconds_median": 55.722073500044644,
+  "gmsh_messages": [],
+  "job": {
+    "id": "083",
+    "variant": "original",
+    "level": "fine",
+    "repeat": 1
+  },
+  "worker_finished": true,
+  "started_unix": 1797677765.60412,
+  "finished_unix": 1797677825.9681132,
+  "worker_returncode": 0,
+  "worker_wall_seconds": 60.3639931678772,
+  "protocol_sha256": "bea6b6e2aa2e71dd7a505e67f042a88ea36d7c0da166fded100e8301d32a8adf",
+  "worker_source_sha256": "282fe795dba2da8581cf0ab1bc71d5ed3e38cd0b86311cbf8c5be29bd54f75b0",
+  "controls_sha256": "a898a1e70d78884cbbb3fab718e13ed95034eb6db609643cd3d37dfea6b69148",
+  "cpu_percent_before": 9.8,
+  "cpu_percent_after": 9.8,
+  "command": [
+    "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+    "-B",
+    "D:\\projects\\gjy_byproject\\results\\single_pass_serial_20261219\\source\\gmsh_surface.py",
+    "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.step",
+    "--gmsh-module-dir",
+    "D:\\projects\\gjy_byproject\\work\\gmsh_runtime_4_15_2",
+    "--controls",
+    "D:\\projects\\gjy_byproject\\results\\single_pass_serial_20261219\\controls\\083\\fine.json",
+    "--repeats",
+    "1",
+    "--output",
+    "D:\\projects\\gjy_byproject\\results\\single_pass_serial_20261219\\meshes\\083\\fine\\r1_original.json"
+  ]
+}

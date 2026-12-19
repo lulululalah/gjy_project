@@ -1,0 +1,12 @@
+{
+  "aircraft": "1_wing_rivets_decals.step",
+  "device": "cpu",
+  "forward_shapes": [
+    [
+      9220,
+      3
+    ]
+  ],
+  "seconds": 888.4220000000205,
+  "predictions_sha256": "ee0cc80e9337103c3513d6cc5c64600f0d5ef46057d9802368f1837e5af31a35"
+}

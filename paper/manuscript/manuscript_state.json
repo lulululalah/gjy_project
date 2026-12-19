@@ -12,7 +12,7 @@
     "lifecycle_stage": "evidence_and_method_revision",
     "review_maturity": "full_manuscript_author_review",
     "target_venue": "Journal of Computational Design and Engineering (provisional)",
-    "active_release": "contributions-20261215",
+    "active_release": "amber-cosmetics-20261219",
     "style_reference": "TOG argument structure; existing manuscript format retained"
   },
   "artifacts": [
@@ -29,7 +29,7 @@
       "role": "manuscript_pdf",
       "status": "ACTIVE",
       "required_for_release": true,
-      "note": "Current reviewed PDF includes common-cohort Tables3-5, current Stage-II results, development disclosure, matched training/loss controls, three seeds on the reference split, repeated/finer mesh results and sampled native CAD distances. Unrelated release and full bibliography checks remain open."
+      "note": "Single-pass recognition on 25 aircraft, with fresh surface distances and 22 serial mesh pairs at two resolutions. Unrelated release and full bibliography checks remain open."
     },
     {
       "id": "annotated-pdf",
@@ -3159,6 +3159,187 @@
     "candidate_sha256": "c9927e6bacea6b90900d2e2fe1310ddab35450ff7e05c3d44b7b26cf761ae099",
     "scope": "Only the three list items on page 3. Each begins with the method it describes. Technical content and order retained.",
     "review": "Candidate text passed. Inspected page 3 and compared the other 35 pages in extracted text. All 49 labels retained their numbers and pages. All 36 page streams and texts matched the isolated build.",
+    "pdf_replaced_by": "single_pass_20261219",
+    "submission_ready": false
+  },
+  "single_pass_20261219": {
+    "pdf_replaced_by": "paper_batch_sync_20261219",
+    "authority": "Author requested broader CAD/CFD context and challenged the need for a second classification after rivet removal.",
+    "main_tex_sha256": "b95c05bef20b6c8d2230c3d39a6f42517f3ccf5a6100bdd82f93b86d21036dec",
+    "pdf_sha256": "c690ba74fd57d3cbb75329e8aa98281761791eaa1ac3bb56e42b877446d0afde",
+    "pdf_pages": 36,
+    "references_bib_sha256": "edf1209a0496c6c722dd26c00ea102cce487f2719566aca2c7a6d34d0bb5369a",
+    "candidate_sha256": "87da07a6f3ec991deedbef1facf5f3010d5dbf6fe7f8b713d4d14b26b47f9231",
+    "scope": "One joint classification on the original graph, then two separately validated CAD operations. Revised abstract, introduction, related work, Section 5, Figure 7, comparison, CAD results and conclusions.",
+    "evidence": {
+      "paper/manuscript/figures/fig_g280_horizontal_processing.tex": "e7c5ec4850a969ac3fe148f0887b95e19f33928a6a81dcab1311d32da82c34bb",
+      "results/single_pass_20261219/replay.py": "74eefaa24e62fcb1b22d0dc453ed4b6ab54d0c4e5d44342da0bb2fd374b0162e",
+      "results/single_pass_20261219/summary.json": "daf28fda5660937c30b7d452948d10a418c3153dd499f73802f0a103ed036196",
+      "results/single_pass_20261219/dc10.csv": "7923a6f2757e29fecfd48596980c46558a368fbf6323a16ae9dce4cac3fa2219",
+      "results/paper_evidence_completion_20261214/stage2/summary.json": "0ab683baf939e3f1e06215578351a43a7ac5bcbe215e37870a2a04d7beae2450"
+    },
+    "review": "Matched 701 predictions without using annotations. The frozen rivet geometry and selected cosmetic faces allowed reuse of 24 reconstructions. Replaying the DC-10 with 90 candidates instead of 87 again produced no usable STEP. All final geometries were unchanged. No new mesh timings. The original batch pipeline retains reclassification. Candidate audit passed. Inspected pages 1–3, 5, 14–16, 18, 21–22, 24 and 34. Label numbers retained.",
+    "submission_ready": false
+  },
+  "paper_batch_sync_20261219": {
+    "pdf_replaced_by": "single_pass_serial_20261219",
+    "authority": "Author requested the 25-aircraft batch results throughout the paper and removal of the repeated-classification comparison, including from the ablations.",
+    "main_tex_sha256": "71dbbe94bbde5d5b301bc54ad3ebf5c4f8794b345c56c2bb26f5781b30d70a8a",
+    "pdf_sha256": "58db693fcc427a57f218b0c9356c81ff4acd757d56c4ed521392a4657ff1b627",
+    "pdf_pages": 36,
+    "references_bib_sha256": "edf1209a0496c6c722dd26c00ea102cce487f2719566aca2c7a6d34d0bb5369a",
+    "candidate_sha256": "313f912ff768f198a1c888903a9ed5787d7789af3d76010d90292e8bf5b268d6",
+    "protocol_id": "raw-three-class-cad-v10-single-pass",
+    "scope": "Joint predictions on 25 original graphs and transfer to STEP. Report original and expanded rivet scores separately. Document dedicated reconstruction routes, rollbacks, D/45 mesh outcomes and exclusions.",
+    "evidence": {
+      "python/cad/pipeline.py": "39018ddd064cd5c00f0dcf222ce3720f00568f6a3607487116614f75cb214680",
+      "python/cad/rivets.py": "2081afeef42e640a9e8dca1dcb6d7faf3be13afa34da6c61074406c503c9677f",
+      "python/cad/candidates.py": "c743d8b45b47f2d0475a566557d0a59ce39990fe5ca95e2a23f7c0fdeea2b4be",
+      "python/cad/surface_partitions.py": "ce2fe1529bc9cb6938ed7293fa963f22ce76f25ba61fad9232d79c40d84ebf8a",
+      "python/cad/cosmetic_validation.py": "895766afdf53523c757c6771275634119b56b4111c1056cb5557cb13c335ad06",
+      "src/FeatureExtractor.cpp": "3195c848524f4db059777a581a968b457798f33e843f1094ddba83e14c2580d9",
+      "src/FeatureRemover.cpp": "9ec83b5899cd6750566b8feb4d10ffb1539bac0a1c53a3286e8c34d6a8cc7b79",
+      "results/single_pass_batch_20261219/verification.json": "704ab42c333241e52a2f5cf33fa70c0c407d10268a200843164c9273b4d0b6eb",
+      "results/single_pass_batch_20261219/cad/summary.json": "4b4d1032816d0bf66e8cac585bca61d1f28f2d245a1c2b71ea5e3c35cdc05a11",
+      "results/single_pass_batch_20261219/mesh_summary.json": "50c1b961b4f9324e1bcc0f0350e8b3cfb9808027469da9fc262ba80dd683e56a",
+      "results/controls_20261215/cad_summary.json": "8ea46e0bebaae7a372cd1bb6b2c22929eb4de676f73e62cef205f612a0ac5870",
+      "results/controls_20261215/segment_summary.json": "e1abe6e1252c48c42c5d840d9d0f1d04321409ff98e16d3869e679e32752ff36",
+      "results/paper_evidence_completion_20261214/recognition_aggregate.json": "07fd5aa43d11efab8138d2a585d7e7f8e3afa0f5b07f70b3402f621d82eabe1c",
+      "results/paper_evidence_completion_20261214/geometry_aggregate.json": "f7264b67703a2f8f9a6b67d10e4942f0cd1f5d3a5244d4538a07c26220acc22d",
+      "results/mesh_followup_20261214/verified_summary.json": "d89321f689fa956578fd4e2f7b446e8f5b80bff6ba280596fdfb9099d162a315"
+    },
+    "review": "Rechecked predictions, all 701 correspondences, 53 retained false positives, STEP DATA, 44 native meshes, figure counts, signed ranks and archived classifier and sensitivity results. Earlier trials supply serial times, D/65, distances and controls. Three incomplete pairs and mesh issues remain. Candidate audit passed. Inspected pages 1–3, 5–10, 14–16, 18–22, 24, 28, 33 and 34. Retained label numbers are unchanged. No full bibliography audit.",
+    "submission_ready": false
+  },
+  "single_pass_serial_20261219": {
+    "pdf_replaced_by": "pooled_rivets_20261219",
+    "authority": "Author requested new serial surface-meshing timings on the single-pass CAD outputs and manuscript figures derived from this run.",
+    "main_tex_sha256": "eb4bd4418e42ccd14c8328bb9e5cdbec12695b88e5104afa0ad30ba58c5eefe7",
+    "pdf_sha256": "c94fe0f35b3209ee2600ce0ead7df26d64632b56130d2ed97d884526ecae1358",
+    "pdf_pages": 36,
+    "references_bib_sha256": "edf1209a0496c6c722dd26c00ea102cce487f2719566aca2c7a6d34d0bb5369a",
+    "candidate_sha256": "03b568607680580705eddf052b81554c62da07d22ee18baf2e337217650084d9",
+    "cad_protocol_id": "raw-three-class-cad-v10-single-pass",
+    "mesh_protocol_id": "cad-v10-single-pass-serial-20261219",
+    "scope": "New serial D/45 timings and D/65 resolution check on the 22 complete pairs from 25 single-pass aircraft. Fresh distances for the same CAD outputs. Original training, extended recognition, ablations and annotation controls retained.",
+    "evidence": {
+      "python/cad/pipeline.py": "39018ddd064cd5c00f0dcf222ce3720f00568f6a3607487116614f75cb214680",
+      "python/geometry/gmsh_surface.py": "282fe795dba2da8581cf0ab1bc71d5ed3e38cd0b86311cbf8c5be29bd54f75b0",
+      "python/geometry/surface_distance.py": "2a41cc16d749d88f3a4cc1cd2a04bffeade86ac7c9e81984e6750b40cc3ec5cb",
+      "results/single_pass_batch_20261219/verification.json": "704ab42c333241e52a2f5cf33fa70c0c407d10268a200843164c9273b4d0b6eb",
+      "results/single_pass_batch_20261219/cad/summary.json": "4b4d1032816d0bf66e8cac585bca61d1f28f2d245a1c2b71ea5e3c35cdc05a11",
+      "results/single_pass_batch_20261219/mesh_summary.json": "50c1b961b4f9324e1bcc0f0350e8b3cfb9808027469da9fc262ba80dd683e56a",
+      "results/single_pass_serial_20261219/run.py": "bee9716c75d4b6014d80b4bbac4858eb3285488a6f1ec8efbeb01b238565999a",
+      "results/single_pass_serial_20261219/verify.py": "1e7d3b931d293a0177249203e581f23c1af0001824fed3ec6efa9484bcb85234",
+      "results/single_pass_serial_20261219/report.py": "e7516c920f832a7c659c346417a997d893673686acbd4115c74d768fbaf3d03e",
+      "results/single_pass_serial_20261219/geometry_check.py": "58641fecefa8f90541ceb02941a8ddbe12ed5d23e18992d3a0a3ad718513ae52",
+      "results/single_pass_serial_20261219/protocol.json": "bea6b6e2aa2e71dd7a505e67f042a88ea36d7c0da166fded100e8301d32a8adf",
+      "results/single_pass_serial_20261219/execution_records.json": "7ae8db87e5bb4cbd9197ee9c9113afe465579f1b64f3debad5c0dd2768ef6d98",
+      "results/single_pass_serial_20261219/verified_summary.json": "d1b09e4ad7cc6b186d0e6fc82a112abf0c3db24b98e92f0d04f67ee5f5d23b36",
+      "results/single_pass_serial_20261219/trials.csv": "486cedcd9f8fe5f39ed4d239a92baee8d5c06f464daf0e37a9fa0043e2d87ffa",
+      "results/single_pass_serial_20261219/timing_by_aircraft.csv": "9dd7fc35e1f07895c29735e483ee99806f0cb289a5d69452f779dd31faa51299",
+      "results/single_pass_serial_20261219/timing.json": "8597590f921e1439df524a601580dee1d302623d40b3fbf0f993cbb32e857e25",
+      "results/single_pass_serial_20261219/geometry/protocol.json": "6f1ac2727c1bfd7b001bac08c34cd0deceb14a87cd0828ec7682d4b1011ca6e0",
+      "results/single_pass_serial_20261219/geometry/summary.json": "1a92fd5bd8d2e34eb3ef24d91ce47a7d0fe32833be7967fcd869bb3417537706",
+      "results/single_pass_serial_20261219/geometry_aggregate.json": "4d740fc8c160496cbeb2e053bf9c610688d8e10fe7ec995fb40c2d13b123fb1c"
+    },
+    "review": "All 176 jobs succeeded in serial order. Reopened 88 native meshes and verified 44 matching D/45 arrays. Three-trial medians decreased on 20 of 22 pairs. Mean paired change was -7.40%, with exact two-sided p = 4.77e-6 across 21 airframe groups. Recomputed surface distances at 379,152 samples. Confirmed Tables 8 and 10, 81 labels and pages, and candidate text. Inspected pages 1, 18, 19, 28, 33 and 34. Three incomplete initial pairs and mesh warnings remain. No CFD or end-to-end timing claim.",
+    "submission_ready": false
+  },
+  "pooled_rivets_20261219": {
+    "pdf_replaced_by": "restored_sections_20261219",
+    "authority": "Author requested one pooled rivet row in Table 4 and stronger orange CAD annotations.",
+    "main_tex_sha256": "0061994bb096b24a90a235aa764aa16d1e1b67509af0696d92978d5a0622fa1b",
+    "pdf_sha256": "a209bbe7860fc9807cd6bab69df3ae8949ae93ff79deeeebaf082b8b58379051",
+    "pdf_pages": 36,
+    "references_bib_sha256": "edf1209a0496c6c722dd26c00ea102cce487f2719566aca2c7a6d34d0bb5369a",
+    "candidate_sha256": "7e1a2b2e518eacd4a454db37c8ad67f7ac13145763804d3ebcc718edd745c50c",
+    "scope": "Table 4 uses one rivet population spanning 25 aircraft and 121 variants. Abstract and conclusions use the same F1. Background and cosmetic scores retain the original 25 aircraft. Vector contours follow existing orange annotations. Source images and predictions unchanged.",
+    "evidence": {
+      "paper/manuscript/figures/cosmetic_marks.pdf": "dfd542b4a148020c21d512644855e759dfb0d86347a3c881336e6954ee194fb2",
+      "paper/manuscript/figures/cosmetic_marks.tex": "490c21979c8189da374f151f3319d495f070ab824e56374e8efc249ae624200d",
+      "python/visualization/paper/plot_cosmetic_marks.py": "c5e093010d81d00217dcdfc9ac1f31ad9161836517991f790e833a8f2d7796af",
+      "paper/manuscript/figures/fig_gulfstream_target_examples.tex": "fefee358c636a6c76bdeb0094e94b0a35db243a0131ffb3fd5a27eb850d00614",
+      "paper/manuscript/figures/fig_test_recognition_results.tex": "b05d31f449f6a6ce484f8ffdc891c6010aee86a836053d3985be4ec327dfdcbc",
+      "paper/manuscript/figures/fig_test_recognition_gallery.tex": "e37814592123dc01fea2e02831079d6af7a51f0913ea6582016ae4d8d1a6a72f",
+      "results/paper_evidence_completion_20261214/scope_evaluation/per_case/nnconv_frozen.npz": "332c40ab85ec37d1f8224dd86b9e179b9ab53b815569255c5938058a317931ee",
+      "results/paper_evidence_completion_20261214/scope_evaluation/per_case/nnconv_frozen.csv": "1ce55952c72d8bee4e18deb256b48ba84c33a8de5ad7774f7fd3b4b8772bcef9",
+      "results/single_pass_batch_20261219/verification.json": "704ab42c333241e52a2f5cf33fa70c0c407d10268a200843164c9273b4d0b6eb",
+      "results/single_pass_serial_20261219/verified_summary.json": "d1b09e4ad7cc6b186d0e6fc82a112abf0c3db24b98e92f0d04f67ee5f5d23b36",
+      "results/single_pass_serial_20261219/geometry_aggregate.json": "4d740fc8c160496cbeb2e053bf9c610688d8e10fe7ec995fb40c2d13b123fb1c"
+    },
+    "review": "Recomputed pooled counts from 155,682 face labels. TP 6,434, FP 27, FN 796. Misses comprise 629 chamfered-base and 167 domed-head faces. Checked all 81 label numbers and pages and reviewed the rendered tables and CAD panels. No new model training. Serial timing and limitations retained.",
+    "submission_ready": false
+  },
+  "restored_sections_20261219": {
+    "pdf_replaced_by": "conclusions_20261219",
+    "authority": "The author requested the previous wording of the abstract, face-level recognition results and conclusions, retaining single-pass recognition and omitting the second-pass comparison.",
+    "main_tex_sha256": "be3ecc6ae6cc28f50ee4daa769307dc42aad85bae1edaf236c873c5be105f2ae",
+    "pdf_sha256": "452e49909b796765743d57ff0608debcc0bed0100aeab58e1e567b655d3ad843",
+    "pdf_pages": 36,
+    "references_bib_sha256": "edf1209a0496c6c722dd26c00ea102cce487f2719566aca2c7a6d34d0bb5369a",
+    "scope": "Restored the earlier single-pass abstract and the wording from f9c8814 in Sections 6.1 and 7 except for the face correspondence and single-pass descriptions. The pooled rivet row and the serial meshing results are unchanged.",
+    "review": "Checked 81 label numbers, the pooled face metrics, baseline and ablation tables, and rendered pages 1, 20–22 and 34. Verified the subsequent one-sentence abstract edit and its rendering on page 1. The same predicted labels guide both CAD operations.",
+    "submission_ready": false
+  },
+  "conclusions_20261219": {
+    "pdf_replaced_by": "green_cosmetics_20261219",
+    "authority": "The author identified feature removal as the central contribution. Section 7 focuses on rivet removal, local skin reconstruction and meshing outcomes.",
+    "main_tex_sha256": "605dd63ac5755d4eba204a7ffc5f523ce371e24c79c84cbad86bcbd4986a185b",
+    "pdf_sha256": "11518e878dc9cabc1f3ded34ea153640f1ff5f75a5f6ae3a3976dc745ca4022f",
+    "pdf_pages": 36,
+    "references_bib_sha256": "edf1209a0496c6c722dd26c00ea102cce487f2719566aca2c7a6d34d0bb5369a",
+    "scope": "Section 7 focuses on selective feature removal, preservation of the surrounding skin and surface meshing. At the author's request, removed the rivet shape lists in Sections 5.3.1 and 5.3.2 and the statements on the development benchmark, peak GPU memory and evaluation populations in Section 5.3.2. The experimental protocol is unchanged.",
+    "review": "Recomputed the pooled rivet F1 and misses by shape, total CAD face reduction on 25 aircraft and mean triangle and time reductions across 22 pairs. Checked the rendered conclusion on page 34.",
+    "submission_ready": false
+  },
+  "green_cosmetics_20261219": {
+    "pdf_replaced_by": "yellow_cosmetics_20261219",
+    "authority": "The author requested green or yellow cosmetic annotations.",
+    "main_tex_sha256": "81636f12da41b80e90ca672fe587dfa8aacc3d1b6d59a86f54cf3d13799394a5",
+    "pdf_sha256": "828fe77b4a13f6f159d5120a2dc3158a16f5a355171f521849d7fdf57acfd3c7",
+    "pdf_pages": 36,
+    "references_bib_sha256": "edf1209a0496c6c722dd26c00ea102cce487f2719566aca2c7a6d34d0bb5369a",
+    "scope": "Green window and decal annotations, matching legends, window node and five figure captions. Original CAD rasters, blue rivets and experimental data are unchanged.",
+    "evidence": {
+      "paper/manuscript/figures/cosmetic_marks.pdf": "e56fece83e5ac59e63969921bb41010b76d1da21140f66f99f3a036534db410e",
+      "paper/manuscript/figures/cosmetic_marks.tex": "f2b796e342b2bc600b74a565201d0cb14e8dca0325b3688fce86ad8c2ecc4495",
+      "paper/manuscript/figures/fig_boundary_invariance.tex": "32504a6a4ec4d20904317d28afa9f018ffb9c124842b6f7f7ad3e1415219638f",
+      "paper/manuscript/figures/fig_three_class_gnn_architecture.tex": "bdb275eef725dc81e34730ad748a2c5b11782f50d4c9ed67db0bc76648b386a8",
+      "python/visualization/paper/plot_cosmetic_marks.py": "d9ca7b628cd0cd5e19a48ea2e6c79aa4f69d61e78baef74930856a3c3e03afe4"
+    },
+    "review": "Verified all 55 panel mappings and visually checked pages 2, 10, 11, 16, 23, 27 and 30.",
+    "submission_ready": false
+  },
+  "yellow_cosmetics_20261219": {
+    "pdf_replaced_by": "amber_cosmetics_20261219",
+    "authority": "The author selected yellow for cosmetic features.",
+    "main_tex_sha256": "3be7ecc8fca0c4a6cb8c4fbc06f0a50b752cd15ad14a43fb2beca8496f2a6859",
+    "pdf_sha256": "c3e16fb506709e63b7165b3cf319c3393656658d07b698e0f1cf8dadee6c018e",
+    "pdf_pages": 36,
+    "references_bib_sha256": "edf1209a0496c6c722dd26c00ea102cce487f2719566aca2c7a6d34d0bb5369a",
+    "scope": "Yellow window and decal annotations with a dark gold outline, matching legends, window node and five figure captions. Original CAD rasters, blue rivets and experimental data are unchanged.",
+    "evidence": {
+      "paper/manuscript/figures/cosmetic_marks.pdf": "fda81b9fe009b18da6b0164c905d38f8b4553a6694edea0df97e224106d05b22",
+      "paper/manuscript/figures/cosmetic_marks.tex": "e228c71cd67dcbf275866ecf01e0168b7dd8089c5cf61e27a50a7559e83c5095",
+      "python/visualization/paper/plot_cosmetic_marks.py": "8c5d70014b9d2e7b575b7504e941b9100b13ffca4c8d5aa72da017502b995c6b"
+    },
+    "review": "Verified 55 panel mappings and all five changed captions. Inspected the rendered aircraft and details on pages 23, 27 and 30.",
+    "submission_ready": false
+  },
+  "amber_cosmetics_20261219": {
+    "authority": "The author selected amber for cosmetic features.",
+    "main_tex_sha256": "06406e8f98b81eeb91922e64c228e79b266c2d458624152367c66af5d7789669",
+    "pdf_sha256": "23666354c6c16c3b1103578fa465a346a0f9a0b2b54e1511c408172f0eb03b23",
+    "pdf_pages": 36,
+    "references_bib_sha256": "edf1209a0496c6c722dd26c00ea102cce487f2719566aca2c7a6d34d0bb5369a",
+    "scope": "Shared class keys use amber (#FFAD00) for cosmetic features, blue (#3C76E6) for rivets and grey (#CBD0D6) for background or other faces. Captions distinguish annotations, correct predictions and false positives. Original CAD rasters and experimental data are unchanged.",
+    "evidence": {
+      "paper/manuscript/figures/cosmetic_marks.pdf": "91155efcedf68c7d156bfd7956ef1dde6ed2370ee963024ba23b2158bf1258e3",
+      "paper/manuscript/figures/cosmetic_marks.tex": "a7a65d73648c08f7240da9a17164930d83ec1d4f90be9471c5b78da72ae2014f",
+      "python/visualization/paper/plot_cosmetic_marks.py": "bb3bcc5b87837d6d926c400d28909fcdbcb58142b721eb327f3e2365254f301e"
+    },
+    "review": "Reviewed all 16 figures and both continuations. Verified 55 panel mappings, four class keys and 136 asset checksums after removing two unused Figure 10 images. All 81 labels retained their numbers and pages.",
     "submission_ready": false
   }
 }

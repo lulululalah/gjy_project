@@ -1,0 +1,4100 @@
+{
+  "status": "COMPLETED",
+  "protocol_sha256": "bea6b6e2aa2e71dd7a505e67f042a88ea36d7c0da166fded100e8301d32a8adf",
+  "attempted_workers": 176,
+  "failures": [],
+  "native_files_verified": 88,
+  "native": [
+    {
+      "job": {
+        "id": "029",
+        "variant": "simplified",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "24cf93b84ade29f8bdd50de0a57e702595b530c0dff36e106170ebf39172652a",
+      "npz_sha256": "ad555daf40850c333feb1a600ed433aafc7c59d598c3b796f80798979607d5ba"
+    },
+    {
+      "job": {
+        "id": "029",
+        "variant": "original",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "f3ee2067a8538af3920531e047525f3db87f8c80c278b1785ffafb6c8d38911d",
+      "npz_sha256": "5f4cf29a3cfd3445fd7da9b5d2d93dc5e44b4fed4d87d2d7afcc03780c67d43d"
+    },
+    {
+      "job": {
+        "id": "052",
+        "variant": "original",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "92c6aa0f1db85d68333e902d106beb0d05f28b1d292d76612e8318cfb73b837f",
+      "npz_sha256": "22c32847d1df92f1895a33bfe3a2530006956864da6b79b787497492f58ad194"
+    },
+    {
+      "job": {
+        "id": "052",
+        "variant": "simplified",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "e90f6e5600b1f7ee4b2a4072fb58350fe4608ef3da2a0b6b36d731c4d82388eb",
+      "npz_sha256": "011005e536dbadc527ab38fd2a67f3f8ac81a0a7c4bf762cd2db07e251eff65f"
+    },
+    {
+      "job": {
+        "id": "076",
+        "variant": "simplified",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "f241c6dd01529705a09908ca2e198e769ae52c7a4727d9ee0128a997b0a9a615",
+      "npz_sha256": "260a52dd2a87cd609bb88964fda88467ff26cb4ca8451c0c0d711b50334864da"
+    },
+    {
+      "job": {
+        "id": "076",
+        "variant": "original",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "922cd539879016964ba4d953110358d389392478ef005a9db18dbca3a45c247d",
+      "npz_sha256": "be187608e0c826169ee6b461dcce67f5b8dd9307f8079dc2ff68bfc043ba99db"
+    },
+    {
+      "job": {
+        "id": "064",
+        "variant": "original",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "2e512097657ab291f5f16fb9002300ba99fd92e26ee8037f8085ff154229cde5",
+      "npz_sha256": "8c233965371c820914d44aaba2af754c649f9b29c4e303bd5e6af9b07d22d987"
+    },
+    {
+      "job": {
+        "id": "064",
+        "variant": "simplified",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "8b942159c6debc01aa2d3af1ee7df57614f430f2ac2bdb74f73fd38f3f62a9e8",
+      "npz_sha256": "239f02dee1f0dbc2fcdca4cebf6aa889c6e5afd848daebfd36c4b7f2edf1a760"
+    },
+    {
+      "job": {
+        "id": "048",
+        "variant": "simplified",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "f39deb72dff89e59b3a79445287af305d1a0cd1215ebb5b029aa01bbfca02628",
+      "npz_sha256": "7277bd86c08aa51a388a72ec955e166713f20bdc1b68f76908220f8e52bb766d"
+    },
+    {
+      "job": {
+        "id": "048",
+        "variant": "original",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "05243e9a67914ae16ea0931de16a3dcfca8fce499f81811f1ebff71f4d82420b",
+      "npz_sha256": "5d243df711e7f0d3b0efecf85673c33c2c757f2619bad201ab0d0056c84c85df"
+    },
+    {
+      "job": {
+        "id": "036",
+        "variant": "original",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "944fb0a3be7056da2b039e3e26fb684729537674024d9430fd7a36bf62eac66c",
+      "npz_sha256": "fc2a1e6d6faeaeff382f2d755fb392322abb18f73becc2219894a4866e911a6b"
+    },
+    {
+      "job": {
+        "id": "036",
+        "variant": "simplified",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "c12b370df0811194b8ceaa7192101269773c474cbd4689b582f5f01767ca64f5",
+      "npz_sha256": "3db45af2844f93f0fc908d0496844c475083a74d307ff2d041de4f91488924eb"
+    },
+    {
+      "job": {
+        "id": "069",
+        "variant": "simplified",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "8722406d97b8c28e72e3461961abe8a8fd015934e0d3ffaa2b1523a405b916e3",
+      "npz_sha256": "d2bba46ed6cf001c5ec10544e12db51179e861938130bf4779c7710a15b7e890"
+    },
+    {
+      "job": {
+        "id": "069",
+        "variant": "original",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "da189dc4da58889904a8cb2065cfbe2e1581d5fe79a058f4ba8754eb323eac23",
+      "npz_sha256": "64734ca051971f10016bc16fdebf00924fc42f12a5dcf628660944c50c4af81b"
+    },
+    {
+      "job": {
+        "id": "094",
+        "variant": "original",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "9c4cb0dd29a9bc09a8812230ec0dda2012f44e4730585b3e05f7c44ae3785aa6",
+      "npz_sha256": "22d3e2e8b83f6a520e0c55cd07e8a2640f964e18071dce807b30b0e6b64b6667"
+    },
+    {
+      "job": {
+        "id": "094",
+        "variant": "simplified",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "80451e6faaa515072faec1697ee4896e36a7e5471a046c3eeca52e04d0e4f0e6",
+      "npz_sha256": "48672d69fef826fc0f732a1487670aa200894a2c1cf689fceaba1f544b8f9edc"
+    },
+    {
+      "job": {
+        "id": "057",
+        "variant": "simplified",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "8036f542cb10081f8fb20bbf36f0efa0fdf13b6a7381461b5916a89473d06092",
+      "npz_sha256": "3aac7d1fda4163fe723d89d868719af0c34a4fdc73d5982e5d413051114cb35e"
+    },
+    {
+      "job": {
+        "id": "057",
+        "variant": "original",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "7cc84b8d6fc2c1e739955870002236e968197e3ef70c1df666296421010234f5",
+      "npz_sha256": "16ee7e76c7fa851e824e47091c6d0b59db734fb9c5ead3f72429a76411247889"
+    },
+    {
+      "job": {
+        "id": "014",
+        "variant": "original",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "b27f7a990c970ecade92479eb5ab3c6e1fcd1778459808114ee1d456765b9a9c",
+      "npz_sha256": "817a663f39a53a492d8305fc6e898205d3e49b8e8e853fec1b505e8cb4f4cffc"
+    },
+    {
+      "job": {
+        "id": "014",
+        "variant": "simplified",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "47322c90a79c81b1776515148e0c341ed4e6fdf25670f2dfdf9d94fa36f3d9d9",
+      "npz_sha256": "50b4f0f54ac44836c83c5d43805980c81d737aa8f7b45d5c7d875053b9a38339"
+    },
+    {
+      "job": {
+        "id": "042",
+        "variant": "simplified",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "8d90cd121d0e2321a875e2a034f9109ef7b2ae303bbd5da8dc1b870605b628ff",
+      "npz_sha256": "3ac2a42a82d9944e60589042cdd4df3154aba6ab4690838182c364eac610b877"
+    },
+    {
+      "job": {
+        "id": "042",
+        "variant": "original",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "50b0926c66bdd68ca52c7b058f449104aae7720d68be3afee7eae44f08439e52",
+      "npz_sha256": "1d5929885955da5bb33dda454d32432ec361cad0f50b2c09b002a1d3e79650f2"
+    },
+    {
+      "job": {
+        "id": "030",
+        "variant": "original",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "164dada2e36b313a5eeb53b3356cdcd978e4de8ead201f6949e7f2af01aed528",
+      "npz_sha256": "3d0eeb655128534861faad6339be07c1a8064493cb39175410d8b7402c6492c9"
+    },
+    {
+      "job": {
+        "id": "030",
+        "variant": "simplified",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "c417fd0ef89e8cdcb1597b9c1702c7834fd7ff8ceb5c387b20073d8e81077d1f",
+      "npz_sha256": "d75e57a5e7f8dc6d100915db6a544703454cf5d32252ec0a564f61818937f438"
+    },
+    {
+      "job": {
+        "id": "075",
+        "variant": "simplified",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "91af7b4cf174b5d7d29271aa0f0fa3e5327b94758ee6f2a5f4bb6440a73d8889",
+      "npz_sha256": "7935cbd50fc309cc339829887db68f0a38eb2edb129df21d43cf47e85538229a"
+    },
+    {
+      "job": {
+        "id": "075",
+        "variant": "original",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "6d025bd13ba47c55eaafd65c47628300f384b29faef0483e2c05c45bd482ec5e",
+      "npz_sha256": "38129c776ed77768d6b8026c7be0bb6daac880a00e7c4eaddf33409ba5c8ddda"
+    },
+    {
+      "job": {
+        "id": "083",
+        "variant": "original",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "730d1897bdfd459cc812b1582e6c8cbec434741c9485f1717743e8b4d90458ba",
+      "npz_sha256": "30df144fc966a40d768927fa1fe15238260361a83be8ef15ada1dcccb5a00802"
+    },
+    {
+      "job": {
+        "id": "083",
+        "variant": "simplified",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "ca01db61c8050429a78e995ea2e549acfec7e207d18280f1693ba4296f393f73",
+      "npz_sha256": "823aff82757d988766715d0931bd530fe88973b7baf644119923cc5565a3fb2f"
+    },
+    {
+      "job": {
+        "id": "059",
+        "variant": "simplified",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "1222bb166b76b7fb55a3e12ab082dc2d295d9e6be4aed38635b0e361a69f5606",
+      "npz_sha256": "61daec31026e25d3fc899d981e108d8b914258a1b6f6124dfa37728531c3e78e"
+    },
+    {
+      "job": {
+        "id": "059",
+        "variant": "original",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "ea13959873c932d564782186fad273afd647e9f31d7c94230422a77acb5f2028",
+      "npz_sha256": "287665c9f98e70e8fcc911462bb83457ebf760f7a3518b0348f7f7246f02b78f"
+    },
+    {
+      "job": {
+        "id": "031",
+        "variant": "original",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "64e2a48f100c7afc2a7e69bf7913d72bd8e4e6a7fc7950173863dd7f1d47ba6f",
+      "npz_sha256": "99262abfe2b75b4d7e26dc4d55f350309c0122f9f03e6d5fd30741562c170069"
+    },
+    {
+      "job": {
+        "id": "031",
+        "variant": "simplified",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "822fd659ddf4905a31e2c3d6f0ec104e48f9ac9b8402d3c96e054a312d4b9fbb",
+      "npz_sha256": "e9f4cbec99db0077f7b6d10563bb9e4a17ed7ddb913f51c088adb89cad6f3ebe"
+    },
+    {
+      "job": {
+        "id": "039",
+        "variant": "simplified",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "f61c8437d43e70e5bb19138035ad70e77ed30c04e5f9166f9f8bda04e9a01f24",
+      "npz_sha256": "1b1de1d461b5bf737ad303838dc4759a90f66edd8fc22a9ee273539b658b56a3"
+    },
+    {
+      "job": {
+        "id": "039",
+        "variant": "original",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "2bc8ca4cd828b2a25751421af8b1cb834278b81cde635ee8e6340128d97ecc47",
+      "npz_sha256": "fad0d41445672dca173e6360bdc32457ce97bc6a3235fba938487d31b1a9dd30"
+    },
+    {
+      "job": {
+        "id": "027",
+        "variant": "original",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "d0211f33dfea7bee691b8be857bc88d41f50d5d88acfde92baec534dedbf749e",
+      "npz_sha256": "74cea7258b129632a651e4f1235190a09280e2860faebe14ecad77aff6f68368"
+    },
+    {
+      "job": {
+        "id": "027",
+        "variant": "simplified",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "2dcf2835766009d439e8b47501f66458a161c6a5be0c66dbba148adbf37d0366",
+      "npz_sha256": "ba083089b042db69f5c610c142e40042066b45678032104d48bc90d477f28dd4"
+    },
+    {
+      "job": {
+        "id": "095",
+        "variant": "simplified",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "34b03bf824d753c8460cb03560ab4132040790f402ed1dd8dcb8ce7ef4f36868",
+      "npz_sha256": "73b1d92f841c3a3f0119e2eadcb461f2b3ca8d36193accad5b51ddc74344aa3a"
+    },
+    {
+      "job": {
+        "id": "095",
+        "variant": "original",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "90ca8c7762c37052616f6e4dc8c8934d7cf3b420db0d4d813f5715a425cfccb2",
+      "npz_sha256": "b9e0b38032794b5aeddcddf87b736561c1bbabc5f2329bb8024e50bff7f2bfe3"
+    },
+    {
+      "job": {
+        "id": "046",
+        "variant": "original",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "ae289f6964851add616b4db494bf4a42bbfbd6ebe26ff89fe7ddc959388ce734",
+      "npz_sha256": "ad100e690666f7efa753952b42f61f1b7597b1651507f3803d6f0cb88cbadf6d"
+    },
+    {
+      "job": {
+        "id": "046",
+        "variant": "simplified",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "9982ed227d5eb2e75d25686e1ca2d28d024009443254fcf83708fe6392346f92",
+      "npz_sha256": "08e987e39fb78e0ac2c7fab3c48474bdc991fe731a58a36953aaaa85148ea569"
+    },
+    {
+      "job": {
+        "id": "044",
+        "variant": "simplified",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "7d2076bde4c1ed9da1c70920b4ec4d1395f02c11cdb7b0c7a2e2d301229877dd",
+      "npz_sha256": "660f09c3ac7bdafaf2942e8dc4a0431d01714a099157adfb6da6cf089edb5278"
+    },
+    {
+      "job": {
+        "id": "044",
+        "variant": "original",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "74c80885d8a273ed950243c10c7cf4ea67bba1036c185a3ab4d41ab38b7545c6",
+      "npz_sha256": "ea2457f7d54a100c407d975432ec5425da57eaab300798e4ef1920b012b38999"
+    },
+    {
+      "job": {
+        "id": "028",
+        "variant": "original",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "868040cd20bdeb4ff3924666d0ff4f8f201161fbdbfab88ec5d9c813f6cab6a5",
+      "npz_sha256": "db97963819cb6d13ae361e61f5f17725c3ff9c3d5bb35dbcaec9425d34b463ee"
+    },
+    {
+      "job": {
+        "id": "028",
+        "variant": "simplified",
+        "level": "medium",
+        "repeat": 1
+      },
+      "msh_sha256": "f76a5e275f8b05fe666a798aef12e02bc4cce6287990724f6e1ada229deac46f",
+      "npz_sha256": "f3d65789a56b0e479e59a9b45054ef312687215a61e585ccd5db4b00db2bb6dc"
+    },
+    {
+      "job": {
+        "id": "029",
+        "variant": "simplified",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "1bcd123866b2a5d5676f3e924b38db03d6b8792b3ad2d6acf1e36c2c59347659",
+      "npz_sha256": "347bb263bac92514fe9472a4917c31c124aaaa73d49fbb1b86e3da8ae17cf9b9"
+    },
+    {
+      "job": {
+        "id": "029",
+        "variant": "original",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "9facb7a8c061fb073dc7b54c543b8e8bc9f162a27ae24250bd465a8b3787fa21",
+      "npz_sha256": "6804ca8ec73fdb1cc79c76b2174874784685dc6f59806f27b94143ea28c7a0a2"
+    },
+    {
+      "job": {
+        "id": "057",
+        "variant": "original",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "7a2d4c7199ad0a13002fa2c0c309673d8dac61dda3b0553be1b376c61ea89640",
+      "npz_sha256": "d91fabf1ec7a800ed5399dfb7330ce1c7efbc302099a554c23059298b9446b7f"
+    },
+    {
+      "job": {
+        "id": "057",
+        "variant": "simplified",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "3157c3d5e7a870914ba2f42766056437fa6e26be3ce1f346d74752561390ed49",
+      "npz_sha256": "83ccbd2831bb93a363c8641c1d50c852301a149dc0ab3e0b12420ddbf1f9fd3b"
+    },
+    {
+      "job": {
+        "id": "076",
+        "variant": "simplified",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "deaf8034e48fc945a56544637d728e5978c278c62ca4814406112ee6b70f7c45",
+      "npz_sha256": "58bd313a343e10eb9fe83fd4fe70d23618aaf14a50bb1e825b1eb2ca92cda04b"
+    },
+    {
+      "job": {
+        "id": "076",
+        "variant": "original",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "0800b43c9c85ae3a9d89312b43f0d9c7346c0fe398138d512bfa61b4768ff1ae",
+      "npz_sha256": "dd81f4a6cc5e743d81f23d075442208ff407d97464c9292e7bc88c1d6532fb8c"
+    },
+    {
+      "job": {
+        "id": "039",
+        "variant": "original",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "de11cfec2fa2316e947358a1d765eb24a0880bc14b640d842c3e6f770ae745d3",
+      "npz_sha256": "ae71d86ccdc314ef99c46c4b2f9c60ebcf5eda36ade8acca71f3f2c1dc5457d9"
+    },
+    {
+      "job": {
+        "id": "039",
+        "variant": "simplified",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "a091e5d8f7fcc24c2eacb1e993781c4207c934d5cd0083be619a66fbea6feeed",
+      "npz_sha256": "bd4e3da2fc6a5b50b5f83ce7c94876d1298e4e6dd3d8a6414c2ce2d5a64c08e0"
+    },
+    {
+      "job": {
+        "id": "052",
+        "variant": "simplified",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "0e1b8de3a48705ba9323468e728880721dedd063e43d8fee8cb096101bd5324b",
+      "npz_sha256": "053ce121266738aa5e90ac8910a4155cd69ef3f57ce6e2d5f754895409b780b4"
+    },
+    {
+      "job": {
+        "id": "052",
+        "variant": "original",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "dd2988498332a718156d4ec03aa399dcdf459bbc72c201fe2743e9ed33b66608",
+      "npz_sha256": "cefed3382e85139089a3efa37ea938fd9cfaf4ba37edfcc2b942b8d5e1100a5d"
+    },
+    {
+      "job": {
+        "id": "059",
+        "variant": "original",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "6030f065090b029b242c7e9397652bd6f9fd4086cbcc56f3750b9157b5e15ae2",
+      "npz_sha256": "f96ae3ca6a317adf244ac8a013084129bd5fc62e820778f65501b956f075e225"
+    },
+    {
+      "job": {
+        "id": "059",
+        "variant": "simplified",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "bbab23d1e5893e42f263be9abe79f3470e302cf0998f80887946900a644e899e",
+      "npz_sha256": "0b1b6905d300d49a88d8251f383ce8b22e433960068d050144371220cac242ba"
+    },
+    {
+      "job": {
+        "id": "027",
+        "variant": "simplified",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "595b5df9949c90becfaaad52dd03e0c4137b6e59a68f12c82294f846ca9a90d4",
+      "npz_sha256": "3a81cca817b92a0cf6fa24afffdaccd08ab04bf17533a95e988bb3fdcd6ab3c5"
+    },
+    {
+      "job": {
+        "id": "027",
+        "variant": "original",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "842d9839071cd821ce28ab6354d1f33bd90bc40fda4c178efc5a093da5c00f43",
+      "npz_sha256": "f239f97d83e0d212da612bd456912368cf0816efef5d4887b183a80c2c2da41e"
+    },
+    {
+      "job": {
+        "id": "095",
+        "variant": "original",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "a507fbdb487406c938cdf137cb90f8bad82db03941dce918158b5f894878ab8b",
+      "npz_sha256": "d47c33e364e64e41957e127118b04f834b0f4510ebf0f33eb7062802d0486d31"
+    },
+    {
+      "job": {
+        "id": "095",
+        "variant": "simplified",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "e8bc09650940b95d21fbce69985cd37db2c3af96a23c275fdd5b09a81208d33e",
+      "npz_sha256": "3e17201b433c9b3e82f3303f0b862902cccde54bf7bf690e3cbc7b7c6fcbbbf8"
+    },
+    {
+      "job": {
+        "id": "044",
+        "variant": "simplified",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "ab3b20c7f6dd34bf39c5236bed71db670217d1646809c534ee075d42ba350400",
+      "npz_sha256": "8102858d2a573d3abc707f9c5e2eaac675374dc4a42179e4353c775825957c36"
+    },
+    {
+      "job": {
+        "id": "044",
+        "variant": "original",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "5f27fb3755930c1b5e1d720a4ad60e5f6a741303014b956ae946b9d8b118ce97",
+      "npz_sha256": "118f3ba40466e686e531011d8ced0bbb249061ed9c544006d2684abdba202b8a"
+    },
+    {
+      "job": {
+        "id": "030",
+        "variant": "original",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "c0fbe8e0f5f0d3b419eee03227bdfa1dccceef0b063c90569328703f7d160963",
+      "npz_sha256": "3166fcdae54cdae64c87149e88643c1e0863d29acbfd373a408ca0201933f35f"
+    },
+    {
+      "job": {
+        "id": "030",
+        "variant": "simplified",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "943b9ac71960399e7356ba73de35e23a4abb802198288d15fb1bc3d48af3ec63",
+      "npz_sha256": "f0b249dd8671a7edf1de233b6354d1f1fdc342ebe7b81a3ce0e0c67e4a39680b"
+    },
+    {
+      "job": {
+        "id": "069",
+        "variant": "simplified",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "9c8c7c25490cde20354f6d0e7569e8b9ef7214a25abcf93138daf686ba83a3cf",
+      "npz_sha256": "5371d7980a99ff04c93b1e7bdb8c464f8656a9b26c602b00c0ba9ba03ec172db"
+    },
+    {
+      "job": {
+        "id": "069",
+        "variant": "original",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "dcf448f25998b2c0c2d225694417ec64196505fde6defbc976ce2955577a32c3",
+      "npz_sha256": "0c18589bc3a18a33411dabddd9339103247eaf1d51dbb5b6f7f7de1a73f62cce"
+    },
+    {
+      "job": {
+        "id": "083",
+        "variant": "original",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "b78913a76cb16aa0b9ce44e3313b9da81a5c005826448264ee7085247e64cf5b",
+      "npz_sha256": "a83c087e7e95c5fa6c8e32b91d99b314afe5f4cc10204173d659466174e6bd0e"
+    },
+    {
+      "job": {
+        "id": "083",
+        "variant": "simplified",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "a2c8b875a598e48f49bd1a85155f47f36809fb30ac380bd5d7bfeb3f145193b6",
+      "npz_sha256": "7199d8340fc91f1e2359e2842ce6682742e0a0a4927172390f018b434246da5b"
+    },
+    {
+      "job": {
+        "id": "042",
+        "variant": "simplified",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "ade876befd35951b6c50821f5fe660f61e91aa871093bd63a8fb33ef2540d958",
+      "npz_sha256": "d1b5dce75f83883304a6809d13da505a0de7a8c1669f2a10f6fbd2385acc3b2a"
+    },
+    {
+      "job": {
+        "id": "042",
+        "variant": "original",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "6808e0badbb936ada7e88d92fb9367b6ee6cce442aac8a03fb4733c4c86a979a",
+      "npz_sha256": "1ff20260c20f7c1078cc16239cfc63bfe3d775f0fea8598da103b3cc7d91ca69"
+    },
+    {
+      "job": {
+        "id": "014",
+        "variant": "original",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "54577709d0ffda765dea3185222ff492b4dbe03b6f8b1f603b6e694ec8c8de58",
+      "npz_sha256": "bf99ef497c22d2838be8bb3504df95282ac1ecdfab7ae7b6fc461d31b99c775e"
+    },
+    {
+      "job": {
+        "id": "014",
+        "variant": "simplified",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "770bcd6841b0dd1c289c43d2c60314f3b3e2e0fac56adfbd1e56964158f2abe9",
+      "npz_sha256": "32c7e9f4607055f4c41a195ad34d9da06d2cc4468cd393a91f8aef3dc2185744"
+    },
+    {
+      "job": {
+        "id": "064",
+        "variant": "simplified",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "ce1ef6a8af8155dc5e4cd756a53b29ba73407244f9bd0f9b1fb39677a58fd13b",
+      "npz_sha256": "3f8b8cf2035ec2a0d5c6c96b7373408304d56ca6f25d77c449fb6c2b5d3b321b"
+    },
+    {
+      "job": {
+        "id": "064",
+        "variant": "original",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "dfc774e9d7cb9871af510b8f54bf57846f39f5cb00e88de27840fc1160060376",
+      "npz_sha256": "3dd0c6641db81d490500d0ede72f9d3b171345980cc7dc2706779df46b62ae6f"
+    },
+    {
+      "job": {
+        "id": "028",
+        "variant": "original",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "2a88ed5b44e960ece0b9714bb93ba72db87ba3cefacb01cc2a4c2c6ba0c6b9de",
+      "npz_sha256": "3e0016e14ca2f450d854a7b4be423e02945c7116989b94c15b9c331486a83262"
+    },
+    {
+      "job": {
+        "id": "028",
+        "variant": "simplified",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "35e19a81b329b312704b9d0ea0f02bd7e4ace50ea555e34b1b84608ea625dc3e",
+      "npz_sha256": "19aca2112e0f2a3c2aacb6b7225050df4112ced5dccfe84e4dac92ca419e41a8"
+    },
+    {
+      "job": {
+        "id": "048",
+        "variant": "simplified",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "4e12ff6b7902e3a28b47bde103ff60afd6af2664da4595eaab0e1373920d1505",
+      "npz_sha256": "8ba1240def1b3ad66fe9e0f582438e39c1667f88b575e55e74aef6d7db1ca1ad"
+    },
+    {
+      "job": {
+        "id": "048",
+        "variant": "original",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "2a6304b5ef3d18324d9f0908eb3d9d4f5601a6c24b6891e058eff3add9cb17a5",
+      "npz_sha256": "4526f1cc067c4c9fc5aac9010f639e30c9ac5bbcd7ccd0ddfa5aa2c544be337c"
+    },
+    {
+      "job": {
+        "id": "031",
+        "variant": "original",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "df7757e35e3013c50d87754bca4c67e4b89bb0df7adca1e9a5fc052a986eabed",
+      "npz_sha256": "547b8ffbc05cad2c019ed7ac09228de747a6d0f29e877aba1981cd027ab07911"
+    },
+    {
+      "job": {
+        "id": "031",
+        "variant": "simplified",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "f9dc7a46a2249cfd3b55593b6e63b7e446f3fdef47cfaf0c3ec9e808c7f2f346",
+      "npz_sha256": "606fa5744748b5d4a15a7cf640443e6debcbfb0ad28ff366a6888500ac855775"
+    },
+    {
+      "job": {
+        "id": "046",
+        "variant": "simplified",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "2d1b4b0a692a10d12621554bf28ecb529387108e0fb2ce75be412b0254b7bd36",
+      "npz_sha256": "d89dedf2a140f868349ddc273025ac06cb2125650d72ce763c788d5e20c53768"
+    },
+    {
+      "job": {
+        "id": "046",
+        "variant": "original",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "d89ae285eca30833fd118776ae340a57a1af382335f24364326ab8ef5d227cff",
+      "npz_sha256": "83ef567b79aca1f4c091c42ca050c53b4e43ce6dee4a8169181e9642fe43f724"
+    },
+    {
+      "job": {
+        "id": "075",
+        "variant": "original",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "0b0c6664f3fc7a63af7e7accd9df760f1f728875b137957d9e323fd96617c8cd",
+      "npz_sha256": "9adb583beab4fd81ec6ff9382f5b77f84ae6713f20587ec89346fd30bf04020b"
+    },
+    {
+      "job": {
+        "id": "075",
+        "variant": "simplified",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "8c20ab5955e68113916bc99b391c93ef0501181f495b8612c31d5f7ffdb315b9",
+      "npz_sha256": "451da34071298580c91ac8e52412e0d55d397ee65543b8b55ace7bf35aad651f"
+    },
+    {
+      "job": {
+        "id": "036",
+        "variant": "simplified",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "0e19898a48fd09d5b2c8e8db74c4f449b5e260a5aaa76dffb61b61c8838d581a",
+      "npz_sha256": "0016aaae06fbdf911e0af5d373df4435b5509c14442b0895c57d1c454cd81adf"
+    },
+    {
+      "job": {
+        "id": "036",
+        "variant": "original",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "77d52c553617ee9965de3d202e8c589970793be842befc0d74b705f36b6d876c",
+      "npz_sha256": "370c60d1bc97dc4be58ef31052fe5c937eb11fbf60f77a6d25a197ef02ec03b0"
+    },
+    {
+      "job": {
+        "id": "094",
+        "variant": "original",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "c6ef4ee64f25288952d2e5207572fbd2a391df5b0006bfd54cc20764438a97b2",
+      "npz_sha256": "932799d6684a677d21b1e46905fe1fd6bd6746f2fd2f70270d2dcac52b9489ee"
+    },
+    {
+      "job": {
+        "id": "094",
+        "variant": "simplified",
+        "level": "fine",
+        "repeat": 1
+      },
+      "msh_sha256": "8abe87548c7aea7ebdb834bb700f24e7f3192008a4162752cbfffaee79d4a8b0",
+      "npz_sha256": "b39e3c91a9f74269015bfb18cf23728240b22f80c9b644c74e94988f41732f21"
+    }
+  ],
+  "levels": {
+    "medium": {
+      "complete_pairs": 22,
+      "airframe_groups": 21,
+      "complete_ids": [
+        "014",
+        "027",
+        "028",
+        "029",
+        "030",
+        "031",
+        "036",
+        "039",
+        "042",
+        "044",
+        "046",
+        "048",
+        "052",
+        "057",
+        "059",
+        "064",
+        "069",
+        "075",
+        "076",
+        "083",
+        "094",
+        "095"
+      ],
+      "quantities": {
+        "cad_faces": {
+          "original": {
+            "n": 22,
+            "mean": 380.54545454545456,
+            "median": 290.5,
+            "minimum": 124.0,
+            "maximum": 1244.0,
+            "sample_sd": 292.73451767001757
+          },
+          "simplified": {
+            "n": 22,
+            "mean": 305.27272727272725,
+            "median": 177.0,
+            "minimum": 64.0,
+            "maximum": 1222.0,
+            "sample_sd": 298.35312759310693
+          },
+          "reduction_percent": {
+            "n": 22,
+            "mean": 27.124543429046557,
+            "median": 26.704814149248087,
+            "minimum": 1.7684887459807075,
+            "maximum": 62.7027027027027,
+            "sample_sd": 15.332115463828936
+          },
+          "paired_change": {
+            "n": 22,
+            "mean": -75.27272727272727,
+            "median": -61.0,
+            "minimum": -232.0,
+            "maximum": -22.0,
+            "sample_sd": 44.80027829227108
+          },
+          "signed_rank": {
+            "n_nonzero": 22,
+            "positive_rank_sum": 0.0,
+            "p_two_sided": 4.76837158203125e-07
+          },
+          "group_count": 21,
+          "group_mean_differences": {
+            "airframe_014": -58.0,
+            "airframe_027": -72.0,
+            "airframe_029": -130.0,
+            "airframe_030": -116.0,
+            "airframe_031": -60.0,
+            "airframe_036": -68.0,
+            "airframe_039": -88.0,
+            "airframe_042": -52.0,
+            "airframe_044": -62.0,
+            "airframe_046": -132.0,
+            "airframe_048": -52.0,
+            "airframe_052": -52.0,
+            "airframe_057": -52.0,
+            "airframe_059": -58.0,
+            "airframe_064": -62.0,
+            "airframe_069": -58.0,
+            "airframe_075": -52.0,
+            "airframe_076": -22.0,
+            "airframe_083": -26.0,
+            "airframe_094": -232.0,
+            "airframe_095": -80.0
+          },
+          "group_signed_rank": {
+            "n_nonzero": 21,
+            "positive_rank_sum": 0.0,
+            "p_two_sided": 9.5367431640625e-07
+          }
+        },
+        "triangle_count": {
+          "original": {
+            "n": 22,
+            "mean": 112238.0,
+            "median": 88687.5,
+            "minimum": 36710.0,
+            "maximum": 399400.0,
+            "sample_sd": 78020.69660398725
+          },
+          "simplified": {
+            "n": 22,
+            "mean": 109109.81818181818,
+            "median": 84948.5,
+            "minimum": 30694.0,
+            "maximum": 398960.0,
+            "sample_sd": 78361.8362777603
+          },
+          "reduction_percent": {
+            "n": 22,
+            "mean": 3.5669363069107134,
+            "median": 1.8219613693399455,
+            "minimum": 0.11016524787180772,
+            "maximum": 16.387905202941976,
+            "sample_sd": 3.8064628721603904
+          },
+          "paired_change": {
+            "n": 22,
+            "mean": -3128.181818181818,
+            "median": -2175.0,
+            "minimum": -9076.0,
+            "maximum": -440.0,
+            "sample_sd": 2785.437498958837
+          },
+          "signed_rank": {
+            "n_nonzero": 22,
+            "positive_rank_sum": 0.0,
+            "p_two_sided": 4.76837158203125e-07
+          },
+          "group_count": 21,
+          "group_mean_differences": {
+            "airframe_014": -858.0,
+            "airframe_027": -3453.0,
+            "airframe_029": -8960.0,
+            "airframe_030": -7128.0,
+            "airframe_031": -1368.0,
+            "airframe_036": -3570.0,
+            "airframe_039": -4216.0,
+            "airframe_042": -750.0,
+            "airframe_044": -4566.0,
+            "airframe_046": -9076.0,
+            "airframe_048": -788.0,
+            "airframe_052": -586.0,
+            "airframe_057": -690.0,
+            "airframe_059": -886.0,
+            "airframe_064": -5662.0,
+            "airframe_069": -874.0,
+            "airframe_075": -998.0,
+            "airframe_076": -440.0,
+            "airframe_083": -928.0,
+            "airframe_094": -6016.0,
+            "airframe_095": -3554.0
+          },
+          "group_signed_rank": {
+            "n_nonzero": 21,
+            "positive_rank_sum": 0.0,
+            "p_two_sided": 9.5367431640625e-07
+          }
+        },
+        "nodes": {
+          "original": {
+            "n": 22,
+            "mean": 56284.36363636364,
+            "median": 45304.5,
+            "minimum": 18385.0,
+            "maximum": 199738.0,
+            "sample_sd": 39025.951321244414
+          },
+          "simplified": {
+            "n": 22,
+            "mean": 54720.27272727273,
+            "median": 43435.0,
+            "minimum": 15377.0,
+            "maximum": 199518.0,
+            "sample_sd": 39195.68816322459
+          },
+          "reduction_percent": {
+            "n": 22,
+            "mean": 3.5546976961232577,
+            "median": 1.8128800471097128,
+            "minimum": 0.11014428901861438,
+            "maximum": 16.361163992385098,
+            "sample_sd": 3.800052738133614
+          },
+          "paired_change": {
+            "n": 22,
+            "mean": -1564.090909090909,
+            "median": -1087.5,
+            "minimum": -4538.0,
+            "maximum": -220.0,
+            "sample_sd": 1392.7187494794184
+          },
+          "signed_rank": {
+            "n_nonzero": 22,
+            "positive_rank_sum": 0.0,
+            "p_two_sided": 4.76837158203125e-07
+          },
+          "group_count": 21,
+          "group_mean_differences": {
+            "airframe_014": -429.0,
+            "airframe_027": -1726.5,
+            "airframe_029": -4480.0,
+            "airframe_030": -3564.0,
+            "airframe_031": -684.0,
+            "airframe_036": -1785.0,
+            "airframe_039": -2108.0,
+            "airframe_042": -375.0,
+            "airframe_044": -2283.0,
+            "airframe_046": -4538.0,
+            "airframe_048": -394.0,
+            "airframe_052": -293.0,
+            "airframe_057": -345.0,
+            "airframe_059": -443.0,
+            "airframe_064": -2831.0,
+            "airframe_069": -437.0,
+            "airframe_075": -499.0,
+            "airframe_076": -220.0,
+            "airframe_083": -464.0,
+            "airframe_094": -3008.0,
+            "airframe_095": -1777.0
+          },
+          "group_signed_rank": {
+            "n_nonzero": 21,
+            "positive_rank_sum": 0.0,
+            "p_two_sided": 9.5367431640625e-07
+          }
+        },
+        "angle_p05": {
+          "original": {
+            "n": 22,
+            "mean": 17.19685701696589,
+            "median": 17.8788307655997,
+            "minimum": 3.9690189584050457,
+            "maximum": 32.237644794668036,
+            "sample_sd": 8.551479677690615
+          },
+          "simplified": {
+            "n": 22,
+            "mean": 19.884064330565717,
+            "median": 21.94053368658696,
+            "minimum": 3.9102712633616554,
+            "maximum": 32.80445780318753,
+            "sample_sd": 8.7354980708264
+          },
+          "reduction_percent": {
+            "n": 22,
+            "mean": -20.312690944704006,
+            "median": -2.8395462367276183,
+            "minimum": -125.28764652556649,
+            "maximum": 1.480156574182707,
+            "sample_sd": 31.439128857507892
+          },
+          "paired_change": {
+            "n": 22,
+            "mean": 2.6872073135998282,
+            "median": 0.5508587538703296,
+            "minimum": -0.05874769504339028,
+            "maximum": 14.92646023406645,
+            "sample_sd": 4.097337426811987
+          },
+          "signed_rank": {
+            "n_nonzero": 22,
+            "positive_rank_sum": 251.0,
+            "p_two_sided": 1.430511474609375e-06
+          },
+          "group_count": 21,
+          "group_mean_differences": {
+            "airframe_014": 0.566813008519496,
+            "airframe_027": 0.19915347943705353,
+            "airframe_029": 2.5058334380774854,
+            "airframe_030": 4.851124058341522,
+            "airframe_031": 1.0075741350039848,
+            "airframe_036": 5.652646706562404,
+            "airframe_039": 8.290749659615038,
+            "airframe_042": 0.7994403431311845,
+            "airframe_044": 0.7797317656738194,
+            "airframe_046": 14.92646023406645,
+            "airframe_048": 0.4019398982653293,
+            "airframe_052": 0.24656285277452739,
+            "airframe_057": 0.5349044992211631,
+            "airframe_059": 0.3148486142060136,
+            "airframe_064": 8.699352384845984,
+            "airframe_069": 0.06530111683965245,
+            "airframe_075": 0.12516477662310876,
+            "airframe_076": 0.06688377731996731,
+            "airframe_083": 0.04901797665461416,
+            "airframe_094": 8.894652389623769,
+            "airframe_095": -0.05874769504339028
+          },
+          "group_signed_rank": {
+            "n_nonzero": 21,
+            "positive_rank_sum": 229.0,
+            "p_two_sided": 2.86102294921875e-06
+          }
+        },
+        "median_mesh_seconds": {
+          "original": {
+            "n": 22,
+            "mean": 20.305760709087323,
+            "median": 12.294657200051006,
+            "minimum": 5.379290099954233,
+            "maximum": 68.94029469997622,
+            "sample_sd": 17.76905784758842
+          },
+          "simplified": {
+            "n": 22,
+            "mean": 19.38024334089873,
+            "median": 11.20117284997832,
+            "minimum": 4.660444000037387,
+            "maximum": 68.64734320004936,
+            "sample_sd": 17.931446133466423
+          },
+          "reduction_percent": {
+            "n": 22,
+            "mean": 7.404318257887004,
+            "median": 5.181796162075626,
+            "minimum": -0.3461570241133153,
+            "maximum": 44.57447060222603,
+            "sample_sd": 9.627535177563235
+          },
+          "paired_change": {
+            "n": 22,
+            "mean": -0.9255173681885935,
+            "median": -0.6562285500112921,
+            "minimum": -3.7480349999386817,
+            "maximum": 0.02323769999202341,
+            "sample_sd": 0.9096010757577321
+          },
+          "signed_rank": {
+            "n_nonzero": 22,
+            "positive_rank_sum": 3.0,
+            "p_two_sided": 2.384185791015625e-06
+          },
+          "group_count": 21,
+          "group_mean_differences": {
+            "airframe_014": -0.3863460001302883,
+            "airframe_027": -0.9137051999568939,
+            "airframe_029": -1.4843950999202207,
+            "airframe_030": -1.8939766000257805,
+            "airframe_031": -0.3487168999854475,
+            "airframe_036": -1.019686600076966,
+            "airframe_039": -1.320129800005816,
+            "airframe_042": -0.2957797000417486,
+            "airframe_044": -1.0910030000377446,
+            "airframe_046": -1.6755672000581399,
+            "airframe_048": -0.23687540006358176,
+            "airframe_052": -0.3253534999676049,
+            "airframe_057": 0.0177110000513494,
+            "airframe_059": 0.02323769999202341,
+            "airframe_064": -1.0959657001076266,
+            "airframe_069": -0.29295149992685765,
+            "airframe_075": -0.05559080000966787,
+            "airframe_076": -0.5515466000651941,
+            "airframe_083": -0.38159599993377924,
+            "airframe_094": -3.7480349999386817,
+            "airframe_095": -2.371404999983497
+          },
+          "group_signed_rank": {
+            "n_nonzero": 21,
+            "positive_rank_sum": 3.0,
+            "p_two_sided": 4.76837158203125e-06
+          }
+        }
+      }
+    },
+    "fine": {
+      "complete_pairs": 22,
+      "airframe_groups": 21,
+      "complete_ids": [
+        "014",
+        "027",
+        "028",
+        "029",
+        "030",
+        "031",
+        "036",
+        "039",
+        "042",
+        "044",
+        "046",
+        "048",
+        "052",
+        "057",
+        "059",
+        "064",
+        "069",
+        "075",
+        "076",
+        "083",
+        "094",
+        "095"
+      ],
+      "quantities": {
+        "cad_faces": {
+          "original": {
+            "n": 22,
+            "mean": 380.54545454545456,
+            "median": 290.5,
+            "minimum": 124.0,
+            "maximum": 1244.0,
+            "sample_sd": 292.73451767001757
+          },
+          "simplified": {
+            "n": 22,
+            "mean": 305.27272727272725,
+            "median": 177.0,
+            "minimum": 64.0,
+            "maximum": 1222.0,
+            "sample_sd": 298.35312759310693
+          },
+          "reduction_percent": {
+            "n": 22,
+            "mean": 27.124543429046557,
+            "median": 26.704814149248087,
+            "minimum": 1.7684887459807075,
+            "maximum": 62.7027027027027,
+            "sample_sd": 15.332115463828936
+          },
+          "paired_change": {
+            "n": 22,
+            "mean": -75.27272727272727,
+            "median": -61.0,
+            "minimum": -232.0,
+            "maximum": -22.0,
+            "sample_sd": 44.80027829227108
+          },
+          "signed_rank": {
+            "n_nonzero": 22,
+            "positive_rank_sum": 0.0,
+            "p_two_sided": 4.76837158203125e-07
+          },
+          "group_count": 21,
+          "group_mean_differences": {
+            "airframe_014": -58.0,
+            "airframe_027": -72.0,
+            "airframe_029": -130.0,
+            "airframe_030": -116.0,
+            "airframe_031": -60.0,
+            "airframe_036": -68.0,
+            "airframe_039": -88.0,
+            "airframe_042": -52.0,
+            "airframe_044": -62.0,
+            "airframe_046": -132.0,
+            "airframe_048": -52.0,
+            "airframe_052": -52.0,
+            "airframe_057": -52.0,
+            "airframe_059": -58.0,
+            "airframe_064": -62.0,
+            "airframe_069": -58.0,
+            "airframe_075": -52.0,
+            "airframe_076": -22.0,
+            "airframe_083": -26.0,
+            "airframe_094": -232.0,
+            "airframe_095": -80.0
+          },
+          "group_signed_rank": {
+            "n_nonzero": 21,
+            "positive_rank_sum": 0.0,
+            "p_two_sided": 9.5367431640625e-07
+          }
+        },
+        "triangle_count": {
+          "original": {
+            "n": 22,
+            "mean": 138928.5,
+            "median": 109238.0,
+            "minimum": 39220.0,
+            "maximum": 468436.0,
+            "sample_sd": 94634.00177412828
+          },
+          "simplified": {
+            "n": 22,
+            "mean": 135785.5,
+            "median": 105733.0,
+            "minimum": 33374.0,
+            "maximum": 468202.0,
+            "sample_sd": 95001.71010378106
+          },
+          "reduction_percent": {
+            "n": 22,
+            "mean": 3.0503849051789986,
+            "median": 2.0512779960199308,
+            "minimum": 0.04995346215918503,
+            "maximum": 14.90566037735849,
+            "sample_sd": 3.346212290788819
+          },
+          "paired_change": {
+            "n": 22,
+            "mean": -3143.0,
+            "median": -2338.0,
+            "minimum": -8892.0,
+            "maximum": -218.0,
+            "sample_sd": 2679.4651029814213
+          },
+          "signed_rank": {
+            "n_nonzero": 22,
+            "positive_rank_sum": 0.0,
+            "p_two_sided": 4.76837158203125e-07
+          },
+          "group_count": 21,
+          "group_mean_differences": {
+            "airframe_014": -1928.0,
+            "airframe_027": -3307.0,
+            "airframe_029": -8892.0,
+            "airframe_030": -7190.0,
+            "airframe_031": -1472.0,
+            "airframe_036": -2748.0,
+            "airframe_039": -3822.0,
+            "airframe_042": -848.0,
+            "airframe_044": -4514.0,
+            "airframe_046": -8848.0,
+            "airframe_048": -1020.0,
+            "airframe_052": -218.0,
+            "airframe_057": -740.0,
+            "airframe_059": -1060.0,
+            "airframe_064": -5766.0,
+            "airframe_069": -1302.0,
+            "airframe_075": -1468.0,
+            "airframe_076": -234.0,
+            "airframe_083": -1030.0,
+            "airframe_094": -5846.0,
+            "airframe_095": -3586.0
+          },
+          "group_signed_rank": {
+            "n_nonzero": 21,
+            "positive_rank_sum": 0.0,
+            "p_two_sided": 9.5367431640625e-07
+          }
+        },
+        "nodes": {
+          "original": {
+            "n": 22,
+            "mean": 69640.04545454546,
+            "median": 55542.0,
+            "minimum": 19640.0,
+            "maximum": 234256.0,
+            "sample_sd": 47329.05892283983
+          },
+          "simplified": {
+            "n": 22,
+            "mean": 68068.54545454546,
+            "median": 53730.5,
+            "minimum": 16717.0,
+            "maximum": 234139.0,
+            "sample_sd": 47512.559961227766
+          },
+          "reduction_percent": {
+            "n": 22,
+            "mean": 3.041192414058459,
+            "median": 2.0493123600598677,
+            "minimum": 0.04994535892357079,
+            "maximum": 14.882892057026476,
+            "sample_sd": 3.341115991555382
+          },
+          "paired_change": {
+            "n": 22,
+            "mean": -1571.5,
+            "median": -1169.0,
+            "minimum": -4446.0,
+            "maximum": -109.0,
+            "sample_sd": 1339.7325514907106
+          },
+          "signed_rank": {
+            "n_nonzero": 22,
+            "positive_rank_sum": 0.0,
+            "p_two_sided": 4.76837158203125e-07
+          },
+          "group_count": 21,
+          "group_mean_differences": {
+            "airframe_014": -964.0,
+            "airframe_027": -1653.5,
+            "airframe_029": -4446.0,
+            "airframe_030": -3595.0,
+            "airframe_031": -736.0,
+            "airframe_036": -1374.0,
+            "airframe_039": -1911.0,
+            "airframe_042": -424.0,
+            "airframe_044": -2257.0,
+            "airframe_046": -4424.0,
+            "airframe_048": -510.0,
+            "airframe_052": -109.0,
+            "airframe_057": -370.0,
+            "airframe_059": -530.0,
+            "airframe_064": -2883.0,
+            "airframe_069": -651.0,
+            "airframe_075": -734.0,
+            "airframe_076": -117.0,
+            "airframe_083": -515.0,
+            "airframe_094": -2923.0,
+            "airframe_095": -1793.0
+          },
+          "group_signed_rank": {
+            "n_nonzero": 21,
+            "positive_rank_sum": 0.0,
+            "p_two_sided": 9.5367431640625e-07
+          }
+        },
+        "angle_p05": {
+          "original": {
+            "n": 22,
+            "mean": 17.444434802854882,
+            "median": 16.531916368974077,
+            "minimum": 4.66383347918409,
+            "maximum": 32.80326511310842,
+            "sample_sd": 9.177661979194882
+          },
+          "simplified": {
+            "n": 22,
+            "mean": 19.820392185049275,
+            "median": 22.076258370986697,
+            "minimum": 4.428106819361323,
+            "maximum": 33.51191731586803,
+            "sample_sd": 9.25197728099058
+          },
+          "reduction_percent": {
+            "n": 22,
+            "mean": -17.943948975057996,
+            "median": -1.991890995441667,
+            "minimum": -91.63761261336782,
+            "maximum": 5.054354124667541,
+            "sample_sd": 27.290304905311842
+          },
+          "paired_change": {
+            "n": 22,
+            "mean": 2.3759573821943993,
+            "median": 0.5409679239464849,
+            "minimum": -0.23572665982276675,
+            "maximum": 12.840099750485155,
+            "sample_sd": 3.606592828680065
+          },
+          "signed_rank": {
+            "n_nonzero": 22,
+            "positive_rank_sum": 243.0,
+            "p_two_sided": 2.0503997802734375e-05
+          },
+          "group_count": 21,
+          "group_mean_differences": {
+            "airframe_014": 0.708652202759616,
+            "airframe_027": -0.1058234847380648,
+            "airframe_029": 2.279229885140035,
+            "airframe_030": 3.520914530096138,
+            "airframe_031": 1.0304941670885377,
+            "airframe_036": 5.501174026790199,
+            "airframe_039": 9.447929704311822,
+            "airframe_042": 0.5169158857660925,
+            "airframe_044": 2.114360356918742,
+            "airframe_046": 12.840099750485155,
+            "airframe_048": 0.2639868534302998,
+            "airframe_052": 0.41598988105150525,
+            "airframe_057": 0.5650199621268772,
+            "airframe_059": 0.3470458813301569,
+            "airframe_064": 3.760702172215126,
+            "airframe_069": 0.036358922851764675,
+            "airframe_075": 0.3373322094595963,
+            "airframe_076": -0.004112404212834875,
+            "airframe_083": 0.2580486066226193,
+            "airframe_094": 8.60214120562452,
+            "airframe_095": -0.059574422103048974
+          },
+          "group_signed_rank": {
+            "n_nonzero": 21,
+            "positive_rank_sum": 223.0,
+            "p_two_sided": 2.384185791015625e-05
+          }
+        },
+        "median_mesh_seconds": {
+          "original": {
+            "n": 22,
+            "mean": 25.267402886365414,
+            "median": 14.212391900015064,
+            "minimum": 5.905653499998152,
+            "maximum": 81.40475329989567,
+            "sample_sd": 22.639397371454354
+          },
+          "simplified": {
+            "n": 22,
+            "mean": 24.299576250021346,
+            "median": 13.550342400092632,
+            "minimum": 4.828968700021505,
+            "maximum": 81.09436330001336,
+            "sample_sd": 22.82567105597032
+          },
+          "reduction_percent": {
+            "n": 22,
+            "mean": 7.151793169574651,
+            "median": 4.459443314504082,
+            "minimum": 0.02013330413680973,
+            "maximum": 36.10078452282271,
+            "sample_sd": 8.262933864196782
+          },
+          "paired_change": {
+            "n": 22,
+            "mean": -0.9678266363440674,
+            "median": -0.8772119499044493,
+            "minimum": -2.7875256999395788,
+            "maximum": -0.002378599951043725,
+            "sample_sd": 0.7913613081982774
+          },
+          "signed_rank": {
+            "n_nonzero": 22,
+            "positive_rank_sum": 0.0,
+            "p_two_sided": 4.76837158203125e-07
+          },
+          "group_count": 21,
+          "group_mean_differences": {
+            "airframe_014": -0.8940977000165731,
+            "airframe_027": -1.1124316499917768,
+            "airframe_029": -1.1453488999977708,
+            "airframe_030": -2.148248599958606,
+            "airframe_031": -0.43009069992695004,
+            "airframe_036": -0.1958414000691846,
+            "airframe_039": -1.2200026999926195,
+            "airframe_042": -0.2743227999890223,
+            "airframe_044": -0.8604155998909846,
+            "airframe_046": -1.7334015999222174,
+            "airframe_048": -0.3178827000083402,
+            "airframe_052": -0.39859390002675354,
+            "airframe_057": -0.002378599951043725,
+            "airframe_059": -0.23750819987617433,
+            "airframe_064": -1.1102981000440195,
+            "airframe_069": -0.3103899998823181,
+            "airframe_075": -0.8269382000435144,
+            "airframe_076": -0.3094122000038624,
+            "airframe_083": -1.1364295000676066,
+            "airframe_094": -2.7281955999787897,
+            "airframe_095": -2.7875256999395788
+          },
+          "group_signed_rank": {
+            "n_nonzero": 21,
+            "positive_rank_sum": 0.0,
+            "p_two_sided": 9.5367431640625e-07
+          }
+        }
+      }
+    }
+  },
+  "per_case": [
+    {
+      "id": "014",
+      "level": "medium",
+      "group": "airframe_014",
+      "original": {
+        "cad_faces": 124,
+        "triangle_count": 57358,
+        "nodes": 28691,
+        "angle_p05": 32.237644794668036,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          5.8861730000935495,
+          5.885891699930653,
+          5.913469100021757
+        ],
+        "median_mesh_seconds": 5.8861730000935495,
+        "repeated_triangle_counts": [
+          57358,
+          57358,
+          57358
+        ]
+      },
+      "simplified": {
+        "cad_faces": 66,
+        "triangle_count": 56500,
+        "nodes": 28262,
+        "angle_p05": 32.80445780318753,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          5.617571400012821,
+          5.499826999963261,
+          5.467232899973169
+        ],
+        "median_mesh_seconds": 5.499826999963261,
+        "repeated_triangle_counts": [
+          56500,
+          56500,
+          56500
+        ]
+      }
+    },
+    {
+      "id": "027",
+      "level": "medium",
+      "group": "airframe_027",
+      "original": {
+        "cad_faces": 752,
+        "triangle_count": 82352,
+        "nodes": 41488,
+        "angle_p05": 9.585306728146945,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 392,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          11.76340179995168,
+          11.857387399999425,
+          11.936648999922909
+        ],
+        "median_mesh_seconds": 11.857387399999425,
+        "repeated_triangle_counts": [
+          82352,
+          82352,
+          82352
+        ]
+      },
+      "simplified": {
+        "cad_faces": 680,
+        "triangle_count": 78428,
+        "nodes": 39526,
+        "angle_p05": 9.885434439664456,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 392,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          11.096476900042035,
+          11.047059100004844,
+          11.129270100034773
+        ],
+        "median_mesh_seconds": 11.096476900042035,
+        "repeated_triangle_counts": [
+          78428,
+          78428,
+          78428
+        ]
+      }
+    },
+    {
+      "id": "028",
+      "level": "medium",
+      "group": "airframe_027",
+      "original": {
+        "cad_faces": 192,
+        "triangle_count": 80496,
+        "nodes": 40382,
+        "angle_p05": 5.398228852621555,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 220,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          10.376906800083816,
+          10.502702399971895,
+          10.532736499910243
+        ],
+        "median_mesh_seconds": 10.502702399971895,
+        "repeated_triangle_counts": [
+          80496,
+          80496,
+          80496
+        ]
+      },
+      "simplified": {
+        "cad_faces": 120,
+        "triangle_count": 77514,
+        "nodes": 38891,
+        "angle_p05": 5.496408099978151,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 220,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          9.436202500015497,
+          9.403723799972795,
+          9.532863799948245
+        ],
+        "median_mesh_seconds": 9.436202500015497,
+        "repeated_triangle_counts": [
+          77514,
+          77514,
+          77514
+        ]
+      }
+    },
+    {
+      "id": "029",
+      "level": "medium",
+      "group": "airframe_029",
+      "original": {
+        "cad_faces": 510,
+        "triangle_count": 133298,
+        "nodes": 66693,
+        "angle_p05": 6.475432846496957,
+        "nonmanifold_mesh_edges": 8,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          36.381201799958944,
+          36.65983429993503,
+          36.137540100025944
+        ],
+        "median_mesh_seconds": 36.381201799958944,
+        "repeated_triangle_counts": [
+          133298,
+          133298,
+          133298
+        ]
+      },
+      "simplified": {
+        "cad_faces": 380,
+        "triangle_count": 124338,
+        "nodes": 62213,
+        "angle_p05": 8.981266284574442,
+        "nonmanifold_mesh_edges": 6,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          35.204617799958214,
+          34.73909609997645,
+          34.896806700038724
+        ],
+        "median_mesh_seconds": 34.896806700038724,
+        "repeated_triangle_counts": [
+          124338,
+          124338,
+          124338
+        ]
+      }
+    },
+    {
+      "id": "030",
+      "level": "medium",
+      "group": "airframe_030",
+      "original": {
+        "cad_faces": 436,
+        "triangle_count": 80554,
+        "nodes": 40379,
+        "angle_p05": 9.870949239874426,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 32,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          10.398526999983005,
+          10.461467499961145,
+          10.435652200016193
+        ],
+        "median_mesh_seconds": 10.435652200016193,
+        "repeated_triangle_counts": [
+          80554,
+          80554,
+          80554
+        ]
+      },
+      "simplified": {
+        "cad_faces": 320,
+        "triangle_count": 73426,
+        "nodes": 36815,
+        "angle_p05": 14.722073298215948,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 32,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          8.536805099924095,
+          8.690856300061569,
+          8.541675599990413
+        ],
+        "median_mesh_seconds": 8.541675599990413,
+        "repeated_triangle_counts": [
+          73426,
+          73426,
+          73426
+        ]
+      }
+    },
+    {
+      "id": "031",
+      "level": "medium",
+      "group": "airframe_031",
+      "original": {
+        "cad_faces": 218,
+        "triangle_count": 75604,
+        "nodes": 37892,
+        "angle_p05": 24.72816841064114,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 144,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          12.765397199895233,
+          12.694355599931441,
+          12.757043899968266
+        ],
+        "median_mesh_seconds": 12.757043899968266,
+        "repeated_triangle_counts": [
+          75604,
+          75604,
+          75604
+        ]
+      },
+      "simplified": {
+        "cad_faces": 158,
+        "triangle_count": 74236,
+        "nodes": 37208,
+        "angle_p05": 25.735742545645124,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 144,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          12.406035299994983,
+          12.463355500018224,
+          12.408326999982819
+        ],
+        "median_mesh_seconds": 12.408326999982819,
+        "repeated_triangle_counts": [
+          74236,
+          74236,
+          74236
+        ]
+      }
+    },
+    {
+      "id": "036",
+      "level": "medium",
+      "group": "airframe_036",
+      "original": {
+        "cad_faces": 1044,
+        "triangle_count": 194604,
+        "nodes": 98043,
+        "angle_p05": 11.39258024117759,
+        "nonmanifold_mesh_edges": 1,
+        "boundary_mesh_edges": 1212,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          47.66817219997756,
+          47.37241210008506,
+          47.291674800100736
+        ],
+        "median_mesh_seconds": 47.37241210008506,
+        "repeated_triangle_counts": [
+          194604,
+          194604,
+          194604
+        ]
+      },
+      "simplified": {
+        "cad_faces": 976,
+        "triangle_count": 191034,
+        "nodes": 96258,
+        "angle_p05": 17.045226947739994,
+        "nonmanifold_mesh_edges": 1,
+        "boundary_mesh_edges": 1212,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          45.91187280009035,
+          47.54415199998766,
+          46.35272550000809
+        ],
+        "median_mesh_seconds": 46.35272550000809,
+        "repeated_triangle_counts": [
+          191034,
+          191034,
+          191034
+        ]
+      }
+    },
+    {
+      "id": "039",
+      "level": "medium",
+      "group": "airframe_039",
+      "original": {
+        "cad_faces": 366,
+        "triangle_count": 100428,
+        "nodes": 50282,
+        "angle_p05": 15.574752350041575,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 32,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          13.816243600100279,
+          13.696666700066999,
+          13.802498499979265
+        ],
+        "median_mesh_seconds": 13.802498499979265,
+        "repeated_triangle_counts": [
+          100428,
+          100428,
+          100428
+        ]
+      },
+      "simplified": {
+        "cad_faces": 278,
+        "triangle_count": 96212,
+        "nodes": 48174,
+        "angle_p05": 23.865502009656613,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 32,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          12.482368699973449,
+          12.374894400010817,
+          12.487321999971755
+        ],
+        "median_mesh_seconds": 12.482368699973449,
+        "repeated_triangle_counts": [
+          96212,
+          96212,
+          96212
+        ]
+      }
+    },
+    {
+      "id": "042",
+      "level": "medium",
+      "group": "airframe_042",
+      "original": {
+        "cad_faces": 182,
+        "triangle_count": 48626,
+        "nodes": 24361,
+        "angle_p05": 28.020568895726804,
+        "nonmanifold_mesh_edges": 2,
+        "boundary_mesh_edges": 64,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          5.379290099954233,
+          5.2637088999617845,
+          5.3833244000561535
+        ],
+        "median_mesh_seconds": 5.379290099954233,
+        "repeated_triangle_counts": [
+          48626,
+          48626,
+          48626
+        ]
+      },
+      "simplified": {
+        "cad_faces": 130,
+        "triangle_count": 47876,
+        "nodes": 23986,
+        "angle_p05": 28.82000923885799,
+        "nonmanifold_mesh_edges": 1,
+        "boundary_mesh_edges": 64,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          5.092786099994555,
+          5.015210899990052,
+          5.083510399912484
+        ],
+        "median_mesh_seconds": 5.083510399912484,
+        "repeated_triangle_counts": [
+          47876,
+          47876,
+          47876
+        ]
+      }
+    },
+    {
+      "id": "044",
+      "level": "medium",
+      "group": "airframe_044",
+      "original": {
+        "cad_faces": 126,
+        "triangle_count": 114894,
+        "nodes": 57465,
+        "angle_p05": 5.392520809897654,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          12.318416900001466,
+          12.599370799958706,
+          12.223589399945922
+        ],
+        "median_mesh_seconds": 12.318416900001466,
+        "repeated_triangle_counts": [
+          114894,
+          114894,
+          114894
+        ]
+      },
+      "simplified": {
+        "cad_faces": 64,
+        "triangle_count": 110328,
+        "nodes": 55182,
+        "angle_p05": 6.172252575571473,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          11.227413899963722,
+          17.08003379998263,
+          11.177304100012407
+        ],
+        "median_mesh_seconds": 11.227413899963722,
+        "repeated_triangle_counts": [
+          110328,
+          110328,
+          110328
+        ]
+      }
+    },
+    {
+      "id": "046",
+      "level": "medium",
+      "group": "airframe_046",
+      "original": {
+        "cad_faces": 294,
+        "triangle_count": 107332,
+        "nodes": 53706,
+        "angle_p05": 11.913752590939222,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 32,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          14.637479500030167,
+          14.602513600024395,
+          14.714080200064927
+        ],
+        "median_mesh_seconds": 14.637479500030167,
+        "repeated_triangle_counts": [
+          107332,
+          107332,
+          107332
+        ]
+      },
+      "simplified": {
+        "cad_faces": 162,
+        "triangle_count": 98256,
+        "nodes": 49168,
+        "angle_p05": 26.840212825005672,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 32,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          12.963623199961148,
+          12.881548000033945,
+          12.961912299972028
+        ],
+        "median_mesh_seconds": 12.961912299972028,
+        "repeated_triangle_counts": [
+          98256,
+          98256,
+          98256
+        ]
+      }
+    },
+    {
+      "id": "048",
+      "level": "medium",
+      "group": "airframe_048",
+      "original": {
+        "cad_faces": 148,
+        "triangle_count": 51551,
+        "nodes": 25862,
+        "angle_p05": 26.934746679195477,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 131,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          6.498356500058435,
+          6.383575199986808,
+          6.47101780003868
+        ],
+        "median_mesh_seconds": 6.47101780003868,
+        "repeated_triangle_counts": [
+          51551,
+          51551,
+          51551
+        ]
+      },
+      "simplified": {
+        "cad_faces": 96,
+        "triangle_count": 50763,
+        "nodes": 25468,
+        "angle_p05": 27.336686577460807,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 131,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          6.2717355999629945,
+          6.151136299944483,
+          6.234142399975099
+        ],
+        "median_mesh_seconds": 6.234142399975099,
+        "repeated_triangle_counts": [
+          50763,
+          50763,
+          50763
+        ]
+      }
+    },
+    {
+      "id": "052",
+      "level": "medium",
+      "group": "airframe_052",
+      "original": {
+        "cad_faces": 244,
+        "triangle_count": 55796,
+        "nodes": 27906,
+        "angle_p05": 22.894818063111632,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          6.687494799960405,
+          6.669993899995461,
+          6.715722799999639
+        ],
+        "median_mesh_seconds": 6.687494799960405,
+        "repeated_triangle_counts": [
+          55796,
+          55796,
+          55796
+        ]
+      },
+      "simplified": {
+        "cad_faces": 192,
+        "triangle_count": 55210,
+        "nodes": 27613,
+        "angle_p05": 23.14138091588616,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          6.347795199952088,
+          6.3621412999928,
+          6.380950200022198
+        ],
+        "median_mesh_seconds": 6.3621412999928,
+        "repeated_triangle_counts": [
+          55210,
+          55210,
+          55210
+        ]
+      }
+    },
+    {
+      "id": "057",
+      "level": "medium",
+      "group": "airframe_057",
+      "original": {
+        "cad_faces": 194,
+        "triangle_count": 72970,
+        "nodes": 36528,
+        "angle_p05": 18.927675999930567,
+        "nonmanifold_mesh_edges": 20,
+        "boundary_mesh_edges": 50,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          11.551877000019886,
+          10.419452300062403,
+          10.540122699923813
+        ],
+        "median_mesh_seconds": 10.540122699923813,
+        "repeated_triangle_counts": [
+          72970,
+          72970,
+          72970
+        ]
+      },
+      "simplified": {
+        "cad_faces": 142,
+        "triangle_count": 72280,
+        "nodes": 36183,
+        "angle_p05": 19.46258049915173,
+        "nonmanifold_mesh_edges": 20,
+        "boundary_mesh_edges": 50,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          10.411236300016753,
+          12.91842560004443,
+          10.557833699975163
+        ],
+        "median_mesh_seconds": 10.557833699975163,
+        "repeated_triangle_counts": [
+          72280,
+          72280,
+          72280
+        ]
+      }
+    },
+    {
+      "id": "059",
+      "level": "medium",
+      "group": "airframe_059",
+      "original": {
+        "cad_faces": 176,
+        "triangle_count": 74848,
+        "nodes": 37440,
+        "angle_p05": 31.323829308468742,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          6.7130517000332475,
+          6.70535890001338,
+          6.758827600046061
+        ],
+        "median_mesh_seconds": 6.7130517000332475,
+        "repeated_triangle_counts": [
+          74848,
+          74848,
+          74848
+        ]
+      },
+      "simplified": {
+        "cad_faces": 118,
+        "triangle_count": 73962,
+        "nodes": 36997,
+        "angle_p05": 31.638677922674756,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          7.4590140000218526,
+          6.736289400025271,
+          6.557917100028135
+        ],
+        "median_mesh_seconds": 6.736289400025271,
+        "repeated_triangle_counts": [
+          73962,
+          73962,
+          73962
+        ]
+      }
+    },
+    {
+      "id": "064",
+      "level": "medium",
+      "group": "airframe_064",
+      "original": {
+        "cad_faces": 186,
+        "triangle_count": 131418,
+        "nodes": 65737,
+        "angle_p05": 19.536517674660313,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          12.193349000066519,
+          12.582932699937373,
+          12.270897500100546
+        ],
+        "median_mesh_seconds": 12.270897500100546,
+        "repeated_triangle_counts": [
+          131418,
+          131418,
+          131418
+        ]
+      },
+      "simplified": {
+        "cad_faces": 124,
+        "triangle_count": 125756,
+        "nodes": 62906,
+        "angle_p05": 28.235870059506297,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          11.171250600018539,
+          11.258635699981824,
+          11.174931799992919
+        ],
+        "median_mesh_seconds": 11.174931799992919,
+        "repeated_triangle_counts": [
+          125756,
+          125756,
+          125756
+        ]
+      }
+    },
+    {
+      "id": "069",
+      "level": "medium",
+      "group": "airframe_069",
+      "original": {
+        "cad_faces": 508,
+        "triangle_count": 210342,
+        "nodes": 105285,
+        "angle_p05": 20.67438534044811,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          69.49803019990213,
+          68.83364170009736,
+          68.94029469997622
+        ],
+        "median_mesh_seconds": 68.94029469997622,
+        "repeated_triangle_counts": [
+          210342,
+          210342,
+          210342
+        ]
+      },
+      "simplified": {
+        "cad_faces": 450,
+        "triangle_count": 209468,
+        "nodes": 104848,
+        "angle_p05": 20.739686457287764,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          68.39298390003387,
+          68.67184460000135,
+          68.64734320004936
+        ],
+        "median_mesh_seconds": 68.64734320004936,
+        "repeated_triangle_counts": [
+          209468,
+          209468,
+          209468
+        ]
+      }
+    },
+    {
+      "id": "075",
+      "level": "medium",
+      "group": "airframe_075",
+      "original": {
+        "cad_faces": 430,
+        "triangle_count": 129820,
+        "nodes": 64964,
+        "angle_p05": 23.127113162740073,
+        "nonmanifold_mesh_edges": 5,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          43.98406039993279,
+          42.12790329998825,
+          42.49144080001861
+        ],
+        "median_mesh_seconds": 42.49144080001861,
+        "repeated_triangle_counts": [
+          129820,
+          129820,
+          129820
+        ]
+      },
+      "simplified": {
+        "cad_faces": 378,
+        "triangle_count": 128822,
+        "nodes": 64465,
+        "angle_p05": 23.252277939363182,
+        "nonmanifold_mesh_edges": 6,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          43.57074599992484,
+          42.38079359999392,
+          42.43585000000894
+        ],
+        "median_mesh_seconds": 42.43585000000894,
+        "repeated_triangle_counts": [
+          128822,
+          128822,
+          128822
+        ]
+      }
+    },
+    {
+      "id": "076",
+      "level": "medium",
+      "group": "airframe_076",
+      "original": {
+        "cad_faces": 1244,
+        "triangle_count": 399400,
+        "nodes": 199738,
+        "angle_p05": 14.595181894858342,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          47.444067999953404,
+          47.513927899999544,
+          48.0545077000279
+        ],
+        "median_mesh_seconds": 47.513927899999544,
+        "repeated_triangle_counts": [
+          399400,
+          399400,
+          399400
+        ]
+      },
+      "simplified": {
+        "cad_faces": 1222,
+        "triangle_count": 398960,
+        "nodes": 199518,
+        "angle_p05": 14.66206567217831,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          46.96238129993435,
+          46.590448800008744,
+          47.25812769995537
+        ],
+        "median_mesh_seconds": 46.96238129993435,
+        "repeated_triangle_counts": [
+          398960,
+          398960,
+          398960
+        ]
+      }
+    },
+    {
+      "id": "083",
+      "level": "medium",
+      "group": "airframe_083",
+      "original": {
+        "cad_faces": 287,
+        "triangle_count": 135812,
+        "nodes": 67908,
+        "angle_p05": 18.578669782279366,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          37.30116480006836,
+          36.98781239998061,
+          37.14113419991918
+        ],
+        "median_mesh_seconds": 37.14113419991918,
+        "repeated_triangle_counts": [
+          135812,
+          135812,
+          135812
+        ]
+      },
+      "simplified": {
+        "cad_faces": 261,
+        "triangle_count": 134884,
+        "nodes": 67444,
+        "angle_p05": 18.62768775893398,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          38.52663840004243,
+          36.7595381999854,
+          36.56142409995664
+        ],
+        "median_mesh_seconds": 36.7595381999854,
+        "repeated_triangle_counts": [
+          134884,
+          134884,
+          134884
+        ]
+      }
+    },
+    {
+      "id": "094",
+      "level": "medium",
+      "group": "airframe_094",
+      "original": {
+        "cad_faces": 370,
+        "triangle_count": 36710,
+        "nodes": 18385,
+        "angle_p05": 17.178991748920033,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          8.491704299929552,
+          8.408478999976069,
+          8.340392000041902
+        ],
+        "median_mesh_seconds": 8.408478999976069,
+        "repeated_triangle_counts": [
+          36710,
+          36710,
+          36710
+        ]
+      },
+      "simplified": {
+        "cad_faces": 138,
+        "triangle_count": 30694,
+        "nodes": 15377,
+        "angle_p05": 26.073644138543802,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          4.700306199956685,
+          4.654055500053801,
+          4.660444000037387
+        ],
+        "median_mesh_seconds": 4.660444000037387,
+        "repeated_triangle_counts": [
+          30694,
+          30694,
+          30694
+        ]
+      }
+    },
+    {
+      "id": "095",
+      "level": "medium",
+      "group": "airframe_095",
+      "original": {
+        "cad_faces": 341,
+        "triangle_count": 95023,
+        "nodes": 49121,
+        "angle_p05": 3.9690189584050457,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 3209,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          18.601853900006972,
+          17.98286970006302,
+          18.21861669991631
+        ],
+        "median_mesh_seconds": 18.21861669991631,
+        "repeated_triangle_counts": [
+          95023,
+          95023,
+          95023
+        ]
+      },
+      "simplified": {
+        "cad_faces": 261,
+        "triangle_count": 91469,
+        "nodes": 47344,
+        "angle_p05": 3.9102712633616554,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 3209,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          15.78133260004688,
+          15.847211699932814,
+          16.082483500009403
+        ],
+        "median_mesh_seconds": 15.847211699932814,
+        "repeated_triangle_counts": [
+          91469,
+          91469,
+          91469
+        ]
+      }
+    },
+    {
+      "id": "014",
+      "level": "fine",
+      "group": "airframe_014",
+      "original": {
+        "cad_faces": 124,
+        "triangle_count": 63736,
+        "nodes": 31880,
+        "angle_p05": 32.80326511310842,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          6.120289399987087
+        ],
+        "median_mesh_seconds": 6.120289399987087,
+        "repeated_triangle_counts": [
+          63736
+        ]
+      },
+      "simplified": {
+        "cad_faces": 66,
+        "triangle_count": 61808,
+        "nodes": 30916,
+        "angle_p05": 33.51191731586803,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          5.226191699970514
+        ],
+        "median_mesh_seconds": 5.226191699970514,
+        "repeated_triangle_counts": [
+          61808
+        ]
+      }
+    },
+    {
+      "id": "027",
+      "level": "fine",
+      "group": "airframe_027",
+      "original": {
+        "cad_faces": 752,
+        "triangle_count": 108132,
+        "nodes": 54378,
+        "angle_p05": 7.169014641287741,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 392,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          14.454535100026987
+        ],
+        "median_mesh_seconds": 14.454535100026987,
+        "repeated_triangle_counts": [
+          108132
+        ]
+      },
+      "simplified": {
+        "cad_faces": 680,
+        "triangle_count": 104708,
+        "nodes": 52666,
+        "angle_p05": 7.193094331634378,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 392,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          13.560526800109074
+        ],
+        "median_mesh_seconds": 13.560526800109074,
+        "repeated_triangle_counts": [
+          104708
+        ]
+      }
+    },
+    {
+      "id": "028",
+      "level": "fine",
+      "group": "airframe_027",
+      "original": {
+        "cad_faces": 192,
+        "triangle_count": 93566,
+        "nodes": 46917,
+        "angle_p05": 4.66383347918409,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 220,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          11.832908900105394
+        ],
+        "median_mesh_seconds": 11.832908900105394,
+        "repeated_triangle_counts": [
+          93566
+        ]
+      },
+      "simplified": {
+        "cad_faces": 120,
+        "triangle_count": 90376,
+        "nodes": 45322,
+        "angle_p05": 4.428106819361323,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 220,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          10.502053900039755
+        ],
+        "median_mesh_seconds": 10.502053900039755,
+        "repeated_triangle_counts": [
+          90376
+        ]
+      }
+    },
+    {
+      "id": "029",
+      "level": "fine",
+      "group": "airframe_029",
+      "original": {
+        "cad_faces": 510,
+        "triangle_count": 170458,
+        "nodes": 85273,
+        "angle_p05": 7.15157649759117,
+        "nonmanifold_mesh_edges": 9,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          50.13123800000176
+        ],
+        "median_mesh_seconds": 50.13123800000176,
+        "repeated_triangle_counts": [
+          170458
+        ]
+      },
+      "simplified": {
+        "cad_faces": 380,
+        "triangle_count": 161566,
+        "nodes": 80827,
+        "angle_p05": 9.430806382731205,
+        "nonmanifold_mesh_edges": 9,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          48.98588910000399
+        ],
+        "median_mesh_seconds": 48.98588910000399,
+        "repeated_triangle_counts": [
+          161566
+        ]
+      }
+    },
+    {
+      "id": "030",
+      "level": "fine",
+      "group": "airframe_030",
+      "original": {
+        "cad_faces": 436,
+        "triangle_count": 93278,
+        "nodes": 46741,
+        "angle_p05": 7.6972827145978036,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 32,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          11.818417700007558
+        ],
+        "median_mesh_seconds": 11.818417700007558,
+        "repeated_triangle_counts": [
+          93278
+        ]
+      },
+      "simplified": {
+        "cad_faces": 320,
+        "triangle_count": 86088,
+        "nodes": 43146,
+        "angle_p05": 11.218197244693942,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 32,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          9.670169100048952
+        ],
+        "median_mesh_seconds": 9.670169100048952,
+        "repeated_triangle_counts": [
+          86088
+        ]
+      }
+    },
+    {
+      "id": "031",
+      "level": "fine",
+      "group": "airframe_031",
+      "original": {
+        "cad_faces": 218,
+        "triangle_count": 87352,
+        "nodes": 43766,
+        "angle_p05": 24.87326891658786,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 144,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          13.97024870000314
+        ],
+        "median_mesh_seconds": 13.97024870000314,
+        "repeated_triangle_counts": [
+          87352
+        ]
+      },
+      "simplified": {
+        "cad_faces": 158,
+        "triangle_count": 85880,
+        "nodes": 43030,
+        "angle_p05": 25.9037630836764,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 144,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          13.54015800007619
+        ],
+        "median_mesh_seconds": 13.54015800007619,
+        "repeated_triangle_counts": [
+          85880
+        ]
+      }
+    },
+    {
+      "id": "036",
+      "level": "fine",
+      "group": "airframe_036",
+      "original": {
+        "cad_faces": 1044,
+        "triangle_count": 244190,
+        "nodes": 122913,
+        "angle_p05": 12.913754069459298,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 1366,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          61.524884700076655
+        ],
+        "median_mesh_seconds": 61.524884700076655,
+        "repeated_triangle_counts": [
+          244190
+        ]
+      },
+      "simplified": {
+        "cad_faces": 976,
+        "triangle_count": 241442,
+        "nodes": 121539,
+        "angle_p05": 18.414928096249497,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 1366,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          61.32904330000747
+        ],
+        "median_mesh_seconds": 61.32904330000747,
+        "repeated_triangle_counts": [
+          241442
+        ]
+      }
+    },
+    {
+      "id": "039",
+      "level": "fine",
+      "group": "airframe_039",
+      "original": {
+        "cad_faces": 366,
+        "triangle_count": 113268,
+        "nodes": 56706,
+        "angle_p05": 12.123272319919284,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 40,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          13.479503600043245
+        ],
+        "median_mesh_seconds": 13.479503600043245,
+        "repeated_triangle_counts": [
+          113268
+        ]
+      },
+      "simplified": {
+        "cad_faces": 278,
+        "triangle_count": 109446,
+        "nodes": 54795,
+        "angle_p05": 21.571202024231106,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 40,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          12.259500900050625
+        ],
+        "median_mesh_seconds": 12.259500900050625,
+        "repeated_triangle_counts": [
+          109446
+        ]
+      }
+    },
+    {
+      "id": "042",
+      "level": "fine",
+      "group": "airframe_042",
+      "original": {
+        "cad_faces": 182,
+        "triangle_count": 56058,
+        "nodes": 28077,
+        "angle_p05": 28.34789217603336,
+        "nonmanifold_mesh_edges": 3,
+        "boundary_mesh_edges": 64,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          5.905653499998152
+        ],
+        "median_mesh_seconds": 5.905653499998152,
+        "repeated_triangle_counts": [
+          56058
+        ]
+      },
+      "simplified": {
+        "cad_faces": 130,
+        "triangle_count": 55210,
+        "nodes": 27653,
+        "angle_p05": 28.86480806179945,
+        "nonmanifold_mesh_edges": 3,
+        "boundary_mesh_edges": 64,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          5.63133070000913
+        ],
+        "median_mesh_seconds": 5.63133070000913,
+        "repeated_triangle_counts": [
+          55210
+        ]
+      }
+    },
+    {
+      "id": "044",
+      "level": "fine",
+      "group": "airframe_044",
+      "original": {
+        "cad_faces": 126,
+        "triangle_count": 186728,
+        "nodes": 93382,
+        "angle_p05": 7.34266075633139,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          26.950900899944827
+        ],
+        "median_mesh_seconds": 26.950900899944827,
+        "repeated_triangle_counts": [
+          186728
+        ]
+      },
+      "simplified": {
+        "cad_faces": 64,
+        "triangle_count": 182214,
+        "nodes": 91125,
+        "angle_p05": 9.457021113250132,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          26.090485300053842
+        ],
+        "median_mesh_seconds": 26.090485300053842,
+        "repeated_triangle_counts": [
+          182214
+        ]
+      }
+    },
+    {
+      "id": "046",
+      "level": "fine",
+      "group": "airframe_046",
+      "original": {
+        "cad_faces": 294,
+        "triangle_count": 127236,
+        "nodes": 63658,
+        "angle_p05": 14.011822639530529,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 32,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          16.499696400016546
+        ],
+        "median_mesh_seconds": 16.499696400016546,
+        "repeated_triangle_counts": [
+          127236
+        ]
+      },
+      "simplified": {
+        "cad_faces": 162,
+        "triangle_count": 118388,
+        "nodes": 59234,
+        "angle_p05": 26.851922390015684,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 32,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          14.766294800094329
+        ],
+        "median_mesh_seconds": 14.766294800094329,
+        "repeated_triangle_counts": [
+          118388
+        ]
+      }
+    },
+    {
+      "id": "048",
+      "level": "fine",
+      "group": "airframe_048",
+      "original": {
+        "cad_faces": 148,
+        "triangle_count": 62901,
+        "nodes": 31545,
+        "angle_p05": 27.120990061959876,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 147,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          7.437942799995653
+        ],
+        "median_mesh_seconds": 7.437942799995653,
+        "repeated_triangle_counts": [
+          62901
+        ]
+      },
+      "simplified": {
+        "cad_faces": 96,
+        "triangle_count": 61881,
+        "nodes": 31035,
+        "angle_p05": 27.384976915390176,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 147,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          7.120060099987313
+        ],
+        "median_mesh_seconds": 7.120060099987313,
+        "repeated_triangle_counts": [
+          61881
+        ]
+      }
+    },
+    {
+      "id": "052",
+      "level": "fine",
+      "group": "airframe_052",
+      "original": {
+        "cad_faces": 244,
+        "triangle_count": 79624,
+        "nodes": 39820,
+        "angle_p05": 24.380381597400717,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          8.462665600003675
+        ],
+        "median_mesh_seconds": 8.462665600003675,
+        "repeated_triangle_counts": [
+          79624
+        ]
+      },
+      "simplified": {
+        "cad_faces": 192,
+        "triangle_count": 79406,
+        "nodes": 39711,
+        "angle_p05": 24.796371478452222,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          8.064071699976921
+        ],
+        "median_mesh_seconds": 8.064071699976921,
+        "repeated_triangle_counts": [
+          79406
+        ]
+      }
+    },
+    {
+      "id": "057",
+      "level": "fine",
+      "group": "airframe_057",
+      "original": {
+        "cad_faces": 194,
+        "triangle_count": 86336,
+        "nodes": 43213,
+        "angle_p05": 9.427105672290988,
+        "nonmanifold_mesh_edges": 16,
+        "boundary_mesh_edges": 54,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          11.814255299977958
+        ],
+        "median_mesh_seconds": 11.814255299977958,
+        "repeated_triangle_counts": [
+          86336
+        ]
+      },
+      "simplified": {
+        "cad_faces": 142,
+        "triangle_count": 85596,
+        "nodes": 42843,
+        "angle_p05": 9.992125634417865,
+        "nonmanifold_mesh_edges": 16,
+        "boundary_mesh_edges": 54,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          11.811876700026914
+        ],
+        "median_mesh_seconds": 11.811876700026914,
+        "repeated_triangle_counts": [
+          85596
+        ]
+      }
+    },
+    {
+      "id": "059",
+      "level": "fine",
+      "group": "airframe_059",
+      "original": {
+        "cad_faces": 176,
+        "triangle_count": 88394,
+        "nodes": 44213,
+        "angle_p05": 31.818298672103207,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          7.71955119993072
+        ],
+        "median_mesh_seconds": 7.71955119993072,
+        "repeated_triangle_counts": [
+          88394
+        ]
+      },
+      "simplified": {
+        "cad_faces": 118,
+        "triangle_count": 87334,
+        "nodes": 43683,
+        "angle_p05": 32.165344553433364,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          7.482043000054546
+        ],
+        "median_mesh_seconds": 7.482043000054546,
+        "repeated_triangle_counts": [
+          87334
+        ]
+      }
+    },
+    {
+      "id": "064",
+      "level": "fine",
+      "group": "airframe_064",
+      "original": {
+        "cad_faces": 186,
+        "triangle_count": 170848,
+        "nodes": 85452,
+        "angle_p05": 25.726901369861583,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          15.311438200064003
+        ],
+        "median_mesh_seconds": 15.311438200064003,
+        "repeated_triangle_counts": [
+          170848
+        ]
+      },
+      "simplified": {
+        "cad_faces": 124,
+        "triangle_count": 165082,
+        "nodes": 82569,
+        "angle_p05": 29.48760354207671,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          14.201140100019984
+        ],
+        "median_mesh_seconds": 14.201140100019984,
+        "repeated_triangle_counts": [
+          165082
+        ]
+      }
+    },
+    {
+      "id": "069",
+      "level": "fine",
+      "group": "airframe_069",
+      "original": {
+        "cad_faces": 508,
+        "triangle_count": 260842,
+        "nodes": 130535,
+        "angle_p05": 22.544955794890523,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          81.40475329989567
+        ],
+        "median_mesh_seconds": 81.40475329989567,
+        "repeated_triangle_counts": [
+          260842
+        ]
+      },
+      "simplified": {
+        "cad_faces": 450,
+        "triangle_count": 259540,
+        "nodes": 129884,
+        "angle_p05": 22.581314717742288,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          81.09436330001336
+        ],
+        "median_mesh_seconds": 81.09436330001336,
+        "repeated_triangle_counts": [
+          259540
+        ]
+      }
+    },
+    {
+      "id": "075",
+      "level": "fine",
+      "group": "airframe_075",
+      "original": {
+        "cad_faces": 430,
+        "triangle_count": 156576,
+        "nodes": 78342,
+        "angle_p05": 24.294211013694774,
+        "nonmanifold_mesh_edges": 8,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          55.02156919997651
+        ],
+        "median_mesh_seconds": 55.02156919997651,
+        "repeated_triangle_counts": [
+          156576
+        ]
+      },
+      "simplified": {
+        "cad_faces": 378,
+        "triangle_count": 155108,
+        "nodes": 77608,
+        "angle_p05": 24.63154322315437,
+        "nonmanifold_mesh_edges": 5,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          54.194630999933
+        ],
+        "median_mesh_seconds": 54.194630999933,
+        "repeated_triangle_counts": [
+          155108
+        ]
+      }
+    },
+    {
+      "id": "076",
+      "level": "fine",
+      "group": "airframe_076",
+      "original": {
+        "cad_faces": 1244,
+        "triangle_count": 468436,
+        "nodes": 234256,
+        "angle_p05": 14.684616438556864,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          52.98085769999307
+        ],
+        "median_mesh_seconds": 52.98085769999307,
+        "repeated_triangle_counts": [
+          468436
+        ]
+      },
+      "simplified": {
+        "cad_faces": 1222,
+        "triangle_count": 468202,
+        "nodes": 234139,
+        "angle_p05": 14.680504034344029,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": true,
+        "mesh_times": [
+          52.671445499989204
+        ],
+        "median_mesh_seconds": 52.671445499989204,
+        "repeated_triangle_counts": [
+          468202
+        ]
+      }
+    },
+    {
+      "id": "083",
+      "level": "fine",
+      "group": "airframe_083",
+      "original": {
+        "cad_faces": 287,
+        "triangle_count": 188904,
+        "nodes": 94454,
+        "angle_p05": 21.113861919739488,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          55.722073500044644
+        ],
+        "median_mesh_seconds": 55.722073500044644,
+        "repeated_triangle_counts": [
+          188904
+        ]
+      },
+      "simplified": {
+        "cad_faces": 261,
+        "triangle_count": 187874,
+        "nodes": 93939,
+        "angle_p05": 21.371910526362107,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          54.58564399997704
+        ],
+        "median_mesh_seconds": 54.58564399997704,
+        "repeated_triangle_counts": [
+          187874
+        ]
+      }
+    },
+    {
+      "id": "094",
+      "level": "fine",
+      "group": "airframe_094",
+      "original": {
+        "cad_faces": 370,
+        "triangle_count": 39220,
+        "nodes": 19640,
+        "angle_p05": 18.37921629939129,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          7.557164300000295
+        ],
+        "median_mesh_seconds": 7.557164300000295,
+        "repeated_triangle_counts": [
+          39220
+        ]
+      },
+      "simplified": {
+        "cad_faces": 138,
+        "triangle_count": 33374,
+        "nodes": 16717,
+        "angle_p05": 26.98135750501581,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 0,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          4.828968700021505
+        ],
+        "median_mesh_seconds": 4.828968700021505,
+        "repeated_triangle_counts": [
+          33374
+        ]
+      }
+    },
+    {
+      "id": "095",
+      "level": "fine",
+      "group": "airframe_095",
+      "original": {
+        "cad_faces": 341,
+        "triangle_count": 110344,
+        "nodes": 56920,
+        "angle_p05": 5.189383499287079,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 3486,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          19.762315499945544
+        ],
+        "median_mesh_seconds": 19.762315499945544,
+        "repeated_triangle_counts": [
+          110344
+        ]
+      },
+      "simplified": {
+        "cad_faces": 261,
+        "triangle_count": 106758,
+        "nodes": 55127,
+        "angle_p05": 5.12980907718403,
+        "nonmanifold_mesh_edges": 0,
+        "boundary_mesh_edges": 3486,
+        "invalid_element_warning": false,
+        "mesh_times": [
+          16.974789800005965
+        ],
+        "median_mesh_seconds": 16.974789800005965,
+        "repeated_triangle_counts": [
+          106758
+        ]
+      }
+    }
+  ],
+  "refinement_common_ids": [
+    "014",
+    "027",
+    "028",
+    "029",
+    "030",
+    "031",
+    "036",
+    "039",
+    "042",
+    "044",
+    "046",
+    "048",
+    "052",
+    "057",
+    "059",
+    "064",
+    "069",
+    "075",
+    "076",
+    "083",
+    "094",
+    "095"
+  ],
+  "refinement_common_cohort": {
+    "medium": {
+      "triangle_count": {
+        "original": {
+          "n": 22,
+          "mean": 112238.0,
+          "median": 88687.5,
+          "minimum": 36710.0,
+          "maximum": 399400.0,
+          "sample_sd": 78020.69660398725
+        },
+        "simplified": {
+          "n": 22,
+          "mean": 109109.81818181818,
+          "median": 84948.5,
+          "minimum": 30694.0,
+          "maximum": 398960.0,
+          "sample_sd": 78361.8362777603
+        },
+        "reduction_percent": {
+          "n": 22,
+          "mean": 3.5669363069107134,
+          "median": 1.8219613693399455,
+          "minimum": 0.11016524787180772,
+          "maximum": 16.387905202941976,
+          "sample_sd": 3.8064628721603904
+        },
+        "paired_change": {
+          "n": 22,
+          "mean": -3128.181818181818,
+          "median": -2175.0,
+          "minimum": -9076.0,
+          "maximum": -440.0,
+          "sample_sd": 2785.437498958837
+        },
+        "signed_rank": {
+          "n_nonzero": 22,
+          "positive_rank_sum": 0.0,
+          "p_two_sided": 4.76837158203125e-07
+        },
+        "group_count": 21,
+        "group_mean_differences": {
+          "airframe_014": -858.0,
+          "airframe_027": -3453.0,
+          "airframe_029": -8960.0,
+          "airframe_030": -7128.0,
+          "airframe_031": -1368.0,
+          "airframe_036": -3570.0,
+          "airframe_039": -4216.0,
+          "airframe_042": -750.0,
+          "airframe_044": -4566.0,
+          "airframe_046": -9076.0,
+          "airframe_048": -788.0,
+          "airframe_052": -586.0,
+          "airframe_057": -690.0,
+          "airframe_059": -886.0,
+          "airframe_064": -5662.0,
+          "airframe_069": -874.0,
+          "airframe_075": -998.0,
+          "airframe_076": -440.0,
+          "airframe_083": -928.0,
+          "airframe_094": -6016.0,
+          "airframe_095": -3554.0
+        },
+        "group_signed_rank": {
+          "n_nonzero": 21,
+          "positive_rank_sum": 0.0,
+          "p_two_sided": 9.5367431640625e-07
+        }
+      },
+      "nodes": {
+        "original": {
+          "n": 22,
+          "mean": 56284.36363636364,
+          "median": 45304.5,
+          "minimum": 18385.0,
+          "maximum": 199738.0,
+          "sample_sd": 39025.951321244414
+        },
+        "simplified": {
+          "n": 22,
+          "mean": 54720.27272727273,
+          "median": 43435.0,
+          "minimum": 15377.0,
+          "maximum": 199518.0,
+          "sample_sd": 39195.68816322459
+        },
+        "reduction_percent": {
+          "n": 22,
+          "mean": 3.5546976961232577,
+          "median": 1.8128800471097128,
+          "minimum": 0.11014428901861438,
+          "maximum": 16.361163992385098,
+          "sample_sd": 3.800052738133614
+        },
+        "paired_change": {
+          "n": 22,
+          "mean": -1564.090909090909,
+          "median": -1087.5,
+          "minimum": -4538.0,
+          "maximum": -220.0,
+          "sample_sd": 1392.7187494794184
+        },
+        "signed_rank": {
+          "n_nonzero": 22,
+          "positive_rank_sum": 0.0,
+          "p_two_sided": 4.76837158203125e-07
+        },
+        "group_count": 21,
+        "group_mean_differences": {
+          "airframe_014": -429.0,
+          "airframe_027": -1726.5,
+          "airframe_029": -4480.0,
+          "airframe_030": -3564.0,
+          "airframe_031": -684.0,
+          "airframe_036": -1785.0,
+          "airframe_039": -2108.0,
+          "airframe_042": -375.0,
+          "airframe_044": -2283.0,
+          "airframe_046": -4538.0,
+          "airframe_048": -394.0,
+          "airframe_052": -293.0,
+          "airframe_057": -345.0,
+          "airframe_059": -443.0,
+          "airframe_064": -2831.0,
+          "airframe_069": -437.0,
+          "airframe_075": -499.0,
+          "airframe_076": -220.0,
+          "airframe_083": -464.0,
+          "airframe_094": -3008.0,
+          "airframe_095": -1777.0
+        },
+        "group_signed_rank": {
+          "n_nonzero": 21,
+          "positive_rank_sum": 0.0,
+          "p_two_sided": 9.5367431640625e-07
+        }
+      },
+      "angle_p05": {
+        "original": {
+          "n": 22,
+          "mean": 17.19685701696589,
+          "median": 17.8788307655997,
+          "minimum": 3.9690189584050457,
+          "maximum": 32.237644794668036,
+          "sample_sd": 8.551479677690615
+        },
+        "simplified": {
+          "n": 22,
+          "mean": 19.884064330565717,
+          "median": 21.94053368658696,
+          "minimum": 3.9102712633616554,
+          "maximum": 32.80445780318753,
+          "sample_sd": 8.7354980708264
+        },
+        "reduction_percent": {
+          "n": 22,
+          "mean": -20.312690944704006,
+          "median": -2.8395462367276183,
+          "minimum": -125.28764652556649,
+          "maximum": 1.480156574182707,
+          "sample_sd": 31.439128857507892
+        },
+        "paired_change": {
+          "n": 22,
+          "mean": 2.6872073135998282,
+          "median": 0.5508587538703296,
+          "minimum": -0.05874769504339028,
+          "maximum": 14.92646023406645,
+          "sample_sd": 4.097337426811987
+        },
+        "signed_rank": {
+          "n_nonzero": 22,
+          "positive_rank_sum": 251.0,
+          "p_two_sided": 1.430511474609375e-06
+        },
+        "group_count": 21,
+        "group_mean_differences": {
+          "airframe_014": 0.566813008519496,
+          "airframe_027": 0.19915347943705353,
+          "airframe_029": 2.5058334380774854,
+          "airframe_030": 4.851124058341522,
+          "airframe_031": 1.0075741350039848,
+          "airframe_036": 5.652646706562404,
+          "airframe_039": 8.290749659615038,
+          "airframe_042": 0.7994403431311845,
+          "airframe_044": 0.7797317656738194,
+          "airframe_046": 14.92646023406645,
+          "airframe_048": 0.4019398982653293,
+          "airframe_052": 0.24656285277452739,
+          "airframe_057": 0.5349044992211631,
+          "airframe_059": 0.3148486142060136,
+          "airframe_064": 8.699352384845984,
+          "airframe_069": 0.06530111683965245,
+          "airframe_075": 0.12516477662310876,
+          "airframe_076": 0.06688377731996731,
+          "airframe_083": 0.04901797665461416,
+          "airframe_094": 8.894652389623769,
+          "airframe_095": -0.05874769504339028
+        },
+        "group_signed_rank": {
+          "n_nonzero": 21,
+          "positive_rank_sum": 229.0,
+          "p_two_sided": 2.86102294921875e-06
+        }
+      }
+    },
+    "fine": {
+      "triangle_count": {
+        "original": {
+          "n": 22,
+          "mean": 138928.5,
+          "median": 109238.0,
+          "minimum": 39220.0,
+          "maximum": 468436.0,
+          "sample_sd": 94634.00177412828
+        },
+        "simplified": {
+          "n": 22,
+          "mean": 135785.5,
+          "median": 105733.0,
+          "minimum": 33374.0,
+          "maximum": 468202.0,
+          "sample_sd": 95001.71010378106
+        },
+        "reduction_percent": {
+          "n": 22,
+          "mean": 3.0503849051789986,
+          "median": 2.0512779960199308,
+          "minimum": 0.04995346215918503,
+          "maximum": 14.90566037735849,
+          "sample_sd": 3.346212290788819
+        },
+        "paired_change": {
+          "n": 22,
+          "mean": -3143.0,
+          "median": -2338.0,
+          "minimum": -8892.0,
+          "maximum": -218.0,
+          "sample_sd": 2679.4651029814213
+        },
+        "signed_rank": {
+          "n_nonzero": 22,
+          "positive_rank_sum": 0.0,
+          "p_two_sided": 4.76837158203125e-07
+        },
+        "group_count": 21,
+        "group_mean_differences": {
+          "airframe_014": -1928.0,
+          "airframe_027": -3307.0,
+          "airframe_029": -8892.0,
+          "airframe_030": -7190.0,
+          "airframe_031": -1472.0,
+          "airframe_036": -2748.0,
+          "airframe_039": -3822.0,
+          "airframe_042": -848.0,
+          "airframe_044": -4514.0,
+          "airframe_046": -8848.0,
+          "airframe_048": -1020.0,
+          "airframe_052": -218.0,
+          "airframe_057": -740.0,
+          "airframe_059": -1060.0,
+          "airframe_064": -5766.0,
+          "airframe_069": -1302.0,
+          "airframe_075": -1468.0,
+          "airframe_076": -234.0,
+          "airframe_083": -1030.0,
+          "airframe_094": -5846.0,
+          "airframe_095": -3586.0
+        },
+        "group_signed_rank": {
+          "n_nonzero": 21,
+          "positive_rank_sum": 0.0,
+          "p_two_sided": 9.5367431640625e-07
+        }
+      },
+      "nodes": {
+        "original": {
+          "n": 22,
+          "mean": 69640.04545454546,
+          "median": 55542.0,
+          "minimum": 19640.0,
+          "maximum": 234256.0,
+          "sample_sd": 47329.05892283983
+        },
+        "simplified": {
+          "n": 22,
+          "mean": 68068.54545454546,
+          "median": 53730.5,
+          "minimum": 16717.0,
+          "maximum": 234139.0,
+          "sample_sd": 47512.559961227766
+        },
+        "reduction_percent": {
+          "n": 22,
+          "mean": 3.041192414058459,
+          "median": 2.0493123600598677,
+          "minimum": 0.04994535892357079,
+          "maximum": 14.882892057026476,
+          "sample_sd": 3.341115991555382
+        },
+        "paired_change": {
+          "n": 22,
+          "mean": -1571.5,
+          "median": -1169.0,
+          "minimum": -4446.0,
+          "maximum": -109.0,
+          "sample_sd": 1339.7325514907106
+        },
+        "signed_rank": {
+          "n_nonzero": 22,
+          "positive_rank_sum": 0.0,
+          "p_two_sided": 4.76837158203125e-07
+        },
+        "group_count": 21,
+        "group_mean_differences": {
+          "airframe_014": -964.0,
+          "airframe_027": -1653.5,
+          "airframe_029": -4446.0,
+          "airframe_030": -3595.0,
+          "airframe_031": -736.0,
+          "airframe_036": -1374.0,
+          "airframe_039": -1911.0,
+          "airframe_042": -424.0,
+          "airframe_044": -2257.0,
+          "airframe_046": -4424.0,
+          "airframe_048": -510.0,
+          "airframe_052": -109.0,
+          "airframe_057": -370.0,
+          "airframe_059": -530.0,
+          "airframe_064": -2883.0,
+          "airframe_069": -651.0,
+          "airframe_075": -734.0,
+          "airframe_076": -117.0,
+          "airframe_083": -515.0,
+          "airframe_094": -2923.0,
+          "airframe_095": -1793.0
+        },
+        "group_signed_rank": {
+          "n_nonzero": 21,
+          "positive_rank_sum": 0.0,
+          "p_two_sided": 9.5367431640625e-07
+        }
+      },
+      "angle_p05": {
+        "original": {
+          "n": 22,
+          "mean": 17.444434802854882,
+          "median": 16.531916368974077,
+          "minimum": 4.66383347918409,
+          "maximum": 32.80326511310842,
+          "sample_sd": 9.177661979194882
+        },
+        "simplified": {
+          "n": 22,
+          "mean": 19.820392185049275,
+          "median": 22.076258370986697,
+          "minimum": 4.428106819361323,
+          "maximum": 33.51191731586803,
+          "sample_sd": 9.25197728099058
+        },
+        "reduction_percent": {
+          "n": 22,
+          "mean": -17.943948975057996,
+          "median": -1.991890995441667,
+          "minimum": -91.63761261336782,
+          "maximum": 5.054354124667541,
+          "sample_sd": 27.290304905311842
+        },
+        "paired_change": {
+          "n": 22,
+          "mean": 2.3759573821943993,
+          "median": 0.5409679239464849,
+          "minimum": -0.23572665982276675,
+          "maximum": 12.840099750485155,
+          "sample_sd": 3.606592828680065
+        },
+        "signed_rank": {
+          "n_nonzero": 22,
+          "positive_rank_sum": 243.0,
+          "p_two_sided": 2.0503997802734375e-05
+        },
+        "group_count": 21,
+        "group_mean_differences": {
+          "airframe_014": 0.708652202759616,
+          "airframe_027": -0.1058234847380648,
+          "airframe_029": 2.279229885140035,
+          "airframe_030": 3.520914530096138,
+          "airframe_031": 1.0304941670885377,
+          "airframe_036": 5.501174026790199,
+          "airframe_039": 9.447929704311822,
+          "airframe_042": 0.5169158857660925,
+          "airframe_044": 2.114360356918742,
+          "airframe_046": 12.840099750485155,
+          "airframe_048": 0.2639868534302998,
+          "airframe_052": 0.41598988105150525,
+          "airframe_057": 0.5650199621268772,
+          "airframe_059": 0.3470458813301569,
+          "airframe_064": 3.760702172215126,
+          "airframe_069": 0.036358922851764675,
+          "airframe_075": 0.3373322094595963,
+          "airframe_076": -0.004112404212834875,
+          "airframe_083": 0.2580486066226193,
+          "airframe_094": 8.60214120562452,
+          "airframe_095": -0.059574422103048974
+        },
+        "group_signed_rank": {
+          "n_nonzero": 21,
+          "positive_rank_sum": 223.0,
+          "p_two_sided": 2.384185791015625e-05
+        }
+      }
+    }
+  },
+  "airframe_manifest_sha256": "f09f5be9f59e2aa77d1bfd456efd9de00d862b1922dc780a0acc5225439c9803",
+  "frozen_figure_comparison": [
+    {
+      "id": "014",
+      "variant": "original",
+      "arrays_identical": true
+    },
+    {
+      "id": "014",
+      "variant": "simplified",
+      "arrays_identical": true
+    },
+    {
+      "id": "027",
+      "variant": "original",
+      "arrays_identical": true
+    },
+    {
+      "id": "027",
+      "variant": "simplified",
+      "arrays_identical": true
+    },
+    {
+      "id": "028",
+      "variant": "original",
+      "arrays_identical": true
+    },
+    {
+      "id": "028",
+      "variant": "simplified",
+      "arrays_identical": true
+    },
+    {
+      "id": "029",
+      "variant": "original",
+      "arrays_identical": true
+    },
+    {
+      "id": "029",
+      "variant": "simplified",
+      "arrays_identical": true
+    },
+    {
+      "id": "030",
+      "variant": "original",
+      "arrays_identical": true
+    },
+    {
+      "id": "030",
+      "variant": "simplified",
+      "arrays_identical": true
+    },
+    {
+      "id": "031",
+      "variant": "original",
+      "arrays_identical": true
+    },
+    {
+      "id": "031",
+      "variant": "simplified",
+      "arrays_identical": true
+    },
+    {
+      "id": "036",
+      "variant": "original",
+      "arrays_identical": true
+    },
+    {
+      "id": "036",
+      "variant": "simplified",
+      "arrays_identical": true
+    },
+    {
+      "id": "039",
+      "variant": "original",
+      "arrays_identical": true
+    },
+    {
+      "id": "039",
+      "variant": "simplified",
+      "arrays_identical": true
+    },
+    {
+      "id": "042",
+      "variant": "original",
+      "arrays_identical": true
+    },
+    {
+      "id": "042",
+      "variant": "simplified",
+      "arrays_identical": true
+    },
+    {
+      "id": "044",
+      "variant": "original",
+      "arrays_identical": true
+    },
+    {
+      "id": "044",
+      "variant": "simplified",
+      "arrays_identical": true
+    },
+    {
+      "id": "046",
+      "variant": "original",
+      "arrays_identical": true
+    },
+    {
+      "id": "046",
+      "variant": "simplified",
+      "arrays_identical": true
+    },
+    {
+      "id": "048",
+      "variant": "original",
+      "arrays_identical": true
+    },
+    {
+      "id": "048",
+      "variant": "simplified",
+      "arrays_identical": true
+    },
+    {
+      "id": "052",
+      "variant": "original",
+      "arrays_identical": true
+    },
+    {
+      "id": "052",
+      "variant": "simplified",
+      "arrays_identical": true
+    },
+    {
+      "id": "057",
+      "variant": "original",
+      "arrays_identical": true
+    },
+    {
+      "id": "057",
+      "variant": "simplified",
+      "arrays_identical": true
+    },
+    {
+      "id": "059",
+      "variant": "original",
+      "arrays_identical": true
+    },
+    {
+      "id": "059",
+      "variant": "simplified",
+      "arrays_identical": true
+    },
+    {
+      "id": "064",
+      "variant": "original",
+      "arrays_identical": true
+    },
+    {
+      "id": "064",
+      "variant": "simplified",
+      "arrays_identical": true
+    },
+    {
+      "id": "069",
+      "variant": "original",
+      "arrays_identical": true
+    },
+    {
+      "id": "069",
+      "variant": "simplified",
+      "arrays_identical": true
+    },
+    {
+      "id": "075",
+      "variant": "original",
+      "arrays_identical": true
+    },
+    {
+      "id": "075",
+      "variant": "simplified",
+      "arrays_identical": true
+    },
+    {
+      "id": "076",
+      "variant": "original",
+      "arrays_identical": true
+    },
+    {
+      "id": "076",
+      "variant": "simplified",
+      "arrays_identical": true
+    },
+    {
+      "id": "083",
+      "variant": "original",
+      "arrays_identical": true
+    },
+    {
+      "id": "083",
+      "variant": "simplified",
+      "arrays_identical": true
+    },
+    {
+      "id": "094",
+      "variant": "original",
+      "arrays_identical": true
+    },
+    {
+      "id": "094",
+      "variant": "simplified",
+      "arrays_identical": true
+    },
+    {
+      "id": "095",
+      "variant": "original",
+      "arrays_identical": true
+    },
+    {
+      "id": "095",
+      "variant": "simplified",
+      "arrays_identical": true
+    }
+  ],
+  "analysis_policy": "First fresh trial for discretisation and quality; all three fresh medium trials for per-endpoint median time. Descriptive means weight models equally. Primary signed-rank tests use mean raw endpoint changes within airframe groups, with exact sign enumeration, midranks, and exact zero omission. Model-level tests are retained as supplementary diagnostics. Fine timing has only one trial and is exploratory.",
+  "interpretation": "The preselected 22 previously complete pairs. Original 25-model failures remain in the baseline report. Serial desktop workers do not establish isolated hardware timing or aerodynamic fidelity."
+}

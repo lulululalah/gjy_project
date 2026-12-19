@@ -20,7 +20,9 @@
 - `python/`、`src/`、`include/`：识别、CAD处理源码和测试。
 - `build/Release/`、`3rdParty/`：特征导出程序与编译运行依赖。
 - `model/final_detection_model/training_record/`：当前模型训练配置、逐轮记录与验收记录。
-- `paper/`、`doc/`：论文、参考资料与文档。
+- [论文 PDF](paper/manuscript/main.pdf) 和 [LaTeX 源稿](paper/manuscript/main.tex) 位于 `paper/manuscript/`。
+- [当前实验索引](results/current_model/README.md) 汇总 [25 架飞机的单次识别结果](results/single_pass_batch_20261219/per_model.csv) 和 [22 组配对的串行网格计时](results/single_pass_serial_20261219/timing_by_aircraft.csv)。
+- `work/` 包含复现所需的扩展测试变体、Gmsh 运行环境和恢复记录。旧实验的网格参数仍由串行复算脚本读取。
 
 ## 常用命令
 
@@ -37,4 +39,4 @@ D:\Anaconda\envs\cad_graph_env\python.exe -B python/main.py train --from-scratch
 
 训练状态见 `data/records/training_status.json`，数据说明见 [data/README.md](data/README.md)，命令说明见 [python/README.md](python/README.md)。
 
-当前测试汇总：铆钉 F1 99.83%，小特征 F1 86.19%，准确率 99.19%。095 参与过表示敏感性诊断，其个体成绩不作为独立泛化验证。
+论文表 4 将 25 架原始测试飞机与 121 个变体的 7,230 个铆钉面合并统计，铆钉精确率为 0.9958，召回率为 0.8899，F1 为 0.9399，IoU 为 0.8866。背景和小特征仅在 25 架原始飞机上评价。原始测试集的小特征 F1 为 86.19%，三分类准确率为 99.19%。095 参与过表示敏感性诊断，其个体成绩不作为独立泛化验证。

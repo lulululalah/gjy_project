@@ -1,0 +1,12 @@
+{
+  "aircraft": "245-A-10 fairchild republic stp igs_A-10_wing_rivets_decals.step",
+  "device": "cpu",
+  "forward_shapes": [
+    [
+      8502,
+      3
+    ]
+  ],
+  "seconds": 448.5779999999795,
+  "predictions_sha256": "fad412772702f170a057eeed4966d14b0283bf1d8e4533d1e3bae4f9abcb527f"
+}

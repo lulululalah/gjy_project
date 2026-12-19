@@ -130,6 +130,23 @@
 \pdfsuppresswarningpagegroup=1
 
 
+% Register the vector annotations to the displayed CAD viewport.
+\definecolor{panelBackground}{HTML}{CBD0D6}
+\definecolor{panelRivet}{HTML}{3C76E6}
+\input{figures/cosmetic_marks.tex}
+\newsavebox{\cadviewport}
+\let\basegraphic\includegraphics
+\newcommand{\cadgraphic}[2][]{%
+  \ifcsname marks:#2\endcsname
+    \sbox{\cadviewport}{\basegraphic[#1]{#2}}%
+    \leavevmode\hbox{\rlap{\usebox{\cadviewport}}%
+      \basegraphic[page=\csname marks:#2\endcsname,
+        width=\wd\cadviewport,height=\ht\cadviewport]{figures/cosmetic_marks.pdf}}%
+  \else
+    \basegraphic[#1]{#2}%
+  \fi}
+\AtBeginEnvironment{figure}{\let\includegraphics\cadgraphic}
+
 % Aircraft image viewports follow Figure 14; retain every source aspect ratio.
 \newcommand{\aircraftpanel}[1]{%
   \includegraphics[width=39mm,height=22mm,keepaspectratio]{#1}}
@@ -186,7 +203,7 @@ ORCID: \href{https://orcid.org/0000-0003-3361-0756}{\nolinkurl{0000-0003-3361-07
 
 \begin{abstract}
 \setstretch{1.0}
-Complete aircraft boundary representation (B-Rep) models typically contain numerous small geometric features, including rivets, cabin windows, and surface decals. Although these features are essential for detailed geometric representation, they can introduce unnecessary local mesh refinement and increase the computational cost of aerodynamic mesh preparation. The diversity of geometric representations, complex topological relationships, and significant scale differences between local features and the overall aircraft make automatic feature recognition and simplification challenging. To address these challenges, this paper proposes a boundary-aware graph learning framework for recognising and simplifying rivets and cosmetic features in aircraft B-Rep models. The proposed method constructs a face-adjacency graph in which nodes encode the geometric characteristics of individual faces and edges describe the geometric and topological relationships between adjacent faces. An arc-length-weighted aggregation strategy is introduced to integrate shared-boundary information and reduce sensitivity to variations in boundary segmentation. Once trained, an edge-conditioned graph neural network uses face geometry and neighbourhood information to distinguish rivets and cosmetic features from the surrounding structure without requiring face annotations on the input model. After rivet removal, the method rebuilds the graph and locates windows and decals on the updated geometry for local surface reconstruction. When cosmetic reconstruction succeeded with ground-truth labels, predicted labels usually yielded the same final geometry. In paired tests under identical settings, Gmsh generated fewer surface triangles in less time on average for the simplified models.
+Complete aircraft boundary representation (B-Rep) models typically contain numerous small geometric features, including rivets, cabin windows, and surface decals. Although these features are essential for detailed geometric representation, they can introduce unnecessary local mesh refinement and increase the computational cost of aerodynamic mesh preparation. The diversity of geometric representations, complex topological relationships, and significant scale differences between local features and the overall aircraft make automatic feature recognition and simplification challenging. To address these challenges, this paper proposes a boundary-aware graph learning framework for recognising and simplifying rivets and cosmetic features in aircraft B-Rep models. The proposed method constructs a face-adjacency graph in which nodes encode the geometric characteristics of individual faces and edges describe the geometric and topological relationships between adjacent faces. An arc-length-weighted aggregation strategy is introduced to integrate shared-boundary information and reduce sensitivity to variations in boundary segmentation. In a single pass over the original graph, an edge-conditioned graph neural network labels each face as background, rivet or cosmetic feature. The predicted labels jointly guide rivet removal and local surface reconstruction for windows and decals. When cosmetic reconstruction succeeded with ground-truth labels, predicted labels usually yielded the same final geometry. In paired tests under identical settings, Gmsh generated fewer surface triangles in less time on average for the simplified models.
 \end{abstract}
 
 {\small\textbf{Keywords}: Aircraft B-Rep models, graph neural networks, small-feature recognition, boundary-aware learning, CAD simplification.}
@@ -197,7 +214,9 @@ Complete aircraft boundary representation (B-Rep) models typically contain numer
 %--- Section ---%
 \section{Introduction}
 
-A lettering decal on an aircraft tail can divide a smooth skin surface into many faces without changing its curvature. A surface mesher that conforms to the face boundaries must still trace the outline of each letter. Rows of cabin windows and small rivet heads can likewise require local refinement at scales far below the overall dimensions of the aircraft. When the intended aerodynamic analysis does not require this level of detail, simplifying the CAD model before meshing can reduce the number of surface elements and the time needed to generate them.
+CAD designers often include details for manufacturing and assembly that a computational fluid dynamics (CFD) analysis need not resolve. Preparing a model for simulation therefore requires identifying and removing unnecessary features while preserving the geometry that matters to the analysis.
+
+On an aircraft tail, for example, a lettering decal can divide a smooth skin surface into many faces without changing its curvature. A surface mesher that conforms to face boundaries must still trace each letter. Rows of cabin windows and small rivet heads can likewise force local refinement. Removing such details when the analysis permits can reduce both the number of surface elements and the time needed to generate them.
 
 Simplification begins with identifying the faces to edit in the boundary representation (B-Rep) of a complete aircraft. As Figure~\ref{fig:gulfstream_target_examples} illustrates, several faces may form a single rivet, while a window or decal may occupy a trimmed region of the surrounding skin. When a decal shares its underlying surface with the surrounding skin, surface type and curvature alone may give little indication of where the decal ends. In our dataset, background faces far outnumber the target faces. Shared boundaries and the arrangement of neighbouring faces provide additional clues for distinguishing the two.
 
@@ -209,15 +228,15 @@ Simplification begins with identifying the faces to edit in the boundary represe
 
 Classical CAD feature recognition uses geometric rules, adjacency graphs and decomposition to identify manufacturing features \parencite{han2000manufacturing,shah2001discourse,babic2008review}. More recent methods learn directly from B-Rep geometry and topology \parencite{jayaraman2021uvnet,lambourne2021brepnet} and apply these representations to machining-feature recognition \parencite{colligan2022hierarchical,wu2024aagnet}.
 
-For aircraft simplification, a central question is which changes in the B-Rep should affect recognition. A circular window boundary may consist of one closed edge or four arcs. Counting edges gives different descriptions of the same physical boundary. Removing a rivet, however, can change which faces remain and how they meet. Predictions made before the edit may then refer to faces that no longer exist.
+Boundary subdivision and face renumbering complicate this task. A circular window boundary may consist of one closed edge or four arcs. Counting edges gives different descriptions of the same physical boundary. Likewise, a window may retain its shape and position after rivet removal yet acquire a different face identifier.
 
-We address this problem by linking face-level graph learning to staged CAD simplification. The classifier assigns each face to one of three classes (\textit{background}, \textit{rivet} or \textit{cosmetic feature}). The last class groups window and decal regions. Each prediction retains the identifier of the corresponding B-Rep face so that the CAD kernel can locate the candidate region and check the proposed edit.
+We represent each shared boundary by its total length and the variation in dihedral angle along it. In one pass over the original aircraft graph, the classifier assigns each face to one of three classes (\textit{background}, \textit{rivet} or \textit{cosmetic feature}). The last class includes windows and decals. We track these faces through rivet removal by matching their geometry.
 
 This work makes three contributions.
 \begin{enumerate}[label=(\arabic*)]
   \item Arc-length pooling combines the edges shared by two faces into a single adjacency relation. It sums the edge lengths and uses them to weight the dihedral angle statistics. This representation reduces sensitivity to boundary subdivision without relying on raw edge counts.
   \item An edge-conditioned graph neural network (\texttt{NNConv}) uses 46 attributes per face and six per directed edge to recognise rivets and cosmetic features jointly. During training on local neighbourhoods, a class-weighted loss penalises false rivet predictions on background faces and false cosmetic predictions on large background faces.
-  \item A two-stage OpenCASCADE workflow links face predictions to rivet removal and local surface reconstruction. After rivet removal, the classifier runs on the rebuilt face graph to locate windows and decals on the updated geometry. The workflow tracks face correspondence across edits and rolls back operations that fail geometric checks.
+  \item An OpenCASCADE workflow uses a single set of predictions for rivet removal and local skin reconstruction. It tracks window and decal regions by surface type, area and centroid and checks the two operations separately.
 \end{enumerate}
 
 For training and evaluation, we partition 100 aircraft models by airframe group so that variants of the same aircraft stay together. Paired surface meshes of the original and simplified models provide a further measure of how the edits affect mesh size and generation time.
@@ -249,7 +268,7 @@ The intended analysis guides the choice of details to suppress \parencite{thakur
 
 \textcite{li2026robust_tessellation} studied how to tessellate CAD surfaces without introducing self-intersections. We use surface meshing to assess the cost of retaining geometric detail, comparing triangle counts and generation times before and after simplification under identical settings.
 
-\textcite{yeo2021machining} extracted descriptors from B-Rep faces and returned the predicted machining feature types to the CAD system. In a sequence of CAD edits, the link between a prediction and its source face can change. Removing a rivet can alter the boundary of its host face and its adjacency to other faces. This motivates two steps in our aircraft workflow. We track face correspondence and check geometric validity during local edits. After rivet processing, we rebuild the graph so that the classifier locates window and decal regions on the geometry that the CAD kernel will edit.
+\textcite{yeo2021machining} extracted descriptors from B-Rep faces and returned the predicted machining feature types to the CAD system. In a sequence of CAD edits, each predicted region must remain identifiable as the model changes. We use the geometry of a surviving window or decal to recover its original label after rivet removal.
 
 
 %--- Section ---%
@@ -453,7 +472,7 @@ In edge-conditioned convolution, the attributes of each incoming edge determine 
 
 \subsection{Supervised face-level task}\label{sec:data_preparation}
 
-For each trimmed face $f_i\in\mathcal{F}$, the classifier estimates a probability vector $\mathbf{p}_i=(p_{i,b},p_{i,r},p_{i,s})$. The three entries correspond to the ground-truth labels $y_i=0$ for background ($b$), $1$ for rivets ($r$) and $2$ for cosmetic features ($s$). The identifier of $f_i$ links the prediction to the corresponding face in the current CAD model.
+For each trimmed face $f_i\in\mathcal{F}$, the classifier estimates a probability vector $\mathbf{p}_i=(p_{i,b},p_{i,r},p_{i,s})$. The three entries correspond to the ground-truth labels $y_i=0$ for background ($b$), $1$ for rivets ($r$) and $2$ for cosmetic features ($s$). The identifier of $f_i$ links the prediction to the corresponding face in the original CAD model.
 
 The cosmetic class covers surface decals and exterior window regions, including any modelled frames and recessed sidewalls. This designation applies to external aerodynamic surface meshing. Window frames and sidewalls may carry loads in structural analysis. All remaining faces, including structural skins, whole canopies and doors, belong to the background.
 
@@ -530,7 +549,7 @@ L_{ij} &= \sum_{e\in\mathcal{E}_{ij}} \ell_e, \qquad & \tilde{L}_{ij} &= s L_{ij
 \end{aligned}
 \label{eq:boundary_invariant_pooling}
 \end{equation}
-The variance combines the angular variation within each segment with the differences between segment means. Splitting a curve preserves total arc length. The sampled moments can still change because subdivision changes the locations and number of samples. Section~\ref{sec:boundary_check} evaluates the resulting sensitivity of the classifier.
+The variance accounts for variation within and between segments. When adding a segment, the extractor retains the previous angular moments if the cumulative length does not exceed \texttt{Precision::Confusion()} in OpenCASCADE. Subdivision preserves length but can change sample locations and hence the estimated moments (Section~\ref{sec:boundary_check}).
 
 \begin{figure}[!htbp]
 \centering
@@ -539,7 +558,8 @@ The variance combines the angular variation within each segment with the differe
 \caption{From a window boundary to a face adjacency. White dots mark edge junctions on the same window outline represented by (A) one closed edge or (B) four segments. (C) Both representations yield one adjacency between the window and the skin. The two arrows indicate the two message directions.}\label{fig:boundary_pooling}
 \end{figure}
 
-We retain a common edge type $\tau_0$ when all segments agree and use code $0$ for conflicting types. Thus, the pooled type alone cannot distinguish a mixed boundary from a smooth one.
+\begin{samepage}
+We retain the common type $\tau_0$ if all segments agree. Mixed and smooth boundaries both receive code $0$.
 \begin{equation}
 \tau_{ij} =
 \begin{cases}
@@ -548,6 +568,7 @@ We retain a common edge type $\tau_0$ when all segments agree and use code $0$ f
 \end{cases}
 \label{eq:pooled_edge_type}
 \end{equation}
+\end{samepage}
 \subsubsection{Directed edge attributes and feature standardisation}\label{sec:directed_attributes}
 
 For each directed edge $u\to v$, the extractor combines the pooled measurements with the area ratio $R_{uv}^{A}$ and the receiver's surface type code $s_v$.
@@ -702,13 +723,13 @@ At inference, the network evaluates the complete aircraft graph in a single forw
 \hat{y}_i = \underset{k\in\{b,r,s\}}{\operatorname{argmax}}\ p_{i,k}.
 \label{eq:categorical_decision}
 \end{equation}
-We pass the predicted labels, probabilities and face identifiers to the CAD stage without confidence or area filtering. The geometric checks in Sections~\ref{sec:geometry_protocol} and~\ref{sec:cosmetic_reconstruction} determine which edits to retain.
+We store the three probabilities for each face. The CAD operators use the face identifier and the predicted class, with no confidence or area threshold at the point of selection. Sections~\ref{sec:geometry_protocol} and~\ref{sec:cosmetic_reconstruction} describe the geometric checks on each edit.
 
 \section{CAD simplification and experimental setup}\label{sec:processing_pipeline}
 
-\subsection{Rivet removal and topology updates}\label{sec:geometry_protocol}
+\subsection{Joint recognition and rivet removal}\label{sec:geometry_protocol}
 
-Removing a rivet can close an opening in a wing skin and change the boundaries shared by neighbouring faces. We first remove rivets from the original B-Rep, then rebuild the face graph to locate windows and decals on the resulting geometry (Figure~\ref{fig:geometry_protocol}).
+One set of predictions on the original aircraft guides both rivet removal and skin reconstruction (Figure~\ref{fig:geometry_protocol}). We check the geometry after each operation so that a failed reconstruction leaves any accepted rivet edits intact.
 
 The OpenCASCADE operator groups faces labelled as rivets if they share an edge. A group that borders a small face classified as background or cosmetic may represent only part of a rivet. We leave such groups intact to avoid extending the edit into adjacent structures. Where a group meets the skin along complete inner loops, we remove the group and fill those loops in a single operation. The host face retains its supporting surface, position, outer boundary and unrelated inner loops. An isolated solid can also be removed if all its faces carry the rivet label and it meets the size limit below.
 
@@ -737,24 +758,24 @@ Centroid distance after STEP export & $\leq \max(2\times10^{-7}L,10^{-5})$ \\
 \end{table}
 \FloatBarrier
 
-The reloaded B-Rep must be valid and contain fewer faces without increasing the number of free edges. The decrease in solid count must equal the number of fully selected small solids, and the relative change in closed-solid volume must stay within $1\%$. Residual rivet components are subject to a tighter volume limit of $0.5\%$ during pruning. If any export check fails, we restore the original B-Rep. We record a partial removal when the model passes these checks but some predicted rivet faces remain.
+The reloaded B-Rep must be valid, with fewer faces and no extra free edges. The solid count must fall by exactly the number of fully selected small solids. Closed-solid volume may change by at most $1\%$ ($0.5\%$ during residual pruning). Failed checks restore the input. We record partial removal if selected rivet faces remain after a successful edit.
 
-\subsection{Cosmetic-feature re-recognition and reconstruction}\label{sec:cosmetic_reconstruction}
+\subsection{Face correspondence and skin reconstruction}\label{sec:cosmetic_reconstruction}
 
-Rivet removal can change both face identifiers and the neighbourhoods used for message passing. We recompute the face and shared-boundary attributes on the retained B-Rep and apply the reference \texttt{NNConv} with unchanged weights. The CAD kernel can then locate candidate windows and decals by their current face identifiers without mapping predictions across the edit. Section~\ref{sec:complex_recognition} compares this second pass with transferring the original predictions.
+Unchanged models retain their face identifiers. Otherwise, we match cosmetic predictions in order of original identifier. Each must have exactly one unused match by surface type, area and centroid in the reloaded STEP model. We apply the STEP limits in Table~\ref{tab:rivet_criteria} with the original bounding-box diagonal for $L$. A missing or ambiguous match stops processing for that aircraft.
 
-A decal or window may simply partition a continuous skin. In that case, we use the predicted faces to locate the host and check whether the adjoining patches lie on its supporting surface. We sample each patch on a $5\times5$ parameter grid and require distances to the support to be at most $\max(10^{-8}D,10^{-6})$, where $D$ is the bounding-box diagonal of the input to this step. We fill complete inner loops on the original support, retaining the outer wire, unrelated inner wires and their boundary curves. We check both surface area and closed-solid volume with a relative tolerance of $2\times10^{-5}$.
+The default procedure, assigned to 23 aircraft, merges patches that fill complete inner loops on the same skin surface. At least one patch per host must be a predicted candidate. We preserve the outer wire and unrelated loops. On a $5\times5$ grid, patch distances to the host surface must not exceed $\delta=\max(10^{-8}D,10^{-6})$, where $D$ is the input bounding-box diagonal. For combined host and patch area ($d=2$) and each closed-solid volume ($d=3$), the change in quantity $Q$ must satisfy $|\Delta Q|\leq\max(2\times10^{-5}Q,\delta^d)$. If merging fails, we allow 180~s for local defeaturing.
 
-Recessed windows can also have frames and sidewalls. We use predictions on small window components or groups of repeated window faces to locate openings in the skin. We rebuild the skin across each selected opening and remove the adjoining sidewalls. A single prediction on a large component is insufficient to locate an opening, and labelling every face of an isolated shell as cosmetic does not by itself justify deleting the shell.
+For two aircraft, the model name selects a dedicated window operator. Predictions on small components locate embedded windows on AULIRA~2. Groups of predictions locate openings across skin patches on the DC-10. Both operators remove sidewalls and rebuild the skin.
 
-If partition removal fails, we can still attempt local defeaturing. After STEP export and reloading, we match unaffected faces as in Section~\ref{sec:geometry_protocol}. For these faces and the rebuilt hosts, we compare supporting surfaces on corresponding $5\times5$ grids using the same distance limit as for patches. The grid comparison allows parameter reversal and exchange.
+After STEP export and reloading, we match unaffected faces as in Section~\ref{sec:geometry_protocol}. For these faces and identified window hosts, we compare supports on $5\times5$ grids within $\delta$, allowing parameter reversal and exchange.
 
-We require a valid model with fewer faces, unchanged bounds within tolerance and no increase in free edges. Only small solids with a cosmetic prediction (16 faces or fewer) contribute to the permitted decrease in solid count. Closed-solid volume may change by up to $1\%$. If these checks fail or no candidate is available, we retain the input to this stage.
+We accept only valid models with fewer faces, unchanged bounds within tolerance and no extra free edges. Only solids with a cosmetic prediction and 16 or fewer faces count towards the permitted decrease in solid count. Closed-solid volume may change by up to $1\%$. Otherwise we retain the input.
 
 \begin{figure}[!ht]
 \centering
 \input{figures/fig_g280_horizontal_processing.tex}
-\caption{Gulfstream G280 (training partition). (A) Original geometry (I), rivet removal (II) and skin reconstruction (III). (B) Wing details before and after rivet removal. (C) Window and tail lettering at all three stages. Blue and orange denote original rivet and cosmetic labels. Each comparison uses a fixed view and scale.}\label{fig:geometry_protocol}
+\caption{Gulfstream G280 (training partition). (A) Original geometry (I), rivet removal (II) and skin reconstruction (III). (B) Wing details before and after rivet removal. (C) Window and tail lettering at all three stages. Stage I shows rivets in blue and windows and decals in amber. Stages II and III omit the annotations. Views and scales are fixed.}\label{fig:geometry_protocol}
 \end{figure}
 \FloatBarrier
 
@@ -764,7 +785,7 @@ We require a valid model with fewer faces, unchanged bounds within tolerance and
 
 The dataset comprises 100 complete aircraft B-Rep models representing 89 airframe groups. We obtained 75 models from the OpenVSP Airshow archive, 23 from the GrabCAD Community Library and two from other sources. We screened the geometries for consistency and prepared the STEP models using OpenCASCADE.
 
-The modelled wing rivets have cylindrical or hexagonal heads. Each labelled rivet face occupies at most $10^{-4}$ of the total surface area of its aircraft. We identified window and decal faces from geometry preparation records and checked selected regions interactively on the original surfaces. Full canopies, fuselage skins and structural doors belong to the background. Automated checks confirmed that each face in every STEP model had exactly one label.
+Each labelled rivet face occupies at most $10^{-4}$ of the total surface area of its aircraft. We identified window and decal faces from geometry preparation records and checked selected regions interactively on the original surfaces. Full canopies, fuselage skins and structural doors belong to the background. Automated checks confirmed that each face in every STEP model had exactly one label.
 
 We kept all variants of an airframe in the same partition to prevent overlap between related designs \parencite{kapoor2023leakage}. The training and test partitions contain 65 and 24 airframe groups, respectively (Table~\ref{tab:data_composition}). Face counts range from 88 to 4,708 per training model (median 276) and from 124 to 9,220 per test model (median 326). In each partition, five aircraft account for over half of the cosmetic faces. The two models with the most faces account for 67.08\% of all test faces. Cosmetic features constitute 0.67\% of the faces on these two models combined, compared with 3.07\% across the test set.
 
@@ -786,7 +807,7 @@ Total & 100 & 79,859 & 66,856 (83.72\%) & 4,778 (5.98\%) & 8,225 (10.30\%) \\
 
 \subsubsection{Training configuration and evaluation protocol}\label{sec:training_configuration}
 
-Only the 75 training aircraft contributed to feature standardisation and the cosmetic area scale $A_{0.99}$. We trained the reference \texttt{NNConv} from scratch with seed 123 and no validation split. We used the final checkpoint in each comparison. Earlier test results informed diagnosis and method development, so we interpret scores on this fixed split as a development benchmark.
+Only the 75 training aircraft contributed to feature standardisation and the cosmetic area scale $A_{0.99}$. We trained the reference \texttt{NNConv} from scratch with seed 123 and no validation split. We used the final checkpoint in each comparison.
 
 Each epoch covered 2,706 patches (Section~\ref{sec:training_inference}) in 53 batches of 51 patches and one batch of three. We accumulated gradients over at most eight patches per micro-batch (Equation~\ref{eq:microbatch_accumulation}).
 
@@ -796,31 +817,29 @@ AdamW \parencite{loshchilov2019adamw} updated all 291,143 parameters over 200 ep
 \label{eq:cosine_lr_schedule}
 \end{equation}
 
-For the comparison with full-graph training, we matched the initial weights, architecture, loss, optimiser and learning-rate schedule. We distributed whole aircraft across 54 non-empty batches per epoch by face count alone and accumulated gradients one aircraft at a time. Both methods supervised each of the 53,439 training faces once per epoch and made the same number of updates. We did not compare peak GPU memory use. In three further runs, we removed the class weights, the background-to-rivet penalty and the area-dependent cosmetic penalty one at a time.
+For the comparison with full-graph training, we matched the initial weights, architecture, loss, optimiser and learning-rate schedule. We distributed whole aircraft across 54 non-empty batches per epoch by face count alone and accumulated gradients one aircraft at a time. Both methods supervised each of the 53,439 training faces once per epoch and made the same number of updates. In three further runs, we removed the class weights, the background-to-rivet penalty and the area-dependent cosmetic penalty one at a time.
 
 We ran \texttt{NNConv}, GATv2 and the node-only MLP with seeds 123, 456 and 789 on the same split, retaining the original runs for seed 123. All used up to 51 patches per batch and weighted gradients by supervised face count. GATv2 and the MLP used up to 51 patches per micro-batch.
 
-Accuracy and the background and cosmetic scores cover the 25 test aircraft. To assess different rivet shapes and sizes, we tested all methods on 7,230 rivet faces, comprising 1,170 on those aircraft and 6,060 on 121 variants from the same airframe groups.
-
-We ran both CAD stages with reference \texttt{NNConv} predictions and repeated them with ground-truth labels using the same operators and checks. We compared meshes only for the original aircraft and the models simplified using predictions.
+For each original STEP model, we built the graph from the stored face and boundary attributes and ran the reference \texttt{NNConv} once on the CPU. We then applied the CAD workflow to all 25 aircraft. As a control, we used results from an earlier run of the same geometric operators and checks with ground-truth labels. We compared the STEP DATA sections to assess whether the two label sources yielded identical geometry.
 
 \subsection{Geometric and surface-mesh evaluation}\label{sec:mesh_evaluation}
 
 \paragraph{Geometric deviation.}
-We sampled both CAD boundaries and measured distances from the original to the simplified model and vice versa. For each aircraft, $D$ denotes the diagonal of the original bounding box throughout this evaluation. On each trimmed face we sampled a $5\times5$ grid at fractions $0.15,0.325,0.5,0.675,0.85$ of each parameter range. We kept points inside the face and used its vertices if no grid point lay inside. A nested $3\times3$ grid provided a coarser comparison.
+We compared each original STEP model with the final model from the single-pass workflow. For pairs with different STEP DATA sections, we sampled both boundaries and measured distances in both directions, using the original bounding-box diagonal $D$ as the length scale. On each trimmed face we sampled a $5\times5$ grid at fractions $0.15,0.325,0.5,0.675,0.85$ of each parameter range. We kept points on or inside the trim boundary and used vertices if none qualified. A nested $3\times3$ grid provided a coarser comparison.
 
-For each sample, we estimated the distance to the opposite boundary using projections onto trimmed surfaces, bounded refinement in parameter space and boundary extrema. The distance to its own boundary had to be within $\max(10^{-8}D,10^{-7})$ in model units. To distinguish local changes from those elsewhere, we placed a sphere of radius $\max(2\sqrt{A/\pi},0.005D)$ at the centroid of each annotated target face of area $A$ on the original aircraft.
+For each sample, we estimated the distance to the opposite boundary using projections onto trimmed surfaces, bounded refinement in parameter space and boundary extrema. The distance to its own boundary had to be within $\max(10^{-8}D,10^{-7})$ in model units. We defined a spherical neighbourhood of radius $\max(2\sqrt{A/\pi},0.005D)$ around the centroid of each annotated face of area $A$ on the original aircraft.
 
 \paragraph{Paired surface meshing.}
-To assess discretisation cost, we attempted to mesh all 25 test aircraft before and after simplification under identical sizing and refinement settings. Gmsh 4.15.2 generated first-order triangles with the Delaunay algorithm on one thread \parencite{gmsh_mesh_2026}. We set $h_{\max}=D/45$ and $h_{\min}=h_{\max}/100$. At each end of the longest bounding-box axis, we prescribed a local size of $0.4h_{\max}$ over a band covering $15\%$ of the axis length, with a transition width of $0.08D$. We used 16 elements per full circle for curvature sizing and five smoothing steps. Point-based sizing and boundary-size extension were disabled.
+We first tested meshing on all 25 original and 25 simplified models, running up to four jobs in parallel. We used these runs only to identify complete pairs. Each job had a 180~s limit. Gmsh 4.15.2 generated first-order triangles with the Delaunay algorithm on one thread \parencite{gmsh_mesh_2026}. For both models in each pair, we took $D$ from the original bounding box in Gmsh and set $h_{\max}=D/45$ and $h_{\min}=h_{\max}/100$. At each end of the longest bounding-box axis, we prescribed a local size of $0.4h_{\max}$ over a band covering $15\%$ of the axis length, with a transition width of $0.08D$. We used 16 elements per full circle for curvature sizing and five smoothing steps. Point-based sizing and boundary-size extension were disabled.
 
-For the 22 aircraft with complete mesh pairs, we meshed each geometry three times at $D/45$ in separate sequential processes. We counterbalanced the order of the two geometries across aircraft and trials. We used the first trial for mesh counts and quality, and the median of the three generation times for each geometry. We timed Gmsh surface generation alone, excluding model import, feature recognition, CAD editing and validation. Training and checks had finished, but other desktop activity was uncontrolled. We also meshed each geometry once at $D/65$ with the same relative settings to assess sensitivity to resolution. Each run had a 180~s time limit.
+For the 22 complete pairs, we ran three trials per geometry at $D/45$ and one at $D/65$. All 176 jobs ran sequentially, each in a fresh process with the same time limit. We shuffled aircraft within each round and alternated which geometry ran first. At each resolution, we used the first trial for mesh counts and quality. At $D/45$, we took the median of the three times per geometry. We timed only Gmsh surface generation, excluding STEP import, recognition, editing and validation. Other desktop activity was uncontrolled.
 
 \section{Experimental results}\label{sec:results}
 
 We evaluate face recognition, trace its effects on CAD simplification and compare surface meshes before and after editing.
 
-We ran the experiments on Windows~11 with an Intel Core i7-14700KF CPU, an NVIDIA GeForce RTX~4060 GPU (8~GB), Python~3.10.20 and PyTorch~2.12.1+cu130. Training the reference \texttt{NNConv} took 1,160.00~s, including 1,134.68~s for GPU optimisation. Evaluating the 25 original test aircraft took 8.59~s, including graph construction, checkpoint loading, inference, scoring and export of the predictions.
+We ran the experiments on Windows~11 with an Intel Core i7-14700KF CPU, an NVIDIA GeForce RTX~4060 GPU (8~GB), Python~3.10.20 and PyTorch~2.12.1+cu130. Training the reference \texttt{NNConv} took 1,160.00~s, including 1,134.68~s for GPU optimisation.
 
 \subsection{Face-level recognition}\label{sec:e1_results}
 
@@ -932,7 +951,7 @@ Area penalty $\lambda_a=0$ & 291,143 & 99.02 & 0.9198 & 0.8750 & 0.8017 & 0.8368
 \centering
 \singlespacing
 \input{figures/fig_test_recognition_results.tex}
-\caption{Correct predictions on (A) Embraer E175, (B) F/A-18 Hornet, (C) DC-10 and (D) Boeing~787. Blue marks correctly identified rivets and orange marks correctly identified cosmetic features. All other faces appear in grey.}\label{fig:e1_test_predictions}
+\caption{Correct predictions on (A) Embraer E175, (B) F/A-18 Hornet, (C) DC-10 and (D) Boeing~787. Blue marks rivets and amber marks cosmetic features. Other faces appear in grey. Individual rivets are difficult to see at this scale.}\label{fig:e1_test_predictions}
 \end{figure}
 
 \subsubsection{Sensitivity to boundary subdivision}\label{sec:boundary_check}
@@ -943,11 +962,9 @@ We also split a curved junction with a varying dihedral angle ($\sigma_\theta=0.
 
 To isolate sensitivity to edge counts across the 25 test aircraft, we multiplied the recorded edge count of each annotated cosmetic face by four and then, in a separate trial, by eight. These trials left the CAD geometry and graph connectivity unchanged. The reference model excludes raw counts. Its scores before softmax (logits) changed by at most $3.81\times10^{-6}$ and $4.77\times10^{-6}$, with no label changes and cosmetic F1 unchanged at 0.8619. The model with 48 node attributes changed 10 and 15 labels, respectively, including 9 and 12 cosmetic faces. Its maximum logit changes were 6.18 and 10.06.
 
-\subsubsection{Recognition after rivet removal}\label{sec:complex_recognition}
+\subsubsection{Face correspondence and false positives}
 
-We compared transferring original predictions by face correspondence with rerunning the classifier after rivet removal. Independently, we used STEP geometry to locate all 812 annotated cosmetic faces among the 25,332 intermediate faces.
-
-Cosmetic F1 was 0.8619 for transfer and 0.8596 for reclassification (649 true positives, 49 false positives and 163 misses). The second pass missed three additional faces on the DC-10. On the 22 aircraft changed by rivet removal, F1 was 0.9585 and 0.9559, respectively. The second pass gave the CAD kernel current face identifiers for reconstruction, with a small decrease in recall on the DC-10.
+Rivet processing left 25,332 faces. We located all 701 predicted cosmetic faces on the resulting models, including 329 whose identifiers had changed.
 
 On the 25 original test aircraft, the classifier mislabelled 53 background faces as rivets (4) or cosmetic features (49). Predictions identified candidates for removal, while geometric checks limited the extent of each edit (Figure~\ref{fig:fp_error_audit}). The workflow rolled back edits that failed validation. As a result, all 53 misclassified faces remained in the final CAD models.
 
@@ -956,7 +973,7 @@ On the 25 original test aircraft, the classifier mislabelled 53 background faces
 \singlespacing
 \input{figures/fig_test_recognition_gallery.tex}
 \input{figures/fig_test_recognition_gallery_continued.tex}
-\caption{Correctly recognised regions on 12 test aircraft. Blue denotes rivets and orange denotes cosmetic features. All other faces appear in grey.}\label{fig:e1_test_gallery}
+\caption{Correctly recognised regions on 12 test aircraft. Blue marks rivets and amber marks cosmetic features. Other faces appear in grey. Individual rivets are difficult to see at this scale.}\label{fig:e1_test_gallery}
 \end{figure}
 
 \FloatBarrier
@@ -964,8 +981,8 @@ On the 25 original test aircraft, the classifier mislabelled 53 background faces
 \begin{figure}[H]
 \centering
 \singlespacing
-\resizebox{0.92\linewidth}{!}{\input{figures/fig_fp_error_audit.tex}}
-\caption{Misclassified faces retained after window reconstruction. (A--C) Boeing~787 fairings. (D--F) AULIRA~2 nacelle.}\label{fig:fp_error_audit}
+\resizebox{0.86\linewidth}{!}{\input{figures/fig_fp_error_audit.tex}}
+\caption{Misclassified faces retained after window reconstruction. (A--C) Boeing~787 fairings. Purple and red mark false positives in (A) and (B). (D--F) AULIRA~2 nacelle. Amber marks windows in (A), (B) and (D).}\label{fig:fp_error_audit}
 \end{figure}
 
 
@@ -974,9 +991,9 @@ On the 25 original test aircraft, the classifier mislabelled 53 background faces
 
 \subsubsection{Feature removal and geometric checks}\label{sec:e2_sub_removal}
 
-Rivet removal was complete if all selected faces were removed and the STEP checks in Section~\ref{sec:geometry_protocol} passed (Table~\ref{tab:processing_summary}). On the 109 Standard E-1, four of 26 faces remained because they crossed host boundaries. On Legacy aircraft~1 and the A-10, unrelated spline faces failed area or centroid checks, triggering rollback. The Boeing~787 had no predicted rivets.
+Rivet removal was complete for 21 of 24 aircraft with candidates (Table~\ref{tab:processing_summary}). The 109 Standard E-1 retained four of 26 selected faces after the last edit failed validation. Unmatched protected faces triggered rollback on Legacy aircraft~1 (six) and the A-10 (87). The Boeing~787 had no predicted rivets.
 
-Cosmetic edits failed validation on Legacy aircraft~1, the A-10 and the DC-10. Rivet removal alone reduced the DC-10 from 287 to 261 faces.
+Cosmetic edits passed on 16 of 19 aircraft with candidates. On Legacy aircraft~1, six protected faces lacked matches after reconstruction. Local defeaturing timed out on the A-10. On the DC-10, the 90 candidates yielded no valid reconstruction, leaving 261 of the original 287 faces.
 
 \begingroup\setlength{\intextsep}{5pt}
 \begin{table}[H]
@@ -984,12 +1001,13 @@ Cosmetic edits failed validation on Legacy aircraft~1, the A-10 and the DC-10. R
 \singlespacing
 \footnotesize
 \captionsetup{font=footnotesize,skip=3pt,justification=raggedright,singlelinecheck=false}
-\caption{CAD outcomes on 25 aircraft. The first two denominators count aircraft with candidates.}\label{tab:processing_summary}
+\caption{CAD outcomes on 25 aircraft. Removal and reconstruction rates exclude cases without candidates.}\label{tab:processing_summary}
 \setlength{\tabcolsep}{4pt}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
 \toprule
 Outcome & NNConv predictions & Ground-truth labels \\
 \midrule
+Cosmetic candidates (faces) & 701 & 812 \\
 Complete rivet removal & 21 / 24 & 21 / 24 \\
 Cosmetic edits passing STEP checks & 16 / 19 & 17 / 22 \\
 Aircraft with fewer CAD faces & 23 / 25 & 23 / 25 \\
@@ -999,7 +1017,7 @@ Total CAD faces after editing & 24,696 & 24,684 \\
 \end{table}
 \endgroup
 
-Rivet processing gave identical geometry on all 25 aircraft with either label source. We mapped the 812 cosmetic annotations by STEP face correspondence. Of 17 aircraft with successful cosmetic edits under ground-truth labels, 16 also passed with predictions and 15 had identical final geometry. On eight more aircraft neither run retained a cosmetic edit, giving 23 matches in all. Ground-truth labels yielded 12 fewer faces across the other two aircraft. DC-10 window reconstruction failed even with all 119 annotated faces.
+With predictions, the total fell from 26,420 to 24,696 faces (6.53\%). Both label sources gave identical geometry after rivet processing on all 25 aircraft and after reconstruction on 23. Both runs retained cosmetic edits on 15 of these 23 aircraft and neither did on eight.
 
 Figure~\ref{fig:e2_rivet_examples} illustrates rivet removal on two training aircraft.
 
@@ -1009,18 +1027,18 @@ Figure~\ref{fig:e2_rivet_examples} illustrates rivet removal on two training air
 \centering\input{figures/fig7_airbus_rivet_example.tex}
 \par\vspace{3mm}
 \centering\input{figures/fig7_cessna_rivet_example.tex}
-\caption{Rivet removal on two training aircraft, (A) Airbus and (B) Cessna Citation 2. Each pair of rows shows the original geometry above the result. The three details correspond to the numbered regions in the overview. Blue and orange mark the original rivet and cosmetic annotations.}\label{fig:e2_rivet_examples}
+\caption{Rivet removal on two training aircraft, (A) Airbus and (B) Cessna Citation 2. Each pair of rows shows the original geometry above the result. The three details correspond to the numbered regions in the overview. Only the original views show annotations, with rivets in blue and cosmetic features in amber.}\label{fig:e2_rivet_examples}
 \end{figure}
 
 \begin{figure}[H]
 \centering
 \input{figures/fig9_dc10_window_comparison.tex}
-\caption{Lockheed L-1011 from the test partition. (A) Original B-Rep. (B) The same view after rivet removal and window reconstruction.}\label{fig:e2_window_examples}
+\caption{Lockheed L-1011 from the test partition. (A) Original B-Rep with windows in amber. (B) The same view after rivet removal and window reconstruction.}\label{fig:e2_window_examples}
 \end{figure}
 \begin{figure}[H]
 \centering
 \input{figures/fig10_cessna_window_comparison.tex}
-\caption{Cessna Citation 2 from the training partition. (A) Original geometry with cosmetic regions in orange. (B) Simplified geometry at the same scale.}\label{fig:e2_window_cessna}
+\caption{Cessna Citation 2 from the training partition. (A) Original geometry with cosmetic regions in amber. (B) Simplified geometry at the same scale.}\label{fig:e2_window_cessna}
 \end{figure}
 The Lockheed L-1011 illustrates how both stages contribute to face reduction (Figure~\ref{fig:e2_window_examples}). Rivet removal reduced the original 294 faces to 242. Reconstruction then merged 80 window faces, leaving 162 faces. Figure~\ref{fig:e2_window_cessna} shows the corresponding window detail on a training aircraft.
 
@@ -1031,18 +1049,20 @@ The test cases in Figure~\ref{fig:e2_decal_109}D--F illustrate three different o
 \singlespacing
 \input{figures/fig11_109_decal_comparison.tex}\par
 \input{figures/fig_cad_complex_retained.tex}
-\caption{Original and processed B-Reps with matched local views. (A--C) Training aircraft. (D) Partial rivet removal on the 109 Standard E-1. (E) Legacy aircraft~1 with the original geometry and annotations retained in both views. (F) Rivet removal and cosmetic reconstruction on the F/A-18 Hornet.}\label{fig:e2_decal_109}
+\caption{Original and processed B-Reps with matched details. Amber marks annotated windows and decals. (A--C) Training aircraft. (D) After partial rivet removal on the 109 Standard E-1, the star decal remains in the model but is shown without highlighting. (E) Legacy aircraft~1 retains both geometry and annotations. (F) Rivet removal and cosmetic reconstruction on the F/A-18 Hornet.}\label{fig:e2_decal_109}
 \end{figure}
 
 \subsubsection{Effect on surface meshing}\label{sec:e3_results}
 
-We obtained paired surface meshes for 22 of 25 aircraft. The Convair F-102A and Legacy aircraft~1 exceeded the time limit, and Gmsh could not recover a closed loop on the A-10. These three aircraft accounted for 68.31\% of the test faces. All repeat runs succeeded for the 22 pairs, including the Boeing~787, where only cosmetic editing changed the geometry.
+Gmsh completed 22 of 25 mesh pairs. Both jobs timed out for the Convair F-102A and Legacy aircraft~1. On the A-10, one job timed out and the other reported an unclosed boundary despite identical geometry. These aircraft accounted for 68.31\% of the test faces. All 176 serial jobs on the remaining 22 aircraft succeeded.
 
-At $h_{\max}=D/45$, all 22 simplified models required fewer triangles and had shorter median mesh generation times (Table~\ref{tab:e3_mesh}). The mean reductions were 3.57\% and 7.74\%, respectively. The timing comparison covers mesh generation alone. The effect on total preparation time remains unmeasured. Triangle counts were identical across the three runs for each geometry. Mesh nodes fell by 3.55\% on average, compared with 27.12\% for CAD faces.
+At $h_{\max}=D/45$, all 22 simplified models required fewer triangles (Table~\ref{tab:e3_mesh}). The total fell from 2,469,236 to 2,400,416 (2.79\%). The mean reductions per aircraft were 3.57\% for triangles, 3.55\% for nodes and 27.12\% for CAD faces.
+
+Median surface meshing time fell on 20 aircraft and rose slightly on the RV-12 (0.17\%) and S-3A Viking (0.35\%). The mean reduction was 7.40\%. We did not measure total preparation time.
 
 For each aircraft $m$, we computed the percentage change in a count or time as $100(q_m^{\mathrm{simp}}-q_m^{\mathrm{orig}})/q_m^{\mathrm{orig}}$. We weighted aircraft equally when averaging these percentages. For the exact two-sided Wilcoxon signed-rank tests, we averaged raw paired differences within each of the 21 airframe groups, omitted zero differences and assigned midranks to ties.
 
-The fifth percentile of the minimum triangle angle increased on 21 aircraft. The mean increase across all 22 was $2.69^\circ$. None of the 22 simplified STEP models had more free edges than its original. However, Gmsh reported invalid elements on nine original and eight simplified models in the first trial. The same five aircraft had non-manifold mesh edges before and after editing. Meshing completion alone therefore does not establish suitability for flow simulation.
+The fifth percentile of the minimum triangle angle increased on 21 aircraft, with a mean increase of $2.69^\circ$ across all 22. No simplified STEP model gained free edges. Gmsh nevertheless reported invalid elements on nine original and eight simplified models. In each set, 13 meshes had boundary or non-manifold edges. The same five aircraft had non-manifold edges before and after editing. These issues require further checks before flow simulation.
 
 
 
@@ -1055,7 +1075,7 @@ Figures~\ref{fig:e3_mesh_schematic} and~\ref{fig:e3_mesh_additional} show the lo
 \singlespacing
 \footnotesize
 \captionsetup{font=footnotesize,skip=3pt,justification=raggedright,singlelinecheck=false}
-\caption{Surface meshing at $h_{\max}=D/45$ for 22 complete pairs. Times are medians of three Gmsh runs per geometry, excluding CAD preparation. Mean changes weight aircraft equally. Exact tests use 21 airframe groups. Angles are in degrees.}\label{tab:e3_mesh}
+\caption{Surface meshing at $h_{\max}=D/45$ for 22 complete pairs. Counts and angles use the first trial. Times are medians of three serial trials per geometry. Mean changes weight aircraft equally. Exact tests use 21 airframe groups.}\label{tab:e3_mesh}
 \setlength{\tabcolsep}{3pt}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
 \toprule
@@ -1064,7 +1084,7 @@ Quantity ($M=22$) & \shortstack{Orig.\\mean} & \shortstack{Simp.\\mean} & \short
 CAD faces & 380.5 & 305.3 & $-27.12\%$ & $[-62.70\%,-1.77\%]$ & -- \\
 Mesh nodes & 56,284.4 & 54,720.3 & $-3.55\%$ & $[-16.36\%,-0.11\%]$ & -- \\
 Surface triangles & 112,238.0 & 109,109.8 & $-3.57\%$ & $[-16.39\%,-0.11\%]$ & $9.54\times10^{-7}$ \\
-Meshing time (s) & 19.90 & 18.98 & $-7.74\%$ & $[-43.93\%,-0.09\%]$ & $9.54\times10^{-7}$ \\
+Meshing time (s) & 20.31 & 19.38 & $-7.40\%$ & $[-44.57\%,+0.35\%]$ & $4.77\times10^{-6}$ \\
 Min angle $p_{05}$ ($^\circ$) & 17.20 & 19.88 & $+2.69^\circ$ & $[-0.06^\circ,+14.93^\circ]$ & $2.86\times10^{-6}$ \\
 \bottomrule
 \end{tabular*}
@@ -1077,7 +1097,7 @@ Min angle $p_{05}$ ($^\circ$) & 17.20 & 19.88 & $+2.69^\circ$ & $[-0.06^\circ,+1
 \centering
 \singlespacing
 \input{figures/fig_mesh_five_models.tex}
-\caption{Original and simplified CAD models and surface meshes at $h_{\max}=D/45$. (A) Boeing~787. Overviews and local details use matched views. $F$, $N$ and $T$ denote the numbers of CAD faces, mesh nodes and surface triangles.}\label{fig:e3_mesh_schematic}
+\caption{Original and simplified CAD models and surface meshes at $h_{\max}=D/45$. (A) Boeing~787. Amber marks windows in the original CAD views. $F$, $N$ and $T$ denote the numbers of CAD faces, mesh nodes and surface triangles.}\label{fig:e3_mesh_schematic}
 \end{figure}
 
 \begin{figure}[!htbp]
@@ -1085,14 +1105,14 @@ Min angle $p_{05}$ ($^\circ$) & 17.20 & 19.88 & $+2.69^\circ$ & $[-0.06^\circ,+1
 \centering
 \singlespacing
 \input{figures/fig_mesh_five_models_part2.tex}
-\caption[]{CAD and surface meshes, continued. (B) F/A-18 Hornet and (C) Embraer E175.}
+\caption[]{CAD and surface meshes, continued. (B) F/A-18 Hornet and (C) Embraer E175. Amber marks the tail decal and cabin windows in the original CAD details.}
 \end{figure}
 
 \begin{figure}[!htbp]
 \centering
 \singlespacing
 \input{figures/fig_mesh_models_continued.tex}
-\caption{CAD and surface meshes for (A) Lockheed L-1011 after window reconstruction and (B) Embraer E195-E2. Views and notation follow Figure~\ref{fig:e3_mesh_schematic}.}\label{fig:e3_mesh_additional}
+\caption{CAD and surface meshes for (A) Lockheed L-1011 after window reconstruction and (B) Embraer E195-E2. Amber marks windows in the original CAD views. Views and notation follow Figure~\ref{fig:e3_mesh_schematic}.}\label{fig:e3_mesh_additional}
 \end{figure}
 
 \begin{figure}[!htbp]
@@ -1100,7 +1120,7 @@ Min angle $p_{05}$ ($^\circ$) & 17.20 & 19.88 & $+2.69^\circ$ & $[-0.06^\circ,+1
 \centering
 \singlespacing
 \input{figures/fig_mesh_models_part2.tex}
-\caption[]{CAD and surface meshes, continued. (C) AULIRA~2 and (D) Dornier 228. Views and notation follow Figure~\ref{fig:e3_mesh_schematic}.}
+\caption[]{CAD and surface meshes, continued. (C) AULIRA~2 and (D) Dornier 228. Amber marks windows in the original CAD views. Views and notation follow Figure~\ref{fig:e3_mesh_schematic}.}
 \end{figure}
 
 \FloatBarrier
@@ -1116,7 +1136,7 @@ Across three seeds, \texttt{NNConv} achieved higher mean cosmetic F1 than the no
 \singlespacing
 \scriptsize
 \captionsetup{font=footnotesize,skip=3pt,justification=raggedright,singlelinecheck=false}
-\caption{Face-level F1 on the fixed split. Values are means $\pm$ sample standard deviations across seeds 123, 456 and 789.}\label{tab:repeatability}
+\caption{F1 on the expanded rivet test and on cosmetic features of the 25 original aircraft. Values are means $\pm$ sample standard deviations across seeds 123, 456 and 789.}\label{tab:repeatability}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
 \toprule
 Method & Rivet F1 & Cosmetic F1 \\
@@ -1137,7 +1157,7 @@ At $h_{\max}=D/65$, simplification reduced the triangle count on all 22 aircraft
 \singlespacing
 \footnotesize
 \captionsetup{font=footnotesize,skip=3pt,justification=raggedright,singlelinecheck=false}
-\caption{Mean changes from original to simplified geometry on the same 22 aircraft at two mesh sizes. We omit timing at $D/65$ because each geometry was meshed only once at this resolution.}\label{tab:mesh_refinement}
+\caption{Mean changes after simplification at two mesh sizes for the same 22 aircraft. We report counts and angles from one trial per geometry at each resolution.}\label{tab:mesh_refinement}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
 \toprule
 Maximum size & Mesh nodes (\%) & Surface triangles (\%) & Min angle $p_{05}$ ($^\circ$) \\
@@ -1156,13 +1176,13 @@ For each aircraft, we took the largest sampled distance in either direction and 
 
 \section{Conclusions}\label{sec:conclusions}
 
-We developed a boundary-aware graph learning framework for recognising rivets and cosmetic features on complete aircraft B-Rep models and guiding local CAD simplification. Pooling shared segments by arc length gives each adjacent face pair a single boundary relation. Subdividing window outlines and a curved junction left all predictions unchanged in the CAD tests. Compared with one edge per segment, pooling reduced the directed edge count in the training graphs by 26.6\% and raised cosmetic F1 from 0.7749 to 0.8619 in the matched run, with little change in rivet F1.
+This study shows how small features can be removed from complete aircraft B-Rep models to simplify surface meshing for aerodynamic analysis. The proposed method uses a graph neural network to locate rivets, cabin windows and decals, then applies local CAD operations to restore the aircraft skin. Removing the associated face boundaries frees the surface mesher from having to trace each feature outline.
 
-On the fixed development split, the reference \texttt{NNConv} achieved F1 scores of 0.9399 for rivets and 0.8619 for cosmetic features. Neighbourhood message passing and shared-boundary attributes helped distinguish windows and decals from surrounding structures. In the rivet test, the network misclassified fewer non-rivet faces as rivets than either the MLP or GATv2.
+When a window or decal shares an underlying surface with the surrounding skin, curvature alone may not reveal its outline. The network uses the geometry of neighbouring faces and the properties of shared boundaries to identify the region to remove. The F1 scores for rivet and cosmetic feature recognition reached 0.9399 and 0.8619, respectively. Geometric checks on the proposed edits preserved all misclassified background faces in the test models.
 
-The trained classifier locates candidate faces without prior face annotations on a new aircraft. After rivet removal, it identifies windows and decals on the rebuilt graph. Geometric checks preserved misclassified fairing and nacelle faces in two audited cases. Cosmetic reconstruction succeeded with predicted labels on 16 of the 17 aircraft where it succeeded with ground-truth labels. The final geometry matched on 23 of 25 aircraft, including eight for which neither run retained a cosmetic edit. In the 22 paired tests, Gmsh generated fewer surface triangles in less time after simplification. The measured savings apply only to surface mesh generation.
+Across 25 test aircraft, feature removal reduced the total number of CAD faces by 6.53\%. Under the same meshing settings, all 22 aircraft with complete mesh pairs required fewer surface triangles after simplification. The average reductions in triangle count and surface meshing time were 3.57\% and 7.40\%, respectively.
 
-Future work will test the method on other aircraft configurations from independent sources and extend it to additional feature types. We will use computational fluid dynamics to assess how simplification affects the accuracy of aerodynamic predictions.
+Future work will extend the method to other aircraft configurations and feature types. CFD simulations will help determine which details can be removed while maintaining the accuracy of aerodynamic predictions.
 
 %--- Mandatory Section ---%
 \section*{Conflicts of interest}

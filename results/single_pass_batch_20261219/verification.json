@@ -1,0 +1,94 @@
+{
+  "protocol_id": "raw-three-class-cad-v10-single-pass",
+  "aircraft": 25,
+  "passes": 25,
+  "changed_labels": 0,
+  "recognition": {
+    "faces": 26420,
+    "confusion": [
+      [
+        24385,
+        4,
+        49
+      ],
+      [
+        0,
+        1170,
+        0
+      ],
+      [
+        160,
+        0,
+        652
+      ]
+    ],
+    "accuracy": 0.9919379258137775,
+    "rivet_f1": 0.9982935153583617,
+    "surface_feature_f1": 0.8618638466622605,
+    "foreground_macro_f1": 0.9300786810103111,
+    "background_fp": 53
+  },
+  "classes": [
+    {
+      "class_id": 0,
+      "class_name": "background",
+      "support": 24438,
+      "tp": 24385,
+      "fp": 160,
+      "fn": 53,
+      "precision": 0.9934813607659401,
+      "recall": 0.9978312464195106,
+      "f1": 0.9956515525794664,
+      "iou": 0.9913407594113343
+    },
+    {
+      "class_id": 1,
+      "class_name": "rivet",
+      "support": 1170,
+      "tp": 1170,
+      "fp": 4,
+      "fn": 0,
+      "precision": 0.9965928449744463,
+      "recall": 1.0,
+      "f1": 0.9982935153583617,
+      "iou": 0.9965928449744463
+    },
+    {
+      "class_id": 2,
+      "class_name": "surface_feature",
+      "support": 812,
+      "tp": 652,
+      "fp": 49,
+      "fn": 160,
+      "precision": 0.9300998573466477,
+      "recall": 0.8029556650246306,
+      "f1": 0.8618638466622605,
+      "iou": 0.7572590011614402
+    }
+  ],
+  "rivets": {
+    "complete": 21,
+    "partial": 1,
+    "rolled_back": 2,
+    "no_candidates": 1
+  },
+  "cosmetic": {
+    "accepted": 16,
+    "none": 6,
+    "rejected": 3
+  },
+  "transferred": 701,
+  "renumbered": 329,
+  "reduced": 23,
+  "original_faces": 26420,
+  "final_faces": 24696,
+  "agreement": {
+    "same_mapping": 25,
+    "same_rivet_data": 25,
+    "same_final_data": 25,
+    "same_as_truth": 23
+  },
+  "checkpoint_sha256": "a7f9cff8067646fc8ec603061b1af923fa6c2cee178c3ae374104957d3cabd08",
+  "detector_sha256": "5ed5651943dba015be48a9c2fd841e1253261e7306e267b84ab7ebb9cccbd3cf",
+  "cad_summary_sha256": "4b4d1032816d0bf66e8cac585bca61d1f28f2d245a1c2b71ea5e3c35cdc05a11"
+}

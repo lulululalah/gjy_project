@@ -2,7 +2,7 @@
 \renewcommand{\aircraftpanel}[1]{\includegraphics[width=39mm,height=25mm,keepaspectratio]{#1}}
 \begin{tikzpicture}[x=1mm,y=1mm]
 \path[use as bounding box] (0,27) rectangle (160,-177);
-\node[align=center,text width=150mm,font=\sffamily\bfseries\fontsize{8.5}{10}\selectfont] at (80,24) {(A) Staged B-Rep workflow};
+\node[align=center,text width=150mm,font=\sffamily\bfseries\fontsize{8.5}{10}\selectfont] at (80,24) {(A) Single-pass recognition and CAD simplification};
 \node[inner sep=0pt] at (39,3) {\includegraphics[width=39mm,height=32mm,keepaspectratio]{figures/muted_cad_20261211/unified_20261210/fig6_g280_original_top_fixed.png}};
 \node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (39,-17) {I. Original B-Rep};
 \draw[line width=.3pt] (36.724550,-1.226584) rectangle (37.524550,-0.426584);
@@ -21,8 +21,8 @@
 \node[anchor=east,fill=white,inner sep=.1pt,font=\sffamily\fontsize{6}{7}\selectfont] at (80.708960,-6.910080) {3};
 \node[inner sep=0pt] at (121,3) {\includegraphics[width=39mm,height=32mm,keepaspectratio]{figures/unified_20261210/fig6_g280_surface_processed_top_fixed.png}};
 \node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (121,-17) {III. After skin reconstruction};
-\node[align=center,text width=76mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (40,-29) {I $\rightarrow$ II: recognise and remove rivets};
-\node[align=center,text width=76mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (120,-29) {II $\rightarrow$ III: rebuild the graph and locate\\windows and decals for reconstruction};
+\node[align=center,text width=76mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (40,-29) {I $\rightarrow$ II: identify rivets, windows and decals\\in one pass, then remove rivets};
+\node[align=center,text width=76mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (120,-29) {II $\rightarrow$ III: transfer window and decal labels\\and reconstruct the skin};
 \node[align=center,text width=150mm,font=\sffamily\bfseries\fontsize{8.5}{10}\selectfont] at (80,-42) {(B) Rivet regions before and after removal};
 \node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (39,-51) {Region 1};
 \node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (80,-51) {Region 2};

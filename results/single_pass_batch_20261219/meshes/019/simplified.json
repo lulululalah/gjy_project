@@ -1,0 +1,55 @@
+{
+  "step": "D:\\projects\\gjy_byproject\\results\\single_pass_batch_20261219\\cad\\aircraft_019_windows\\final.step",
+  "step_sha256": "d4a5e6639d7671d638800e31f620cb2bec51429148567bbe66bff77f64fb456f",
+  "gmsh_version": "4.15.2",
+  "status": "TIMEOUT",
+  "runs": [],
+  "phase": "MESHING",
+  "import_seconds": 0.36412649997510016,
+  "imported_bounds": [
+    -731.4890396165999,
+    -1169.9932601760008,
+    -453.4278985126,
+    3261.595594303,
+    1169.9932601760008,
+    723.9002667999999
+  ],
+  "cad_surface_count": 258,
+  "cad_volume_count": 25,
+  "controls": {
+    "reference_bounds": [
+      -731.4890396165999,
+      -1169.9933461899425,
+      -453.4278985126,
+      3261.595594303,
+      1169.9933461899425,
+      723.9002667999999
+    ],
+    "reference_diagonal": 4775.600927945939,
+    "level": "medium",
+    "size_max": 106.1244650654653,
+    "size_local": 42.449786026186125,
+    "size_min": 1.0612446506546531,
+    "transition_width": 382.0480742356751,
+    "refinement_regions": [
+      [
+        -731.4890396165999,
+        -1169.9933461899425,
+        -453.4278985126,
+        -132.52634452866005,
+        1169.9933461899425,
+        723.9002667999999
+      ],
+      [
+        2662.63289921506,
+        -1169.9933461899425,
+        -453.4278985126,
+        3261.595594303,
+        1169.9933461899425,
+        723.9002667999999
+      ]
+    ],
+    "region_policy": "longest-axis end bands, 15% at each end"
+  },
+  "timeout_seconds": 180
+}

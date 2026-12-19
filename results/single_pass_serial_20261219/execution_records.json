@@ -1,0 +1,1762 @@
+[
+  {
+    "job": {
+      "id": "029",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\029\\medium\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "029",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\029\\medium\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "052",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\052\\medium\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "052",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\052\\medium\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "076",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\076\\medium\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "076",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\076\\medium\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "064",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\064\\medium\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "064",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\064\\medium\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "048",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\048\\medium\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "048",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\048\\medium\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "036",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\036\\medium\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "036",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\036\\medium\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "069",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\069\\medium\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "069",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\069\\medium\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "094",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\094\\medium\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "094",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\094\\medium\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "057",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\057\\medium\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "057",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\057\\medium\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "014",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\014\\medium\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "014",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\014\\medium\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "042",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\042\\medium\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "042",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\042\\medium\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "030",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\030\\medium\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "030",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\030\\medium\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "075",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\075\\medium\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "075",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\075\\medium\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "083",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\083\\medium\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "083",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\083\\medium\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "059",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\059\\medium\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "059",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\059\\medium\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "031",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\031\\medium\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "031",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\031\\medium\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "039",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\039\\medium\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "039",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\039\\medium\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "027",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\027\\medium\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "027",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\027\\medium\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "095",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\095\\medium\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "095",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\095\\medium\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "046",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\046\\medium\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "046",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\046\\medium\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "044",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\044\\medium\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "044",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\044\\medium\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "028",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\028\\medium\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "028",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\028\\medium\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "069",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\069\\medium\\r2_original.json"
+  },
+  {
+    "job": {
+      "id": "069",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\069\\medium\\r2_simplified.json"
+  },
+  {
+    "job": {
+      "id": "048",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\048\\medium\\r2_simplified.json"
+  },
+  {
+    "job": {
+      "id": "048",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\048\\medium\\r2_original.json"
+  },
+  {
+    "job": {
+      "id": "094",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\094\\medium\\r2_original.json"
+  },
+  {
+    "job": {
+      "id": "094",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\094\\medium\\r2_simplified.json"
+  },
+  {
+    "job": {
+      "id": "036",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\036\\medium\\r2_simplified.json"
+  },
+  {
+    "job": {
+      "id": "036",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\036\\medium\\r2_original.json"
+  },
+  {
+    "job": {
+      "id": "059",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\059\\medium\\r2_original.json"
+  },
+  {
+    "job": {
+      "id": "059",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\059\\medium\\r2_simplified.json"
+  },
+  {
+    "job": {
+      "id": "030",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\030\\medium\\r2_simplified.json"
+  },
+  {
+    "job": {
+      "id": "030",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\030\\medium\\r2_original.json"
+  },
+  {
+    "job": {
+      "id": "042",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\042\\medium\\r2_original.json"
+  },
+  {
+    "job": {
+      "id": "042",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\042\\medium\\r2_simplified.json"
+  },
+  {
+    "job": {
+      "id": "039",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\039\\medium\\r2_simplified.json"
+  },
+  {
+    "job": {
+      "id": "039",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\039\\medium\\r2_original.json"
+  },
+  {
+    "job": {
+      "id": "075",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\075\\medium\\r2_original.json"
+  },
+  {
+    "job": {
+      "id": "075",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\075\\medium\\r2_simplified.json"
+  },
+  {
+    "job": {
+      "id": "064",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\064\\medium\\r2_simplified.json"
+  },
+  {
+    "job": {
+      "id": "064",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\064\\medium\\r2_original.json"
+  },
+  {
+    "job": {
+      "id": "044",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\044\\medium\\r2_original.json"
+  },
+  {
+    "job": {
+      "id": "044",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\044\\medium\\r2_simplified.json"
+  },
+  {
+    "job": {
+      "id": "057",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\057\\medium\\r2_simplified.json"
+  },
+  {
+    "job": {
+      "id": "057",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\057\\medium\\r2_original.json"
+  },
+  {
+    "job": {
+      "id": "046",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\046\\medium\\r2_original.json"
+  },
+  {
+    "job": {
+      "id": "046",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\046\\medium\\r2_simplified.json"
+  },
+  {
+    "job": {
+      "id": "076",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\076\\medium\\r2_simplified.json"
+  },
+  {
+    "job": {
+      "id": "076",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\076\\medium\\r2_original.json"
+  },
+  {
+    "job": {
+      "id": "052",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\052\\medium\\r2_original.json"
+  },
+  {
+    "job": {
+      "id": "052",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\052\\medium\\r2_simplified.json"
+  },
+  {
+    "job": {
+      "id": "027",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\027\\medium\\r2_simplified.json"
+  },
+  {
+    "job": {
+      "id": "027",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\027\\medium\\r2_original.json"
+  },
+  {
+    "job": {
+      "id": "014",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\014\\medium\\r2_original.json"
+  },
+  {
+    "job": {
+      "id": "014",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\014\\medium\\r2_simplified.json"
+  },
+  {
+    "job": {
+      "id": "083",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\083\\medium\\r2_simplified.json"
+  },
+  {
+    "job": {
+      "id": "083",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\083\\medium\\r2_original.json"
+  },
+  {
+    "job": {
+      "id": "029",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\029\\medium\\r2_original.json"
+  },
+  {
+    "job": {
+      "id": "029",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\029\\medium\\r2_simplified.json"
+  },
+  {
+    "job": {
+      "id": "095",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\095\\medium\\r2_simplified.json"
+  },
+  {
+    "job": {
+      "id": "095",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\095\\medium\\r2_original.json"
+  },
+  {
+    "job": {
+      "id": "028",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\028\\medium\\r2_original.json"
+  },
+  {
+    "job": {
+      "id": "028",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\028\\medium\\r2_simplified.json"
+  },
+  {
+    "job": {
+      "id": "031",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\031\\medium\\r2_simplified.json"
+  },
+  {
+    "job": {
+      "id": "031",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 2
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\031\\medium\\r2_original.json"
+  },
+  {
+    "job": {
+      "id": "075",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\075\\medium\\r3_simplified.json"
+  },
+  {
+    "job": {
+      "id": "075",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\075\\medium\\r3_original.json"
+  },
+  {
+    "job": {
+      "id": "014",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\014\\medium\\r3_original.json"
+  },
+  {
+    "job": {
+      "id": "014",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\014\\medium\\r3_simplified.json"
+  },
+  {
+    "job": {
+      "id": "059",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\059\\medium\\r3_simplified.json"
+  },
+  {
+    "job": {
+      "id": "059",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\059\\medium\\r3_original.json"
+  },
+  {
+    "job": {
+      "id": "039",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\039\\medium\\r3_original.json"
+  },
+  {
+    "job": {
+      "id": "039",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\039\\medium\\r3_simplified.json"
+  },
+  {
+    "job": {
+      "id": "028",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\028\\medium\\r3_simplified.json"
+  },
+  {
+    "job": {
+      "id": "028",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\028\\medium\\r3_original.json"
+  },
+  {
+    "job": {
+      "id": "094",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\094\\medium\\r3_original.json"
+  },
+  {
+    "job": {
+      "id": "094",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\094\\medium\\r3_simplified.json"
+  },
+  {
+    "job": {
+      "id": "064",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\064\\medium\\r3_simplified.json"
+  },
+  {
+    "job": {
+      "id": "064",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\064\\medium\\r3_original.json"
+  },
+  {
+    "job": {
+      "id": "030",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\030\\medium\\r3_original.json"
+  },
+  {
+    "job": {
+      "id": "030",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\030\\medium\\r3_simplified.json"
+  },
+  {
+    "job": {
+      "id": "083",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\083\\medium\\r3_simplified.json"
+  },
+  {
+    "job": {
+      "id": "083",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\083\\medium\\r3_original.json"
+  },
+  {
+    "job": {
+      "id": "095",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\095\\medium\\r3_original.json"
+  },
+  {
+    "job": {
+      "id": "095",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\095\\medium\\r3_simplified.json"
+  },
+  {
+    "job": {
+      "id": "076",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\076\\medium\\r3_simplified.json"
+  },
+  {
+    "job": {
+      "id": "076",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\076\\medium\\r3_original.json"
+  },
+  {
+    "job": {
+      "id": "042",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\042\\medium\\r3_original.json"
+  },
+  {
+    "job": {
+      "id": "042",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\042\\medium\\r3_simplified.json"
+  },
+  {
+    "job": {
+      "id": "057",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\057\\medium\\r3_simplified.json"
+  },
+  {
+    "job": {
+      "id": "057",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\057\\medium\\r3_original.json"
+  },
+  {
+    "job": {
+      "id": "048",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\048\\medium\\r3_original.json"
+  },
+  {
+    "job": {
+      "id": "048",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\048\\medium\\r3_simplified.json"
+  },
+  {
+    "job": {
+      "id": "029",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\029\\medium\\r3_simplified.json"
+  },
+  {
+    "job": {
+      "id": "029",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\029\\medium\\r3_original.json"
+  },
+  {
+    "job": {
+      "id": "069",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\069\\medium\\r3_original.json"
+  },
+  {
+    "job": {
+      "id": "069",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\069\\medium\\r3_simplified.json"
+  },
+  {
+    "job": {
+      "id": "031",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\031\\medium\\r3_simplified.json"
+  },
+  {
+    "job": {
+      "id": "031",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\031\\medium\\r3_original.json"
+  },
+  {
+    "job": {
+      "id": "046",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\046\\medium\\r3_original.json"
+  },
+  {
+    "job": {
+      "id": "046",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\046\\medium\\r3_simplified.json"
+  },
+  {
+    "job": {
+      "id": "036",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\036\\medium\\r3_simplified.json"
+  },
+  {
+    "job": {
+      "id": "036",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\036\\medium\\r3_original.json"
+  },
+  {
+    "job": {
+      "id": "052",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\052\\medium\\r3_original.json"
+  },
+  {
+    "job": {
+      "id": "052",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\052\\medium\\r3_simplified.json"
+  },
+  {
+    "job": {
+      "id": "044",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\044\\medium\\r3_simplified.json"
+  },
+  {
+    "job": {
+      "id": "044",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\044\\medium\\r3_original.json"
+  },
+  {
+    "job": {
+      "id": "027",
+      "variant": "original",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\027\\medium\\r3_original.json"
+  },
+  {
+    "job": {
+      "id": "027",
+      "variant": "simplified",
+      "level": "medium",
+      "repeat": 3
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\027\\medium\\r3_simplified.json"
+  },
+  {
+    "job": {
+      "id": "029",
+      "variant": "simplified",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\029\\fine\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "029",
+      "variant": "original",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\029\\fine\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "057",
+      "variant": "original",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\057\\fine\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "057",
+      "variant": "simplified",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\057\\fine\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "076",
+      "variant": "simplified",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\076\\fine\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "076",
+      "variant": "original",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\076\\fine\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "039",
+      "variant": "original",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\039\\fine\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "039",
+      "variant": "simplified",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\039\\fine\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "052",
+      "variant": "simplified",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\052\\fine\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "052",
+      "variant": "original",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\052\\fine\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "059",
+      "variant": "original",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\059\\fine\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "059",
+      "variant": "simplified",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\059\\fine\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "027",
+      "variant": "simplified",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\027\\fine\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "027",
+      "variant": "original",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\027\\fine\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "095",
+      "variant": "original",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\095\\fine\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "095",
+      "variant": "simplified",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\095\\fine\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "044",
+      "variant": "simplified",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\044\\fine\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "044",
+      "variant": "original",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\044\\fine\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "030",
+      "variant": "original",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\030\\fine\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "030",
+      "variant": "simplified",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\030\\fine\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "069",
+      "variant": "simplified",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\069\\fine\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "069",
+      "variant": "original",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\069\\fine\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "083",
+      "variant": "original",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\083\\fine\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "083",
+      "variant": "simplified",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\083\\fine\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "042",
+      "variant": "simplified",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\042\\fine\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "042",
+      "variant": "original",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\042\\fine\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "014",
+      "variant": "original",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\014\\fine\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "014",
+      "variant": "simplified",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\014\\fine\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "064",
+      "variant": "simplified",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\064\\fine\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "064",
+      "variant": "original",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\064\\fine\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "028",
+      "variant": "original",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\028\\fine\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "028",
+      "variant": "simplified",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\028\\fine\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "048",
+      "variant": "simplified",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\048\\fine\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "048",
+      "variant": "original",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\048\\fine\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "031",
+      "variant": "original",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\031\\fine\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "031",
+      "variant": "simplified",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\031\\fine\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "046",
+      "variant": "simplified",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\046\\fine\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "046",
+      "variant": "original",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\046\\fine\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "075",
+      "variant": "original",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\075\\fine\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "075",
+      "variant": "simplified",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\075\\fine\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "036",
+      "variant": "simplified",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\036\\fine\\r1_simplified.json"
+  },
+  {
+    "job": {
+      "id": "036",
+      "variant": "original",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\036\\fine\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "094",
+      "variant": "original",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\094\\fine\\r1_original.json"
+  },
+  {
+    "job": {
+      "id": "094",
+      "variant": "simplified",
+      "level": "fine",
+      "repeat": 1
+    },
+    "status": "SUCCESS",
+    "record": "results\\single_pass_serial_20261219\\meshes\\094\\fine\\r1_simplified.json"
+  }
+]

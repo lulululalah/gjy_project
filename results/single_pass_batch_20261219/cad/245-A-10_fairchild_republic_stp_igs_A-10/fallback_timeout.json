@@ -1,0 +1,12 @@
+{
+  "command": [
+    "D:\\projects\\gjy_byproject\\build\\Release\\Detector.exe",
+    "--remove-predicted-surface-features",
+    "D:\\projects\\gjy_byproject\\results\\single_pass_batch_20261219\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\245-A-10_fairchild_republic_stp_igs_A-10_rivet_removed.step",
+    "D:\\projects\\gjy_byproject\\results\\single_pass_batch_20261219\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\surface_candidates.csv",
+    "D:\\projects\\gjy_byproject\\results\\single_pass_batch_20261219\\cad\\245-A-10_fairchild_republic_stp_igs_A-10\\surface_candidate.step"
+  ],
+  "timeout_seconds": 180,
+  "elapsed": 180.01611471176147,
+  "worker_pid": 56472
+}

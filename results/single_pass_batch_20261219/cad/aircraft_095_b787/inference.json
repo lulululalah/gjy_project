@@ -1,0 +1,12 @@
+{
+  "aircraft": "aircraft_095_b787.step",
+  "device": "cpu",
+  "forward_shapes": [
+    [
+      341,
+      3
+    ]
+  ],
+  "seconds": 20.57799999997951,
+  "predictions_sha256": "b29e71dc37a555cafc712fc38ba1841f013f118d678893a594829bb5a99972c3"
+}

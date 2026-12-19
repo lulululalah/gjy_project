@@ -1,0 +1,78 @@
+{
+  "step": "D:\\projects\\gjy_byproject\\results\\single_pass_batch_20261219\\cad\\aircraft_030_windows\\final.step",
+  "step_sha256": "e68615e008ea442a45929535f7d811439e368f067e78d37783b0641543266a5c",
+  "gmsh_version": "4.15.2",
+  "status": "SUCCESS",
+  "runs": [
+    {
+      "repeat": 0,
+      "mesh_seconds": 14.36387670005206,
+      "import_seconds": 0.8923731000395492,
+      "triangle_count": 73426,
+      "referenced_node_count": 36815,
+      "degenerate_triangle_count": 0,
+      "minimum_angle_deg": 0.6909768210466889,
+      "minimum_angle_p05_deg": 14.722073298215948,
+      "mean_ratio_min": 0.020886186709763062,
+      "mean_ratio_p05": 0.4040460758767452,
+      "mean_ratio_median": 0.924627037206744,
+      "adjacent_size_ratio_p95": 1.6026212396993074,
+      "adjacent_size_ratio_max": 7.4942237493666735,
+      "adjacent_size_ratio_definition": "max/min equivalent equilateral edge length across each shared triangle edge",
+      "boundary_mesh_edges": 32,
+      "nonmanifold_mesh_edges": 0,
+      "minSICN_min": 0.02088618670975925,
+      "minSICN_p05": 0.40404607587674524
+    }
+  ],
+  "phase": "FINISHED",
+  "import_seconds": 0.8923731000395492,
+  "imported_bounds": [
+    -1.0000057372226385e-07,
+    -3713.643625531,
+    -746.7600001,
+    9656.064000100008,
+    3713.643625531,
+    2435.691930005
+  ],
+  "cad_surface_count": 320,
+  "cad_volume_count": 44,
+  "controls": {
+    "reference_bounds": [
+      -1.0000057372226385e-07,
+      -3713.643625680208,
+      -746.7600001,
+      9656.064000100008,
+      3713.643625680208,
+      2435.691930005
+    ],
+    "reference_diagonal": 12590.955808738612,
+    "level": "medium",
+    "size_max": 279.79901797196914,
+    "size_local": 111.91960718878767,
+    "size_min": 2.7979901797196916,
+    "transition_width": 1007.276464699089,
+    "refinement_regions": [
+      [
+        -1.0000057372226385e-07,
+        -3713.643625680208,
+        -746.7600001,
+        1448.4095999300007,
+        3713.643625680208,
+        2435.691930005
+      ],
+      [
+        8207.654400070007,
+        -3713.643625680208,
+        -746.7600001,
+        9656.064000100008,
+        3713.643625680208,
+        2435.691930005
+      ]
+    ],
+    "region_policy": "longest-axis end bands, 15% at each end"
+  },
+  "last_mesh_seconds": 14.36387670005206,
+  "mesh_seconds_median": 14.36387670005206,
+  "gmsh_messages": []
+}

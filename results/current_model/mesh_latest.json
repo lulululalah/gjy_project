@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "protocol_id": "gmsh-cosmetic-safe-v9-20261214",
-  "evidence_dir": "results\\gmsh_cosmetic_safe_20261214",
-  "summary": "results\\gmsh_cosmetic_safe_20261214\\summary.json",
-  "cad_protocol_id": "raw-three-class-cad-v9-cosmetic-step-validated",
+  "protocol_id": "gmsh-single-pass-v10-20261219",
+  "evidence_dir": "results\\single_pass_batch_20261219",
+  "summary": "results\\single_pass_batch_20261219\\mesh_summary.json",
+  "cad_protocol_id": "raw-three-class-cad-v10-single-pass",
   "complete_pairs": 22,
-  "note": "Current paired meshes use the CAD-v9 outputs after cosmetic safety correction. Reused meshes require identical STEP DATA; changed outputs were remeshed. STEP/free-edge checks are a limited geometry screen.",
+  "note": "Fresh D/45 generation for both variants of all 25 aircraft. All 44 completed meshes reopened and matched previous arrays. Concurrent runs are not used for timing comparisons.",
   "followup": {
-    "protocol_id": "cad-v9-mesh-repeat-and-refinement-20261214",
-    "verified_summary": "results/mesh_followup_20261214/verified_summary.json",
-    "verified_summary_sha256": "d89321f689fa956578fd4e2f7b446e8f5b80bff6ba280596fdfb9099d162a315",
+    "protocol_id": "cad-v10-single-pass-serial-20261219",
+    "verified_summary": "results/single_pass_serial_20261219/verified_summary.json",
+    "verified_summary_sha256": "d1b09e4ad7cc6b186d0e6fc82a112abf0c3db24b98e92f0d04f67ee5f5d23b36",
+    "timing_by_aircraft": "results/single_pass_serial_20261219/timing_by_aircraft.csv",
     "medium_trials_per_endpoint": 3,
     "medium_complete_pairs": 22,
     "fine_complete_pairs": 22,
-    "manuscript_policy": "Table 6 uses fresh medium-trial counts/quality and per-endpoint three-trial median times. Table 7 retains initial25-model completion. Refinement uses common complete pairs. Existing figure arrays are exactly reproduced by fresh medium meshes."
+    "manuscript_policy": "For the 22 complete CAD-v10 pairs, use the first serial trial at each resolution for counts and quality. Compare D/45 medians from three serial trials per geometry. Keep 019, 079 and 082 in the initial 25-pair completion report."
   }
 }

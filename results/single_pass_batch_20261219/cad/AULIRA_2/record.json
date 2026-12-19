@@ -1,0 +1,68 @@
+{
+  "model_name": "AULIRA 2_wing_rivets.step",
+  "model_id": "gnn_local_no_geometry_skip_train75_test25_seed123_20261211",
+  "protocol_id": "raw-three-class-cad-v10-single-pass",
+  "checkpoint_sha256": "a7f9cff8067646fc8ec603061b1af923fa6c2cee178c3ae374104957d3cabd08",
+  "original": {
+    "path": "data\\plane_model\\after_two\\AULIRA 2_wing_rivets.step",
+    "sha256": "14553b9c5def46798d3238a1826bb84fdc468ef4b399393add9ffe87364b1541",
+    "faces": 370,
+    "edges": 900
+  },
+  "original_predictions_sha256": "d97bfc94ac0e25d9a0a177f6ebf957efa4b47f28565f66c3ee66be23bae25b93",
+  "rivet_candidates": 52,
+  "original_surface_candidates": 101,
+  "route": "embedded",
+  "reconstruction_profile": "aulira",
+  "prediction_policy": "one original graph, softmax argmax, geometric label transfer",
+  "detector_sha256": "5ed5651943dba015be48a9c2fd841e1253261e7306e267b84ab7ebb9cccbd3cf",
+  "operations": [
+    {
+      "returncode": 0,
+      "seconds": 1.8449933000374585,
+      "command": [
+        "D:\\projects\\gjy_byproject\\build\\Release\\Detector.exe",
+        "--remove-predicted-rivets",
+        "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\AULIRA 2_wing_rivets.step",
+        "D:\\projects\\gjy_byproject\\results\\single_pass_batch_20261219\\cad\\AULIRA_2\\original.pred.csv",
+        "D:\\projects\\gjy_byproject\\results\\single_pass_batch_20261219\\cad\\AULIRA_2\\AULIRA_2_rivet_removed.step"
+      ],
+      "log": "results\\single_pass_batch_20261219\\cad\\AULIRA_2\\rivet.log"
+    },
+    {
+      "returncode": 0,
+      "seconds": 1.7628407999873161,
+      "command": [
+        "D:\\projects\\gjy_byproject\\build\\Release\\Detector.exe",
+        "--rebuild-embedded-window-hosts",
+        "D:\\projects\\gjy_byproject\\results\\single_pass_batch_20261219\\cad\\AULIRA_2\\AULIRA_2_rivet_removed.step",
+        "D:\\projects\\gjy_byproject\\results\\single_pass_batch_20261219\\cad\\AULIRA_2\\surface_candidates.csv",
+        "D:\\projects\\gjy_byproject\\results\\single_pass_batch_20261219\\cad\\AULIRA_2\\surface_candidate.step",
+        "aulira"
+      ],
+      "log": "results\\single_pass_batch_20261219\\cad\\AULIRA_2\\surface.log"
+    }
+  ],
+  "remaining_selected_rivet_faces": 0,
+  "rivet_outcome": "complete",
+  "rivet_validation": "results\\single_pass_batch_20261219\\cad\\AULIRA_2\\rivet_validation.json",
+  "rivet_endpoint": {
+    "path": "results\\single_pass_batch_20261219\\cad\\AULIRA_2\\AULIRA_2_rivet_removed.step",
+    "sha256": "c72bccdd78e7e6a7f29d027b1411cdb9403d306af2fccf39dc6939f1ccec4530",
+    "faces": 318,
+    "edges": 780
+  },
+  "mapping_sha256": "e3a7a791754c42606e90f90ed975bf6777ba3f69b601c9ae6996e9a33f85dcf1",
+  "surface_candidates": 101,
+  "operator_candidates": 101,
+  "operator_predictions_sha256": "d74bc63949953549ac6f546c9a5af9a2224b5f724fca0ef73789ed4cd12d36be",
+  "surface_validation": "results\\single_pass_batch_20261219\\cad\\AULIRA_2\\surface_validation.json",
+  "surface_operation_succeeded": true,
+  "final": {
+    "path": "results\\single_pass_batch_20261219\\cad\\AULIRA_2\\final.step",
+    "sha256": "fc28712e57ccec6811690142f872337360cf99697b36017c0f425d6040fb5c10",
+    "faces": 138,
+    "edges": 300
+  },
+  "complete": true
+}

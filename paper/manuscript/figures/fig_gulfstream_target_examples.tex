@@ -1,11 +1,10 @@
 \begingroup\setstretch{1}
-\definecolor{panelCosmetic}{HTML}{F0A042}\definecolor{panelRivet}{HTML}{3C76E6}
 \begin{tikzpicture}[x=1mm,y=1mm]
 \path[use as bounding box] (0,16) rectangle (160,-67);
 \node[font=\sffamily\fontsize{8}{9.5}\selectfont] at (80,13) {
-\textcolor[HTML]{CBD0D6}{\rule{2mm}{2mm}} Background\quad
-\textcolor[HTML]{3C76E6}{\rule{2mm}{2mm}} Rivet\quad
-\textcolor[HTML]{F0A042}{\rule{2mm}{2mm}} Cosmetic feature};
+\textcolor{panelBackground}{\rule{2mm}{2mm}} Background\quad
+\textcolor{panelRivet}{\rule{2mm}{2mm}} Rivet\quad
+\textcolor{panelCosmetic}{\rule{2mm}{2mm}} Cosmetic feature};
 \node[inner sep=0pt] at (19,0) {\aircraftpanel{figures/muted_cad_20261211/unified_20261210/fig1_g280_teaser_iso.png}};
 \node[align=center,text width=39mm,font=\sffamily\fontsize{8.5}{10}\selectfont] at (19,-16) {(A) G280 B-Rep};
 \node[inner sep=0pt] at (60,0) {\aircraftpanel{figures/muted_cad_20261211/unified_20261210/fig1_g280_window_clean.png}};

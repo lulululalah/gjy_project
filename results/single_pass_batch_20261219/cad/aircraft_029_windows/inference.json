@@ -1,0 +1,12 @@
+{
+  "aircraft": "aircraft_029_windows.step",
+  "device": "cpu",
+  "forward_shapes": [
+    [
+      510,
+      3
+    ]
+  ],
+  "seconds": 220.0470000000205,
+  "predictions_sha256": "8f694bceef549e1aef2a7e6ec6940272a246ca0b81dfbe5dc569a74036de7ba2"
+}

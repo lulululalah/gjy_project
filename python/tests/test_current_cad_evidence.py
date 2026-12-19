@@ -11,6 +11,17 @@ import cad.pipeline as experiment
 
 
 class EvidenceIntegrityTests(unittest.TestCase):
+    def test_native_fallback_timeout_is_recorded_as_failure(self):
+        import subprocess
+        from unittest.mock import mock_open
+        log = experiment.ROOT/'surface.log'
+        with patch.object(Path, 'open', mock_open()), \
+             patch.object(subprocess, 'run', side_effect=subprocess.TimeoutExpired('test', 180)) as run:
+            result = experiment.command(['test'], log, timeout=180)
+        self.assertEqual(run.call_args.kwargs['timeout'], 180)
+        self.assertEqual(result['returncode'], 124)
+        self.assertEqual(result['timeout_seconds'], 180)
+
     def test_current_active_cad_evidence_is_selected(self):
         import json
         active = json.dumps(dict(protocol_id=experiment.PROTOCOL_ID,
@@ -32,31 +43,49 @@ class EvidenceIntegrityTests(unittest.TestCase):
             self.assertEqual(experiment.resolve_evidence_directory(selected), selected.resolve())
         read.assert_not_called()
 
-    def test_cad_reads_formal_predictions_without_a_results_mirror(self):
-        test = pd.DataFrame(dict(model_name=['a.step'], id=[1], label=[2]))
-        predictions = pd.DataFrame(dict(model_name=['a.step'], face_id=[1],
-                                        true_label=[2], pred_label=[2]))
-        with patch.object(experiment.pd, 'read_csv', side_effect=[test, predictions]) as read:
-            actual = experiment.load_formal_predictions(dict(test_csv='test.csv'))
-        self.assertIs(actual, predictions)
-        self.assertEqual([call.args[0] for call in read.call_args_list],
-                         [experiment.BUNDLE/'test.csv', experiment.BUNDLE/'evaluation/predictions.csv'])
+    def test_previous_two_pass_cache_is_rejected(self):
+        with patch.object(Path, 'exists', return_value=True), \
+             patch.object(Path, 'read_text', return_value='{"protocol_id":"raw-three-class-cad-v9-cosmetic-step-validated"}'):
+            with self.assertRaisesRegex(ValueError, 'obsolete'):
+                experiment.resolve_evidence_directory()
 
-    def test_formal_prediction_truth_must_match_the_test_data(self):
-        test = pd.DataFrame(dict(model_name=['a.step'], id=[1], label=[2]))
-        predictions = pd.DataFrame(dict(model_name=['a.step'], face_id=[1],
-                                        true_label=[0], pred_label=[0]))
-        with patch.object(experiment.pd, 'read_csv', side_effect=[test, predictions]):
-            with self.assertRaisesRegex(ValueError, 'truth labels'):
-                experiment.load_formal_predictions(dict(test_csv='test.csv'))
+    def test_no_cosmetic_predictions_skip_matching(self):
+        initial = pd.DataFrame(dict(face_id=[1,2], pred_label=[0,1]))
+        mapping, selection = experiment.transfer_cosmetic('a', 'b', initial, 1, False)
+        self.assertEqual(mapping, {})
+        self.assertEqual(selection.pred_label.tolist(), [0])
+
+    def test_transfer_selects_only_cosmetic_faces_after_renumbering(self):
+        initial = pd.DataFrame(dict(face_id=[1,2,3], pred_label=[1,0,2]))
+        with patch('geometry.measure.load_step'), patch('cad.rivets.mapped'), \
+             patch('cad.rivets.face_signature'), patch('cad.rivets.bounds', return_value=(0,1)), \
+             patch('cad.rivets.match_signatures', return_value=({3:1}, {})) as match:
+            mapping, selection = experiment.transfer_cosmetic('a', 'b', initial, 2, False)
+        self.assertEqual(list(match.call_args.args[0]), [3])
+        self.assertEqual(mapping, {3:1})
+        self.assertEqual(selection.pred_label.tolist(), [2,0])
+
+    def test_transfer_on_rollback_preserves_ids_without_matching(self):
+        initial = pd.DataFrame(dict(face_id=[1,2], pred_label=[1,2]))
+        mapping, selection = experiment.transfer_cosmetic('a', 'b', initial, 2, True)
+        self.assertEqual(mapping, {2:2})
+        self.assertEqual(selection.pred_label.tolist(), [0,2])
+
+    def test_ambiguous_transfer_cannot_select_a_new_target(self):
+        initial = pd.DataFrame(dict(face_id=[1,2], pred_label=[2,2]))
+        with patch('geometry.measure.load_step'), patch('cad.rivets.mapped'), \
+             patch('cad.rivets.face_signature'), patch('cad.rivets.bounds', return_value=(0,1)), \
+             patch('cad.rivets.match_signatures', return_value=({1:1,2:1}, {})):
+            with self.assertRaisesRegex(ValueError, 'correspondence'):
+                experiment.transfer_cosmetic('a', 'b', initial, 2, False)
 
     def record(self):
         return dict(checkpoint_sha256='selected',
             original=dict(path='source.step', sha256='source'),
             rivet_endpoint=dict(path='case/rivet.step', sha256='rivet'),
             final=dict(path='case/final.step', sha256='final'),
-            original_predictions_sha256='pred0', intermediate_predictions_sha256='pred1',
-            intermediate_features_sha256='features1')
+            original_predictions_sha256='pred0', mapping_sha256='mapping',
+            operator_predictions_sha256='selection')
 
     def test_another_checkpoint_is_rejected_before_reading_cache(self):
         with patch.object(experiment, 'sha256') as digest:
@@ -78,11 +107,11 @@ class EvidenceIntegrityTests(unittest.TestCase):
 
     def test_changed_predictions_are_rejected_even_when_step_files_match(self):
         with patch.object(experiment, 'sha256', side_effect=['source','rivet','final','pred0','changed']):
-            with self.assertRaisesRegex(ValueError, 'intermediate.pred.csv'):
+            with self.assertRaisesRegex(ValueError, 'face_mapping.json'):
                 experiment.verify_completed_record(self.record(), 'selected')
 
     def test_unchanged_complete_chain_is_accepted(self):
-        with patch.object(experiment, 'sha256', side_effect=['source','rivet','final','pred0','pred1','features1']):
+        with patch.object(experiment, 'sha256', side_effect=['source','rivet','final','pred0','mapping','selection']):
             experiment.verify_completed_record(self.record(), 'selected')
 
 

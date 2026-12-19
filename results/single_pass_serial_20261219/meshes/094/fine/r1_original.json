@@ -1,0 +1,108 @@
+{
+  "step": "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\AULIRA 2_wing_rivets.step",
+  "step_sha256": "14553b9c5def46798d3238a1826bb84fdc468ef4b399393add9ffe87364b1541",
+  "gmsh_version": "4.15.2",
+  "status": "SUCCESS",
+  "runs": [
+    {
+      "repeat": 0,
+      "mesh_seconds": 7.557164300000295,
+      "import_seconds": 0.4632815000368282,
+      "triangle_count": 39220,
+      "referenced_node_count": 19640,
+      "degenerate_triangle_count": 0,
+      "minimum_angle_deg": 0.05221068883775524,
+      "minimum_angle_p05_deg": 18.37921629939129,
+      "mean_ratio_min": 0.0015783191234123417,
+      "mean_ratio_p05": 0.4977657800842383,
+      "mean_ratio_median": 0.9216046100369389,
+      "adjacent_size_ratio_p95": 1.948781895539507,
+      "adjacent_size_ratio_max": 22.076115411009436,
+      "adjacent_size_ratio_definition": "max/min equivalent equilateral edge length across each shared triangle edge",
+      "boundary_mesh_edges": 0,
+      "nonmanifold_mesh_edges": 0,
+      "minSICN_min": 0.0015783191234513712,
+      "minSICN_p05": 0.4977657800842383
+    }
+  ],
+  "phase": "FINISHED",
+  "import_seconds": 0.4632815000368282,
+  "imported_bounds": [
+    -195.3703246972537,
+    -14.674342186137388,
+    -325.0000001,
+    194.67503147459453,
+    37.012601904,
+    40.21967182386851
+  ],
+  "cad_surface_count": 370,
+  "cad_volume_count": 29,
+  "controls": {
+    "reference_bounds": [
+      -195.3703246972537,
+      -14.674342186137388,
+      -325.0000001,
+      194.67503147459453,
+      37.012601904,
+      40.21967182386851
+    ],
+    "reference_diagonal": 536.8354764923598,
+    "level": "fine",
+    "size_max": 8.25900733065169,
+    "size_local": 3.303602932260676,
+    "size_min": 0.0825900733065169,
+    "transition_width": 42.94683811938879,
+    "refinement_regions": [
+      [
+        -195.3703246972537,
+        -14.674342186137388,
+        -325.0000001,
+        -136.86352127147646,
+        37.012601904,
+        40.21967182386851
+      ],
+      [
+        136.1682280488173,
+        -14.674342186137388,
+        -325.0000001,
+        194.67503147459453,
+        37.012601904,
+        40.21967182386851
+      ]
+    ],
+    "region_policy": "longest-axis end bands, 15% at each end"
+  },
+  "last_mesh_seconds": 7.557164300000295,
+  "mesh_seconds_median": 7.557164300000295,
+  "gmsh_messages": [],
+  "job": {
+    "id": "094",
+    "variant": "original",
+    "level": "fine",
+    "repeat": 1
+  },
+  "worker_finished": true,
+  "started_unix": 1797678297.846417,
+  "finished_unix": 1797678306.375583,
+  "worker_returncode": 0,
+  "worker_wall_seconds": 8.529165983200073,
+  "protocol_sha256": "bea6b6e2aa2e71dd7a505e67f042a88ea36d7c0da166fded100e8301d32a8adf",
+  "worker_source_sha256": "282fe795dba2da8581cf0ab1bc71d5ed3e38cd0b86311cbf8c5be29bd54f75b0",
+  "controls_sha256": "d735dc6389ed50922dea37aec8550d4111f711223548bb8fc876a3f0098fc38d",
+  "cpu_percent_before": 10.3,
+  "cpu_percent_after": 10.2,
+  "command": [
+    "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+    "-B",
+    "D:\\projects\\gjy_byproject\\results\\single_pass_serial_20261219\\source\\gmsh_surface.py",
+    "D:\\projects\\gjy_byproject\\data\\plane_model\\after_two\\AULIRA 2_wing_rivets.step",
+    "--gmsh-module-dir",
+    "D:\\projects\\gjy_byproject\\work\\gmsh_runtime_4_15_2",
+    "--controls",
+    "D:\\projects\\gjy_byproject\\results\\single_pass_serial_20261219\\controls\\094\\fine.json",
+    "--repeats",
+    "1",
+    "--output",
+    "D:\\projects\\gjy_byproject\\results\\single_pass_serial_20261219\\meshes\\094\\fine\\r1_original.json"
+  ]
+}

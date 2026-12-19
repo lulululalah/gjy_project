@@ -1,6 +1,10 @@
 {
-  "main_tex_sha256": "ee7988c6a2fdc6609e0123b5568d90f512ea0c3373cc787c83d7b48e6ded4e58",
+  "main_tex_sha256": "06406e8f98b81eeb91922e64c228e79b266c2d458624152367c66af5d7789669",
   "assets": [
+    {
+      "path": "figures/cosmetic_marks.pdf",
+      "sha256": "91155efcedf68c7d156bfd7956ef1dde6ed2370ee963024ba23b2158bf1258e3"
+    },
     {
       "path": "figures/cad_mesh_20261214/076_after_cad_detail.png",
       "sha256": "ccd51992276edb20924a2db6d503831d63f26743796060812ade191522c7117b"
@@ -18,20 +22,12 @@
       "sha256": "0fe4ca9d7ea577e572a8ebc178d8656f7424d407b147da9cfbbdb146a224a236"
     },
     {
-      "path": "figures/error_audit_20261213/aulira_fp120_after.png",
-      "sha256": "6584812bd19628a8da43164e4233b1ff472e0164200f9af90912651a93eae905"
-    },
-    {
       "path": "figures/error_audit_20261213/aulira_fp120_before.png",
       "sha256": "1903618f044b236e67a0de42a73e42d82f0918923b6e7fa494bfde49ef437df8"
     },
     {
       "path": "figures/error_audit_20261213/aulira_fp120_overview.png",
       "sha256": "27806a00f1f7e5361e09f465baa1992965032d818ef26875e721810373907f52"
-    },
-    {
-      "path": "figures/error_audit_20261213/b787_fp6_closeup_after.png",
-      "sha256": "dd912e309b827189e73401913968d327080a38977dfc80dfdc8772148a085efd"
     },
     {
       "path": "figures/error_audit_20261213/b787_fp6_closeup_before.png",
@@ -551,6 +547,7 @@
     }
   ],
   "tex_sources": [
+    "figures/cosmetic_marks.tex",
     "figures/face_graph_shared.tex",
     "figures/fig10_cessna_window_comparison.tex",
     "figures/fig11_109_decal_comparison.tex",

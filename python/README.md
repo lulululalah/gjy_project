@@ -27,6 +27,9 @@ D:\Anaconda\envs\cad_graph_env\python.exe -B python/main.py predict --verify-onl
 # 新建推理结果；输出目录必须不存在
 D:\Anaconda\envs\cad_graph_env\python.exe -B python/main.py predict --output-dir work/predict_latest
 
+# 在独立目录运行 25 架飞机的单次识别和 CAD 简化。使用新目录可从头计算。
+D:\Anaconda\envs\cad_graph_env\python.exe -B python/main.py cad --stage cad --evidence-dir results/cad_single_pass_next
+
 # 从随机初始化训练；输出目录必须不存在
 D:\Anaconda\envs\cad_graph_env\python.exe -B python/main.py train --from-scratch --local --local-core-size 20 --data-bundle data --output-dir model/training_next
 
@@ -46,7 +49,11 @@ D:\Anaconda\envs\cad_graph_env\python.exe -B -m unittest discover -s python/test
 
 标注入口为 `labels-init`、`labels-apply`、`pick-face`、`select-host`；CAD 入口为 `cad`、`complete-windows`、`remove-surface-partitions`、`mesh`、`compare-geometry`；查看入口为 `view-predictions`、`view-cad`、`view-edges`。先使用 `<命令> --help` 查看选项。
 
-CAD 第二阶段对蒙皮分割面只执行经同支撑面检查的合并，保留不满足条件的预测面；独立调用 `remove-surface-partitions --allow-partial` 可使用同样的部分处理策略。窗体构件的处理还需补回宿主蒙皮，避免留下窗口通孔。STEP 输出需通过面对应、受保护曲面的 5×5 参数采样、自由边、包围盒、实体数量及封闭体积检查，失败则保留第二阶段输入。几何保护不会改写分类器预测。
+CAD-v10 使用模型包中经哈希校验的原始 STEP 和配套面特征。每架待处理飞机只在原始整机图上执行一次三分类推理，`original.pred.csv` 记录网络原始预测。先删除铆钉，验收后按曲面类型、面积和质心把窗户及贴花候选一一映射到保留的 STEP。模型未变时沿用原面号。匹配缺失或有歧义时记录错误并停止，不重新分类。`face_mapping.json` 保存原面号到当前面号的对应，`surface_candidates.csv` 只用于选择重建面，2 表示选中，0 表示不选。
+
+蒙皮分割面只合并通过同支撑面检查的部分。独立调用 `remove-surface-partitions --allow-partial` 可使用同样的部分处理策略。窗体构件的处理还需补回宿主蒙皮，避免留下窗口通孔。通用原生删除备用算子限时 180 秒。STEP 输出需通过面对应、受保护曲面的 5×5 参数采样、自由边、包围盒、实体数量及封闭体积检查。重建失败时保留该步输入。
+
+省略 `--evidence-dir` 时按 `results/current_model/cad_latest.json` 定位当前结果。重复执行会核对并复用已完成的记录，旧双次识别缓存不能混入。论文的 Gmsh 表面网格使用下述 `mesh-gmsh` 命令，`cad --stage mesh` 仍为 OCC 三角化对照。
 
 论文辅助脚本可按新位置直接执行，例如 `python/visualization/paper/render_test_gallery.py --help`。这些脚本会在显式渲染时写入论文图片目录。
 

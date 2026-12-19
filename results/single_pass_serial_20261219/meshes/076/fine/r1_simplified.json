@@ -1,0 +1,113 @@
+{
+  "step": "D:\\projects\\gjy_byproject\\results\\single_pass_batch_20261219\\cad\\109-ww1-standart-e-1-aircraft_CATIA_STP_standart-e1\\final.step",
+  "step_sha256": "e3769ad207f7603c0fe3b9700b3c46fc5772185fbc6503d698a4cf362b669873",
+  "gmsh_version": "4.15.2",
+  "status": "SUCCESS",
+  "runs": [
+    {
+      "repeat": 0,
+      "mesh_seconds": 52.671445499989204,
+      "import_seconds": 2.496866700006649,
+      "triangle_count": 468202,
+      "referenced_node_count": 234139,
+      "degenerate_triangle_count": 0,
+      "minimum_angle_deg": 0.09865991783568062,
+      "minimum_angle_p05_deg": 14.680504034344029,
+      "mean_ratio_min": 0.0028863306099125583,
+      "mean_ratio_p05": 0.40385517216534716,
+      "mean_ratio_median": 0.9164813766840563,
+      "adjacent_size_ratio_p95": 1.9433906057811894,
+      "adjacent_size_ratio_max": 54.77533714509473,
+      "adjacent_size_ratio_definition": "max/min equivalent equilateral edge length across each shared triangle edge",
+      "boundary_mesh_edges": 0,
+      "nonmanifold_mesh_edges": 0,
+      "minSICN_min": 0.0028863306099622156,
+      "minSICN_p05": 0.40385517216533745
+    }
+  ],
+  "phase": "FINISHED",
+  "import_seconds": 2.496866700006649,
+  "imported_bounds": [
+    -3507.4345536927144,
+    30.062862651536268,
+    4.609809702263598,
+    431.54574595000196,
+    4857.937137348364,
+    1712.4206615283638
+  ],
+  "cad_surface_count": 1222,
+  "cad_volume_count": 116,
+  "controls": {
+    "reference_bounds": [
+      -3507.4345536927144,
+      30.062862651536268,
+      4.609809702263598,
+      431.54574595000196,
+      4857.937137348364,
+      1712.4206615283638
+    ],
+    "reference_diagonal": 6460.692975127965,
+    "level": "fine",
+    "size_max": 99.39527654043023,
+    "size_local": 39.7581106161721,
+    "size_min": 0.9939527654043023,
+    "transition_width": 516.8554380102372,
+    "refinement_regions": [
+      [
+        -3507.4345536927144,
+        30.062862651536268,
+        4.609809702263598,
+        431.54574595000196,
+        754.2440038560604,
+        1712.4206615283638
+      ],
+      [
+        -3507.4345536927144,
+        4133.755996143839,
+        4.609809702263598,
+        431.54574595000196,
+        4857.937137348364,
+        1712.4206615283638
+      ]
+    ],
+    "region_policy": "longest-axis end bands, 15% at each end"
+  },
+  "last_mesh_seconds": 52.671445499989204,
+  "mesh_seconds_median": 52.671445499989204,
+  "gmsh_messages": [
+    "Warning: Could not converge parametrisation of (-3022.4,2415.7,1006.28) on curve 85, taking parameter with lowest error",
+    "Warning: Could not converge parametrisation of (-3024.09,2416.83,999.901) on curve 90, taking parameter with lowest error",
+    "Warning: 88 elements remain invalid in surface 1175",
+    "Warning: 66 elements remain invalid in surface 1176"
+  ],
+  "job": {
+    "id": "076",
+    "variant": "simplified",
+    "level": "fine",
+    "repeat": 1
+  },
+  "worker_finished": true,
+  "started_unix": 1797677262.2622762,
+  "finished_unix": 1797677319.0729218,
+  "worker_returncode": 0,
+  "worker_wall_seconds": 56.81064558029175,
+  "protocol_sha256": "bea6b6e2aa2e71dd7a505e67f042a88ea36d7c0da166fded100e8301d32a8adf",
+  "worker_source_sha256": "282fe795dba2da8581cf0ab1bc71d5ed3e38cd0b86311cbf8c5be29bd54f75b0",
+  "controls_sha256": "3895b7aa793093a76b1729b95a26213b685067893a8a63d15b8caad3e4e5f583",
+  "cpu_percent_before": 22.7,
+  "cpu_percent_after": 9.3,
+  "command": [
+    "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+    "-B",
+    "D:\\projects\\gjy_byproject\\results\\single_pass_serial_20261219\\source\\gmsh_surface.py",
+    "D:\\projects\\gjy_byproject\\results\\single_pass_batch_20261219\\cad\\109-ww1-standart-e-1-aircraft_CATIA_STP_standart-e1\\final.step",
+    "--gmsh-module-dir",
+    "D:\\projects\\gjy_byproject\\work\\gmsh_runtime_4_15_2",
+    "--controls",
+    "D:\\projects\\gjy_byproject\\results\\single_pass_serial_20261219\\controls\\076\\fine.json",
+    "--repeats",
+    "1",
+    "--output",
+    "D:\\projects\\gjy_byproject\\results\\single_pass_serial_20261219\\meshes\\076\\fine\\r1_simplified.json"
+  ]
+}

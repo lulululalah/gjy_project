@@ -1,0 +1,12 @@
+{
+  "aircraft": "109-ww1-standart-e-1-aircraft CATIA STP_standart-e1_wing_rivets_decals.step",
+  "device": "cpu",
+  "forward_shapes": [
+    [
+      1244,
+      3
+    ]
+  ],
+  "seconds": 81.03100000007544,
+  "predictions_sha256": "59a1da35480688380042ffdc1012d6d813554675f9e1f7c80765a12b622368c4"
+}

@@ -1,0 +1,8 @@
+{
+  "protocol_sha256": "6f1ac2727c1bfd7b001bac08c34cd0deceb14a87cd0828ec7682d4b1011ca6e0",
+  "points": 4780,
+  "maximum": 6.915665396259085e-13,
+  "maximum_over_D": 1.5226040870899162e-16,
+  "boundary_fallback_queries": 0,
+  "sample_payload_sha256": "d7ee786b4753e869b9fdfcbc2b9eeb1156e36ffc608e89f7ddf639bb5e4a2687"
+}

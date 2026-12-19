@@ -1,0 +1,12 @@
+{
+  "aircraft": "AULIRA 2_wing_rivets.step",
+  "device": "cpu",
+  "forward_shapes": [
+    [
+      370,
+      3
+    ]
+  ],
+  "seconds": 23.34299999999348,
+  "predictions_sha256": "d97bfc94ac0e25d9a0a177f6ebf957efa4b47f28565f66c3ee66be23bae25b93"
+}

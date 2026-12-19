@@ -13,9 +13,8 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-import torch
 
-from recognition.predict import LABEL_NAMES, create_bundle_model, bundle_decision, sha256, validate_predictions
+from recognition.predict import load_bundle, predict_bundle, sha256
 from cad.candidates import stage_stem, verified_route, reconstruction_profile, intermediate_step_name
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -26,7 +25,7 @@ EVIDENCE = ROOT / 'results/current_model'
 
 DETECTOR = ROOT / 'build/Release/Detector.exe'
 
-PROTOCOL_ID = 'raw-three-class-cad-v9-cosmetic-step-validated'
+PROTOCOL_ID = 'raw-three-class-cad-v10-single-pass'
 
 def resolve_evidence_directory(explicit=None):
     selected = explicit
@@ -45,14 +44,19 @@ def save(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2), encoding='utf-8')
 
-def command(args, log):
+def command(args, log, timeout=None):
     started = time.perf_counter()
     print(subprocess.list2cmdline(list(map(str, args))), flush=True)
     with log.open('w',encoding='utf-8') as output:
-        result = subprocess.run(list(map(str, args)), cwd=ROOT, stdout=output,
-                                stderr=subprocess.STDOUT, encoding='utf-8', errors='replace')
-    return {'returncode': result.returncode, 'seconds': time.perf_counter()-started,
-            'command': list(map(str, args)), 'log': str(log.relative_to(ROOT))}
+        try:
+            result = subprocess.run(list(map(str, args)), cwd=ROOT, stdout=output, timeout=timeout,
+                                    stderr=subprocess.STDOUT, encoding='utf-8', errors='replace')
+            status = {'returncode': result.returncode}
+        except subprocess.TimeoutExpired:
+            output.write(f'\nCAD operation exceeded {timeout} seconds.\n')
+            status = {'returncode': 124, 'timeout_seconds': timeout}
+    return {**status, 'seconds': time.perf_counter()-started, 'command': list(map(str, args)),
+            'log': str(log.relative_to(ROOT))}
 
 def geometry(path):
     from geometry.measure import load_step
@@ -78,67 +82,79 @@ def verify_completed_record(record, checkpoint_sha256, detector_sha256=None):
             raise ValueError('A completed endpoint was modified: '+key)
     folder = (ROOT/record['final']['path']).parent
     for name, key in [('original.pred.csv', 'original_predictions_sha256'),
-                      ('intermediate.pred.csv', 'intermediate_predictions_sha256'),
-                      ('intermediate_features.csv', 'intermediate_features_sha256')]:
+                      ('face_mapping.json', 'mapping_sha256'),
+                      ('surface_candidates.csv', 'operator_predictions_sha256')]:
         if sha256(folder/name) != record[key]:
             raise ValueError('Completed CAD evidence was modified: '+name)
 
-def infer(step, csv_path, out, model, stats, device):
-    from recognition.graph import build_graph, edge_direction_from_stats
-    features = pd.read_csv(csv_path)
-    features['model_name'] = step.name
-    graph = build_graph(features, stats['mean'], stats['std'], stats['edge_mean'],
-                        stats['edge_std'], stats['feature_cols'].tolist(),
-                        edge_direction=edge_direction_from_stats(stats)).to(device)
-    with torch.no_grad():
-        labels, scores = bundle_decision(model(graph), stats)
-    labels, scores = labels.cpu().numpy(), scores.cpu().numpy()
-    raw = pd.DataFrame(dict(face_id=features.id.astype(int), pred_label=labels,
-        pred_name=[LABEL_NAMES[x] for x in labels],
-        pred_confidence=scores[np.arange(len(labels)), labels],
-        prob_background=scores[:, 0], prob_rivet=scores[:, 1], prob_surface_feature=scores[:, 2]))
-    result = raw.copy()
-    result['raw_label'] = raw.pred_label
-    raw.to_csv(out.with_suffix('.raw.csv'), index=False)
-    result.to_csv(out, index=False)
-    return result
 
-def load_formal_predictions(manifest):
-    test = pd.read_csv(BUNDLE/manifest['test_csv'])
-    predictions = pd.read_csv(BUNDLE/'evaluation/predictions.csv')
-    validate_predictions(test, predictions)
-    return predictions
+def transfer_cosmetic(source, removed, initial, count, unchanged):
+    from cad.rivets import bounds, face_signature, mapped, match_signatures
+    from geometry.measure import load_step
+
+    ids = sorted(initial.loc[initial.pred_label == 2, 'face_id'].astype(int))
+    if unchanged or not ids:
+        mapping = {i: i for i in ids}
+    else:
+        original = load_step(source)
+        faces = mapped(original)
+        signatures = {i: face_signature(faces.FindKey(i)) for i in ids}
+        low, high = bounds(original)
+        mapping, _ = match_signatures(signatures, load_step(removed), np.linalg.norm(high-low))
+    targets = set(mapping.values())
+    if set(mapping) != set(ids) or len(targets) != len(ids) or any(i < 1 or i > count for i in targets):
+        raise ValueError('Invalid cosmetic face correspondence')
+    # The second operator expects a binary selection over the entire retained STEP.
+    surface = pd.DataFrame({'face_id': np.arange(1, count+1)})
+    surface['pred_label'] = surface.face_id.isin(targets).astype(int)*2
+    return mapping, surface
+
+
+def window_seeds(step, ids, output):
+    from cad.rivets import face_signature, mapped
+    from geometry.measure import load_step
+
+    faces = mapped(load_step(step))
+    rows = []
+    for i in ids:
+        sig = face_signature(faces.FindKey(i))
+        rows.append((i, sig['area'], *sig['center']))
+    pd.DataFrame(rows, columns=['id','area','centerX','centerY','centerZ']).to_csv(output, index=False)
 
 
 def run_cad(only=None, cad_subdir='cad', force=False):
-    manifest = json.loads((BUNDLE/'manifest.json').read_text(encoding='utf-8'))
-    predictions = load_formal_predictions(manifest)
-    device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
-    stats = np.load(BUNDLE/manifest['stats'], allow_pickle=True)
-    model = create_bundle_model(stats, manifest).to(device)
-    model.load_state_dict(torch.load(BUNDLE/manifest['checkpoint'], map_location=device, weights_only=True))
-    model.eval()
-    summaries = []
-    selected = [name for name in sorted(predictions.model_name.unique()) if only is None or stage_stem(name)==only]
+    manifest, _, test = load_bundle(BUNDLE)
+    selected = [name for name in sorted(test.model_name.unique()) if only is None or stage_stem(name)==only]
     if not selected:
         raise ValueError('No matching aircraft stem')
     output_root=(EVIDENCE/cad_subdir).resolve()
     if not output_root.is_relative_to(EVIDENCE.resolve()):
         raise ValueError('CAD output must remain inside this experiment')
+    cached = {}
     for name in selected:
+        path = output_root/stage_stem(name)/'record.json'
+        if path.exists() and not force:
+            record = json.loads(path.read_text(encoding='utf-8'))
+            if record.get('protocol_id') != PROTOCOL_ID or record['model_name'] != name:
+                raise ValueError('CAD cache uses another aircraft or processing protocol')
+            if record.get('complete'):
+                verify_completed_record(record, sha256(BUNDLE/manifest['checkpoint']), sha256(DETECTOR))
+                if record['original']['sha256'] != manifest['geometry'][name]['sha256']:
+                    raise ValueError('Cached geometry differs from the model bundle')
+                cached[name] = record
+    pending = test[test.model_name.isin(set(selected)-set(cached))]
+    if not pending.empty:
+        predictions = predict_bundle(BUNDLE, manifest, pending)
+    summaries = []
+    for name in selected:
+        if name in cached:
+            summaries.append(cached[name])
+            continue
         folder = output_root/stage_stem(name)
         folder.mkdir(parents=True, exist_ok=True)
         record_path = folder/'record.json'
-        if record_path.exists():
-            record = json.loads(record_path.read_text(encoding='utf-8'))
-            if record.get('complete') and not force:
-                if record.get('protocol_id') != PROTOCOL_ID and record.get('accepted_protocol_id') != PROTOCOL_ID:
-                    raise ValueError('CAD cache uses an obsolete processing protocol')
-                verify_completed_record(record, sha256(BUNDLE/manifest['checkpoint']), sha256(DETECTOR))
-                summaries.append(record)
-                continue
         source = (BUNDLE/manifest['geometry'][name]['path']).resolve()
-        initial = predictions[predictions.model_name == name].copy()
+        initial = predictions[predictions.model_name == name].drop(columns=['true_label'])
         pred = folder/'original.pred.csv'
         initial.to_csv(pred, index=False)
         record = dict(model_name=name, model_id=manifest['model_id'],
@@ -148,7 +164,8 @@ def run_cad(only=None, cad_subdir='cad', force=False):
             rivet_candidates=int((initial.pred_label == 1).sum()),
             original_surface_candidates=int((initial.pred_label == 2).sum()),
             route=verified_route(stage_stem(name)), reconstruction_profile=reconstruction_profile(stage_stem(name)),
-            prediction_policy='softmax argmax only', detector_sha256=sha256(DETECTOR), operations=[])
+            prediction_policy='one original graph, softmax argmax, geometric label transfer',
+            detector_sha256=sha256(DETECTOR), operations=[])
         save(record_path, record)
         removed = folder/intermediate_step_name(stage_stem(name))
         if record['rivet_candidates']:
@@ -188,22 +205,22 @@ def run_cad(only=None, cad_subdir='cad', force=False):
             record['rivet_outcome'] = 'no_candidates'
             shutil.copy2(source, removed)
         record['rivet_endpoint'] = geometry(removed)
-        features = folder/'intermediate_features.csv'
-        op = command([DETECTOR, '--predict', removed, features], folder/'export.log')
-        record['operations'].append(op)
-        if op['returncode']:
+        candidate, final = folder/'surface_candidate.step', folder/'final.step'
+        try:
+            mapping, surface = transfer_cosmetic(source, removed, initial, record['rivet_endpoint']['faces'],
+                                                 record['original']['sha256'] == record['rivet_endpoint']['sha256'])
+        except ValueError as error:
+            record['mapping_error'] = str(error)
             save(record_path, record)
-            raise RuntimeError(f'Intermediate export failed: {name}')
-        surface_pred = folder/'intermediate.pred.csv'
-        surface = infer(removed, features, surface_pred, model, stats, device)
-        record['intermediate_predictions_sha256'] = sha256(surface_pred)
-        record['intermediate_features_sha256'] = sha256(features)
-        record['surface_candidates'] = int((surface.pred_label == 2).sum())
+            raise
+        mapping_path = folder/'face_mapping.json'
+        save(mapping_path, mapping)
+        record['mapping_sha256'] = sha256(mapping_path)
+        record['surface_candidates'] = len(mapping)
         operator_pred = folder/'surface_candidates.csv'
         surface.to_csv(operator_pred,index=False)
-        record['operator_candidates'] = int((surface.pred_label == 2).sum())
+        record['operator_candidates'] = len(mapping)
         record['operator_predictions_sha256'] = sha256(operator_pred)
-        candidate, final = folder/'surface_candidate.step', folder/'final.step'
         if record['operator_candidates']:
             flag = {'embedded': '--rebuild-embedded-window-hosts',
                     'invalid-host': '--rebuild-invalid-surface-hosts',
@@ -224,10 +241,14 @@ def run_cad(only=None, cad_subdir='cad', force=False):
                 if succeeded:
                     partition = json.loads((folder/'partition_removal.json').read_text())
             if not succeeded:
-                op = command(args, folder/'surface.log')
+                op = command(args, folder/'surface.log', timeout=180 if record['route'] == 'generic' else None)
                 record['operations'].append(op)
+                if 'timeout_seconds' in op:
+                    record['surface_rollback_reason'] = 'Native fallback timed out'
                 succeeded = op['returncode'] == 0 and candidate.exists()
             if succeeded and record['route'] == 'split':
+                features = folder/'window_seeds.csv'
+                window_seeds(removed, mapping.values(), features)
                 bridged = folder/'bridged.step'
                 op = command([sys.executable, ROOT/'python/main.py', 'complete-windows',
                               candidate, bridged, '--detector', DETECTOR,

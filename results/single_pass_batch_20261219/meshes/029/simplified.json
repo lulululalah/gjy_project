@@ -1,0 +1,100 @@
+{
+  "step": "D:\\projects\\gjy_byproject\\results\\single_pass_batch_20261219\\cad\\aircraft_029_windows\\final.step",
+  "step_sha256": "acaa128f85309c85e9611a15dece1dbf380607f9db8bb4075f21b4742632d85e",
+  "gmsh_version": "4.15.2",
+  "status": "SUCCESS",
+  "runs": [
+    {
+      "repeat": 0,
+      "mesh_seconds": 51.42872610001359,
+      "import_seconds": 2.785065899952315,
+      "triangle_count": 124338,
+      "referenced_node_count": 62213,
+      "degenerate_triangle_count": 0,
+      "minimum_angle_deg": 0.005530862847852719,
+      "minimum_angle_p05_deg": 8.981266284574442,
+      "mean_ratio_min": 0.00016706902038418682,
+      "mean_ratio_p05": 0.25651462460258334,
+      "mean_ratio_median": 0.9170393929195964,
+      "adjacent_size_ratio_p95": 1.7933958655065363,
+      "adjacent_size_ratio_max": 30.580492110219836,
+      "adjacent_size_ratio_definition": "max/min equivalent equilateral edge length across each shared triangle edge",
+      "boundary_mesh_edges": 0,
+      "nonmanifold_mesh_edges": 6,
+      "minSICN_min": 0.00016706902103152342,
+      "minSICN_p05": 0.2565146246025829
+    }
+  ],
+  "phase": "FINISHED",
+  "import_seconds": 2.785065899952315,
+  "imported_bounds": [
+    -1.0000032691626143e-07,
+    -5357.266464034,
+    -919.2992657162999,
+    12679.680000100001,
+    5357.266464034,
+    2064.29393983
+  ],
+  "cad_surface_count": 380,
+  "cad_volume_count": 28,
+  "controls": {
+    "reference_bounds": [
+      -1.0000032691626143e-07,
+      -5357.266464344557,
+      -919.2992657162999,
+      12679.680000100001,
+      5357.266464344557,
+      2064.29393983
+    ],
+    "reference_diagonal": 16866.455739236306,
+    "level": "medium",
+    "size_max": 374.8101275385846,
+    "size_local": 149.92405101543383,
+    "size_min": 3.748101275385846,
+    "transition_width": 1349.3164591389045,
+    "refinement_regions": [
+      [
+        -1.0000032691626143e-07,
+        -5357.266464344557,
+        -919.2992657162999,
+        1901.9519999299998,
+        5357.266464344557,
+        2064.29393983
+      ],
+      [
+        10777.728000070001,
+        -5357.266464344557,
+        -919.2992657162999,
+        12679.680000100001,
+        5357.266464344557,
+        2064.29393983
+      ]
+    ],
+    "region_policy": "longest-axis end bands, 15% at each end"
+  },
+  "last_mesh_seconds": 51.42872610001359,
+  "mesh_seconds_median": 51.42872610001359,
+  "gmsh_messages": [
+    "Warning: 20 elements remain invalid in surface 41",
+    "Warning: 20 elements remain invalid in surface 61",
+    "Warning: 6 elements remain invalid in surface 206",
+    "Warning: 2 elements remain invalid in surface 210",
+    "Warning: 2 elements remain invalid in surface 211",
+    "Warning: 6 elements remain invalid in surface 222",
+    "Warning: 2 elements remain invalid in surface 226",
+    "Warning: 4 elements remain invalid in surface 227",
+    "Warning: 8 elements remain invalid in surface 238",
+    "Warning: 6 elements remain invalid in surface 239",
+    "Warning: 12 elements remain invalid in surface 242",
+    "Warning: 8 elements remain invalid in surface 254",
+    "Warning: 8 elements remain invalid in surface 255",
+    "Warning: 12 elements remain invalid in surface 258",
+    "Warning: 12 elements remain invalid in surface 270",
+    "Warning: 14 elements remain invalid in surface 274",
+    "Warning: 12 elements remain invalid in surface 286",
+    "Warning: 14 elements remain invalid in surface 290",
+    "Warning: 20 elements remain invalid in surface 344",
+    "Warning: 20 elements remain invalid in surface 348",
+    "Warning: 18 elements remain invalid in surface 367"
+  ]
+}

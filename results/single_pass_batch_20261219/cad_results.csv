@@ -1,0 +1,26 @@
+﻿id,name,model_name,forward_passes,rivets,rivet_outcome,remaining,cosmetic,renumbered,same_mapping,cosmetic_outcome,cosmetic_failure,original_faces,after_rivets,final_faces,same_rivet_data,same_final_data,same_as_truth
+014,C-300  Avion de Transporte,aircraft_014_windows.step,1,52,complete,0,6,0,True,accepted,,124,72,66,True,True,True
+019,Convair F-102A,aircraft_019_windows.step,1,52,complete,0,16,16,True,accepted,,326,274,258,True,True,True
+027,Dornier 228,aircraft_027_windows.step,1,52,complete,0,20,0,True,accepted,,752,700,680,True,True,True
+028,Dornier Do 228,aircraft_028_windows.step,1,52,complete,0,20,0,True,accepted,,192,140,120,True,True,True
+029,E195-E2,aircraft_029_windows.step,1,52,complete,0,78,0,True,accepted,,510,458,380,True,True,False
+030,Embraer E175,aircraft_030_windows.step,1,52,complete,0,64,0,True,accepted,,436,384,320,True,True,True
+031,Embraer EMB-710C Carioca,aircraft_031_windows.step,1,52,complete,0,8,0,True,accepted,,218,166,158,True,True,True
+036,F/A-18 Hornet,aircraft_036_windows.step,1,52,complete,0,16,16,True,accepted,,1044,992,976,True,True,True
+039,Fokker 50,aircraft_039_windows.step,1,52,complete,0,36,0,True,accepted,,366,314,278,True,True,True
+042,Honda HA-420 Hondajet,aircraft_042_windows.step,1,52,complete,0,0,0,True,none,,182,130,130,True,True,False
+044,J20,aircraft_044_windows.step,1,52,complete,0,10,10,True,accepted,,126,74,64,True,True,True
+046,Lockheed L-1011 baseline for 30mm edf,aircraft_046_windows.step,1,52,complete,0,80,80,True,accepted,,294,242,162,True,True,True
+048,Mitsubishi_Zero,aircraft_048_windows.step,1,52,complete,0,0,0,True,none,,148,96,96,True,True,True
+052,PW-5 Smyk,aircraft_052_windows.step,1,52,complete,0,0,0,True,none,,244,192,192,True,True,True
+057,RV-12,aircraft_057_windows.step,1,52,complete,0,0,0,True,none,,194,142,142,True,True,True
+059,S-3A Viking,aircraft_059_windows.step,1,52,complete,0,6,0,True,accepted,,176,124,118,True,True,True
+064,Su-27 Flanker,aircraft_064_windows.step,1,52,complete,0,10,10,True,accepted,,186,134,124,True,True,True
+069,Tu-22M3,aircraft_069_windows.step,1,52,complete,0,6,6,True,accepted,,508,456,450,True,True,True
+075,Avion leger.step,aircraft_075_windows.step,1,52,complete,0,0,0,True,none,,430,378,378,True,True,True
+076,109-ww1-standart-e-1-aircraft CATIA STP_standart-e1,109-ww1-standart-e-1-aircraft CATIA STP_standart-e1_wing_rivets_decals.step,1,26,partial,4,0,0,True,none,,1244,1222,1222,True,True,True
+079,1,1_wing_rivets_decals.step,1,26,rolled_back,26,6,0,True,rejected,STEP endpoint failed cosmetic geometry/scope validation,9220,9220,9220,True,True,True
+082,245-A-10 fairchild republic stp igs_A-10,245-A-10 fairchild republic stp igs_A-10_wing_rivets_decals.step,1,56,rolled_back,56,40,0,True,rejected,Native fallback timed out after 180 s,8502,8502,8502,True,True,True
+083,27- DC-10 SolidWorks stp igs_DC 10,27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.step,1,26,complete,0,90,90,True,rejected,No usable reconstruction,287,261,261,True,True,True
+094,AULIRA 2,AULIRA 2_wing_rivets.step,1,52,complete,0,101,101,True,accepted,,370,318,138,True,True,True
+095,Boeing 787 Dreamliner - M. Mushaf Khan,aircraft_095_b787.step,1,0,no_candidates,0,88,0,True,accepted,,341,341,261,True,True,True

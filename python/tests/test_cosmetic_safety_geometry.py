@@ -23,14 +23,17 @@ from OCC.Core.TopAbs import TopAbs_WIRE
 from OCC.Core.gp import gp_Pnt
 
 
+AULIRA_CASE = ROOT/'results/cosmetic_safety_fix_20261214/cad/AULIRA_2'
+
+
 class CosmeticSafetyGeometryTests(unittest.TestCase):
-    @unittest.skipUnless((ROOT/'results/cad_scope_safe_20261213/cad/AULIRA_2/surface_candidates.csv').exists(),
+    @unittest.skipUnless((AULIRA_CASE/'AULIRA_2_rivet_removed.step').is_file() and
+                         (AULIRA_CASE/'surface_candidates.csv').is_file(),
                          'Requires the recorded AULIRA Stage-I endpoint and predictions')
     def test_aulira_keeps_the_nacelle_closed_and_preserves_unselected_geometry(self):
         detector = Path(os.environ.get('COSMETIC_REMOVAL_DETECTOR', ROOT/'build/Release/Detector.exe'))
-        prior = ROOT/'results/cad_scope_safe_20261213/cad/AULIRA_2'
-        source = prior/'AULIRA_2_rivet_removed.step'
-        predictions = prior/'surface_candidates.csv'
+        source = AULIRA_CASE/'AULIRA_2_rivet_removed.step'
+        predictions = AULIRA_CASE/'surface_candidates.csv'
         folder = ROOT/'work'/('cosmetic-aulira-test-'+uuid.uuid4().hex)
         folder.mkdir()
         try:

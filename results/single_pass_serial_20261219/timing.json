@@ -1,0 +1,20 @@
+{
+  "pairs": 22,
+  "groups": 21,
+  "faster": 20,
+  "slower": 2,
+  "original_s": 20.305760709087323,
+  "simplified_s": 19.38024334089873,
+  "mean_change_percent": -7.404318257887004,
+  "minimum_change_percent": -44.57447060222603,
+  "maximum_change_percent": 0.3461570241133153,
+  "median_change_percent": -5.181796162075626,
+  "p": 4.76837158203125e-06,
+  "slower_ids": [
+    "057",
+    "059"
+  ],
+  "native_verified": 88,
+  "failures": [],
+  "same_arrays": 44
+}

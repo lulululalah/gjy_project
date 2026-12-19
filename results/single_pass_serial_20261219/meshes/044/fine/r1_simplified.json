@@ -1,0 +1,113 @@
+{
+  "step": "D:\\projects\\gjy_byproject\\results\\single_pass_batch_20261219\\cad\\aircraft_044_windows\\final.step",
+  "step_sha256": "c0e9b5520aea7510c5e0e11e384a3a12ca0bc75acb5776f6902f57c8e5c2da46",
+  "gmsh_version": "4.15.2",
+  "status": "SUCCESS",
+  "runs": [
+    {
+      "repeat": 0,
+      "mesh_seconds": 26.090485300053842,
+      "import_seconds": 0.12600960000418127,
+      "triangle_count": 182214,
+      "referenced_node_count": 91125,
+      "degenerate_triangle_count": 0,
+      "minimum_angle_deg": 4.233718803350138e-05,
+      "minimum_angle_p05_deg": 9.457021113250132,
+      "mean_ratio_min": 1.2363712981060464e-06,
+      "mean_ratio_p05": 0.27663404658071733,
+      "mean_ratio_median": 0.9301514377113227,
+      "adjacent_size_ratio_p95": 1.6993041433527658,
+      "adjacent_size_ratio_max": 3653.4797692194443,
+      "adjacent_size_ratio_definition": "max/min equivalent equilateral edge length across each shared triangle edge",
+      "boundary_mesh_edges": 0,
+      "nonmanifold_mesh_edges": 0,
+      "minSICN_min": 1.2362946285100078e-06,
+      "minSICN_p05": 0.2766340465807194
+    }
+  ],
+  "phase": "FINISHED",
+  "import_seconds": 0.12600960000418127,
+  "imported_bounds": [
+    -1.0000010747719261e-07,
+    -2093.9760001,
+    -281.9110205548,
+    6782.8169247740025,
+    2093.9760001,
+    790.0499967859099
+  ],
+  "cad_surface_count": 64,
+  "cad_volume_count": 9,
+  "controls": {
+    "reference_bounds": [
+      -1.0000010747719261e-07,
+      -2093.9760001,
+      -281.9110205548,
+      6782.8169247740025,
+      2093.9760001,
+      790.0499967859099
+    ],
+    "reference_diagonal": 8043.29831692413,
+    "level": "fine",
+    "size_max": 123.743051029602,
+    "size_local": 49.4972204118408,
+    "size_min": 1.23743051029602,
+    "transition_width": 643.4638653539304,
+    "refinement_regions": [
+      [
+        -1.0000010747719261e-07,
+        -2093.9760001,
+        -281.9110205548,
+        1017.4225386311002,
+        2093.9760001,
+        790.0499967859099
+      ],
+      [
+        5765.394386042903,
+        -2093.9760001,
+        -281.9110205548,
+        6782.8169247740025,
+        2093.9760001,
+        790.0499967859099
+      ]
+    ],
+    "region_policy": "longest-axis end bands, 15% at each end"
+  },
+  "last_mesh_seconds": 26.090485300053842,
+  "mesh_seconds_median": 26.090485300053842,
+  "gmsh_messages": [
+    "Warning: 6 elements remain invalid in surface 54",
+    "Warning: 22 elements remain invalid in surface 55",
+    "Warning: 6 elements remain invalid in surface 62",
+    "Warning: 22 elements remain invalid in surface 63"
+  ],
+  "job": {
+    "id": "044",
+    "variant": "simplified",
+    "level": "fine",
+    "repeat": 1
+  },
+  "worker_finished": true,
+  "started_unix": 1797677517.0280645,
+  "finished_unix": 1797677544.1669092,
+  "worker_returncode": 0,
+  "worker_wall_seconds": 27.13884472846985,
+  "protocol_sha256": "bea6b6e2aa2e71dd7a505e67f042a88ea36d7c0da166fded100e8301d32a8adf",
+  "worker_source_sha256": "282fe795dba2da8581cf0ab1bc71d5ed3e38cd0b86311cbf8c5be29bd54f75b0",
+  "controls_sha256": "bbea59915e6d610f54e7ef83be6f8a8518a8bcb847c4c51a1574b01b0b87b6e8",
+  "cpu_percent_before": 22.6,
+  "cpu_percent_after": 10.1,
+  "command": [
+    "D:\\Anaconda\\envs\\cad_graph_env\\python.exe",
+    "-B",
+    "D:\\projects\\gjy_byproject\\results\\single_pass_serial_20261219\\source\\gmsh_surface.py",
+    "D:\\projects\\gjy_byproject\\results\\single_pass_batch_20261219\\cad\\aircraft_044_windows\\final.step",
+    "--gmsh-module-dir",
+    "D:\\projects\\gjy_byproject\\work\\gmsh_runtime_4_15_2",
+    "--controls",
+    "D:\\projects\\gjy_byproject\\results\\single_pass_serial_20261219\\controls\\044\\fine.json",
+    "--repeats",
+    "1",
+    "--output",
+    "D:\\projects\\gjy_byproject\\results\\single_pass_serial_20261219\\meshes\\044\\fine\\r1_simplified.json"
+  ]
+}

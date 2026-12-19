@@ -1,0 +1,12 @@
+{
+  "aircraft": "27- DC-10 SolidWorks stp igs_DC 10_wing_rivets.step",
+  "device": "cpu",
+  "forward_shapes": [
+    [
+      287,
+      3
+    ]
+  ],
+  "seconds": 261.60900000005495,
+  "predictions_sha256": "75602b7bffb9da95e3833c46862ccb21a46791ca98cbc087492eff257a925e74"
+}
